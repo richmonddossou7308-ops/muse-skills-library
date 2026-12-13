@@ -1,0 +1,59 @@
+{
+  "sketchSha256": "95832026deb1272bbc5cfe898371f6f8cc7ba32cbc1e56b071cbe52eb3789e47",
+  "toolSha256": "9a8fd8bee5347bfb51acf5df611c1fb855c369f68a609f18b853953f3c0bc9ca",
+  "frames": 299,
+  "duration": 12.458333333333334,
+  "size": [
+    1920,
+    1080
+  ],
+  "captions": {
+    "style": "bar",
+    "show": "auto",
+    "position": "bottom",
+    "names": true,
+    "length": "full"
+  },
+  "scenes": 1,
+  "cuts": 4,
+  "lines": 4,
+  "voicedLines": 4,
+  "sounds": 0,
+  "voice": {
+    "engine": "say",
+    "generated": 0,
+    "reused": 4,
+    "recovered": 0,
+    "characters": 0,
+    "credits": 0,
+    "rejected": [],
+    "remeasured": 4,
+    "mouths": [
+      "rhubarb"
+    ]
+  },
+  "listen": [],
+  "lipSync": {
+    "rhubarb": 4,
+    "loudness": 0,
+    "guessed": 0,
+    "flagged": []
+  },
+  "warnings": [],
+  "streams": [
+    {
+      "codec_type": "video",
+      "width": 1920,
+      "height": 1080,
+      "avg_frame_rate": "24/1",
+      "duration": "12.458333",
+      "nb_read_frames": "299"
+    },
+    {
+      "codec_type": "audio",
+      "avg_frame_rate": "0/0",
+      "duration": "12.458000",
+      "nb_read_frames": "584"
+    }
+  ]
+}

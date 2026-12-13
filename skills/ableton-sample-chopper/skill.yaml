@@ -1,0 +1,5 @@
+name: ableton-sample-chopper
+title: Ableton Sample Chopper
+description: 'Use when chopping a sample in Ableton Live: import audio, load into Simpler, repitch/replay slices across keys, make a beat from a loop or vocal chop via Extension SDK. Not for bouncing existing tracks to audio/stems or clearing sample rights. Needs paid Ableton Live with beta Extension SDK; no preset loading.'
+category: Musique et audio
+include_in_prompt: true

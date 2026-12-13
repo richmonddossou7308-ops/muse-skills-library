@@ -1,0 +1,8 @@
+name: ab-test-setup
+title: A/B Test Setup
+description: Use before planning or launching any A/B, split or multivariate test,
+  or when asked if a result is significant. Sizes the test with sample_size_calculator.py
+  and writes the hypothesis, metric and stop rule first, so it is not called early
+  on noise.
+category: Données et analyse
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: 2d-character-rig-animation
+title: 2D Character Rig Animation
+description: 'Build reusable layered 2D character rigs: SVG hierarchies, pivots, FK/IK, pose and facial libraries, cycles and rig QA. Use when an approved character design must perform consistently across shots. Not for character concept design, 3D armatures or motion-capture solving.'
+category: Motion design et animation
+include_in_prompt: true

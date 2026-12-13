@@ -1,0 +1,8 @@
+name: a11y-audit
+title: a11y-audit
+description: Use for any accessibility audit or a11y fix (WCAG 2.2 A/AA, color contrast,
+  compliance report, CI check) in React, Next.js, Vue, Angular, Svelte or HTML. Scans
+  with a11y_scanner.py and checks contrast with contrast_checker.py, then fixes and
+  re-verifies.
+category: Développement logiciel
+include_in_prompt: true

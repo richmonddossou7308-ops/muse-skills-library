@@ -1,0 +1,9 @@
+name: ab-test-analyzer
+title: Ab Test Analyzer
+description: Designs A/B tests before launch and judges them after, from baselines
+  and per-arm results (Google Ads experiments, Meta A/B tests, GA4 or a testing tool).
+  Use when asked how long a test must run, what sample it needs, whether a result
+  is significant or a winner can be called. Not for spotting creative decay (use creative-fatigue-detection)
+  or forecasting revenue from a change (use roas-forecasting).
+category: Données et analyse
+include_in_prompt: true

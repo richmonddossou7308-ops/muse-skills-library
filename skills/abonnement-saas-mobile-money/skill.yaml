@@ -1,0 +1,5 @@
+name: abonnement-saas-mobile-money
+title: "Abonnement SaaS Mobile Money"
+description: "Use when: vendre un abonnement logiciel au Bénin payé par Mobile Money sans prélèvement automatique : échéances, relances, grâce, suspension douce. Not for: un paiement unique (voir boutique-saspay-checkout-benin) ou un abonnement carte Stripe international."
+category: Divers
+include_in_prompt: true

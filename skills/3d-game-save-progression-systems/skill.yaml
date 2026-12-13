@@ -1,0 +1,5 @@
+name: 3d-game-save-progression-systems
+title: "3D Game Save Progression Systems"
+description: "Use when implementing save, progression, unlocks and settings persistence for a web game: localStorage, IndexedDB, versioning and cloud sync options. Not for server-side MMO persistence."
+category: Développement logiciel
+include_in_prompt: true

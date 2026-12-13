@@ -1,0 +1,8 @@
+name: 13c-metabolic-flux
+title: 13C Metabolic Flux
+description: Estimates intracellular metabolic fluxes from steady-state carbon-13 isotope-tracing measurements
+  using validated atom maps, mfapy isotope simulation, constrained multistart fitting and flux-profile
+  diagnostics. Use for 13C-MFA and MDV/MID data; not for COBRA flux balance analysis or nonstationary
+  labeling without flagging it.
+category: Développement logiciel
+include_in_prompt: true

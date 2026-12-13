@@ -1,0 +1,6 @@
+name: ab-test-analyze
+title: Ab Test Analyze
+description: Analyze A/B tests across hook variations, posting times, content formats, and CTAs — declare
+  statistical winners, document learnings, and build an always-on optimization engine.
+category: Données et analyse
+include_in_prompt: true

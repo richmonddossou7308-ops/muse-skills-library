@@ -1,0 +1,5 @@
+name: ableton-audio-generator
+title: Ableton Audio Generator
+description: 'Use when synthesizing custom audio from scratch for Ableton Live instead of library samples: drum one-shots/Drum Racks, Simpler samples (gritty 808, cardboard snare), Wavetable wavetables, Hybrid Reverb impulse responses, drones/risers/textures, with target format contracts. Not for MIDI pattern writing, sample chopping, or mix/master. Scripts omitted here: live use needs paid Ableton Live + Producer Pal + Node.js DSP code written per sound.'
+category: Musique et audio
+include_in_prompt: true

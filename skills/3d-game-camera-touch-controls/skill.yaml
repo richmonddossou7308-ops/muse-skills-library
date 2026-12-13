@@ -1,0 +1,5 @@
+name: 3d-game-camera-touch-controls
+title: "3D Game Camera Touch Controls"
+description: "Use when designing mobile controls for a 3D web game: virtual joystick, camera drag, buttons, multi-touch and accessibility. Not for desktop mouse/keyboard-only games."
+category: Développement logiciel
+include_in_prompt: true

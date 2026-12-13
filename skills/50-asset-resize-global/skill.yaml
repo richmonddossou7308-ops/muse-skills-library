@@ -1,0 +1,7 @@
+name: 50-asset-resize-global
+title: Asset Resize Global
+description: 'Use when adapting one master design/cover to many social sizes with a resize map: scale-crop
+  vs re-compose vs rebuild, Reels/TikTok/Shorts safe zones, naming/QA. Not for designing the master or
+  publishing.'
+category: Vidéo et cinéma
+include_in_prompt: true

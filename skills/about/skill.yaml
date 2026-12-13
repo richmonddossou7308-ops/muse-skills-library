@@ -1,0 +1,6 @@
+name: about
+title: About
+description: 'Read the version from ${CLAUDEPLUGINROOT}/.claude-plugin/plugin.json
+  (the version field), then display:'
+category: Musique et audio
+include_in_prompt: true

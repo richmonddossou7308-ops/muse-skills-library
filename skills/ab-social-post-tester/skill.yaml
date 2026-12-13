@@ -1,0 +1,7 @@
+name: ab-social-post-tester
+title: Ab Social Post Tester
+description: Generates two distinct social media post variants for the same content
+  — each using a different hook strategy, tone, or call to action — with a clear hypothesis
+  for what each variant tests, ready for split-testing on any platform.
+category: Réseaux sociaux
+include_in_prompt: true

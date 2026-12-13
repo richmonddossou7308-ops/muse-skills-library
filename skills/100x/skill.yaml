@@ -1,0 +1,7 @@
+name: 100x
+title: 100X
+description: Use when the owner types 100x, with or without a brief, or asks for a
+  prototype worth keeping. Runs one thread from brief to a finished, reviewed, screenshot-proven
+  prototype with a report. A message that starts with 100
+category: Design et image
+include_in_prompt: true

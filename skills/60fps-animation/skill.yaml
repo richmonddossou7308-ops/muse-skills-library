@@ -1,0 +1,5 @@
+name: 60fps-animation
+title: 60fps Animation
+description: 'Use when fixing janky CSS animation, layout thrashing, or choppy scroll/hover motion; convert width/height/top/left and box-shadow animation to compositor-only transform/opacity, FLIP and height:auto patterns. Not for general motion design direction.'
+category: Motion design et animation
+include_in_prompt: true
