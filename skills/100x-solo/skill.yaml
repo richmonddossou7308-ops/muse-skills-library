@@ -1,0 +1,7 @@
+name: 100x-solo
+title: 100X Solo
+description: 'Use for /100x-solo, or when the owner wants a whole 100x run done by
+  this one model in this one chat, with no subagents, no helpers and no second model:
+  ''solo'', ''do it all yourself'', ''never delegate''. Same pipeline as 10'
+category: IA et agents
+include_in_prompt: true

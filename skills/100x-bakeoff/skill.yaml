@@ -1,0 +1,7 @@
+name: 100x-bakeoff
+title: 100X Bakeoff
+description: 'Use for /100x-bakeoff, or when the owner asks whether 100x makes better
+  prototypes than the same agent without it: ''does 100x help'', ''run the bake-off'',
+  ''compare with and without the skill''. Runs a blind skill-off agains'
+category: IA et agents
+include_in_prompt: true

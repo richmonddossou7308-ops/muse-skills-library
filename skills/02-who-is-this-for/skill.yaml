@@ -1,0 +1,7 @@
+name: 02-who-is-this-for
+title: 02 Who Is This For
+description: 'Use this when: you describe your user as "developers" or "engineering
+  teams," you can''t name a person who is clearly not a fit, or you''re aiming your
+  messaging at the VP of Engineering because they have the budget.'
+category: Développement logiciel
+include_in_prompt: true

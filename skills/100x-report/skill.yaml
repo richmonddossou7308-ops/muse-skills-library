@@ -1,0 +1,7 @@
+name: 100x-report
+title: 100X Report
+description: 'Use for /100x-report, or when the owner comes back and asks what 100x
+  finished: ''what got built'', ''show me the report'', ''morning report''. Ranks
+  the finished runs, says what each is and why the judge held any back, lists '
+category: Développement logiciel
+include_in_prompt: true

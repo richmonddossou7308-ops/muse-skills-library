@@ -1,0 +1,7 @@
+name: 100x-status
+title: 100X Status
+description: 'Use for /100x-status, or when the owner asks where a 100x project is
+  at: ''where are we at'', ''explain where this run is''. Answers in at most six lines:
+  stage, done, next, risks, and the one thing waiting on the owner. Not'
+category: Développement logiciel
+include_in_prompt: true

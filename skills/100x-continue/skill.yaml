@@ -1,0 +1,7 @@
+name: 100x-continue
+title: 100X Continue
+description: 'Use for /100x-continue, or when a 100x run stopped and the owner says
+  to pick it up: ''continue the run'', ''resume the 100x run''. A watchdog message
+  asks for the same. Resumes the unfinished run in this folder from its las'
+category: Business et productivité
+include_in_prompt: true

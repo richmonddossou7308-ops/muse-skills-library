@@ -1,0 +1,5 @@
+name: 00-start-here
+title: 00 Start Here
+description: Start here (your founder brief)
+category: IA et agents
+include_in_prompt: true

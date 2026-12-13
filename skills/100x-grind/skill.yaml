@@ -1,0 +1,7 @@
+name: 100x-grind
+title: 100X Grind
+description: 'Use for /100x-grind, or when the owner wants work judged and fixed until
+  a judge says yes: ''grind it'', ''keep going until it is ready to ship'', ''do not
+  stop until the judge is happy''. Keeps judge rounds going past the usu'
+category: Développement logiciel
+include_in_prompt: true
