@@ -1,0 +1,7 @@
+name: claude-code-guide
+title: Claude Code Guide
+description: Master guide for using Claude Code effectively. Includes configuration
+  templates, prompting strategies "Thinking" keywords, debugging techniques, and best
+  practices for interacting with the agent.
+category: Développement logiciel
+include_in_prompt: true

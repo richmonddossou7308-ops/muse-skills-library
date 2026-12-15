@@ -1,0 +1,7 @@
+name: claude-code-permission-triage
+title: Claude Code Permission Triage
+description: Diagnose unexpected, missing, delayed, parked, or misdelivered Claude
+  Code permission prompts and approval cards for subagents, background workers, and
+  Agent Team teammates, including Plan Mode interactions. Use for evid
+category: Développement logiciel
+include_in_prompt: true

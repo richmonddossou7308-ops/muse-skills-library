@@ -1,0 +1,7 @@
+name: claude-code-hooks
+title: Claude Code Hooks
+description: Writes, tests, registers and debugs Claude Code hooks (PreToolUse, PostToolUse,
+  SessionStart, Stop) that turn a rule the model keeps breaking into a hard gate.
+  Use when the user wants to block or intercept a tool call, a
+category: Développement logiciel
+include_in_prompt: true

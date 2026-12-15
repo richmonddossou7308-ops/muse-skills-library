@@ -1,0 +1,5 @@
+name: claude-bughunter
+title: Claude BugHunter - Cherche les failles de ton site comme un hacker
+description: Chercher les failles de sécurité de ton propre site comme un attaquant, pour les corriger avant qu'un vrai attaquant ne les trouve — 85 fiches et 16 commandes, avec des règles strictes.
+category: Développement logiciel
+include_in_prompt: true

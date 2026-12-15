@@ -1,0 +1,5 @@
+name: claude-code-video-toolkit
+title: Claude Code Video Toolkit - Un atelier vidéo complet dans Claude Code
+description: Atelier vidéo complet à ouvrir dans Claude Code — script, voix off, musique, rendu Remotion — en 16 sous-skills, avec modèles démo produit et Shorts.
+category: Vidéo et cinéma
+include_in_prompt: true

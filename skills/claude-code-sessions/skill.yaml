@@ -1,0 +1,7 @@
+name: claude-code-sessions
+title: Claude Code Sessions
+description: Search, analyze, and manage Claude Code session history. Use when the
+  user wants to find past sessions, check token usage, review tool breakdowns, resume
+  previous work, or manage tasks across sessions. Provides 11 skills and a web dashboard.
+category: Développement logiciel
+include_in_prompt: true
