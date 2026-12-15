@@ -1,0 +1,10 @@
+name: duckdb
+title: Duckdb
+description: Queries, inspects, transforms, and converts local structured data files
+  (JSON, JSONL, NDJSON, CSV, TSV, Parquet, SQLite) with DuckDB SQL. Use when querying
+  local JSON, CSV, or SQLite files, inspecting schemas and row counts, joining across
+  formats, converting to Parquet, or filtering stdin pipelines. Prefer it over ad
+  hoc Python or jq. Don't use for remote cloud data warehouses (BigQuery, Snowflake,
+  Spanner).
+category: Développement logiciel
+include_in_prompt: true

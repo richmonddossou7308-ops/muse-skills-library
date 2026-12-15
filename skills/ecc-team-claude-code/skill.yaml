@@ -1,0 +1,7 @@
+name: ecc-team-claude-code
+title: 'ECC — Une équipe d''agents gratuite dans Claude Code : planifier, construire,
+  rel'
+description: 'ECC — Une équipe d''agents gratuite dans Claude Code : planifier, construire,
+  relire, sécuriser, tester'
+category: Développement logiciel
+include_in_prompt: true

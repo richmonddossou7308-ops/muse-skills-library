@@ -1,0 +1,7 @@
+name: dubbing-script-adapter
+title: Dubbing Script Adapter
+description: Rewrites a documentary narration script so that translated dialogue or
+  narration fits lip-sync timing constraints and sounds natural when spoken aloud
+  in the target language.
+category: Recherche et écriture
+include_in_prompt: true

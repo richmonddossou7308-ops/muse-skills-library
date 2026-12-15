@@ -1,0 +1,5 @@
+name: dubbing-qc-wer-mos-sync-offset
+title: "Contrôle qualité doublage : WER, MOS, offset de synchro"
+description: "Use when measuring dubbed quality with WER, MOS listening tests and sync offset in ms. Not for subjective approval without measurements or ASR-only checks."
+category: Musique et audio
+include_in_prompt: true

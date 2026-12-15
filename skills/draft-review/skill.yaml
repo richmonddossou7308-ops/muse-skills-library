@@ -1,0 +1,5 @@
+name: draft-review
+title: Draft Review
+description: Create and maintain a draft review queue with founder sign-off checklist — categorize drafts by readiness, flag issues, track approvals, and minimize review friction. Use when a founder or client must approve a queue of social drafts before scheduling. Not for writing the posts themselves.
+category: Réseaux sociaux
+include_in_prompt: true

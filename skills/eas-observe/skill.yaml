@@ -1,0 +1,5 @@
+name: eas-observe
+title: Eas Observe
+description: Use for anything related to EAS Observe - adding `expo-observe` to an Expo project (ObserveRoot/AppMetricsRoot, markInteractive, useObserve, ObserveInteractiveMarker, the Expo Router / React Navigation integrations for per-route metrics, the expo-image and Reanimated integrations, `Observe.logEve...
+category: Design et image
+include_in_prompt: true

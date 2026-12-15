@@ -1,0 +1,5 @@
+name: eas-build-profiles-credentials
+title: EAS Build — profils, credentials et coûts honnêtes
+description: "Use when: configurer eas.json (development/preview/production), credentials Android/iOS, builds cloud vs locaux, estimer le coût EAS. Not for: soumission store détaillée (eas-app-stores) ni OTA (expo-ota-rollback-runtime-version)."
+category: Développement logiciel
+include_in_prompt: true

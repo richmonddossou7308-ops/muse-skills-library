@@ -1,0 +1,5 @@
+name: dramaturgy-motion
+title: Dramaturgy Motion
+description: Motion scene and act composition with pacing profiles. Use when orchestrating complex animation sequences with theatrical structure - establishing scenes, development, confrontation, and resolution with rhythm patterns like measured, staccato, or legato. Part of soilmass motion-design-agent token system; tokens/ files not bundled. Adapt to 720p video, no watermark.
+category: Motion design et animation
+include_in_prompt: true

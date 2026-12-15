@@ -1,0 +1,5 @@
+name: draft-offer
+title: Draft Offer
+description: Draft an offer letter with comp details and terms.
+category: Recherche et écriture
+include_in_prompt: true

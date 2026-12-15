@@ -1,0 +1,7 @@
+name: ebpf-observability
+title: Ebpf Observability
+description: Use eBPF for deep kernel-level observability — trace syscalls, network
+  flows, and application behavior without code changes using Cilium, Tetragon, and
+  bpftrace.
+category: Développement logiciel
+include_in_prompt: true

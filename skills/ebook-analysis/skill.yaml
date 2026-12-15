@@ -1,0 +1,5 @@
+name: ebook-analysis
+title: Ebook Analysis
+description: Parse ebooks, extract concepts and entities with citation traceability, classify by type/layer, and synthesize across book collections. Use when this research/writing task is requested. Not for unrelated coding, data analysis, or marketing copy.
+category: Marketing et vente
+include_in_prompt: true

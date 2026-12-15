@@ -1,0 +1,5 @@
+name: ecole-inscription-paiement-scolarite
+title: "École inscription et paiement scolarité"
+description: "Use when: construire l'inscription en ligne d'une école/centre de formation béninois : dossier, frais en FCFA, paiement par tranches Mobile Money, reçus. Not for: un LMS de cours en ligne ou un logiciel de notes/bulletins complet."
+category: Divers
+include_in_prompt: true

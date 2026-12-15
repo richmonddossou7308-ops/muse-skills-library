@@ -1,0 +1,5 @@
+name: dubbing-pipeline-end-to-end-rask-alternative
+title: "Pipeline doublage bout-en-bout type Rask AI"
+description: "Use when replacing Rask AI end to end: Whisper transcription, translation, voice-preserved TTS, lip-sync, mix. Not for subtitles only or a single hosted API call."
+category: Vidéo et cinéma
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: dubbing-translation-glossary-register
+title: "Glossaire et registre de traduction pour doublage"
+description: "Use when dubbing needs fixed names, prices, terms and register across segments/episodes. Not for general document translation without spoken timing."
+category: Recherche et écriture
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: e2e-red-triage
+title: E2E Red Triage
+description: 'Classify one unexpected end-to-end test failure as a product defect
+  or an environment fault needing a new preflight check. MANUAL-ONLY: load when the
+  suite runner names a specific failure. NEVER auto-load from context.'
+category: Développement logiciel
+include_in_prompt: true

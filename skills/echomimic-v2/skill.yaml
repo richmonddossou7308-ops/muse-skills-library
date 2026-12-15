@@ -1,0 +1,5 @@
+name: echomimic-v2
+title: EchoMimicV2 — semi-corps et mains
+description: Use when half-body talking animation with hand poses from a reference image, audio and pose sequence is needed. Not for audio-only automatic gestures or dubbing existing video.
+category: Motion design et animation
+include_in_prompt: true

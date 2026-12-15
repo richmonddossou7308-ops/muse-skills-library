@@ -1,0 +1,8 @@
+name: draw-and-paint-art
+title: Draw And Paint Art
+description: Draw and paint figures, characters, light and colour in any style with Krita, Blender Grease
+  Pencil or code, and check a figure or character sheet for anatomy and pose errors. Use for gesture,
+  construction, anatomy, foreshortening, painting light and form, hand-painted textures and turnaround
+  sheets ("anatomy", "Krita").
+category: Design et image
+include_in_prompt: true

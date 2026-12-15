@@ -1,0 +1,5 @@
+name: "echomimic-halfbody-presenter"
+title: "EchoMimic Half-Body Presenter (Apache-2.0)"
+description: "EchoMimic V2/V3 audio-driven half-body animation with hands and gestures, Apache-2.0, V3 Flash around 12 GB VRAM. Use when a presenter needs torso, arms and hand movement, not just a talking head. Not for small GPUs or fully automatic gestures without pose guidance in V2."
+category: Motion design et animation
+include_in_prompt: true

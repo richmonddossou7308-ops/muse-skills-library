@@ -1,0 +1,5 @@
+name: eas-simulator
+title: Eas Simulator
+description: Run and control a user's app on a remote iOS/Android simulator with Expo Simulators (also called EAS Simulator). Read before running any `eas simulator:*` commands - it has the current syntax and workflow. Use whenever the user needs a simulator they can't run locally - 'run my app on a cloud sim...
+category: Développement logiciel
+include_in_prompt: true

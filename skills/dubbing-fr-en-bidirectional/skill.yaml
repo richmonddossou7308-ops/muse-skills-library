@@ -1,0 +1,5 @@
+name: dubbing-fr-en-bidirectional
+title: "Doublage FR ↔ EN bidirectionnel"
+description: "Use when dubbing French to English or English to French with register, names and timing control. Not for African-language dubbing or word-for-word translation."
+category: Recherche et écriture
+include_in_prompt: true

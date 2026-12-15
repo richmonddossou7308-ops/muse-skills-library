@@ -1,0 +1,8 @@
+name: ebay-review-checker
+title: Ebay Review Checker
+description: eBay review and feedback authenticity analyzer. Detect fake reviews,
+  suspicious seller feedback patterns, and buyer manipulation. Includes time clustering
+  detection, content similarity analysis, and eBay-specific red flag identification.
+  No API key required.
+category: Développement logiciel
+include_in_prompt: true

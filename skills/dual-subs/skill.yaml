@@ -1,0 +1,5 @@
+name: dual-subs
+title: "Dual Subs"
+description: "Dual Subs video-editing style for Claude: Two-language captions: the original word-by-word on top, a translated line underneath, both readable. Use for reaching a second audience: Hindi + English, Spanish + English, any pair. Turns a raw clip into a finished 9:16 edit with the video-studio-core engine (transcribe, auto-cut, motion graphics, sound, grade). Use when the task matches dual-subs in video editing/post-production. Not for unrelated generation or publishing tasks."
+category: Motion design et animation
+include_in_prompt: true

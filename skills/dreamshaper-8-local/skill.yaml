@@ -1,0 +1,5 @@
+name: dreamshaper-8-local
+title: "Dreamshaper 8 en local — SD 1.5 léger"
+description: "Use when running Dreamshaper 8 (Lykon, SD 1.5) locally as the lightest image model in sd.cpp/Open Generative AI, especially on modest CPU or 8 GB machines. Not for SDXL/Z-Image quality expectations or commercial use without checking its license."
+category: Design et image
+include_in_prompt: true

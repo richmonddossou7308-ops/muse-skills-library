@@ -1,0 +1,5 @@
+name: duckdns-setup
+title: DuckDNS Setup
+description: Claim and update a free DuckDNS hostname (*.duckdns.org) for a server or home lab with a changing public IP. Use for dynamic DNS, DDNS cron updates, and free hostname setup. Not for a polished commercial brand, full DNS zone, email domain, or owned custom domain.
+category: Développement logiciel
+include_in_prompt: true

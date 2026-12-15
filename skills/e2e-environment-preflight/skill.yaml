@@ -1,0 +1,7 @@
+name: e2e-environment-preflight
+title: E2E Environment Preflight
+description: 'Check external services, hosts, browser sessions, model endpoints, and
+  agents before an end-to-end run. MANUAL-ONLY: load when a caller names it. NEVER
+  auto-load from context for ordinary testing or debugging.'
+category: Développement logiciel
+include_in_prompt: true

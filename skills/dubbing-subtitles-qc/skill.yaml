@@ -1,0 +1,5 @@
+name: dubbing-subtitles-qc
+title: "Sous-titres du doublage : cohérence et QC"
+description: "Use when dubbed video also needs subtitles matching the dubbed audio. Not for translating subtitles without a dub or same-language captions only."
+category: Vidéo et cinéma
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: echomimic
+title: EchoMimic V1 — landmarks éditables
+description: Use when audio-driven portrait animation with editable facial landmark control is needed via EchoMimic. Not for semi-body gestures, existing-video dubbing, or one-click consumer use.
+category: Motion design et animation
+include_in_prompt: true

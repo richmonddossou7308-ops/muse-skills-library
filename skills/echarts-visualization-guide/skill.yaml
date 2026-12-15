@@ -1,0 +1,7 @@
+name: echarts-visualization-guide
+title: ECharts Visualization Guide
+description: 'Apache ECharts interactive charts and dashboards in the browser: option structure, series types, tooltips, dataZoom,
+  themes and large-data rendering. Use when building an ECharts chart/dashboard or choosing ECharts vs Plotly/D3. Not for
+  Superset server config (use superset) or static matplotlib figures.'
+category: Données et analyse
+include_in_prompt: true

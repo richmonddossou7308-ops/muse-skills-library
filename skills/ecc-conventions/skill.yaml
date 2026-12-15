@@ -1,0 +1,6 @@
+name: ecc-conventions
+title: Ecc Conventions
+description: Development conventions and patterns for ECC. JavaScript project with
+  conventional commits.
+category: Développement logiciel
+include_in_prompt: true

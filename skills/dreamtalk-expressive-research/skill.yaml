@@ -1,0 +1,5 @@
+name: dreamtalk-expressive-research
+title: "DreamTalk — styles de parole par diffusion (recherche)"
+description: "Use when studying expressive talking-head generation with speaking-style and head-pose references from 3DMM sequences, in academic research only. Not for production: public checkpoint downloads were discontinued and must be requested by email for academic use. Personnes réelles : consentement documenté uniquement (photo, voix et vidéo de conduite), jamais d'usurpation."
+category: Recherche et écriture
+include_in_prompt: true

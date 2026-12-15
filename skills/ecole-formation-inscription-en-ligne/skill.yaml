@@ -1,0 +1,5 @@
+name: ecole-formation-inscription-en-ligne
+title: "École/centre de formation : inscription en ligne"
+description: "École/centre de formation : inscription en ligne. Use when une école, un centre de formation ou un concours reçoit des candidatures en ligne avec pièces, frais d'inscription Mobile Money et suivi de dossier. Not for un LMS de cours en ligne, la gestion complète des notes officielles, ou collecter des pièces sensibles sans protection."
+category: Réseaux sociaux
+include_in_prompt: true

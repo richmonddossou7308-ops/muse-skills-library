@@ -1,0 +1,5 @@
+name: duckdb-local-analytics-and-dev
+title: DuckDB Local Analytics And Dev
+description: "Guides agents through DuckDB-based local analytics and development workflows. Use when prototyping models locally, validating transformations, reproducing data issues quickly, or building lightweight analytical tooling without a full warehouse. Not for production durability, concurrent access, or distributed processing."
+category: Données et analyse
+include_in_prompt: true

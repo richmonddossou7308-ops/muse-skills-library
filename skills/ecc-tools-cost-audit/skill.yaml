@@ -1,0 +1,7 @@
+name: ecc-tools-cost-audit
+title: Ecc Tools Cost Audit
+description: Evidence-first ECC Tools burn and billing audit workflow. Use when investigating
+  runaway PR creation, quota bypass, premium-model leakage, duplicate jobs, or GitHub
+  App cost spikes in the ECC Tools repo.
+category: Développement logiciel
+include_in_prompt: true

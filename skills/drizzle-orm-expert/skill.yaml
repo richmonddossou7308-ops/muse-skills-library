@@ -1,0 +1,7 @@
+name: drizzle-orm-expert
+title: Drizzle Orm Expert
+description: Expert in Drizzle ORM for TypeScript — schema design, relational queries,
+  migrations, and serverless database integration. Use when building type-safe database
+  layers with Drizzle.
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,6 @@
+name: draw-io
+title: Draw Io
+description: draw.io diagram creation, editing, and review. Use for .drawio XML editing,
+  PNG conversion, layout adjustment, and AWS icon usage.
+category: Design et image
+include_in_prompt: true

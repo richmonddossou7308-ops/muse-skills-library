@@ -1,0 +1,5 @@
+name: eas-update
+title: Eas Update
+description: Configure and use EAS Update for over-the-air JavaScript and asset updates with expo-updates and EAS CLI. Use when setting up OTA updates, configuring branches/channels/runtime versions, publishing to preview/staging/production, testing updates, or debugging why an installed build still shows old...
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,22 @@
+name: dual_surface_storefront_parity
+title: Dual Surface Storefront Parity
+description: Keep the same storefront identical across two deployments by verifying catalogue, media, cart, admin and order privacy on each surface before delivery.
+category: Développement logiciel
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - ~/MEMORY.md
+  - ~/dreams/alignment/derived/ALIGNMENT_SYNTHESIS.md
+  - /opt/muse/skills/store-operations/SKILL.md
+  - ~/workspace/custom-skills/website-qa/SKILL.md
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the next 3 dual surface storefront tasks, each delivery reports a surface by surface parity check covering catalogue, media type, cart, admin and order privacy at phone and computer widths, with no user correction that one surface was left behind.
+    window_days: 30
+  needs_review: false
+  rationale: MEMORY.md records on Dec 11, 2026 that the user required product videos on the Vercel storefront as well as Muse, exactly the same thing on both, adapted to all devices, without repeating the error, after the Vercel catalogue had lagged with photos instead of videos. The same record adds order privacy rules and a shared database expiry risk. The system store_operations skill covers one store catalog and orders, and the unmanaged website_qa skill tests one site, so neither teaches comparing two deployments of the same storefront. This skill locks a canonical version, compares catalogue and media type, buying, admin and privacy, and requires live phone and computer verification before claiming parity.
+  review_after: 2027-01-10T10:19:38.640713+00:00
+  reviewed_at: 2026-12-11T10:19:38.640713+00:00
+  run_id: sirun_744b7a678028484fbc78f2beca240cae

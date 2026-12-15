@@ -1,0 +1,5 @@
+name: dubbed-audio-mix-ducking-lufs
+title: "Mixage audio doublé : ducking, loudness LUFS, intelligibilité"
+description: "Use when mixing dubbed voice over music/effects with ducking and measured LUFS. Not for music mastering or single voice-over without a bed."
+category: Musique et audio
+include_in_prompt: true

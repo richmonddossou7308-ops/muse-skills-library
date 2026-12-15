@@ -1,0 +1,5 @@
+name: dropbox-sign-automation
+title: Dropbox Sign Automation
+description: "Automate Dropbox Sign tasks via Rube MCP (Composio). Always search tools first for current schemas."
+category: IA et agents
+include_in_prompt: true

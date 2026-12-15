@@ -1,0 +1,9 @@
+name: dream-queue
+title: Dream Queue
+description: End-of-day review that turns the project's real state into a short, prioritized
+  plan for tomorrow morning. Invoke it before writing any end-of-day summary, wrap-up,
+  handoff or next-day plan, when the user is done for the night ("before bed", "done
+  for today", "wrap up", "what should I start with tomorrow", "buenas noches", "cierro
+  por hoy", "me voy a dormir"). Also use the next morning ("good morn
+category: Développement logiciel
+include_in_prompt: true

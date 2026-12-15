@@ -1,0 +1,5 @@
+name: ecommerce-product-video-local-alternative-vmake
+title: Vidéo produit e-commerce — alternative locale à Vmake
+description: "Use when: produire une vidéo produit e-commerce sans payer Vmake, en combinant les outils locaux installés (rembg, Real-ESRGAN ONNX, sd.cpp, Remotion/HyperFrames/GSAP, Blender Cycles, ffmpeg, faster-whisper) et la chaîne hébergée gratuite sans filigrane. Not for: déformer un produit, inventer prix ou quantités, utiliser un plan gratuit à filigrane pour vendre, ni promettre un rendu local instantané sur CPU."
+category: Vidéo et cinéma
+include_in_prompt: true

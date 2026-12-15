@@ -1,0 +1,9 @@
+name: drawing-gdt-review
+title: Drawing GD&T Review
+description: Reviews mechanical engineering drawings (PDF, image, or DXF) for dimensioning
+  errors, over/under-constraint, GD&T misuse, datum problems, missing title-block
+  and manufacturing notes, and ASME Y14.5 / ISO GPS compliance, returning a severity-ranked
+  issue list with fixes. Use when the user asks to check, review, or red-line a drawing
+  or asks about GD&T callouts.
+category: Design et image
+include_in_prompt: true

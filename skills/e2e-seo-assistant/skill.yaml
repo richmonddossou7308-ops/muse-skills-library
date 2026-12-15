@@ -1,0 +1,5 @@
+name: e2e-seo-assistant
+title: E2E Seo Assistant
+description: Runs a full SEO pass on one site from Search Console, a crawl export
+category: Marketing et vente
+include_in_prompt: true
