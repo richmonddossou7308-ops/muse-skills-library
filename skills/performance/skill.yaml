@@ -1,0 +1,7 @@
+name: performance
+title: Performance
+description: Profile and improve Python CPU, memory or throughput behavior using representative
+  measurements. Use for an explicit performance investigation or optimization; not
+  mandatory benchmarking for an unrelated edit.
+category: Développement logiciel
+include_in_prompt: true

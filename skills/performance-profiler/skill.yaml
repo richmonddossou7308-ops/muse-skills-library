@@ -1,0 +1,7 @@
+name: performance-profiler
+title: Performance Profiler
+description: Use for a slow endpoint, memory leak, CPU spike, large bundle or performance
+  budget in Node.js, Python or Go, before optimizing. Measures before and after with
+  performance_profiler.py, flamegraphs and k6 load tests.
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,6 @@
+name: performance-reporter
+title: Performance Reporter
+description: Use when the user asks to "generate an SEO report" or "出月报"; builds multi-metric stakeholder reports and dashboards spanning traffic, rankings, authority, and content progress. Not for raw
+  ranking deltas — use rank-tracker. SEO报告/绩效仪表盘
+category: Marketing et vente
+include_in_prompt: true

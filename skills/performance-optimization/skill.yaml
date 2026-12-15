@@ -1,0 +1,5 @@
+name: performance-optimization
+title: Performance Optimization
+description: Measure before you optimize — Core Web Vitals, profiling, bottleneck fixes and regression guards for frontend and backend.
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: pdf-compress
+title: "CLAUDE OFFICE SKILL - Enhanced Metadata v2.0"
+description: "Reduce PDF file size while maintaining acceptable quality"
+category: Développement logiciel
+include_in_prompt: true

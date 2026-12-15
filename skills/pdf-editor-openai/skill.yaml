@@ -1,0 +1,7 @@
+name: pdf-processing-openai
+title: Pdf Editor Openai
+description: 'Toolkit for comprehensive PDF reading, reviwing, and creation with visual
+  quality control. Use to work with PDFs (.pdf files) for: (1) Reading or extracting
+  content from existing PDFs, (2) Creating new PDF documents with'
+category: IA et agents
+include_in_prompt: true

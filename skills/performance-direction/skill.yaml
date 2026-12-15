@@ -1,0 +1,5 @@
+name: performance-direction
+title: "Performance Direction"
+description: "Provider-independent performance direction for generated video, film scenes, ads and animation: acting beats, objective/obstacle/action, blocking, gesture, eye-line, facial expression, body language, rehearsal prompts, iteration and performance QA. Use when directing synthetic performers or AI video characters so actions read on camera. Not for character identity continuity or voice cloning."
+category: Motion design et animation
+include_in_prompt: true

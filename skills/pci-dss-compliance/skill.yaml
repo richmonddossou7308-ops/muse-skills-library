@@ -1,0 +1,6 @@
+name: pci-dss-compliance
+title: Pci Dss Compliance
+description: Implement PCI DSS requirements for payment card data. Configure cardholder
+  data environment and security controls. Use when processing payment cards.
+category: Développement logiciel
+include_in_prompt: true

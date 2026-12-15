@@ -1,0 +1,10 @@
+name: performance-benchmarking
+title: Performance Benchmarking
+description: Benchmarks an account's CTR, CPC, CPM, conversion rate, CPA and ROAS
+  against its own history and against peer accounts the user supplies, segment by
+  segment. Use when asked whether our CPA or ROAS is good, how this account compares
+  to our other clients, or how performance has moved versus last year. Not for diagnosing
+  why CPA changed between two periods (use cpa-diagnostics) or spotting daily spikes
+  (use anomaly-detection).
+category: Marketing et vente
+include_in_prompt: true

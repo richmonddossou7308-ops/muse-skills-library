@@ -1,0 +1,7 @@
+name: paypal-integration
+title: Paypal Integration
+description: Integrate PayPal payment processing with support for express checkout,
+  subscriptions, and refund management. Use when implementing PayPal payments, processing
+  online transactions, or building e-commerce checkout flows.
+category: Marketing et vente
+include_in_prompt: true

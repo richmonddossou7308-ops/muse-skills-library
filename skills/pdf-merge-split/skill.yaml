@@ -1,0 +1,5 @@
+name: pdf-merge-split
+title: CLAUDE OFFICE SKILL - Enhanced Metadata v2.0
+description: Combine multiple PDFs into one or split one PDF into separate files. Use when the user asks to merge or split PDF files. Not for editing PDF content, extracting text, or converting PDF to another format.
+category: Développement logiciel
+include_in_prompt: true

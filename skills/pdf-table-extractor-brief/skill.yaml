@@ -1,0 +1,8 @@
+name: pdf-table-extractor-brief
+title: Pdf Table Extractor Brief
+description: 'Produces a structured extraction plan and clean spreadsheet template
+  for pulling tabular data out of a PDF document — identifying the table structure,
+  defining column headers, flagging extraction pitfalls, and providing a ready-to-use
+  template that ensures the data lands in a consistent, analysable '
+category: Business et productivité
+include_in_prompt: true

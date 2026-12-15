@@ -1,0 +1,7 @@
+name: pdftk-server
+title: Pdftk Server
+description: 'description: ''Skill for using the command-line tool pdftk (PDFtk Server)
+  for working with PDF files. Use when asked to merge PDFs, split PDFs, rotate pages,
+  encrypt or decrypt PDFs, fill PDF forms, apply watermarks, stam'
+category: Développement logiciel
+include_in_prompt: true

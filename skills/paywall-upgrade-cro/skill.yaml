@@ -1,0 +1,7 @@
+name: paywall-upgrade-cro
+title: Paywall Upgrade Cro
+description: 'Use when designing or fixing an in-app paywall, upgrade modal, feature
+  gate or trial-expiry screen. Applies upgrade-moment patterns for users who have
+  already seen value. Public pricing page: page-cro.'
+category: Marketing et vente
+include_in_prompt: true

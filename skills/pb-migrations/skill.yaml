@@ -1,0 +1,8 @@
+name: pb-migrations
+title: Pb Migrations
+description: Schema migrations and versioning for PocketBase. Use when creating migrations,
+  managing schema versions, syncing collections between environments, using automigrate,
+  or creating collections programmatically. Covers migrate commands, migration file
+  format, snapshot imports, and the _migrations tracking table.
+category: Développement logiciel
+include_in_prompt: true

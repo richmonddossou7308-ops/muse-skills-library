@@ -1,0 +1,8 @@
+name: pcb-kicad
+title: PCB KiCad Workflow
+description: 'Work with KiCad PCB projects from the command line: ERC/DRC checks, Gerber and drill export,
+  BOM, schematic PDF, netlist, STEP and pick-and-place, plus design-rule advice. Use when a KiCad project
+  must be checked or fabricated, or Gerbers/BOM/DRC questions arise. Not for circuit theory calculations
+  or power-electronics layout review (use power-pcb-design).'
+category: Développement logiciel
+include_in_prompt: true

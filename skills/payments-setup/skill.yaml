@@ -1,0 +1,5 @@
+name: payments-setup
+title: Payments Setup
+description: "Per-provider payment setup checklists (Stripe, Gumroad, Lemon Squeezy, Paddle, crypto via Coinbase Commerce/BTCPay) with fees, payout times, tax-form notes, checkout-flow patterns, licensing/entitlement patterns, and per-budget-tier recommendations."
+category: Business et productivité
+include_in_prompt: true

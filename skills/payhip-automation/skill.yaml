@@ -1,0 +1,5 @@
+name: payhip-automation
+title: Payhip Automation
+description: "Automate Payhip tasks via Rube MCP (Composio). Always search tools first for current schemas."
+category: IA et agents
+include_in_prompt: true

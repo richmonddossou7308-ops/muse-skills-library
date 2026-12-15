@@ -1,0 +1,5 @@
+name: paystack-webhooks
+title: Paystack Webhooks
+description: "Receive and verify Paystack webhooks. Use when setting up Paystack webhook handlers, debugging x-paystack-signature verification, or handling payment events like charge.success, transfer.success, transfer.failed, refund.processed, subscription.create, or invoice.payment_failed."
+category: Business et productivité
+include_in_prompt: true

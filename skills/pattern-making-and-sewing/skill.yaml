@@ -1,0 +1,5 @@
+name: pattern-making-and-sewing
+title: Pattern Making And Sewing
+description: '"Evergreen practice of pattern making, garment sewing and sewing-adjacent fashion work: body measurements and ease, basic blocks, darts and dart manipulation, necklines, collars, sleeves, grading, draping, fit diagnosis and pattern alterations (bust, bicep, trousers, order of changes, the test garment), construction (seams, curves, gathers, zippers, buttonholes, pockets, hems, pressing), fabrics (grain, weight, underlining, yardage), machine setup (needle, thread, tension, feet), pattern software, fashion illustration and flats, reading commercial patterns and trends, wardrobe building and working habits. Use when the user drafts or adapts a pattern, fixes a fit problem, plans or sews a garment, chooses fabric, troubleshoots a machine, draws a design, or evaluates a commercial pattern. Labels practitioner consensus versus contested method and flags figures to verify. Not medical or safety advice." allowed-tools: - Read - Grep argument-hint: [garment, technique, fit problem, fabric, or chapter number]'
+category: Design et image
+include_in_prompt: true

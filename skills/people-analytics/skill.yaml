@@ -1,0 +1,8 @@
+name: people-analytics
+title: People Analytics
+description: 'Analyses workforce data the user provides: headcount, turnover, absence, hiring funnel,
+  engagement and diversity metrics with definitions and small-sample warnings. Use when turning staff
+  spreadsheets into decisions about retention, hiring or scheduling. Not for monitoring individuals covertly
+  or making automated employment decisions.'
+category: Données et analyse
+include_in_prompt: true

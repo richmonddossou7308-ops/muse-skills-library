@@ -1,0 +1,7 @@
+name: pattern-router
+title: Pattern Router — choose the opening route
+description: Route short-form work into the right opening pattern before prompts or storyboards, from
+  hook brief, segment type, duration and references. Use when the first question is which opening route
+  to choose. Not for writing the hook lines themselves.
+category: Vidéo et cinéma
+include_in_prompt: true

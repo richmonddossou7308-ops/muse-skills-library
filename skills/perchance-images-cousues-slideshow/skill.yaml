@@ -1,0 +1,5 @@
+name: perchance-images-cousues-slideshow
+title: "Perchance images cousues : slideshow sans cap mais pas de vraie vidéo"
+description: "Use when considering pretty-ai-video-generator or text-to-video-ai-generator on Perchance for a no-cap stitched-stills clip and judging it against true image-to-video. Not for real subject motion, 720x1280 deliverables, or replacing local motion design."
+category: Vidéo et cinéma
+include_in_prompt: true

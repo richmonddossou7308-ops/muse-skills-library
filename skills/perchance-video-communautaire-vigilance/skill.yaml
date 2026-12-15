@@ -1,0 +1,5 @@
+name: perchance-video-communautaire-vigilance
+title: "Perchance vidéo : aucun générateur officiel, pages communautaires seulement"
+description: "Use when evaluating any Perchance.org video generator claim, identifying who operates the page and what model or server really runs behind it. Not for treating a community page as an official Perchance product or uploading private/client images to it."
+category: Vidéo et cinéma
+include_in_prompt: true

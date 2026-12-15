@@ -1,0 +1,5 @@
+name: payroll-prep
+title: Payroll Prep
+description: "Gets payroll ready to run without anyone getting shorted: pulls timesheets from Gusto, QuickBooks Payroll, or an uploaded spreadsheet, totals regular, overtime, and PTO hours by person, flags every anomaly it finds — mis"
+category: Business et productivité
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: paypal-webhooks
+title: Paypal Webhooks
+description: "Receive and verify PayPal webhooks. Use when setting up PayPal webhook handlers, debugging certificate-based signature verification, or handling payment events like PAYMENT.CAPTURE.COMPLETED, PAYMENT.SALE.COMPLETED, BILLING.SUBSCRIPTION.CREATED, or CHECKOUT.ORDER.APPROVED."
+category: Développement logiciel
+include_in_prompt: true

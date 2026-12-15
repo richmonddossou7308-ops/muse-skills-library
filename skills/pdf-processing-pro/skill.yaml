@@ -1,0 +1,8 @@
+name: pdf-processing-pro
+title: Pdf Processing Pro
+description: Production-ready PDF processing with forms, tables, OCR, validation,
+  and batch operations. Use when working with complex PDF workflows in production
+  environments, processing large volumes of PDFs, or requiring robust error handling
+  and validation.
+category: Business et productivité
+include_in_prompt: true

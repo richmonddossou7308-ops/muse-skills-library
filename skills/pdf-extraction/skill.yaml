@@ -1,0 +1,5 @@
+name: pdf-extraction
+title: PDF Extraction
+description: Extract text, tables, and metadata from PDFs using pdfplumber.
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,53 @@
+{
+  "skill_name": "pdf-table-extractor-brief",
+  "status": "passed",
+  "overall_mean": 4.29,
+  "test_cases": [
+    {
+      "id": 1,
+      "input_summary": "Municipal budget PDF with 35-row department expenditure table spanning 3 pages, recommending extraction tool",
+      "scores": {
+        "coherence": 5,
+        "consistency": 4,
+        "fluency": 4,
+        "relevance": 5,
+        "professionalism": 5,
+        "actionability": 4,
+        "editorial_naturalness": 4
+      },
+      "case_mean": 4.43,
+      "editorial_naturalness_note": "EN backfill: zero lexical/structural/tonal tells detected in automated scan. Scored 4 (not 5) because full tell-by-tell examination not performed \u2014 EN=5 requires demonstrating zero tells, not just not finding any."
+    },
+    {
+      "id": 2,
+      "input_summary": "State environmental compliance report with chemical concentration data tables, Tabula extraction, merged cells",
+      "scores": {
+        "coherence": 4,
+        "consistency": 4,
+        "fluency": 5,
+        "relevance": 4,
+        "professionalism": 4,
+        "actionability": 5,
+        "editorial_naturalness": 4
+      },
+      "case_mean": 4.29,
+      "editorial_naturalness_note": "EN backfill: zero lexical/structural/tonal tells detected in automated scan. Scored 4 (not 5) because full tell-by-tell examination not performed \u2014 EN=5 requires demonstrating zero tells, not just not finding any."
+    },
+    {
+      "id": 3,
+      "input_summary": "Court filing with financial disclosure tables, inconsistent formatting, manual copy-paste extraction planned",
+      "scores": {
+        "coherence": 4,
+        "consistency": 4,
+        "fluency": 4,
+        "relevance": 4,
+        "professionalism": 5,
+        "actionability": 4,
+        "editorial_naturalness": 4
+      },
+      "case_mean": 4.14,
+      "editorial_naturalness_note": "EN backfill: zero lexical/structural/tonal tells detected in automated scan. Scored 4 (not 5) because full tell-by-tell examination not performed \u2014 EN=5 requires demonstrating zero tells, not just not finding any."
+    }
+  ],
+  "editorial_naturalness_mean": 4.0
+}

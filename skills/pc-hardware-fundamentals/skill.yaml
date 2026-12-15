@@ -1,0 +1,5 @@
+name: pc-hardware-fundamentals
+title: Pc Hardware Fundamentals
+description: '"Evergreen mechanisms of PC hardware and how to decide: power supplies (rating, efficiency vs quality, ripple, transients, burnt connectors, running cost), CPUs (IPC, cores, caches, memory latency, power limits and undervolting, bottleneck by resolution), GPUs (VRAM, bus, bandwidth, ray tracing, upscaling and frame generation, local-AI memory arithmetic), storage, airflow and liquid cooling, throttling, diagnosing faults, reading benchmarks and spotting misleading ones, buying and building method, used parts, why prices and shortages happen, hardware scams, phishing, ransomware, network isolation and 3-2-1 backups. Use when the user builds, upgrades or diagnoses a PC, asks about temperatures, power or stutter, compares CPUs or GPUs, interprets a benchmark, wonders why prices rose, or worries about a counterfeit or infected device. Gives method, not product picks." allowed-tools: - Read - Grep argument-hint: [component, symptom, benchmark, purchase, or chapter number]'
+category: Développement logiciel
+include_in_prompt: true

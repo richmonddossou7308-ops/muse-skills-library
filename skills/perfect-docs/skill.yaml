@@ -1,0 +1,8 @@
+name: perfect-docs
+title: Perfect Docs
+description: 'The target state for a library''s documentation site: quick starts,
+  Learn, Guides and Reference, one home per fact, concepts taught in learning-graph
+  order, every code example checked against the source, every export covered, rigorous
+  cross-links, redirects for every moved URL. Use when writing, rest'
+category: Développement logiciel
+include_in_prompt: true

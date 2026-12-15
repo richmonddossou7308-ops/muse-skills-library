@@ -1,0 +1,7 @@
+name: payment-integration
+title: Payment Integration
+description: Integrate payments with SePay (VietQR), Polar, Stripe, Paddle (MoR subscriptions),
+  Creem.io (licensing). Checkout, webhooks, subscriptions, QR codes, multi-provider
+  orders.
+category: Business et productivité
+include_in_prompt: true

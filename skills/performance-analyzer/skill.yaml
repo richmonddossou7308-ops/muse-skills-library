@@ -1,0 +1,7 @@
+name: performance-analyzer
+title: Performance Analyzer
+description: Analyze influencer campaign performance past surface metrics — score
+  results vs target/benchmark, rank platforms/creators/content, read engagement quality
+  and sentiment, attribute conversions, and write ranked learnings.
+category: Réseaux sociaux
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: pdf-to-html
+title: Pdf To Html
+description: 'Converts a PDF into one self-contained, readable HTML file that preserves
+  images, tables, charts and reading order — optionally translating it into another
+  language while keeping every figure. Uses structured extraction '
+category: Développement logiciel
+include_in_prompt: true

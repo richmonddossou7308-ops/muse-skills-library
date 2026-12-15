@@ -1,0 +1,5 @@
+name: pdf
+title: PDF - Lire, extraire, fusionner, créer et remplir des PDF
+description: Read, extract text and tables from, merge, split, create, fill, encrypt, and OCR PDFs, including form filling.
+category: Design et image
+include_in_prompt: true

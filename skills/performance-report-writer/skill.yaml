@@ -1,0 +1,7 @@
+name: performance-report-writer
+title: Performance Report Writer
+description: Writes a structured monthly or quarterly YouTube channel performance
+  report from raw analytics data, with metric summaries, trend observations, and specific
+  next-step recommendations.
+category: Recherche et écriture
+include_in_prompt: true

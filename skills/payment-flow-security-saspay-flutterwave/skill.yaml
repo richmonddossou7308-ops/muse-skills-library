@@ -1,0 +1,5 @@
+name: payment-flow-security-saspay-flutterwave
+title: "Sécurité des paiements SASPay et Flutterwave"
+description: "Use when: sécuriser un parcours de paiement FCFA via SASPay ou Flutterwave dans une app générée ou Next.js : montant serveur, webhooks signés, idempotence, reçus. Not for: l'ouverture de compte marchand ni la négociation des frais ; Stripe et Paystack ne desservent pas le Bénin en direct."
+category: Développement logiciel
+include_in_prompt: true

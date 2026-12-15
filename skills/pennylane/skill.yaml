@@ -1,0 +1,7 @@
+name: pennylane
+title: Pennylane
+description: Builds and differentiates PennyLane quantum circuits, hybrid PyTorch
+  or JAX models, molecular VQE and QAOA workflows. Use for variational quantum algorithms,
+  quantum machine learning, simulator validation, and moving val
+category: IA et agents
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: pdf-ocr
+title: PDF OCR Extraction
+description: Extract text from scanned PDFs using optical character recognition.
+category: Développement logiciel
+include_in_prompt: true

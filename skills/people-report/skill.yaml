@@ -1,0 +1,5 @@
+name: people-report
+title: People Report
+description: Generate headcount, attrition, diversity, or org health reports.
+category: Science et santé
+include_in_prompt: true

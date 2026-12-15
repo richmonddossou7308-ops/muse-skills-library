@@ -1,0 +1,5 @@
+name: pdf-to-docx
+title: "CLAUDE OFFICE SKILL - Enhanced Metadata v2.0"
+description: "Convert PDF files to editable Word documents using pdf2docx"
+category: Développement logiciel
+include_in_prompt: true

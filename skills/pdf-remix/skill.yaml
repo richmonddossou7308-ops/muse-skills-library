@@ -1,0 +1,13 @@
+name: pdf-remix
+title: Pdf Remix
+description: Analyze the design + narrative MOLD of a reference PDF (marketing lead-magnet,
+  brochure, editorial piece) — palette, typographic roles, emphasis/highlight rules,
+  per-page layout archetypes, camera angles, imagery treatment and the full narrative
+  arc — then REGENERATE a brand-new, on-topic PDF that reuses that exact mold at equal
+  or better quality. Imagery is produced with the asset-generator skill (including
+  placing a person from reference photos into poses that fit each page); text is rendered
+  as crisp HTML via Chromium. Use when the user wants to clone/replicate the look-and-feel
+  of a PDF, turn a lead magnet into a template, or produce a premium multi-page marketing
+  PDF in the style of an existing one.
+category: Musique et audio
+include_in_prompt: true

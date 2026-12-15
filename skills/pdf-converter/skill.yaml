@@ -1,0 +1,5 @@
+name: pdf-converter
+title: "CLAUDE OFFICE SKILL - Enhanced Metadata v2.0"
+description: "Convert PDF files to and from Word, Excel, Image, and other formats"
+category: Design et image
+include_in_prompt: true

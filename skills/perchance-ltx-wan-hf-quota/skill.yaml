@@ -1,0 +1,5 @@
+name: perchance-ltx-wan-hf-quota
+title: "Perchance ltx-video : LTX/Wan via Hugging Face, quota quotidien, hors 720p"
+description: "Use when assessing the perchance.org/ltx-video community page that embeds LTX-Video and Wan 2.2 Hugging Face Spaces, its daily GPU quota and sub-720p limits. Not for unlimited generation, deliverable 720x1280 clips, or bypassing Hugging Face quotas."
+category: Vidéo et cinéma
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: percy-migration-skill
+title: Percy Migration Skill
+description: Percy to TestMu AI SmartUI migration
+category: Développement logiciel
+include_in_prompt: true
