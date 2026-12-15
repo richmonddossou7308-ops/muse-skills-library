@@ -1,0 +1,16 @@
+# Severity rules. Code only assigns severity_default as a first-pass status; the LLM decides the final severity using these rules.
+# evaluate embeds this file verbatim in findings-draft.json so the LLM reads it.
+# A check definition and these rules do not see each other. A check's warn_expr is where the check records a mitigating signal it found,
+# so a rule never undoes a warn on its own by raising the item back to the fail severity; it says what the warn means, and only a reason written in the report raises it.
+levels: [critical, high, medium, low, info]
+rules:
+  - id: symptom-linked
+    text: Raise one level when the item is directly linked to a user-facing symptom (error rate, latency, availability). Example - missing graceful shutdown on a service that is actually returning 5xx goes high -> critical.
+  - id: recurrence
+    text: If something marked "resolved" in the previous report appears again, raise one level and mark it "recurrence". Same namespace, same check and a similar name suggests a resource rename; do not treat that as a recurrence.
+  - id: mitigated-absence
+    text: A check that looks for something missing (no SLO, no symptom alerts, no backup, N+1 not met) says warn when it found a mitigating signal - sli/slo recording rules or burn-rate alerts without an SLO tool; a few symptom alerts; etcd snapshots, VolumeSnapshots or backup CronJobs that succeeded in the last 7 days; a node autoscaler for N+1. A warn of these checks is one level below the check's severity. Raising it back needs a reason in the analysis record, for example when the backup CronJob writes to the same node as its source.
+  - id: scale
+    text: Severity already reflects the scale the cluster is run at (findings-draft.json `scale`; a check lists its level per scale in `severity_by_scale`). Do not lower a finding again "because the cluster is small", and do not raise one to match what a larger organization would expect.
+  - id: explain-override
+    text: When the LLM overturns the first-pass status (changes severity by two or more levels, or turns a fail into a pass), it writes the reason next to that item in the report.
