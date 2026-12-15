@@ -1,0 +1,7 @@
+name: dialogue-polisher
+title: Dialogue Polisher
+description: Rewrites or sharpens dialogue in a screenplay scene to improve subtext,
+  differentiate character voices, remove on-the-nose writing, and ensure every line
+  is doing at least two things at once.
+category: Musique et audio
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: differential-review
+title: Differential Review
+description: Performs security-focused differential review of code changes. Adapts analysis depth to codebase size, uses git blame for context, calculates blast radius by counting callers, checks test coverage of modified code, and generates a markdown report. Use when reviewing a PR, commit, or diff for secu...
+category: Développement logiciel
+include_in_prompt: true

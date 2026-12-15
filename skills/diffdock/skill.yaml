@@ -1,0 +1,7 @@
+name: diffdock
+title: Diffdock
+description: Diffusion-based molecular docking. Predict protein-ligand binding poses
+  from PDB/SMILES, confidence scores, virtual screening, for structure-based drug
+  design. Not for affinity prediction.
+category: Design et image
+include_in_prompt: true

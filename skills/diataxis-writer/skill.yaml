@@ -1,0 +1,6 @@
+name: diataxis-writer
+title: Diataxis Writer
+description: Write, restructure, classify, and review documentation with the Diataxis
+  framework.
+category: Recherche et écriture
+include_in_prompt: true

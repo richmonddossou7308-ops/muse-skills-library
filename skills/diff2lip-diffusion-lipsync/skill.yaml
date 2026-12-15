@@ -1,0 +1,5 @@
+name: diff2lip-diffusion-lipsync
+title: Diff2Lip Diffusion Lip-Sync
+description: "Use when evaluating Diff2Lip audio-conditioned diffusion lip-sync on existing face videos for higher visual quality than GAN baselines. Not for commercial use (CC BY-NC 4.0), not for real-time, not on CPU-only VM."
+category: Vidéo et cinéma
+include_in_prompt: true

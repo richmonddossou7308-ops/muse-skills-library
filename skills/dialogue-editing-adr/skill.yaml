@@ -1,0 +1,5 @@
+name: dialogue-editing-adr
+title: Dialogue Editing ADR
+description: "Provider-independent dialogue editing and ADR direction for AI agents producing generated videos, films, ads, avatar clips, explainers, localization/dubbing, podcasts, recuts, and social content. Use for dialogue prep, repair, room tone, take comping, sync, ADR cueing, dubbing direction, pronunciation, de-essing, plosives, mouth clicks, voice continuity, synthetic voice consent boundaries, captions/transcripts handoff, mix handoff, loudness, intelligibility, accessibility, and QA. Voice cloning/conversion only with the speaker's own voice or explicit consent. Not for music scoring or Foley design."
+category: Vidéo et cinéma
+include_in_prompt: true

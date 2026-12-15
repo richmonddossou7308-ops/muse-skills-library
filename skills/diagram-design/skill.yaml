@@ -1,0 +1,6 @@
+name: diagram-design
+title: Diagram Design
+description: Create branded architecture, flowchart, sequence, ER, Gantt, Sankey,
+  Wardley and 54 diagram types as HTML/SVG/PNG with an editorial design system.
+category: Design et image
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: digest
+title: Digest
+description: Generate a daily or weekly digest of activity across all connected sources.
+category: Business et productivité
+include_in_prompt: true

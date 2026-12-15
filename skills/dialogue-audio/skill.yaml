@@ -1,0 +1,5 @@
+name: "dialogue-audio"
+title: "Dialogue Audio"
+description: "Multi-speaker dialogue audio creation with ElevenLabs and Dia TTS."
+category: Musique et audio
+include_in_prompt: true
