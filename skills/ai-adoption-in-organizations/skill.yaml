@@ -1,0 +1,5 @@
+name: ai-adoption-in-organizations
+title: Ai Adoption In Organizations
+description: '"Practical theory for introducing AI into companies, teams and small agencies: staff training and key users, shared company knowledge (a company brain) and where sensitive data may go (local versus public services), assistants for customers, leads and staff on messaging channels, case studies and how to measure return, priorities and order of adoption, and the main risks (answer reliability, contradictory source documents, prompt injection, over-broad access, unfiltered models, regulation and training duties). Includes how to compare tools and models on your own tasks without trusting hype or benchmarks. Use when the user plans, pitches, trains for, builds, buys or reviews an AI rollout, a company knowledge assistant, a customer or sales assistant, or asks what to adopt first and how to judge results. Labels practitioner consensus versus positions and flags unverified figures. Gives no legal, compliance or financial advice." allowed-tools: - Read - Grep argument-hint: [situation, topic, or chapter number]'
+category: IA et agents
+include_in_prompt: true

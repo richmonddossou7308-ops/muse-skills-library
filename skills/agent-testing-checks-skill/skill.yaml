@@ -1,0 +1,7 @@
+name: agent-testing-checks-skill
+title: Agent Testing Checks Skill
+description: Use this skill when the thing under test is an AI agent. An agent gives
+  different outputs for the same input, so exact-match assertions break and a single
+  run misleads. Test properties, run each case several times, and s
+category: IA et agents
+include_in_prompt: true

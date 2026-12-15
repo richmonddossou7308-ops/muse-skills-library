@@ -1,0 +1,9 @@
+name: agent-harness-fault-injection
+title: Agent Harness Fault Injection
+description: Use when an agent workflow needs deterministic recovery evidence for sandbox, MCP/tool, worker,
+  checkpoint, memory, or orchestration failures. Inject a deterministic, non-production fault schedule
+  and produce a fault matrix, event timeline, and a recovered/contained/unrecoverable/inconclusive verdict
+  against a predeclared recovery contract. Not for chaos testing against production, real user data, or
+  live credentials, and not for ordinary unit testing.
+category: IA et agents
+include_in_prompt: true

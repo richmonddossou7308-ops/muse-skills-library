@@ -1,0 +1,9 @@
+name: agent-evaluation-reporting
+title: Agent Evaluation Reporting
+description: Use when summarizing agent evaluations where autonomous, assisted, failed, timed-out, or
+  invalid outcomes must remain distinct and comparable. Turn raw agent evaluation runs into a decision-ready
+  report with explicit denominators, outcome ledger, latency/cost populations, uncertainty, and predeclared
+  decision gates. Not for designing or running the evaluation itself (use agent-evaluation / measure-agent-task-success)
+  or validating the judge (use llm-as-judge).
+category: IA et agents
+include_in_prompt: true

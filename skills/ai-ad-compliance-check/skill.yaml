@@ -1,0 +1,8 @@
+name: ai-ad-compliance-check
+title: AI ad compliance check
+description: 'Turns an AI video ad into a compliance report for TikTok Shop, TikTok
+  ads, Meta, YouTube, the FTC, New York''s synthetic-performer law and the EU AI Act
+  before it runs: varg video_analyze pulls every shot, spoken and on-screen claim
+  and person, each claim is matched to the seller''s evidence, the visu'
+category: Marketing et vente
+include_in_prompt: true

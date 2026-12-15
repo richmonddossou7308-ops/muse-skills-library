@@ -1,0 +1,7 @@
+name: agent-launcher-orchestrator
+title: agent-launcher-orchestrator
+description: Use when someone wants to build, launch, grade or schedule a Claude Managed
+  Agent in their own Anthropic account ('build me an agent', 'run this nightly').
+  Reads the session goal, routes with goal_router.py and compiles the loop with loop_compiler.py.
+category: IA et agents
+include_in_prompt: true

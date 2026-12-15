@@ -1,0 +1,7 @@
+name: agentic-time-estimate
+title: Agentic Time Estimate
+description: Answer how long agent work will take, how much longer active work needs,
+  or what clock time applies. Estimate full AI-agent wall time, measure active progress
+  first, and get owner-facing times from `sno report-time`. Nev
+category: IA et agents
+include_in_prompt: true

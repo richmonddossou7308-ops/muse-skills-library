@@ -1,0 +1,7 @@
+name: agent-run-forensics
+title: Agent Run Forensics
+description: Use when asked why an agent did something, what a past session or run
+  changed, whether tests really passed, or to verify a session summary. Answers from
+  the recorded transcript, not memory, with trace_finder.py, trace_ti
+category: IA et agents
+include_in_prompt: true

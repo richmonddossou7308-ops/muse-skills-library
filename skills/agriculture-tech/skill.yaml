@@ -1,0 +1,8 @@
+name: agriculture-tech
+title: Agriculture Tech
+description: 'Plan and assess technology-enabled agriculture: precision farming, crop monitoring, irrigation
+  tech, sensing, farm software and traceability. Use when work involves digital agriculture, sensor data,
+  remote sensing, agronomic decision workflows or deploying technology in farm operations. Not for pure
+  agronomy without technology, or precision-ag code examples alone (use farming-expert).'
+category: Développement logiciel
+include_in_prompt: true

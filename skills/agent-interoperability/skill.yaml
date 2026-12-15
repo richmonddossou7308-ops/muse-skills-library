@@ -1,0 +1,10 @@
+name: agent-interoperability
+title: Agent Interoperability (MCP & A2A)
+description: Standards for connecting AI agents to their tools and to each other — MCP for agent↔tool/context
+  and Agent2Agent (A2A) for agent↔agent collaboration. Use when designing how agents expose or consume
+  tools, integrating an MCP server/client, enabling cross-framework or multi-vendor agent collaboration,
+  choosing MCP vs A2A, or reasoning about agent discovery, transports, and security. Not for building
+  a single MCP server's tools (use mcp-builder) or in-process multi-agent orchestration patterns (use
+  multi-agent-patterns). Specs evolve — details dated 2026-06; re-verify before building.
+category: IA et agents
+include_in_prompt: true

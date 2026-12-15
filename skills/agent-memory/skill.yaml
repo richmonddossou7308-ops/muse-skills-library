@@ -1,0 +1,8 @@
+name: agent-memory
+title: Agent Memory
+description: Use when an agent keeps relearning the same correction, CLAUDE.md has
+  grown unreadable, or you need to trace where a remembered rule came from. Promotes
+  facts through four tiers only on recurrence across sessions and days, with memory_promote.py
+  and a human adopt step.
+category: IA et agents
+include_in_prompt: true

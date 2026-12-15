@@ -1,0 +1,10 @@
+name: agent-memory-consolidation
+title: Agent Memory Consolidation
+description: Detect and prevent consolidation loop drift — the failure mode where iterative LLM rewrites
+  of agent memory degrade quality below the no-memory baseline. Covers three failure modes (misgrouping,
+  interference, overfitting) and the episodic-first architecture pattern. Use when designing agentic memory
+  with update/consolidation loops, auditing why a memory-equipped agent performs worse than expected,
+  or configuring compaction/summarization for long-running agents. Not for choosing memory storage architecture
+  (use agent-memory-systems) or one-shot/stateless agents with nothing to consolidate.
+category: IA et agents
+include_in_prompt: true

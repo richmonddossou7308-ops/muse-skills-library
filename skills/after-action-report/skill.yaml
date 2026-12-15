@@ -1,0 +1,5 @@
+name: after-action-report
+title: After Action Report
+description: Run a structured after-action review (postmortem, retrospective) on a launch, incident, or completed project to capture timeline, root cause analysis, contributing factors, and actionable lessons.
+category: Business et productivité
+include_in_prompt: true

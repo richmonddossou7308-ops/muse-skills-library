@@ -1,0 +1,6 @@
+name: agent-memory-mcp
+title: Agent Memory Mcp
+description: A hybrid memory system that provides persistent, searchable knowledge
+  management for AI agents (Architecture, Patterns, Decisions).
+category: IA et agents
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: agent-skill-stack
+title: Agent Skill Stack
+description: 'name: agent-skill-stack'
+category: IA et agents
+include_in_prompt: true

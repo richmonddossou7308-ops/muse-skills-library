@@ -1,0 +1,6 @@
+name: agent-manager-skill
+title: Agent Manager Skill
+description: Manage multiple local CLI agents via tmux sessions (start/stop/monitor/assign)
+  with cron-friendly scheduling.
+category: IA et agents
+include_in_prompt: true

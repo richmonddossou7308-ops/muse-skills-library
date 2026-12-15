@@ -1,0 +1,8 @@
+name: agent-tutor
+title: Agent Tutor
+description: 'Structured personal tutor with a markdown knowledge vault: learner profile interview, phased
+  plan, lesson notes with self-check questions, honest quizzing, spaced reviews and a progress dashboard.
+  Use when learning a new subject in depth or continuing a study plan. Not for a one-off quick explanation
+  or writing graded work for the student.'
+category: IA et agents
+include_in_prompt: true

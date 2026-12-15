@@ -1,0 +1,6 @@
+name: agent-runtime-gateway-smoke-test
+title: Agent Runtime Gateway Smoke Test
+description: Verify a local agent API, temporary gateway tunnel, and remote sandbox
+  callback with a tool-free task, then restore the original app connection.
+category: IA et agents
+include_in_prompt: true

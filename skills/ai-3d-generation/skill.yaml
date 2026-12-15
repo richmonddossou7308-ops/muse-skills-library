@@ -1,0 +1,5 @@
+name: "ai-3d-generation"
+title: "Ai 3D Generation"
+description: "Generate 3D models, rig characters and create PBR materials via inference.sh CLI."
+category: IA et agents
+include_in_prompt: true

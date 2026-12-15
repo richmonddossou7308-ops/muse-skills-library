@@ -1,0 +1,7 @@
+name: agile-product-owner
+title: Agile Product Owner
+description: 'Use for backlog work: writing user stories and acceptance criteria,
+  splitting epics, estimating or prioritizing for a sprint. Generates stories with
+  user_story_generator.py.'
+category: Business et productivité
+include_in_prompt: true

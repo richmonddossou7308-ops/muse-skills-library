@@ -1,0 +1,6 @@
+name: agent-protocol
+title: Agent Protocol
+description: Use when C-suite advisor agents need to call each other or run a multi-role
+  meeting. Defines invocation syntax, loop prevention, isolation and response formats.
+category: IA et agents
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: agent-designer
+title: Agent Designer
+description: Design multi-agent systems (supervisor, swarm, pipeline) and tool schemas;
+  find bottlenecks in run logs. Use whenever agents split work or a run is slow or
+  costly. Not for Claude Code workflow files (workflow-builder).
+category: IA et agents
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: agentic-video-editing
+title: "Agentic Video Editing"
+description: "Use when building FOSS video-editing MCP servers."
+category: Vidéo et cinéma
+include_in_prompt: true

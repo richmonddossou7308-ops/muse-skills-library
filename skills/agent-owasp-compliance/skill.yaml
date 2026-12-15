@@ -1,0 +1,5 @@
+name: agent-owasp-compliance
+title: Agent Owasp Compliance
+description: 'name: agent-owasp-compliance'
+category: IA et agents
+include_in_prompt: true

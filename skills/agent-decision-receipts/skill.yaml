@@ -1,0 +1,8 @@
+name: agent-decision-receipts
+title: agent-decision-receipts
+description: Use when an autonomous agent takes a side-effecting action (deploy, delete,
+  pay, grant access) that may need proving later, or for EU AI Act Art. 12 record-keeping.
+  Builds a tamper-evident signed receipt with build_action_manifest.py and verifies
+  it.
+category: IA et agents
+include_in_prompt: true

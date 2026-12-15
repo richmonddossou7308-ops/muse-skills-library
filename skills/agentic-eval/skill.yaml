@@ -1,0 +1,6 @@
+name: agentic-eval
+title: Agentic Eval
+description: 'Patterns and techniques for evaluating and improving AI agent outputs.
+  Use this skill when:'
+category: IA et agents
+include_in_prompt: true

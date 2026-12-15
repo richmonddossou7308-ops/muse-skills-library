@@ -1,0 +1,8 @@
+name: agent-harness
+title: Agent Harness
+description: Use when an agent should drive a goal in one of this repo's domains to
+  a verified close, before starting the work. Compiles the goal into a task plan with
+  goal_compiler.py and runs it through loop_controller.py, which verifies each task,
+  caps retries and escalates.
+category: IA et agents
+include_in_prompt: true

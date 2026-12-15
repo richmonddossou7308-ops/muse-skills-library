@@ -1,0 +1,8 @@
+name: agentic-learning
+title: Agentic Learning
+description: Learning partner applying nine evidence-based techniques (retrieval, spacing, generation,
+  reflection, interleaving, cognitive load, metacognition, oracy, formative feedback) so the learner does
+  the cognitive work. Use to actually learn a concept, self-quiz, reflect, or practice productive struggle.
+  Not for getting a direct answer or finished work without learning.
+category: IA et agents
+include_in_prompt: true

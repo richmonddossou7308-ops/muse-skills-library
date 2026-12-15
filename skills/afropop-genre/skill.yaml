@@ -1,0 +1,5 @@
+name: afropop-genre
+title: Afropop Genre Guide
+description: 'Afropop: West-African pop hooks, guitar, percussion and radio structure with Suno tags. Use when writing an afropop love/pop song. Not for afrobeats club tracks (afrobeats-genre) or highlife (highlife-genre).'
+category: Musique et audio
+include_in_prompt: true

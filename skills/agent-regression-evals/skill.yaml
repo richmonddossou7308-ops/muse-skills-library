@@ -1,0 +1,7 @@
+name: agent-regression-evals
+title: Agent Regression Evals
+description: Use before shipping any agent, prompt, model or tool change, or when
+  a pass-rate drop needs a verdict. Runs repeated trials, gates candidate vs baseline
+  with paired statistics in regression_gate.py, checks tool-call traj
+category: IA et agents
+include_in_prompt: true

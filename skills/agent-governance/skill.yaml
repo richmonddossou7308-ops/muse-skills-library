@@ -1,0 +1,5 @@
+name: agent-governance
+title: Agent Governance
+description: 'name: agent-governance'
+category: IA et agents
+include_in_prompt: true

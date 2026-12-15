@@ -1,0 +1,5 @@
+name: agent-browser
+title: Agent Browser — Skill
+description: Browser automation CLI for AI agents to interact with websites, including navigating pages, filling forms, clicking buttons, taking screenshots, extracting data, and testing web apps.
+category: IA et agents
+include_in_prompt: true

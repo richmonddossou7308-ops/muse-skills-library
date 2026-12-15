@@ -1,0 +1,7 @@
+name: agent-web-search-setup
+title: Agent Web Search Setup
+description: 'Fixes web search on an agent whose model backend can''t run it: a relay/reseller
+  proxying Claude or Codex returns empty instead of failing. Use when web search returns
+  nothing, a model insists a shipped product doesn''t ex'
+category: IA et agents
+include_in_prompt: true

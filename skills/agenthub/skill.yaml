@@ -1,0 +1,8 @@
+name: agenthub
+title: Agenthub
+description: 'Run several agents on one task in parallel and keep the best result:
+  faster code, copy variants, research angles. Use whenever the user wants multiple
+  attempts compared or best of N; spawns agents in git worktrees, ranks and merges
+  the winner.'
+category: IA et agents
+include_in_prompt: true

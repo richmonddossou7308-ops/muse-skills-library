@@ -1,0 +1,7 @@
+name: agent-reach
+title: Agent Reach
+description: 'Read-only access to platform content: search, read posts and comments,
+  fetch subtitles, check quotes and jobs across Xiaohongshu, Bilibili, X, Reddit,
+  YouTube, GitHub, Instagram, Facebook and more.'
+category: IA et agents
+include_in_prompt: true

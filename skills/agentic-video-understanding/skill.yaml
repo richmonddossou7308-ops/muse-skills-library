@@ -1,0 +1,5 @@
+name: agentic-video-understanding
+title: Agentic Video Understanding
+description: 'Extract moments, quotes, and evidence from long video or audio via goal-directed Gemini watch. Use for sales calls, podcasts, discovery recordings.'
+category: Vidéo et cinéma
+include_in_prompt: true

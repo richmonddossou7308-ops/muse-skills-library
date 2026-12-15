@@ -1,0 +1,7 @@
+name: agent-security-hardening
+title: Agent Security Hardening
+description: Security hardening guidance for AI agent frameworks that process untrusted
+  content, invoke tools, write workspace files, manage runtime identifiers, or handle
+  credentials. Use when building or reviewing an agent runtime,
+category: IA et agents
+include_in_prompt: true

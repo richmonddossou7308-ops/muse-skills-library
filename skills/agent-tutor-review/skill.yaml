@@ -1,0 +1,7 @@
+name: agent-tutor-review
+title: Agent Tutor Review
+description: Recall-first spaced-repetition review sessions over lesson notes with adaptive FSRS-style
+  intervals, honest retention verdicts (solid/shaky/gone) and interleaved mini-quizzes. Use when revising
+  old topics or checking what is still remembered. Not for first-time teaching of new material (use agent-tutor).
+category: IA et agents
+include_in_prompt: true

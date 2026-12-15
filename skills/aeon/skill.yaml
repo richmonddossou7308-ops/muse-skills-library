@@ -1,0 +1,7 @@
+name: aeon
+title: Aeon
+description: This skill should be used for time series machine learning tasks including
+  classification, regression, clustering, forecasting, anomaly detection, segmentation,
+  and similarity search. Use when working with temporal data,
+category: IA et agents
+include_in_prompt: true

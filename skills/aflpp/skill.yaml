@@ -1,0 +1,5 @@
+name: aflpp
+title: Aflpp
+description: Sets up and runs AFL++ for multi-core fuzzing of C/C++ projects built with afl-clang-fast or afl-gcc-fast. Covers instrumentation modes, parallel main and secondary campaigns, persistent mode, corpus minimization, and crash triage. Use when scaling fuzzing across cores, fuzzing a mature C/C++ cod...
+category: Marketing et vente
+include_in_prompt: true

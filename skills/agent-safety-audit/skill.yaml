@@ -1,0 +1,5 @@
+name: agent-safety-audit
+title: "Agent Safety Audit - trifecta létale défensive"
+description: "Audit your own AI agent setup defensively: can one email leak your data? Use before letting an agent run unattended, or after adding a connector, MCP server, tool, token, inbox, webhook or network rule. Read-only report; changes nothing. Defensive audit of your own configuration only."
+category: IA et agents
+include_in_prompt: true
