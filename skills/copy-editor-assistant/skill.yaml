@@ -1,0 +1,7 @@
+name: copy-editor-assistant
+title: Copy Editor Assistant
+description: Reviews a draft article and returns a structured list of grammatical
+  errors, style inconsistencies, and clarity issues — each flagged with a specific
+  suggested correction and a brief rationale.
+category: Recherche et écriture
+include_in_prompt: true

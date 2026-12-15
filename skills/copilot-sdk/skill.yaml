@@ -1,0 +1,7 @@
+name: copilot-sdk
+title: Copilot Sdk
+description: 'description: Build agentic applications with the Microsoft Copilot SDK,
+  transitioning from GitHub Copilot SDK. Use when embedding AI agents in apps, creating
+  custom tools, implementing streaming responses, managing sessi'
+category: Développement logiciel
+include_in_prompt: true

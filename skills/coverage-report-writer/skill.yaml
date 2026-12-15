@@ -1,0 +1,7 @@
+name: coverage-report-writer
+title: Coverage Report Writer
+description: Writes a structured script coverage report — logline, synopsis, breakdown
+  scores, and written evaluation of premise, structure, character, dialogue, and marketability
+  — in the industry-standard format used by development executives and script readers.
+category: Développement logiciel
+include_in_prompt: true

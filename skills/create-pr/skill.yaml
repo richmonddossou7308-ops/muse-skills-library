@@ -1,0 +1,5 @@
+name: create-pr
+title: "Create Pr"
+description: "Use when opening a PR, submitting for review, pushing a branch, or creating a pull request. Pushes and creates GitHub PRs with auto-assignment and description."
+category: Développement logiciel
+include_in_prompt: true

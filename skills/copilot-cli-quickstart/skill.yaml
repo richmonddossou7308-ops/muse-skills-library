@@ -1,0 +1,5 @@
+name: copilot-cli-quickstart
+title: Copilot Cli Quickstart
+description: 'name: copilot-cli-quickstart'
+category: Développement logiciel
+include_in_prompt: true

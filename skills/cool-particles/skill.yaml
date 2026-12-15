@@ -1,0 +1,6 @@
+name: cool-particles
+title: Cool Particles
+description: Draws objects, words, logos, 3D meshes and small scenes as glowing 3D
+  dot clouds in WebGL2, with no dependencies.
+category: Développement logiciel
+include_in_prompt: true

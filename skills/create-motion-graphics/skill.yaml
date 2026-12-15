@@ -1,0 +1,8 @@
+name: create-motion-graphics
+title: Create Motion Graphics
+description: 'Use whenever the agent needs to add, create, hand-author, patch, or
+  place Motion Graphic JSX assets in a OpenChatCut project. This is the direct-authoring
+  path: use create_motion_graphic_from_code / edit_asset / edit_item, not motion-graphic-gen
+  or submit_motion_graphic. Covers project/timeline...'
+category: Motion design et animation
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: convex-backend
+title: Convex Backend
+description: Build reactive backends with Convex functions, schema validation, auth
+  integration, and deployment workflows. Use when building real-time apps with type-safe
+  server functions and automatic caching.
+category: Développement logiciel
+include_in_prompt: true

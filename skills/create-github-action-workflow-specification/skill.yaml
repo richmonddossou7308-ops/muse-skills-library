@@ -1,0 +1,5 @@
+name: create-github-action-workflow-specification
+title: Create Github Action Workflow Specification
+description: 'name: create-github-action-workflow-specification'
+category: Développement logiciel
+include_in_prompt: true

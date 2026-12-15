@@ -1,0 +1,8 @@
+name: coverage-review-brief
+title: Coverage Review Brief
+description: Produces a structured framework for reviewing how a topic has been covered
+  by other media outlets — identifying the dominant narrative frames, the sources
+  quoted, the angles explored, and the gaps in coverage — so a journalist can find
+  the untold story and avoid repeating what has already been repor
+category: Développement logiciel
+include_in_prompt: true

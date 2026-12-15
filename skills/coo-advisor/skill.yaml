@@ -1,0 +1,7 @@
+name: coo-advisor
+title: Coo Advisor
+description: 'Use for operations leadership: process design, OKR execution, operating
+  cadence, bottlenecks or scaling playbooks. Tracks OKRs with okr_tracker.py and analyzes
+  efficiency with ops_efficiency_analyzer.py.'
+category: Business et productivité
+include_in_prompt: true

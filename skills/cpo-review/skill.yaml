@@ -1,0 +1,6 @@
+name: cpo-review
+title: cpo-review
+description: Challenge a roadmap, PMF claim or feature kill. Use whenever asked or
+  /c-level-agents:cpo-review.
+category: IA et agents
+include_in_prompt: true

@@ -1,0 +1,9 @@
+name: cpa-diagnostics
+title: Cpa Diagnostics
+description: Explains a Google Ads and Meta CPA change between two periods by splitting
+  CPA into CPM, CTR, CPC and conversion rate and tracing it to campaigns, ad sets
+  and ads. Use when asked why CPA, cost per lead or cost per purchase went up, or
+  what drove a CPA change this week or month. Not for same-day alerts (use anomaly-detection),
+  spend against budget (use pacing-monitor) or single-ad wearout (use creative-fatigue-detection).
+category: Marketing et vente
+include_in_prompt: true

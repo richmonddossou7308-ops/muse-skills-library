@@ -1,0 +1,8 @@
+name: cornell-notes
+title: Cornell Notes
+description: Turns a lecture, reading, transcript or slides into Cornell notes with cue questions, notes
+  under each cue, and a summary, ready for self-testing. Use when the user wants Cornell notes or notes
+  they can quiz themselves from. Not for flashcards (use flashcards-srs) or a plain summary with no recall
+  cues.
+category: Business et productivité
+include_in_prompt: true

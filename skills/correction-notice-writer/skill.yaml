@@ -1,0 +1,7 @@
+name: correction-notice-writer
+title: Correction Notice Writer
+description: Drafts a formal, publication-ready correction notice for a previously
+  published article, following accepted journalistic standards for transparency, precision,
+  and tone.
+category: Recherche et écriture
+include_in_prompt: true

@@ -1,0 +1,6 @@
+name: cpp-testing
+title: Cpp Testing
+description: Use only when writing/updating/fixing C++ tests, configuring GoogleTest/CTest,
+  diagnosing failing or flaky tests, or adding coverage/sanitizers.
+category: Développement logiciel
+include_in_prompt: true

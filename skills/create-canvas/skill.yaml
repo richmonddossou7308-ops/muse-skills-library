@@ -1,0 +1,5 @@
+name: create-canvas
+title: Create Canvas
+description: Build a freeform canvas to explore, compare, and iterate on anything.
+category: Design et image
+include_in_prompt: true

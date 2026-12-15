@@ -1,0 +1,5 @@
+name: create-implementation-plan
+title: Create Implementation Plan
+description: Create a machine-readable implementation plan file for a new feature, a refactor, or a package/architecture upgrade. Use when the user asks for an implementation plan before building. Not for writing the code itself, debugging, or reviewing an existing plan.
+category: Développement logiciel
+include_in_prompt: true

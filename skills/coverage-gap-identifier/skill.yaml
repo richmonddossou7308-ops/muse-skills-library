@@ -1,0 +1,7 @@
+name: coverage-gap-identifier
+title: Coverage Gap Identifier
+description: Analyses existing coverage on a topic to identify the specific angles,
+  voices, and questions that no outlet has meaningfully addressed — producing a prioritised
+  list of story opportunities your outlet can own.
+category: Développement logiciel
+include_in_prompt: true

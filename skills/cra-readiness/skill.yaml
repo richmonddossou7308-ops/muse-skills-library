@@ -1,0 +1,8 @@
+name: cra-readiness
+title: cra-readiness
+description: Use when a company that sells software, connected devices or firmware
+  in the EU asks whether the Cyber Resilience Act (CRA, Regulation 2024/2847) applies,
+  has to report an actively exploited vulnerability or security incident under Article
+  14 (24h/72h deadlines, ENISA Single Reporting Platform),...
+category: Développement logiciel
+include_in_prompt: true

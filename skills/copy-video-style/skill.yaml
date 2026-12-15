@@ -1,0 +1,7 @@
+name: copy-video-style
+title: Copy Video Style
+description: 'Free sample version of copy-style: copies the editing style of ONE reference
+  video, writes a one-page style card, then builds and renders ONE short original
+  example video in that style with HyperFrames.'
+category: Vidéo et cinéma
+include_in_prompt: true

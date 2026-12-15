@@ -1,0 +1,6 @@
+name: cpp-pro
+title: Cpp Pro
+description: Write idiomatic C++ code with modern features, RAII, smart pointers,
+  and STL algorithms. Handles templates, move semantics, and performance optimization.
+category: Développement logiciel
+include_in_prompt: true

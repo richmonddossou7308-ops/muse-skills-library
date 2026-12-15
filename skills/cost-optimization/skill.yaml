@@ -1,0 +1,5 @@
+name: cost-optimization
+title: Cost Optimization
+description: Audit and reduce infrastructure and tooling costs without sacrificing reliability or velocity.
+category: Business et productivité
+include_in_prompt: true

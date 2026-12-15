@@ -1,0 +1,7 @@
+name: conversion-value-mapper
+title: Conversion Value Mapper
+description: Defines and QAs the conversion VALUE model behind value-based paid bidding
+  — per-conversion values, margin/net-value adjustment, static-vs-dynamic value rules,
+  proxy values for non-revenue actions, and a value-vs-count s
+category: Marketing et vente
+include_in_prompt: true

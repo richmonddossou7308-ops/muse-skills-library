@@ -1,0 +1,8 @@
+name: countdown-video
+title: Countdown Video
+description: This skill should be used when the user asks to "make a countdown timer
+  video", "create a countdown animation", "build a stream starting soon countdown",
+  "do an event/launch/sale countdown", "animate a mm:ss or dd:hh:mm:ss timer", "add
+  d...
+category: Vidéo et cinéma
+include_in_prompt: true

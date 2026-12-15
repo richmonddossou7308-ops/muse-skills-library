@@ -1,0 +1,5 @@
+name: copilot-instructions-blueprint-generator
+title: Copilot Instructions Blueprint Generator
+description: 'name: copilot-instructions-blueprint-generator'
+category: Développement logiciel
+include_in_prompt: true

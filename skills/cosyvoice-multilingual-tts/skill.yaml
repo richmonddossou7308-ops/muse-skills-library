@@ -1,0 +1,5 @@
+name: "cosyvoice-multilingual-tts"
+title: "CosyVoice Multilingual TTS and Zero-Shot Clone"
+description: "CosyVoice/Fun-CosyVoice3 Apache-2.0 multilingual TTS, nine languages including French in 3.0, zero-shot cloning and streaming. Use when presenter narration needs expressive multilingual voice with commercial-friendly license. Not for languages outside the model card or cloning without consent."
+category: Musique et audio
+include_in_prompt: true

@@ -1,0 +1,53 @@
+{
+  "skill_name": "copy-editor",
+  "status": "passed",
+  "overall_mean": 4.86,
+  "test_cases": [
+    {
+      "id": 1,
+      "input_summary": "Single-sentence academic paragraph on childhood obesity and socioeconomic status adapted for general news web audience",
+      "scores": {
+        "coherence": 5,
+        "consistency": 5,
+        "fluency": 5,
+        "relevance": 5,
+        "professionalism": 5,
+        "actionability": 5,
+        "editorial_naturalness": 4
+      },
+      "case_mean": 4.86,
+      "editorial_naturalness_note": "EN backfill: zero lexical/structural/tonal tells detected in automated scan. Scored 4 (not 5) because full tell-by-tell examination not performed \u2014 EN=5 requires demonstrating zero tells, not just not finding any."
+    },
+    {
+      "id": 2,
+      "input_summary": "Multi-author report on media trust with tense inconsistency, redundant attribution phrases, and style variation",
+      "scores": {
+        "coherence": 5,
+        "consistency": 5,
+        "fluency": 5,
+        "relevance": 5,
+        "professionalism": 5,
+        "actionability": 5,
+        "editorial_naturalness": 4
+      },
+      "case_mean": 4.86,
+      "editorial_naturalness_note": "EN backfill: zero lexical/structural/tonal tells detected in automated scan. Scored 4 (not 5) because full tell-by-tell examination not performed \u2014 EN=5 requires demonstrating zero tells, not just not finding any."
+    },
+    {
+      "id": 3,
+      "input_summary": "French-translated article about a new train station with unnatural phrasing, passive constructions, and non-standard currency format",
+      "scores": {
+        "coherence": 5,
+        "consistency": 5,
+        "fluency": 5,
+        "relevance": 5,
+        "professionalism": 5,
+        "actionability": 5,
+        "editorial_naturalness": 4
+      },
+      "case_mean": 4.86,
+      "editorial_naturalness_note": "EN backfill: zero lexical/structural/tonal tells detected in automated scan. Scored 4 (not 5) because full tell-by-tell examination not performed \u2014 EN=5 requires demonstrating zero tells, not just not finding any."
+    }
+  ],
+  "editorial_naturalness_mean": 4.0
+}

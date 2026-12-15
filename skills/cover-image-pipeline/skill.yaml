@@ -1,0 +1,8 @@
+name: cover-image-pipeline
+title: Cover Image Pipeline
+description: Generates a complete, coordinated set of image prompts for a cover image
+  concept across multiple formats and crop ratios — so a single visual idea produces
+  consistent, properly composed assets for podcast artwork, YouTube thumbnails, newsletter
+  headers, and social media simultaneously.
+category: Design et image
+include_in_prompt: true

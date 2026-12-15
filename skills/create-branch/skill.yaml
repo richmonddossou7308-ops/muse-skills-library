@@ -1,0 +1,5 @@
+name: create-branch
+title: "Create Branch"
+description: "Use when creating a branch, starting work on an issue, checking out a new feature branch, or about to commit or open a PR while on main or the default branch. Validates branch naming and links to GitHub issues automatically."
+category: Développement logiciel
+include_in_prompt: true

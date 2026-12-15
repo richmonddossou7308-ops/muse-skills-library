@@ -1,0 +1,6 @@
+name: create-plan
+title: Create Plan
+description: Create a concise plan. Use when a user explicitly asks for a plan related
+  to a coding task.
+category: Développement logiciel
+include_in_prompt: true

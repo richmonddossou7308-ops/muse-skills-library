@@ -1,0 +1,7 @@
+name: create-app
+title: Create App
+description: Guided journey from a raw app idea to a validated, cleanly architected
+  first version that ships on a sustainable cadence. Orchestrates ten skills phase
+  by phase - lean-startup, design-sprint, clean-architecture, domain-d
+category: Business et productivité
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: cqrs-implementation
+title: Cqrs Implementation
+description: Implement Command Query Responsibility Segregation for scalable architectures. Use when separating read and write models, optimizing query performance, or building event-sourced systems.
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,8 @@
+name: copy-editor
+title: Copy Editor
+description: Copy-edit a piece of text for clarity, consistency, style, and readability
+  — going beyond proofreading to tighten prose, improve sentence structure, and enforce
+  consistent style throughout, while flagging substantive issues for the author's
+  attention.
+category: Recherche et écriture
+include_in_prompt: true

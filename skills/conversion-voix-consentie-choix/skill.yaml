@@ -1,0 +1,5 @@
+name: conversion-voix-consentie-choix
+title: "Conversion de voix consentie — choisir la méthode"
+description: "Use when deciding between TTS cloning, zero-shot voice conversion and trained conversion for your own/consented voice. Not for impersonation or unconsented target voices. Clonage uniquement de la voix propre de l'utilisateur ou avec consentement documenté de la personne — jamais d'usurpation ni de deepfake vocal de tiers."
+category: Vidéo et cinéma
+include_in_prompt: true

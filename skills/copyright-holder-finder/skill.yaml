@@ -1,0 +1,7 @@
+name: copyright-holder-finder
+title: Copyright Holder Finder
+description: Produces a step-by-step research plan for identifying the copyright holder
+  of a specific piece of content — image, footage, text, music, or other media — tailored
+  to the content type and jurisdiction.
+category: Vidéo et cinéma
+include_in_prompt: true

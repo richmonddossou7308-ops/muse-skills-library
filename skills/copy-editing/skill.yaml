@@ -1,0 +1,5 @@
+name: copy-editing
+title: Copy Editing
+description: "Éditer, resserrer et relire un texte existant sans le réécrire, en supprimant les traces d'IA et en ne corrigeant que la ligne demandée."
+category: Marketing et vente
+include_in_prompt: true

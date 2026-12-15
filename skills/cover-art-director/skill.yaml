@@ -1,0 +1,5 @@
+name: cover-art-director
+title: Cover Art Director
+description: 'Creates cover art concepts and production-ready text-to-image prompts for singles, EPs and albums from song context, lyrics and artist identity: three scored concepts, the best as a final prompt, exclusions and model-specific versions (Midjourney, GPT Image, Nano Banana, FLUX, Ideogram, SD). Use when the user wants cover art, album art, artwork for a release, or a better image prompt for a cover. It writes prompts; it does not generate the image.'
+category: Design et image
+include_in_prompt: true

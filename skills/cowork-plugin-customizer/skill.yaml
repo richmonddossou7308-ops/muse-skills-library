@@ -1,0 +1,5 @@
+name: cowork-plugin-customizer
+title: Cowork Plugin Customizer
+description: Customize a Claude Code plugin for a specific organization's tools and workflows.
+category: Développement logiciel
+include_in_prompt: true

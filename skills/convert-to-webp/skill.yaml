@@ -1,0 +1,6 @@
+name: convert-to-webp
+title: Convert To Webp
+description: Convert images (PNG, JPG, etc.) to WebP format. Use when saving screenshots
+  or images for web projects, Hugo sites, or any context where WebP is preferred.
+category: Design et image
+include_in_prompt: true

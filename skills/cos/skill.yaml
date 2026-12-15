@@ -1,0 +1,7 @@
+name: cos
+title: Cos
+description: 'MANUAL-ONLY: load solely when the human owner types `/cos`, uses `$cos`,
+  or asks you to act as the Chief of Staff (COS). The COS is the one agent the owner
+  talks to; it coordinates the owner and the per-project Project L'
+category: IA et agents
+include_in_prompt: true

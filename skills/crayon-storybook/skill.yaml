@@ -1,0 +1,12 @@
+name: crayon-storybook
+title: Crayon Storybook
+description: Make warm children's picture-book animations (MP4) drawn in crayon, coloured
+  pencil and pastel on cream drawing paper — waxy crayon scribble fills broken by
+  paper tooth, coloured-pencil outlines, slow 8 fps line boil, page-turn transitions,
+  picture-book page framing and hand-lettered CJK storybook captions. p5.js + p5.brush
+  rendered frame by frame in headless Chrome, encoded with ffmpeg. Use when a reference
+  video or brief calls for a crayon / colored-pencil / pastel / kids' drawing / picture-book
+  / bedtime-story / 繪本 / 蠟筆 / 色鉛筆 / 童書 look, or when the video-clone router picks
+  the crayon-storybook style.
+category: Motion design et animation
+include_in_prompt: true

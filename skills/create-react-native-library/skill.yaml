@@ -1,0 +1,5 @@
+name: create-react-native-library
+title: Create React Native Library
+description: Scaffolds React Native libraries with create-react-native-library for standalone libraries or local native modules and views. Use when creating or working on React Native libraries or adding native functionality in an existing app. Not for unrelated frameworks or generic development tasks.
+category: Développement logiciel
+include_in_prompt: true
