@@ -1,0 +1,5 @@
+name: customer-escalation
+title: Customer Escalation
+description: Package an escalation for engineering, product, or leadership with full context.
+category: Marketing et vente
+include_in_prompt: true

@@ -1,0 +1,6 @@
+name: dart-fix-runtime-errors
+title: Dart Fix Runtime Errors
+description: Uses get_runtime_errors and lsp to fetch an active stack trace, locate
+  the failing line, apply a fix, and verify resolution via hot_reload.
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: dart-use-primary-constructors
+title: Dart Use Primary Constructors
+description: Help users write syntactically and semantically correct primary constructors
+  in Dart, and migrate/use the new constructor syntax, empty-body semicolon syntax,
+  in-body initializer list syntax, and abbreviated concise constructor syntax.
+category: Développement logiciel
+include_in_prompt: true

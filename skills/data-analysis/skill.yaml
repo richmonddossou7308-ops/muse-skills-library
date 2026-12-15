@@ -1,0 +1,5 @@
+name: data-analysis
+title: "CLAUDE OFFICE SKILL - Enhanced Metadata v2.0"
+description: "Analyze spreadsheet data, generate insights, create visualizations, and build reports from Excel/CSV data."
+category: Données et analyse
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: dask
+title: Dask
+description: Scales pandas, NumPy, and custom Python research workflows beyond memory
+  or across clusters with Dask. Covers DataFrames, Arrays, Bags, Futures, chunking,
+  schedulers, and distributed diagnostics. Use for partitioned file
+category: Développement logiciel
+include_in_prompt: true

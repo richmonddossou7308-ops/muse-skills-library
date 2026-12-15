@@ -1,0 +1,5 @@
+name: customer-success
+title: "Customer Success"
+description: "Customer success management - onboarding, health scoring, QBRs, expansion playbooks, and retention strategies"
+category: Marketing et vente
+include_in_prompt: true

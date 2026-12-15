@@ -1,0 +1,5 @@
+name: cycle-counting
+title: Cycle Counting
+description: When the user wants to implement or optimize cycle counting programs, improve inventory accuracy, or design physical inventory processes. Also use when the user mentions "inventory accuracy," "physical inventory," "stock counting," "ABC cycle counting," "perpetual inventory," "inventory reconciliation," or "variance analysis." For inventory optimization, see inventory-optimization. For warehouse operations, see warehouse-design. Not for full annual stocktake planning alone or inventory policy setting (see inventory-policy); rolling count programme and accuracy.
+category: Business et productivité
+include_in_prompt: true

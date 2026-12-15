@@ -1,0 +1,7 @@
+name: dashboards
+title: Dashboards
+description: Covers building dashboards people actually open during an incident instead
+  of ignoring — one question per panel, RED/USE-based layout, designing for a specific
+  audience and decision, and avoiding the wall-of-graphs nobod
+category: Données et analyse
+include_in_prompt: true

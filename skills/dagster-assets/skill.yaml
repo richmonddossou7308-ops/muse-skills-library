@@ -1,0 +1,8 @@
+name: dagster-assets
+title: Dagster Assets
+description: 'Dagster Software-Defined Assets: @asset/@multi_asset, dependencies, partitions, sensors,
+  IO managers, AutomationCondition, jobs and schedules. Use when building or debugging Dagster pipelines,
+  asset graphs, partitioned backfills or declarative automation. Not for Airflow DAGs (use airflow-dag-patterns)
+  or dbt models (use dbt-macros).'
+category: Développement logiciel
+include_in_prompt: true

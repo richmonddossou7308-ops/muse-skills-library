@@ -1,0 +1,5 @@
+name: data-extractor
+title: "CLAUDE OFFICE SKILL - Enhanced Metadata v2.0"
+description: "This skill enables extraction of structured data from any document format using **unstructured** - a unified library for processing PDFs, Word docs, emails, HTML, and more. Get consistent, structured output regardless of input format."
+category: Données et analyse
+include_in_prompt: true

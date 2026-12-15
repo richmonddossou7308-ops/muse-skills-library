@@ -1,0 +1,5 @@
+name: dagan-talking-head
+title: DaGAN Depth-Aware Talking Head
+description: Research-only DaGAN depth-aware talking-head generation from a source image and driving video. Uniquement soi-même, personnages fictifs/IA, ou consentement documenté de la personne; jamais usurpation, contournement de détection, ni suppression de filigrane. Use when studying CVPR 2022 depth-aware reenactment non-commercially. Not for commercial ads, audio-only speech, or impersonation.
+category: Vidéo et cinéma
+include_in_prompt: true

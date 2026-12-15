@@ -1,0 +1,8 @@
+name: data-bi-tools
+title: Data BI Tools
+description: 'Select and design BI dashboards in Metabase, Apache Superset, Looker/LookML, Tableau or Power BI: tool choice,
+  semantic layer, KPI layout, embedded analytics and row-level security. Use when asked for a BI/KPI dashboard, semantic layer,
+  LookML model or embedded analytics. Not for dbt metric definitions or warehouse design (use the dbt/warehouse skills), nor
+  pure SQL or ML.'
+category: Données et analyse
+include_in_prompt: true

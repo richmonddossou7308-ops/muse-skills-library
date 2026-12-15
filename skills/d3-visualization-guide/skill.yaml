@@ -1,0 +1,7 @@
+name: d3-visualization-guide
+title: D3 Visualization Guide
+description: 'D3.js custom interactive data visualizations: scales, axes, data joins, transitions, layouts and SVG/Canvas
+  rendering. Use when a bespoke D3 chart is needed beyond chart libraries. Not for standard dashboard charts (use echarts-visualization-guide)
+  or animated video charts.'
+category: Données et analyse
+include_in_prompt: true

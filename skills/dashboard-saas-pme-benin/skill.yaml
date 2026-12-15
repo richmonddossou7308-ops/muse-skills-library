@@ -1,0 +1,5 @@
+name: dashboard-saas-pme-benin
+title: "Dashboard SaaS PME Bénin"
+description: "Use when: construire le tableau de bord d'un SaaS vendu à des PME béninoises : indicateurs FCFA, abonnés, paiements Mobile Money, santé du service. Not for: un dashboard d'analytics marketing générique ou un back-office de boutique (voir admin-backoffice-commandes-roles)."
+category: Données et analyse
+include_in_prompt: true

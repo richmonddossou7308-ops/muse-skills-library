@@ -1,0 +1,7 @@
+name: data-corrections-writer
+title: Data Corrections Writer
+description: Writes a precise, publication-standard corrections notice for a data
+  error published in an article — stating clearly what was wrong, what the correct
+  figure is, and how the error affected the reported story.
+category: Recherche et écriture
+include_in_prompt: true

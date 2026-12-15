@@ -1,0 +1,9 @@
+name: dagger
+title: Dagger
+description: Write CI/CD pipelines as code with Dagger — portable, cacheable, container-based pipelines
+  that run locally and in any CI system. Use when someone asks to "write CI pipeline in TypeScript", "portable
+  CI/CD", "run GitHub Actions locally", "Dagger pipeline", "CI as code", "containerized build pipeline",
+  or "test my CI locally before pushing". Covers Dagger SDK (TypeScript/Python), pipeline composition,
+  caching, secrets, and multi-stage builds.
+category: Développement logiciel
+include_in_prompt: true

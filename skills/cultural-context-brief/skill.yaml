@@ -1,0 +1,7 @@
+name: cultural-context-brief
+title: Cultural Context Brief
+description: Produces a concise, reporter-ready briefing note explaining the cultural,
+  religious, or social context a journalist needs before covering a community, practice,
+  or event they are not already familiar with.
+category: Réseaux sociaux
+include_in_prompt: true

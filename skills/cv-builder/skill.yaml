@@ -1,0 +1,5 @@
+name: cv-builder
+title: "CLAUDE OFFICE SKILL - Enhanced Metadata v2.0"
+description: "This skill enables creation of professional CVs/resumes from structured YAML using **rendercv**. Define your experience once, generate beautiful PDFs in multiple themes."
+category: Business et productivité
+include_in_prompt: true

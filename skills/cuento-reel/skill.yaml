@@ -1,0 +1,16 @@
+name: cuento-reel
+title: Cuento Reel
+description: 'Produce a "cuento" (story) reel where each avatar is a CHARACTER in
+  a narrated tale (Narnia-style), not a single presenter talking to camera. An unseen
+  storyteller NARRATOR (voice-only, older "cuentacuentos"/grandfatherly cloned voice)
+  carries the story in third person, while invented character avatars ACT: silent
+  animated action beats (broll-story / seedance image-to-video) under the narrator''s
+  voice-over, and key lines delivered as real lip-synced p-video-avatar clips (avatar-talking-video)
+  woven in as guest scenes. Orchestrates avatar-invent, broll-story, audio-theater,
+  avatar-talking-video and avatar-reel-composer (assemble_narration + compose_reel).
+  Use when the user wants a story/cuento reel, to "contar una historia / cuento" with
+  characters and a narrator, to adapt a tale (fairy tale, public-domain classic, etc.)
+  into a narrated multi-character reel, or to make another episode in a cuento series
+  like narnia/.'
+category: Vidéo et cinéma
+include_in_prompt: true

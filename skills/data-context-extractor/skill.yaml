@@ -1,0 +1,5 @@
+name: data-context-extractor
+title: Data Context Extractor
+description: "Generate or improve a company-specific data analysis skill by extracting tribal knowledge from analysts."
+category: Données et analyse
+include_in_prompt: true

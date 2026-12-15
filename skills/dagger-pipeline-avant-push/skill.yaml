@@ -1,0 +1,5 @@
+name: dagger-pipeline-avant-push
+title: Dagger — pipeline avant/après poussée
+description: Écrire/lancer un pipeline Dagger build-test-lint avant push, limite Docker absent prouvée ici.
+category: Développement logiciel
+include_in_prompt: true

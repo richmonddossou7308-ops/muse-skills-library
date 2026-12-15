@@ -1,0 +1,5 @@
+name: d3-animated-data-visualization
+title: D3 Animated Data Visualization
+description: Production guidance for truthful, accessible, deterministic animated D3 visualizations from sourced data. Use when asked for animated charts, maps, networks, hierarchies or data-story transitions rendered frame by frame for video. Not for generic dashboards or decorative motion graphics without a data contract (use motion-graphics-direction).
+category: Motion design et animation
+include_in_prompt: true

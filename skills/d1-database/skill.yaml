@@ -1,0 +1,5 @@
+name: d1-database
+title: Cloudflare D1
+description: Cloudflare D1 is a serverless SQLite database for Cloudflare Workers. Use when someone asks for "Cloudflare D1", "SQLite at the edge", "database for Workers", "serverless SQL" or "D1 migrations". Covers wrangler setup, SQL migrations, queries from a Worker, Drizzle ORM, read replication and limits.
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,9 @@
+name: curviate-search
+title: Curviate Search
+description: Find people, companies, posts, jobs, service providers and groups on
+  LinkedIn with the Curviate CLI. Covers `search people|companies|posts|jobs|services|groups`,
+  running a pasted LinkedIn search URL directly, the `group` read commands, pagination
+  with `--all`, and the filter traps that silently return unfiltered results. Use
+  when sourcing prospects or candidates, qualifying companies, finding post
+category: Réseaux sociaux
+include_in_prompt: true

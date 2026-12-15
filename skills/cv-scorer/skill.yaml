@@ -1,0 +1,6 @@
+name: cv-scorer
+title: Cv Scorer
+description: Evaluate, score, and compare candidate CVs/resumes against a job description
+  with a shared 100-point rubric and traceable evidence.
+category: Business et productivité
+include_in_prompt: true

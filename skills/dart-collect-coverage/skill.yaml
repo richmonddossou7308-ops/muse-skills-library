@@ -1,0 +1,5 @@
+name: dart-collect-coverage
+title: Dart Collect Coverage
+description: Collect coverage using the coverage packge and create an LCOV report
+category: Développement logiciel
+include_in_prompt: true

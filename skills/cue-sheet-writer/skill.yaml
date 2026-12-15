@@ -1,0 +1,7 @@
+name: cue-sheet-writer
+title: Cue Sheet Writer
+description: Produces a formatted broadcast cue sheet — including item numbers, in-cues,
+  out-cues, durations, and technical instructions — from a programme rundown or description
+  of planned content.
+category: Recherche et écriture
+include_in_prompt: true

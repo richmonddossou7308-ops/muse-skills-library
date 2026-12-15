@@ -1,0 +1,5 @@
+name: data-cleaning
+title: Data cleaning — make dirty data trustworthy, and make the cleaning auditable
+description: Use when a raw table is too dirty to trust — nulls, sentinels, duplicate rows, category sprawl, mixed types, bad dates — and you need a re-runnable clean() plus a schema gate that fails loud. NOT emitting .xlsx (that is spreadsheet-ops), NOT acquiring rows (that is data-scraper), NOT parsing PDF/HTML into rows (that is structured-extraction). Not for modelling after cleaning (use machine-learning) or exploratory profiling only (use exploratory-data-analysis).
+category: Données et analyse
+include_in_prompt: true

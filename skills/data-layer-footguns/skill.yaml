@@ -1,0 +1,5 @@
+name: data-layer-footguns
+title: Data Layer Footguns
+description: 'Room/SQLite, DataStore and repository traps: migrations, NOT IN with NULLs, LIKE escaping, delete order, local-time bucketing, imports, caching, paging. Use before writing a query or migration, or when data comes back wrong. Use when working specifically on data layer footguns. Not for unrelated frameworks or generic development tasks.'
+category: Données et analyse
+include_in_prompt: true

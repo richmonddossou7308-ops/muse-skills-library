@@ -1,0 +1,5 @@
+name: cyberhost-talking-body
+title: "CyberHost — corps parlant papier à vérifier"
+description: "Use when evaluating CyberHost zero-shot talking-body research hand/face integrity or deciding production replacement. Not for deployment until official code/weights/licence verified, never real people without documented consent."
+category: Vidéo et cinéma
+include_in_prompt: true

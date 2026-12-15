@@ -1,0 +1,5 @@
+name: "dark-social-tracking"
+title: "Dark Social Tracking"
+description: "Dark social = brand conversations happening in channels that don't show up in standard mention monitoring: Slack/Discord communities, private Substack threads, podcast in-show shoutouts, WhatsApp/Telegram groups, LinkedIn DMs, share-via-copy-link traffic. SparkToro for audience attribution, Common Room for community-led signal capture, `discord-mcp-full` for permitted server monitoring, `firecrawl-mcp` + `youtube-mcp-transcript` for podcast/video shoutouts. Use when planning free, worldwide organic promotion in this area. Not for paid ads, fake engagement, spam, black-hat tactics, or guaranteed virality."
+category: Réseaux sociaux
+include_in_prompt: true

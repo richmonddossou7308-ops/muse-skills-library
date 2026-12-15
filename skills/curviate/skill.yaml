@@ -1,0 +1,9 @@
+name: curviate
+title: Curviate
+description: 'Entry point for driving LinkedIn work through the Curviate CLI: which
+  skill answers which task, how to resolve the `curviate` binary, the retrieval-mode
+  concept and the flags only four commands accept, and the rule that an agent branches
+  on the exit code rather than on the message text. Use whenever a task involves LinkedIn
+  profiles, companies, search, messages, posts, comments, reactions, connect'
+category: Réseaux sociaux
+include_in_prompt: true

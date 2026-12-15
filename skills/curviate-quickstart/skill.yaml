@@ -1,0 +1,9 @@
+name: curviate-quickstart
+title: Curviate Quickstart
+description: 'The first run: install the Curviate CLI, authenticate this machine with
+  `curviate setup`, confirm with `curviate doctor`, connect a LinkedIn account, and
+  prove the whole path works by reading the same profile live and then from the store.
+  Use when Curviate is being set up for the first time, when `curviate` is not installed
+  or not authenticated, when a command fails with a credential or account er'
+category: Réseaux sociaux
+include_in_prompt: true

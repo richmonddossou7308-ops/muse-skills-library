@@ -1,0 +1,9 @@
+name: curviate-engage
+title: Curviate Engage
+description: Create and engage with LinkedIn content using the Curviate CLI. Covers
+  `post` (get, create, react, unreact, reactions, delete, save, saved, unsave, user-posts,
+  user-reactions), `comment` (list, add, reply, edit, delete, replies, react, unreact,
+  reactions, user), `feed home` and `notification`. Carries the write-versus-read
+  reaction vocabularies, post-identifier forms, and the pagination trap on re
+category: Réseaux sociaux
+include_in_prompt: true

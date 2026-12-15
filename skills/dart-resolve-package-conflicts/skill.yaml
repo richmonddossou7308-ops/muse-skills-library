@@ -1,0 +1,6 @@
+name: dart-resolve-package-conflicts
+title: Dart Resolve Package Conflicts
+description: Workflow for fixing package version conflicts. Use this when `pub get`
+  fails due to incompatible package versions.
+category: Business et productivité
+include_in_prompt: true

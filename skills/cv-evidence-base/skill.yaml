@@ -1,0 +1,11 @@
+name: cv-evidence-base
+title: Cv Evidence Base
+description: 'Interrogate a CV to recover evidence that never made it onto the page
+  and work out which roles the person is genuinely credible for. Use when there is
+  NO target role and the question is open: what could I go for, am I pitching myself
+  right, am I pigeonholed, why no callbacks, what am I missing, "does this look OK";
+  also a career change, step up, going freelance or a restart after a gap. Do NOT
+  use to tailor to a job description, ATS-proof, de-slop or rework a LinkedIn profile:
+  that is cv-and-human.'
+category: Business et productivité
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: cypress-cloud-migration-skill
+title: Cypress Cloud Migration Skill
+description: Cypress Cloud to TestMu AI migration
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,8 @@
+name: dart-use-ffigen
+title: Dart Use Ffigen
+description: Guide agents to use `package:ffigen` to automatically generate FFI bindings
+  instead of writing them manually. Use this skill when a task involves writing new
+  FFI bindings, extending C/Objective-C/Swift integrations, or replacing hand-crafted
+  `dart:ffi` setups.
+category: IA et agents
+include_in_prompt: true

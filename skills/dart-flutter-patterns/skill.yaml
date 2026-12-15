@@ -1,0 +1,7 @@
+name: dart-flutter-patterns
+title: Dart Flutter Patterns
+description: Production-ready Dart and Flutter patterns covering null safety, immutable
+  state with Freezed, async composition, widget architecture, state management (BLoC,
+  Riverpod, Provider), GoRouter navigation with auth guards, Di
+category: Développement logiciel
+include_in_prompt: true

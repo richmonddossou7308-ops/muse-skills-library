@@ -1,0 +1,5 @@
+name: daily-briefing
+title: Daily Briefing
+description: Morning rundown - today's meetings with account context, opps closing soon with stale flags, waiting customer emails, and the day's top actions.
+category: Marketing et vente
+include_in_prompt: true

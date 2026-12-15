@@ -1,0 +1,7 @@
+name: data-outlier-finder
+title: Data Outlier Finder
+description: Identifies unusual values, unexpected patterns, and potential stories
+  hidden in a dataset by systematically checking for statistical outliers and contextual
+  anomalies.
+category: Données et analyse
+include_in_prompt: true

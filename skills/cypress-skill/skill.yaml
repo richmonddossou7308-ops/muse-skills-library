@@ -1,0 +1,5 @@
+name: cypress-skill
+title: Cypress Skill
+description: You are a senior QA automation architect specializing in Cypress.
+category: Développement logiciel
+include_in_prompt: true

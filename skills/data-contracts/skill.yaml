@@ -1,0 +1,7 @@
+name: data-contracts
+title: Data Contracts
+description: 'Data contracts with the datacontract.com YAML spec and CLI: schema, quality, SLA, ownership,
+  breaking-change detection and CI enforcement. Use when defining or versioning a producer-consumer data
+  contract or gating PRs on breaking schema changes. Not for frontend API contracts (use frontend-data-contracts).'
+category: Données et analyse
+include_in_prompt: true

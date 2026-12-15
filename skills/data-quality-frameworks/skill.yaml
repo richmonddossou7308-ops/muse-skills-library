@@ -1,0 +1,5 @@
+name: data-quality-frameworks
+title: Data Quality Frameworks
+description: Implement data quality validation with Great Expectations, dbt tests, and data contracts. Use when building data quality pipelines, implementing validation rules, or establishing data contracts.
+category: Développement logiciel
+include_in_prompt: true
