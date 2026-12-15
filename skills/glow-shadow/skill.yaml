@@ -1,0 +1,5 @@
+name: glow-shadow
+title: Glow Shadow
+description: Glow and shadow effects including neon glows, light sweeps, drop shadows, and reflections. Use when adding depth through shadows, creating neon/light effects, implementing material elevation, or adding shine animations. Part of soilmass motion-design-agent token system; tokens/ files not bundled. Adapt to 720p video, no watermark.
+category: Motion design et animation
+include_in_prompt: true

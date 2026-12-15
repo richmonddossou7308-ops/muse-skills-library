@@ -1,0 +1,5 @@
+name: gltf-draco-ktx2-pipeline-web
+title: Pipeline glTF Draco KTX2 web
+description: 'Compresser et livrer des modèles glTF web avec Draco ou Meshopt, textures KTX2 Basis, LOD et validation avant mise en ligne. Use when GLB files are too heavy. Not for sculpting or rigging characters.'
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,8 @@
+name: glitchtip
+title: GlitchTip
+description: 'Deploy, configure and troubleshoot GlitchTip, the open-source Sentry-compatible error tracker
+  you can self-host for free: Docker Compose/Helm install, Sentry SDK setup with a GlitchTip DSN, source
+  maps, uptime monitoring and alerts. Use when asked for free self-hosted error tracking or migrating
+  from Sentry. Not for hosted Sentry (use sentry-get-started) or session replay (use use-logrocket).'
+category: Développement logiciel
+include_in_prompt: true

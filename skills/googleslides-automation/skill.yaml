@@ -1,0 +1,5 @@
+name: googleslides-automation
+title: Googleslides Automation
+description: "Automate Google Slides tasks via Rube MCP (Composio): create presentations, add slides from Markdown, batch update, copy from templates, get thumbnails. Always search tools first for current schemas."
+category: IA et agents
+include_in_prompt: true

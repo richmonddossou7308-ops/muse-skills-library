@@ -1,0 +1,7 @@
+name: glossary-builder
+title: Glossary Builder
+description: Creates a glossary of key terms for a specific topic or article, with
+  concise plain-language definitions formatted for publication as a sidebar, companion
+  box, or standalone reference.
+category: Recherche et écriture
+include_in_prompt: true

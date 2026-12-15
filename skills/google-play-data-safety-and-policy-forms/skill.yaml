@@ -1,0 +1,5 @@
+name: google-play-data-safety-and-policy-forms
+title: Google Play Data Safety and Policy Forms
+description: 'Use when filling Google Play Console declarations: Data safety section, target API level, sensitive permission declarations, account deletion requirement, closed testing for new personal accounts, and honest store costs. Not for listing copy/ASO or building the AAB itself.'
+category: Données et analyse
+include_in_prompt: true

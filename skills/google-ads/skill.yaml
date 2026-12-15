@@ -1,0 +1,7 @@
+name: google-ads
+title: Google Ads
+description: This skill tells you how to create, edit, and report on Google Ads through
+  AdKit. It covers the steps. For what to build (keywords, structure, ad copy), read
+  the google-ads-strategy skill.
+category: Marketing et vente
+include_in_prompt: true

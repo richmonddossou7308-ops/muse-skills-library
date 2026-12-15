@@ -1,0 +1,5 @@
+name: google-maps-automation
+title: Google Maps Automation
+description: "Automate Google Maps tasks via Rube MCP (Composio): geocode addresses, search places, get directions, compute route matrices, reverse geocode, autocomplete, get place details. Always search tools first for current schemas."
+category: IA et agents
+include_in_prompt: true

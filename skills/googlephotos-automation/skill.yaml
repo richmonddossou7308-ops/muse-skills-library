@@ -1,0 +1,5 @@
+name: googlephotos-automation
+title: Googlephotos Automation
+description: "Automate Google Photos tasks via Rube MCP (Composio): upload media, manage albums, search photos, batch add items, create and update albums. Always search tools first for current schemas."
+category: Design et image
+include_in_prompt: true

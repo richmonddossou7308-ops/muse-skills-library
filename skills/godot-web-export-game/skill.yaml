@@ -1,0 +1,5 @@
+name: godot-web-export-game
+title: "Godot Web Export Game"
+description: "Use when building a Godot game for web export: scenes, nodes, GDScript, physics, HTML5 export limits and hosting. Not for Unity or native-only Godot builds."
+category: Développement logiciel
+include_in_prompt: true

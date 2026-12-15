@@ -1,0 +1,8 @@
+name: gmod-addon-maker
+title: Gmod Addon Maker
+description: 'A tool for creating and managing Garry''s Mod addons, including Lua
+  scripting, content creation, and addon packaging. Use when: developing new addons,
+  writing Lua scripts for GMod, organizing addon files, or when user mentions Garry''s
+  Mod, GMod, Lua scripting, or addon development.'
+category: Développement logiciel
+include_in_prompt: true

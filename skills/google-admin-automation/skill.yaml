@@ -1,0 +1,5 @@
+name: google-admin-automation
+title: Google Admin Automation
+description: "Automate Google Workspace Admin tasks via Rube MCP (Composio): manage users, groups, memberships, suspend accounts, create users, add aliases. Always search tools first for current schemas."
+category: IA et agents
+include_in_prompt: true

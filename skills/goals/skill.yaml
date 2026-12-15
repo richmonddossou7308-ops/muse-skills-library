@@ -1,0 +1,7 @@
+name: goals
+title: Personal Goals
+description: Build a personal goal-setting system with milestones, tracking and regular
+  reviews. Use when setting, breaking down or reviewing personal goals over weeks
+  or months. Not for daily tasks (task-list) or habit streaks (habits).
+category: Développement logiciel
+include_in_prompt: true

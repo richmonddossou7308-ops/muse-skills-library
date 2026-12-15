@@ -1,0 +1,8 @@
+name: google-cloud-waf-security
+title: Google Cloud Waf Security
+description: Generates security-focused guidance for Google Cloud workloads based
+  on the Google Cloud Well-Architected Framework (WAF). Use to evaluate a workload,
+  identify security requirements, and provide actionable recommendations for IAM,
+  network security, data protection, and operational security.
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: godot-testing
+title: Godot Testing
+description: Testing Godot 4 GDScript projects - a zero-dependency headless check
+  scene, gdUnit4 and GUT suites, scene-runner tests, signal assertions, and CI commands.
+  Use when adding tests to a Godot project, setting up CI, or prov
+category: Développement logiciel
+include_in_prompt: true

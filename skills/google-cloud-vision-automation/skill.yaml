@@ -1,0 +1,5 @@
+name: google-cloud-vision-automation
+title: Google Cloud Vision Automation
+description: "Automate Google Cloud Vision tasks via Rube MCP (Composio). Always search tools first for current schemas."
+category: IA et agents
+include_in_prompt: true

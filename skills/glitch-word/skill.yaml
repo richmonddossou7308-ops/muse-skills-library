@@ -1,0 +1,7 @@
+name: glitch-word
+title: Glitch Word
+description: Stacks DOM copies of a badge and word, clipping them into bands that burst in steps and flicker
+  through lookalike letters as the badge tilts with the pointer. Use for a glitching headline/badge in
+  React/TypeScript.
+category: Développement logiciel
+include_in_prompt: true

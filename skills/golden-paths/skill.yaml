@@ -1,0 +1,7 @@
+name: golden-paths
+title: Golden Paths
+description: Curates the one opinionated, secure-and-observable-by-default way to
+  build a service so the easy option and the right option are the same option. Use
+  this whenever the user creates a service template, standardizes how ne
+category: Développement logiciel
+include_in_prompt: true

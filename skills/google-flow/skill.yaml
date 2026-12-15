@@ -1,0 +1,10 @@
+name: google-flow
+title: Google Flow
+description: 'Gives any AI agent the ability to drive Google Flow (flow.google.com)
+  to generate and download images and videos. Use this skill when the user says "open
+  Flow", "generate these images/videos", "download this from Flow", hands you a list
+  of prompts, or a script with scenes (narration + image prompt + video prompt). The
+  agent reads the script, builds an ordered plan and runs the flow.py CLI. The Google
+  session is saved permanently. NOTE: generating costs credits — check the bal'
+category: Vidéo et cinéma
+include_in_prompt: true

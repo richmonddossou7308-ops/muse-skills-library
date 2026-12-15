@@ -1,0 +1,5 @@
+name: googlecalendar-automation
+title: Googlecalendar Automation
+description: "Automate Google Calendar tasks via Rube MCP (Composio). Always search tools first for current schemas."
+category: Business et productivité
+include_in_prompt: true

@@ -1,0 +1,8 @@
+name: google-workspace-cli
+title: google-workspace-cli
+description: Use for Google Workspace admin or automation from the gws CLI (Gmail,
+  Drive, Sheets, Calendar, Docs, Chat, Tasks). Sets up auth with auth_setup_guide.py,
+  diagnoses with gws_doctor.py, runs recipes with gws_recipe_runner.py and audits
+  security with workspace_audit.py.
+category: Développement logiciel
+include_in_prompt: true

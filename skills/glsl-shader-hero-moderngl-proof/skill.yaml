@@ -1,0 +1,5 @@
+name: glsl-shader-hero-moderngl-proof
+title: Shader GLSL hero preuve ModernGL
+description: 'Prototyper un fond shader GLSL premium, le prouver hors ligne avec ModernGL installé, puis le porter en WebGL léger. Use when a hero needs liquid, aurora or grain. Not for photographic product rendering.'
+category: Développement logiciel
+include_in_prompt: true

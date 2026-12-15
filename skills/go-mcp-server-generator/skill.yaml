@@ -1,0 +1,5 @@
+name: go-mcp-server-generator
+title: Go Mcp Server Generator
+description: 'name: go-mcp-server-generator'
+category: IA et agents
+include_in_prompt: true

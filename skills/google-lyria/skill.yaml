@@ -1,0 +1,5 @@
+name: google-lyria
+title: Google Lyria Music Generation
+description: "Generate production music with Google Lyria 2 / Lyria 3 Clip / Lyria 3 Pro via Google Cloud Vertex AI / Gemini: model choice, structured prompts, vocals and lyrics, image-conditioned music, ad beds, social stings and video scoring, plus SynthID/C2PA provenance, rights checks and QA. Use when Lyria is the chosen provider or a song/clip/score must be generated with Google models. Not for Suno/ElevenLabs prompting, local composition, or mixing/mastering finished audio. Requires a Google Cloud/Gemini account and API access; generations can be billable — confirm cost before calling."
+category: Vidéo et cinéma
+include_in_prompt: true

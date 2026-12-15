@@ -1,0 +1,56 @@
+{
+  "skill_name": "glossary-builder",
+  "status": "passed",
+  "overall_mean": 4.31,
+  "test_cases": [
+    {
+      "test_id": "glossary-001",
+      "input_summary": "Municipal bond financing terms for general newspaper reader; sidebar format, 8 terms",
+      "scores": {
+        "coherence": 4.5,
+        "consistency": 4.5,
+        "fluency": 4.5,
+        "relevance": 4.5,
+        "professionalism": 4.5,
+        "actionability": 3.5,
+        "editorial_naturalness": 4
+      },
+      "mean": 4.33,
+      "editorial_naturalness_note": "EN backfill: zero lexical/structural/tonal tells detected in automated scan. Scored 4 (not 5) because full tell-by-tell examination not performed \u2014 EN=5 requires demonstrating zero tells, not just not finding any.",
+      "case_mean": 4.29
+    },
+    {
+      "test_id": "glossary-002",
+      "input_summary": "Climate science terminology for magazine feature; general reader, 12 terms",
+      "scores": {
+        "coherence": 4.5,
+        "consistency": 4.5,
+        "fluency": 4.5,
+        "relevance": 4.0,
+        "professionalism": 4.5,
+        "actionability": 4.0,
+        "editorial_naturalness": 4
+      },
+      "mean": 4.33,
+      "editorial_naturalness_note": "EN backfill: zero lexical/structural/tonal tells detected in automated scan. Scored 4 (not 5) because full tell-by-tell examination not performed \u2014 EN=5 requires demonstrating zero tells, not just not finding any.",
+      "case_mean": 4.29
+    },
+    {
+      "test_id": "glossary-003",
+      "input_summary": "Cybersecurity terms for investigative series; informed reader, standalone reference, 15 terms",
+      "scores": {
+        "coherence": 4.5,
+        "consistency": 4.5,
+        "fluency": 4.5,
+        "relevance": 4.5,
+        "professionalism": 4.5,
+        "actionability": 4.0,
+        "editorial_naturalness": 4
+      },
+      "mean": 4.42,
+      "editorial_naturalness_note": "EN backfill: zero lexical/structural/tonal tells detected in automated scan. Scored 4 (not 5) because full tell-by-tell examination not performed \u2014 EN=5 requires demonstrating zero tells, not just not finding any.",
+      "case_mean": 4.36
+    }
+  ],
+  "editorial_naturalness_mean": 4.0
+}

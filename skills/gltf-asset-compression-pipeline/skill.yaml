@@ -1,0 +1,5 @@
+name: gltf-asset-compression-pipeline
+title: "glTF Asset Compression Pipeline"
+description: "Use when preparing lightweight 3D assets for web games: glTF/GLB, Draco or meshopt geometry compression, KTX2 textures, LODs and validation. Not for sculpting or modelling itself."
+category: Développement logiciel
+include_in_prompt: true

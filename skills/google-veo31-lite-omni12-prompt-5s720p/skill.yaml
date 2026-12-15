@@ -1,0 +1,5 @@
+name: "google-veo31-lite-omni12-prompt-5s720p"
+title: "Prompts Veo 3.1 Lite / Omni 1.2 — plans courts 720p"
+description: "Use when writing image-to-video prompts for Google Flow Veo 3.1 Lite 4/6/8s or Omni Flash 1.2 exact 5s at 720p, including native audio direction. Not for retired Veo Fast/Quality workflows or long multi-scene single generations."
+category: Vidéo et cinéma
+include_in_prompt: true

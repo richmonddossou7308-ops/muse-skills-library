@@ -1,0 +1,7 @@
+name: google-cloud-auth
+title: Google Cloud Auth
+description: Provides expert guidance on authenticating and authorizing to Google
+  Cloud services and APIs, covering human users, service identities, Application Default
+  Credentials (ADC), and best practices for secure access.
+category: Recherche et écriture
+include_in_prompt: true

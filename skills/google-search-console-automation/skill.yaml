@@ -1,0 +1,5 @@
+name: google-search-console-automation
+title: Google Search Console Automation
+description: "Automate Google Search Console tasks via Rube MCP (Composio): query search analytics, list sites, inspect URLs, submit sitemaps, monitor search performance. Always search tools first for current schemas."
+category: IA et agents
+include_in_prompt: true

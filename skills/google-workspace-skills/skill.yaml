@@ -1,0 +1,5 @@
+name: google-workspace-skills
+title: Google Workspace Skills
+description: "Pack de 8 skills Google Workspace : Gmail, Calendar, Chat, Docs, Drive, Sheets, Slides et TTS."
+category: Musique et audio
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: googledocs-automation
+title: Googledocs Automation
+description: "Automate Google Docs tasks via Rube MCP (Composio): create, edit, search, export, copy, and update documents. Always search tools first for current schemas."
+category: IA et agents
+include_in_prompt: true
