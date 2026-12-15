@@ -1,0 +1,5 @@
+name: "academic-research"
+title: "Academic Research"
+description: "Search and fetch academic papers and archives via inference.sh CLI."
+category: Recherche et écriture
+include_in_prompt: true

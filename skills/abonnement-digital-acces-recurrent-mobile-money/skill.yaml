@@ -1,0 +1,5 @@
+name: abonnement-digital-acces-recurrent-mobile-money
+title: "Abonnement digital à accès récurrent payé par Mobile Money"
+description: "Vendre un abonnement de contenu ou de communauté (accès récurrent, bibliothèque, groupe privé) payé par Mobile Money sans prélèvement automatique : échéances, relances, grâce et suspension douce. Use when « abonnement mensuel à mon groupe/contenu », « renouvellement Mobile Money ». Not for un abonnement logiciel SaaS (voir abonnement-saas-mobile-money) ni promettre un prélèvement automatique inexistant."
+category: Divers
+include_in_prompt: true

@@ -1,0 +1,8 @@
+name: access-lifecycle
+title: access-lifecycle
+description: Use when preparing or running a user access review, checking that leavers
+  lost their access, finding orphaned or ownerless service accounts, answering an
+  auditor's access-control request for SOC 2, ISO 27001, PCI DSS, HIPAA or NIST 800-53,
+  or checking whether a finished review campaign will hold...
+category: Marketing et vente
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: abandon-panier-relance-whatsapp-consentie
+title: "Abandon de panier : relance WhatsApp consentie, sans spam"
+description: "Récupérer les paniers abandonnés par une relance WhatsApp consentie, utile et limitée, sans spam ni faux engagement. Use when: « les gens ajoutent au panier et ne commandent pas », relance panier WhatsApp, panier abandonné ClientPlus. Not for: envoi de masse/promotionnel (hors périmètre, risque de ban), checkout paiement (boutique-saspay-checkout-benin), relance abonnement SaaS (abonnement-saas-mobile-money)."
+category: Réseaux sociaux
+include_in_prompt: true

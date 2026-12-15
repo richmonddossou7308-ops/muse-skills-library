@@ -1,0 +1,7 @@
+name: academic-writing-editor
+title: Academic Writing Editor
+description: Edit or critique bioinformatics/computational biology manuscript prose
+  for scientific precision and argument flow. Use for draft sections or figure legends;
+  preserve evidence and genre conventions rather than enforcing…
+category: Recherche et écriture
+include_in_prompt: true

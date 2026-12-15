@@ -1,0 +1,5 @@
+name: academic-search
+title: "CLAUDE OFFICE SKILL - Academic Search"
+description: "Search and analyze academic literature. Find papers, understand research methodologies, and synthesize academic findings for research projects."
+category: Recherche et écriture
+include_in_prompt: true

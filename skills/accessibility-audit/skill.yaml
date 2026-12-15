@@ -1,0 +1,5 @@
+name: accessibility-audit
+title: Accessibility Audit
+description: Run a comprehensive WCAG accessibility audit covering perceivable, operable, understandable, and robust principles.
+category: Divers
+include_in_prompt: true

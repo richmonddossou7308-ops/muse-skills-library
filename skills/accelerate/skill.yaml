@@ -1,0 +1,7 @@
+name: accelerate
+title: Accelerate
+description: Configure or debug Hugging Face Accelerate launchers, Accelerator training
+  loops, mixed precision, accumulation, distributed metrics, and checkpoint resume.
+  Use when the project uses Accelerate.
+category: IA et agents
+include_in_prompt: true
