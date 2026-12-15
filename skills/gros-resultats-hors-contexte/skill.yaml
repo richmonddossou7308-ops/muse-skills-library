@@ -1,0 +1,5 @@
+name: gros-resultats-hors-contexte
+title: Gros résultats hors contexte
+description: 'Use when: un résultat d''outil risque de noyer la conversation — gros logs, listes récursives, exports, réponses API, lectures de fichiers entiers. Pattern : écrire le brut en fichier, ne remonter que résumé et preuves, paginer, échantillonner, compter avant d''afficher, jamais de dump complet. Not for: le choix d''un plugin d''indexation (context-mode-usage-limites) ni les quotas (suivi-usage-limites-agent).'
+category: IA et agents
+include_in_prompt: true

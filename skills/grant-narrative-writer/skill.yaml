@@ -1,0 +1,7 @@
+name: grant-narrative-writer
+title: Grant Narrative Writer
+description: Writes a grant proposal narrative for a media project applying to a public
+  broadcaster fund, arts council, national film institute, or foundation, covering
+  project description, significance, approach, and impact.
+category: Recherche et écriture
+include_in_prompt: true

@@ -1,0 +1,6 @@
+name: h3-cinematic-prompter
+title: H3 Cinematic Prompter
+description: Write or revise MiniMax H3 cinematic prompt text for fal. Use for prompt-only
+  requests, first-frame direction and prompt repair; do not submit generation.
+category: IA et agents
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: grants
+title: grants
+description: Use for any NIH funding question ('find grants for my research', 'which
+  NIH institute'). Maps the idea to institutes, study sections and NOSIs via RePORTER,
+  matches mechanisms with mechanism_matcher.py and writes a .docx strategy. NIH only.
+category: Business et productivité
+include_in_prompt: true

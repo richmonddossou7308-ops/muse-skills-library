@@ -1,0 +1,7 @@
+name: great-expectations
+title: Great Expectations
+description: 'Great Expectations (GX): DataContext, expectation suites, checkpoints, Data Docs, custom
+  expectations and CI/CD validation. Use when setting up GX validation for pandas/Spark/SQL data or adding
+  expectation suites to a pipeline. Not for SodaCL checks (use soda-core) or one-off cleaning (use data-cleaning).'
+category: Développement logiciel
+include_in_prompt: true

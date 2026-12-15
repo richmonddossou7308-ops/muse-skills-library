@@ -1,0 +1,7 @@
+name: gsap-plugins
+title: Gsap Plugins
+description: Official GSAP skill for GSAP plugins — registration, ScrollToPlugin,
+  ScrollSmoother, Flip, Draggable, Inertia, Observer, SplitText, ScrambleText, SVG
+  and physics plugins, CustomEase, EasePack, CustomWiggle, CustomBounce,
+category: Science et santé
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: gpt-sovits-clonage-consenti
+title: "GPT-SoVITS — clonage consenti"
+description: "Use when cloning your own/consented voice with GPT-SoVITS zero-shot (5 s) or few-shot fine-tuning (about 1 min) in its WebUI/API. Not for unconsented voices; check French quality before promising it. Clonage uniquement de la voix propre de l'utilisateur ou avec consentement documenté de la personne — jamais d'usurpation ni de deepfake vocal de tiers."
+category: Vidéo et cinéma
+include_in_prompt: true

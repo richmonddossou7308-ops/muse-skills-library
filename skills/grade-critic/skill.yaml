@@ -1,0 +1,9 @@
+name: grade-critic
+title: Grade Critic
+description: Check a photo, a set of photos or a video grade like a colorist's scopes (waveform, RGB parade,
+  vectorscope with skin line, histogram) and report clipping, crushed blacks, colour casts, skin-tone
+  errors, saturation and set consistency with concrete fixes. Use when asked to check/QC a grade, find
+  a colour cast, verify skin tones, or compare consistency across clips/cameras. Not for applying a look
+  (film-lab, color-correct). Needs numpy, Pillow, opencv-python-headless, ffmpeg; no account.
+category: Vidéo et cinéma
+include_in_prompt: true

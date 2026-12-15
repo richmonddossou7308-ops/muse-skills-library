@@ -1,0 +1,7 @@
+name: gws-drive-upload
+title: Gws Drive Upload
+description: Upload a local file as a new Google Drive item with gws drive +upload,
+  optionally choosing its parent and name. Use for an authorized new-file upload;
+  not replacement of an existing item or recursive synchronization.
+category: Recherche et écriture
+include_in_prompt: true

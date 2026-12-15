@@ -1,0 +1,5 @@
+name: graphrag-builder
+title: "GraphRAG Builder"
+description: "Build and query a knowledge-graph RAG system for multi-hop and global-summary questions plain vector RAG cannot answer, using Microsoft GraphRAG, LightRAG, or nano-graphrag. Use when someone says GraphRAG, LightRAG, community summaries, global search, or multi-hop retrieval. Not for plain semantic chunk retrieval or reranking only."
+category: IA et agents
+include_in_prompt: true

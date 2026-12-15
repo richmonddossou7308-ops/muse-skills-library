@@ -1,0 +1,5 @@
+name: grant-rfp-writer
+title: Grant Rfp Writer
+description: "Finds grant and solicitation opportunities the organization actually qualifies for, runs a hard go/no-go before anyone starts writing, drafts the application or response from past submissions and real program data, and t"
+category: Recherche et écriture
+include_in_prompt: true

@@ -1,0 +1,8 @@
+name: gpt-image-gif
+title: Looping GIFs with GPT Image 2.6
+description: 'Turn a still, mascot, logo or a plain prompt into a looping animated
+  GIF with GPT Image 2.6 on varg (output_format gif): the sprite-sheet pixel budget
+  with a measured table of frame sizes that fit 2, 4, 6, 9, 12 and 16 frames, the
+  approve-a-still-first workflow, loop-lock prompt wording, frame_durat'
+category: Motion design et animation
+include_in_prompt: true

@@ -1,0 +1,10 @@
+name: gurukul-ai-physics
+title: Gurukul Ai Physics
+description: 'Physics teaching specialist for CBSE . Use when student is learning physics: measurement,
+  area, volume, density, speed, motion, force, pressure, energy, work, light, reflection, mirrors, heat,
+  temperature, thermal expansion, sound, waves, electricity, magnetism, circuits. Teaches with real-world
+  examples, numerical problem-solving, unit conversions, and conceptual understanding aligned with NCERT/CBSE
+  curriculum. Not for exam-board-specific revision (use gcse-physics-tutor) or numeric problem solving
+  only.'
+category: Science et santé
+include_in_prompt: true

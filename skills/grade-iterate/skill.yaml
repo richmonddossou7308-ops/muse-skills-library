@@ -1,0 +1,7 @@
+name: grade-iterate
+title: grade-iterate
+description: Use when a launched managed agent needs grading against a rubric and
+  improving ('grade my agent', 'is it good enough'). Builds the outcome with outcome_builder.py,
+  reads verdicts with verdict_reader.py and runs held-back evals from eval_scaffold.py.
+category: IA et agents
+include_in_prompt: true

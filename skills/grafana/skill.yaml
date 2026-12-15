@@ -1,0 +1,8 @@
+name: grafana
+title: Grafana
+description: Grafana is an open-source visualization and dashboarding platform that connects to dozens
+  of data sources including Prometheus, PostgreSQL, ClickHouse, and Elasticsearch. It lets you build interactive
+  dashboards with panels, set up alerting rules, and manage everything as code through JSON dashboard
+  definitions and provisioning configuration.
+category: Développement logiciel
+include_in_prompt: true

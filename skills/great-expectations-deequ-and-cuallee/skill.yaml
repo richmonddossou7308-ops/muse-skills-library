@@ -1,0 +1,5 @@
+name: great-expectations-deequ-and-cuallee
+title: Great Expectations Deequ And Cuallee
+description: "Guides agents through data-quality frameworks such as Great Expectations, Deequ, and Cuallee. Use when implementing framework-based validation suites, reusable checks, or evidence-driven data-quality enforcement. Not when a few inline assertions are sufficient or checks will not be reused across datasets."
+category: IA et agents
+include_in_prompt: true

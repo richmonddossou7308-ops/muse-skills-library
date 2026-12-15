@@ -1,0 +1,5 @@
+name: groqcloud-automation
+title: Groqcloud Automation
+description: "Automate AI inference, chat completions, audio translation, and TTS voice management through GroqCloud's high-performance API via Composio"
+category: IA et agents
+include_in_prompt: true

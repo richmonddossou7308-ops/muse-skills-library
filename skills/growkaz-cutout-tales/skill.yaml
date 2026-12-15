@@ -1,0 +1,9 @@
+name: growkaz-cutout-tales
+title: Growkaz Cutout Tales
+description: Make narrated 2D cutout/puppet-style story videos (flat vector adult characters, layered
+  dusk sets, slow push-in camera, pop-in name tags, stamps, star ratings, speech bubbles) drawn in Python
+  + pycairo and rendered to MP4 with local voice, auto sound effects and a ducked music bed. Use for "What
+  if you were born as..." explainers, western, crime or historical life stories in this look, or Grow
+  Wi
+category: Vidéo et cinéma
+include_in_prompt: true

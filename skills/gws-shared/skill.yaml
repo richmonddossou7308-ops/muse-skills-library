@@ -1,0 +1,7 @@
+name: gws-shared
+title: Gws Shared
+description: Resolve Google Workspace CLI authentication, request syntax, pagination,
+  output handling, or command discovery for a gws workflow. Use when shared CLI mechanics
+  matter; not as a trigger for unrelated Google product…
+category: Développement logiciel
+include_in_prompt: true

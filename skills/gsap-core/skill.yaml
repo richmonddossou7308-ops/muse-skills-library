@@ -1,0 +1,7 @@
+name: gsap-core
+title: Gsap Core
+description: 'Official GSAP skill for the core API — gsap.to(), from(), fromTo(),
+  easing, duration, stagger, defaults, gsap.matchMedia() (responsive, prefers-reduced-motion).
+  Use when the user asks for a JavaScript animation library, '
+category: Motion design et animation
+include_in_prompt: true

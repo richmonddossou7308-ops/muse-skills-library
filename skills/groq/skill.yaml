@@ -1,0 +1,5 @@
+name: groq
+title: Groq
+description: Expert guidance for Groq, the LLM inference platform that provides the fastest token generation speeds available, powered by custom LPU (Language Processing Unit) hardware. Helps developers integrate Groq's API for real-time AI applications where latency matters — chatbots, code completion, and streaming responses. Use when the user asks about this provider/service or needs its API integration. Not for other providers (use their dedicated skill).
+category: IA et agents
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: gsap-awwwards-sites
+title: Gsap Awwwards Sites
+description: Use when the user wants a premium, Awwwards-calibre animated website, landing page, or one-page site with GSAP motion — built in Paul's (Bridgeway) house style. Derives a bespoke concept per brief (never one template), outputs a single self-contained index.html with Tailwind + GSAP 3.12 + ScrollTrigger, then verifies it renders. Not for plain CMS/SaaS UI or token-spec files. Use for Awwwards-calibre GSAP choreography transferable to motion video. Not for plain CMS/SaaS UI.
+category: Motion design et animation
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: gsap-skills
+title: GSAP Skills - Des mouvements qui ne font plus robot
+description: Les skills officielles GSAP de GreenSock pour apprendre à Claude les courbes de vitesse, les timelines et les plugins, en 8 sous-skills.
+category: Vidéo et cinéma
+include_in_prompt: true

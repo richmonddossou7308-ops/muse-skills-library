@@ -1,0 +1,8 @@
+name: gpt-image-sprite-sheet
+title: Game sprite sheets with GPT Image 2.6
+description: 'Make 2D game sprite sheets with GPT Image 2.6 on varg and turn them
+  into game-ready files: a strict 4×4 sheet spec (16 frames, equal cells, fixed scale
+  and ground line; credited to @SSSS_CRYPTOMAN, translated from Japanese), then scripts/slice.sh
+  cuts the sheet into frames, keys out the background, '
+category: Design et image
+include_in_prompt: true

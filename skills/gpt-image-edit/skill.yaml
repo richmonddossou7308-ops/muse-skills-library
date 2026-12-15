@@ -1,0 +1,5 @@
+name: gpt-image-edit
+title: Gpt Image Edit
+description: Edit images with OpenAI GPT Image 2 (the `/edit` endpoint of ChatGPT 
+category: Design et image
+include_in_prompt: true

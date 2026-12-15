@@ -1,0 +1,6 @@
+name: grant-proposal-writer
+title: Grant Proposal Writer
+description: Writes a competitive grant proposal narrative for a documentary project,
+  structured to match the stated criteria of a documentary fund or foundation brief.
+category: Recherche et écriture
+include_in_prompt: true

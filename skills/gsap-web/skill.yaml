@@ -1,0 +1,5 @@
+name: gsap-web
+title: GSAP Web
+description: 'Use for GSAP code-driven web motion: scroll animations, ScrollTrigger pinning/scrubbing, hero timelines, horizontal scroll, SplitText reveals, Flip layout changes, and Lenis/Locomotive smooth-scroll sync (including jitter/drift/pin bugs). Not for simple CSS hover feedback.'
+category: Développement logiciel
+include_in_prompt: true

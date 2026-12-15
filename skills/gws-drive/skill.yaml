@@ -1,0 +1,7 @@
+name: gws-drive
+title: Gws Drive
+description: List, retrieve, create, update, or manage Google Drive files, folders,
+  and shared-drive resources through the gws CLI. Use for a requested Drive API operation;
+  use gws-drive-upload for a simple new-file upload.
+category: Développement logiciel
+include_in_prompt: true

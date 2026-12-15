@@ -1,0 +1,6 @@
+name: graphql-grpc-helper
+title: Graphql Grpc Helper
+description: Design schemas, resolvers, and service definitions for GraphQL and gRPC
+  APIs.
+category: Design et image
+include_in_prompt: true

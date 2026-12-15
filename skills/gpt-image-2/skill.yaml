@@ -1,0 +1,5 @@
+name: gpt-image-2
+title: Gpt Image 2
+description: Generate and edit images with OpenAI GPT Image 2 (ChatGPT Images 2.0) 
+category: Design et image
+include_in_prompt: true

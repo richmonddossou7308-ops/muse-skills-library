@@ -1,0 +1,7 @@
+name: guest-outreach-email
+title: Guest Outreach Email
+description: Writes a personalized outreach email inviting a specific person to appear
+  as a guest on a podcast episode, with a clear pitch for why this conversation would
+  be valuable to them and their audience.
+category: Marketing et vente
+include_in_prompt: true

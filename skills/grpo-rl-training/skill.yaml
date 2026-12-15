@@ -1,0 +1,5 @@
+name: grpo-rl-training
+title: Grpo Rl Training
+description: Expert guidance for GRPO/RL fine-tuning with TRL for reasoning and task-specific model training
+category: IA et agents
+include_in_prompt: true

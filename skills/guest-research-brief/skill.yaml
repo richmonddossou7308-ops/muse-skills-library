@@ -1,0 +1,7 @@
+name: guest-research-brief
+title: Guest Research Brief
+description: Produces a structured, host-ready research brief on an upcoming podcast
+  guest — covering their background, key work, public positions, conversation history,
+  and suggested angles — so the host can prepare a focused interview.
+category: Recherche et écriture
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: gpai-code-of-practice
+title: Gpai Code Of Practice Compliance Werner Plutat
+description: Assess compliance with the EU General-Purpose AI (GPAI) Code of Practice
+  under the AI Act (Regulation (EU) 2024/1689). Use when asked to determine GPAI model
+  provider obligations, assess Code of Practice compliance, eval
+category: Développement logiciel
+include_in_prompt: true

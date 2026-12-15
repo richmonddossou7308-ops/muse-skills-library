@@ -1,0 +1,5 @@
+name: gpen-face-enhancement
+title: GPEN — amélioration visage (licence restrictive)
+description: "Use when: évaluer GPEN (GAN Prior Embedded Network) pour restaurer/coloriser/compléter un visage en recherche non commerciale, pour soi-même, un personnage fictif ou une personne avec consentement documenté. Not for: usage commercial sans accord Alibaba, face-swap, usurpation."
+category: Développement logiciel
+include_in_prompt: true

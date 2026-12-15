@@ -1,0 +1,7 @@
+name: grpo-rlvr-training
+title: Grpo Rlvr Training
+description: Train reasoning and verifiable-task behavior with GRPO and reinforcement
+  learning from verifiable rewards (RLVR). Use when task success is algorithmically
+  checkable (math, code, tool calls, structured output), when desig
+category: IA et agents
+include_in_prompt: true

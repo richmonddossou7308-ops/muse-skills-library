@@ -1,0 +1,5 @@
+name: gpu-particles-points-budget
+title: Particules GPU Points budget
+description: 'Créer poussière dorée, étoiles ou confettis 3D avec THREE.Points et shader, budgets mobiles et tri transparence maîtrisé. Use when particles add premium depth. Not for smoke simulation or physics fluids.'
+category: Business et productivité
+include_in_prompt: true

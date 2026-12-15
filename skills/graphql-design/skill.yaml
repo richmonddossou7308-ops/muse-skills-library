@@ -1,0 +1,7 @@
+name: graphql-design
+title: GraphQL Design
+description: GraphQL schema design, resolver patterns, subscriptions, DataLoader for
+  N+1 prevention, and error handling. Use when working on this backend/API/database/language
+  area; do not use for unrelated frontend, DevOps, or testing-only tasks.
+category: Design et image
+include_in_prompt: true

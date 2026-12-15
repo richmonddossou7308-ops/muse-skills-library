@@ -1,0 +1,8 @@
+name: gpt-image-sticker-pack
+title: Animated sticker packs with GPT Image 2.6
+description: 'Turn a photo or a character into an animated sticker pack with GPT Image
+  2.6 on varg: one approved chibi or mascot still, 6-8 emotions with one short word
+  each, one looping GIF per emotion, then exported and checked against each messenger''s
+  animated-sticker spec (Telegram video stickers, WhatsApp an'
+category: Design et image
+include_in_prompt: true

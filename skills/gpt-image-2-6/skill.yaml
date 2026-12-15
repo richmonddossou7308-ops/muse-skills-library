@@ -1,0 +1,8 @@
+name: gpt-image-2-6
+title: GPT Image 2.6 on varg
+description: 'Guide to OpenAI''s GPT Image 2.6 on varg (gpt_image_2_6) and the entry
+  point to the GPT Image 2.6 skill set: Flare vs Sunburst, quality vs reasoning_effort,
+  sizes and aspect presets, what fal rejects (xhigh and max effort, SVG, over 16 GIF
+  frames), measured prices, failure modes, the exact varg MCP a'
+category: Design et image
+include_in_prompt: true
