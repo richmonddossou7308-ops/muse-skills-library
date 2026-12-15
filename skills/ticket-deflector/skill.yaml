@@ -1,0 +1,5 @@
+name: ticket-deflector
+title: Ticket Deflector
+description: "Reads a forwarded customer email or ticket, pulls order and refund status from a payments connector (PayPal, Square, or Stripe) or Shopify, account history from the CRM, and open tickets from a support desk (Zoho Desk), "
+category: Marketing et vente
+include_in_prompt: true

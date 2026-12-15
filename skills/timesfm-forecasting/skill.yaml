@@ -1,0 +1,5 @@
+name: timesfm-forecasting
+title: TimesFM Forecasting
+description: Performs zero-shot time-series forecasting with Google's TimesFM.
+category: Données et analyse
+include_in_prompt: true

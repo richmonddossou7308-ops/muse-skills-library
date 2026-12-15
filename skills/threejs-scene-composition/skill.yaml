@@ -1,0 +1,5 @@
+name: threejs-scene-composition
+title: Three.js Scene Composition
+description: 'Plan, build, animate, capture and QA complete Three.js scenes for rendered media: 3D product shots, title sequences, procedural worlds, glTF, shaders and deterministic frame export. Use when depth, camera and lighting carry the idea. Not for standalone asset modeling, WebXR or generic website decoration.'
+category: Développement logiciel
+include_in_prompt: true

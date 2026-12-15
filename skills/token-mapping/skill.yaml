@@ -1,0 +1,7 @@
+name: token-mapping
+title: Token Mapping
+description: 'A read-only report that lands raw values (hex, px, shadows) on a token
+  list someone else owns. Classes, normalising and tolerances are in references/mapping-rules.md.
+  "Check the tokens on the settings page" is enough of '
+category: Design et image
+include_in_prompt: true

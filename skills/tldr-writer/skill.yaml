@@ -1,0 +1,7 @@
+name: tldr-writer
+title: Tldr Writer
+description: Condense an article, report, or long-form piece into a concise TL;DR
+  summary of 50-75 words — capturing the single essential point in 2-4 sentences that
+  a time-pressed reader can absorb in under 10 seconds.
+category: Recherche et écriture
+include_in_prompt: true

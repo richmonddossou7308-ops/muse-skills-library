@@ -1,0 +1,5 @@
+name: training-needs-analysis
+title: Training Needs Analysis
+description: 'Structured TNA from a business metric: observable gaps, evidence, cause diagnosis (skill/process/tool/feedback/incentive), prioritisation, training scoped only where it fixes the cause. Use when asked for training/TNA/skills-gap analysis or annual training planning. Not for writing the training itself (use delivery-workshop/microlearning-series).'
+category: Business et productivité
+include_in_prompt: true

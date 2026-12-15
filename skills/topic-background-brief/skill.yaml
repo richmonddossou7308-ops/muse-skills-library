@@ -1,0 +1,7 @@
+name: topic-background-brief
+title: Topic Background Brief
+description: Organise user-provided notes, facts, and context into a structured background
+  brief for a story — creating a scannable reference document that a journalist, producer,
+  or editor can consult throughout production.
+category: Recherche et écriture
+include_in_prompt: true

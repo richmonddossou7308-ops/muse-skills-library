@@ -1,0 +1,5 @@
+name: tiktok-video-publishing
+title: Tiktok Video Publishing
+description: The TikTok VIDEO publish-config skill. Use when someone wants to "publish/schedule a TikTok video," "configure a TikTok upload," set the caption/cover/privacy/duet-stitch/disclosure, or post a...
+category: Vidéo et cinéma
+include_in_prompt: true

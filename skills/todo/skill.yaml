@@ -1,0 +1,7 @@
+name: todo
+title: Todo
+description: Quick task capture with priority detection and batch support for personal
+  to-dos. Use when the user adds, lists or completes personal tasks. Do not use for
+  team project management.
+category: Business et productivité
+include_in_prompt: true

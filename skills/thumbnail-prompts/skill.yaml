@@ -1,0 +1,5 @@
+name: thumbnail-prompts
+title: "Thumbnail Prompts"
+description: "Turn a YouTube video into 3 outlier-backed thumbnail concepts and paste-ready ChatGPT image prompts. Finds outlier thumbnails in adjacent niches (views >= 3x the channel's own median, public yt-dlp data), extracts the winning patterns, a..."
+category: Vidéo et cinéma
+include_in_prompt: true

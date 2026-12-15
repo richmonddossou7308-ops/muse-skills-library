@@ -1,0 +1,9 @@
+name: tolerance-stackup
+title: Tolerance Stackup
+description: Runs 1-D tolerance stack-ups (worst-case, RSS, Monte Carlo) on a dimension
+  chain, ranks contributors, and estimates reject rate against a gap specification.
+  Use when the user asks about tolerance stack-up, gap/interference analysis, clearance
+  between parts, or how to allocate tolerances. Do not use alone for 2-D/3-D angular
+  stacks without sensitivity coefficients.
+category: Développement logiciel
+include_in_prompt: true

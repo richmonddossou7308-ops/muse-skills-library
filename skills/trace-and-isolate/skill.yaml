@@ -1,0 +1,12 @@
+name: trace-and-isolate
+title: Trace And Isolate
+description: Applies systematic tracing and isolation techniques to pinpoint exactly
+  where a bug originates in code. Use when a bug is hard to locate, code is not working
+  as expected, an error or crash appears with unclear cause, a regression was introduced
+  between recent commits, or you need to narrow down which component, function, or
+  line is faulty. Covers binary search debugging, git bisect for regressions, strategic
+  logging with [TRACE] patterns, data and control flow tracing, component isolation,
+  minimal reproduction cases, conditional breakpoints, and watch expressions across
+  TypeScript, SQL, and bash.
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: threejs-texture-memory-budget
+title: Budget mémoire textures Three.js
+description: 'Calculer mémoire textures, mipmaps, formats compressés et atlas pour éviter crash mobile et flou produit. Use when textures bloat memory or look blurry. Not for color grading photos.'
+category: Développement logiciel
+include_in_prompt: true

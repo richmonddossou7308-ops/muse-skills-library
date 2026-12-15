@@ -1,0 +1,5 @@
+name: training-evaluation-plan
+title: Training Evaluation Plan
+description: 'Kirkpatrick evaluation plan backwards from business results: baselines/leading indicators, critical behaviours + drivers, learning measures, relevance survey, attribution design, data matrix, one-page report. Use to measure training effectiveness/ROI or replace smile sheets. Not for needs analysis (use training-needs-analysis).'
+category: Business et productivité
+include_in_prompt: true

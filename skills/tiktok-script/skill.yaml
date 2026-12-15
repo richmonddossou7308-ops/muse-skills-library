@@ -1,0 +1,5 @@
+name: tiktok-script
+title: "Tiktok Script"
+description: "Use to write a TikTok script — a native, sound-aware short-video script optimized for TikTok's discovery engine (the FYP), built around a brutal 1-second hook, watch-time, and rewatches."
+category: Vidéo et cinéma
+include_in_prompt: true

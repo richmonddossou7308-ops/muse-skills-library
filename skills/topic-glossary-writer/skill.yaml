@@ -1,0 +1,8 @@
+name: topic-glossary-writer
+title: Topic Glossary Writer
+description: Produces a plain-language glossary of essential terms for a complex or
+  specialist topic, written so that a journalist, presenter, or producer with no prior
+  expertise can understand and use the terms correctly before entering an interview
+  or writing a script.
+category: Recherche et écriture
+include_in_prompt: true

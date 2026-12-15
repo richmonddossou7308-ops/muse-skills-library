@@ -1,0 +1,9 @@
+name: trace-based-testing
+title: Trace-Based Testing
+description: Turn real production traces into a regression test suite so bugs you saw once never come
+  back — the loop connecting observability to evaluation. Use when the user says "turn traces into tests",
+  "capture this bug as a test", "build tests from production data", "my eval set is out of date", or after
+  debugging a production incident. Not for building the initial eval dataset from scratch (use build-eval-dataset)
+  or diagnosing the incident itself (use debug-agent-from-traces).
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: thumbnail-generator
+title: "Thumbnail Generator"
+description: "Make a 1280x720 YouTube thumbnail (or a banner/cover) that reads at phone size: a text-free background plate (generated or from a real frame), a real cutout of the person, 1 to 3 words in tight colour blocks, an official logo, composed b..."
+category: Vidéo et cinéma
+include_in_prompt: true

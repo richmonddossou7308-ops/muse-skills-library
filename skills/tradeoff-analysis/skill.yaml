@@ -1,0 +1,8 @@
+name: tradeoff-analysis
+title: Tradeoff Analysis
+description: 'Use for tradeoff analysis, or when the user must pick between concrete
+  options: "A or B?", "which library should we use?", "build vs buy", "compare these
+  approaches". Scores options on weighted criteria, tests sensitivity and reversibility.
+  Skip for open ideation or single-option reviews.'
+category: Développement logiciel
+include_in_prompt: true

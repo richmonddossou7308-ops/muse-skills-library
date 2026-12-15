@@ -1,0 +1,7 @@
+name: trading-analysis-dashboard-template
+title: Trading Analysis Dashboard Template
+description: Professional trading analysis dashboard template (single-file HTML) with
+  light/dark theme switch, dense market panels, chart interactions, demo/live playback,
+  and command palette behavior. Use when users ask for a Wall-S
+category: Données et analyse
+include_in_prompt: true

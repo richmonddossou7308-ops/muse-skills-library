@@ -1,0 +1,7 @@
+name: tiktok-karaoke-captions
+title: TikTok Karaoke Captions
+description: Burn TikTok-style karaoke captions (per-word yellow highlight, ALL CAPS, bold sans) plus
+  optional headline banner, offline. Use for script-aligned zero-typo subtitles or a headline pill. Not
+  for pure transcription or editing existing SRT text.
+category: Vidéo et cinéma
+include_in_prompt: true

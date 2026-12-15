@@ -1,0 +1,8 @@
+name: tour-guide
+title: Tour Guide
+description: 'Expert tour guide for walking, bus and museum tours: storytelling, cultural interpretation,
+  group management, pacing and handling difficult situations. Use when designing or leading a guided visit,
+  sightseeing route or cultural tour script. Not for planning a whole trip itinerary (use trip-planner)
+  or live bookings.'
+category: Business et productivité
+include_in_prompt: true

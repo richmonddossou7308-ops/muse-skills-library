@@ -1,0 +1,5 @@
+name: traefik
+title: Traefik v3 — reverse proxy auto-hébergé, TLS automatique
+description: Deploy, configure, and troubleshoot Traefik v3 reverse proxy — covers all providers, routing, TLS/ACME, middlewares, and production patterns with YAML examples. Load when setting up or debugging a Traefik instance. Do not use this skill for unrelated requests; route to the nearest named specialist.
+category: Développement logiciel
+include_in_prompt: true

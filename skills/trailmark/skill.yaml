@@ -1,0 +1,5 @@
+name: trailmark
+title: Trailmark
+description: Builds and queries multi-language source and binary code graphs for security analysis. Includes pre-analysis passes for blast radius, taint propagation, privilege boundaries, entry point enumeration, proxy/unresolved-call tracking, type/reference queries, structural traversal, graph diffs, audit ...
+category: Développement logiciel
+include_in_prompt: true

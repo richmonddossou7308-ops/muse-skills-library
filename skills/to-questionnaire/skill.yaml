@@ -1,0 +1,5 @@
+name: to-questionnaire
+title: To Questionnaire
+description: Turn a decision you cant fully answer into a questionnaire for someone else to fill in.
+category: Business et productivité
+include_in_prompt: true

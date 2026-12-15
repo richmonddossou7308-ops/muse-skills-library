@@ -1,0 +1,5 @@
+name: trailmark-variant-neighborhood
+title: Trailmark Variant Neighborhood
+description: Expands one confirmed or suspected vulnerability into a Trailmark graph neighborhood of variant candidates by finding sibling functions, shared callers and callees, common sensitive sinks, common entrypoint paths, interface implementations, override relationships, type/reference neighbors, and st...
+category: Développement logiciel
+include_in_prompt: true

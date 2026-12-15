@@ -1,0 +1,7 @@
+name: tos-clause-scanner
+title: Tos Clause Scanner Moonshot Ai
+description: Audit Terms of Service, user agreements, and privacy policies for consumer
+  risks, producing a structured report that flags unfair clauses, data traps, and
+  liability issues. Trigger when a user asks to review, audit, or a
+category: Business et productivité
+include_in_prompt: true

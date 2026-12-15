@@ -1,0 +1,6 @@
+name: tiktok-ads
+title: Tiktok Ads
+description: This skill tells you how to create, edit, and report on TikTok ads through
+  AdKit. It covers the steps, not the strategy.
+category: Vidéo et cinéma
+include_in_prompt: true

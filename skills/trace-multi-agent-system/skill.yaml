@@ -1,0 +1,9 @@
+name: trace-multi-agent-system
+title: Trace Multi-Agent System
+description: Add observability to a multi-agent or agentic system (multiple agents, sub-agents, tool loops,
+  handoffs) with a nested span tree showing who did what. Use when the user says "trace my agents", "my
+  agent crew is a black box", "which agent failed", "debug my LangGraph/CrewAI/AutoGen/agent workflow",
+  or "the agents loop forever". Not for debugging a single agent run from an existing trace (use debug-agent-from-traces)
+  or first-time LLM tracing setup (use instrument-llm-observability patterns / agent-observability).
+category: IA et agents
+include_in_prompt: true

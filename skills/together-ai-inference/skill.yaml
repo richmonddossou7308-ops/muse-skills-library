@@ -1,0 +1,5 @@
+name: together-ai-inference
+title: Together Ai Inference
+description: Serverless inference, fine-tuning, embeddings, image generation, and batch processing on 200+ open-source models via an OpenAI-compatible API. Use when you need fast, cost-effective access to open-source LLMs without managing infrastructure.
+category: Design et image
+include_in_prompt: true

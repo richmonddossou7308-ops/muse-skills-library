@@ -1,0 +1,7 @@
+name: train-sentence-transformers
+title: Train Sentence Transformers
+description: Train or fine-tune sentence-transformers models across `SentenceTransformer`
+  (bi-encoder, dense or static embedding model for retrieval, similarity, clustering,
+  classification, paraphrase mining, dedup, multimodal), `Cro
+category: Marketing et vente
+include_in_prompt: true

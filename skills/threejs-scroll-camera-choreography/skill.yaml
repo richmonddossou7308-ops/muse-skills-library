@@ -1,0 +1,5 @@
+name: threejs-scroll-camera-choreography
+title: Chorégraphie caméra scroll Three.js
+description: 'Synchroniser caméra, lumière et objets Three.js avec le scroll natif, sections lisibles et interpolation amortie sans bloquer la page. Use when scrolling drives a 3D story. Not for free-orbit product inspection.'
+category: Développement logiciel
+include_in_prompt: true

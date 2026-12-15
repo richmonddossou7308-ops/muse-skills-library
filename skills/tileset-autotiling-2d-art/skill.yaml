@@ -1,0 +1,5 @@
+name: tileset-autotiling-2d-art
+title: "Tilesets 2D — autotiling et lisibilité"
+description: "Use when creating 2D tilesets with autotiling rules (blob/Wang), transitions, collision readability and export to Tiled/Phaser. Not for 3D terrain or texture painting."
+category: Design et image
+include_in_prompt: true

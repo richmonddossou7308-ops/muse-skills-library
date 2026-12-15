@@ -1,0 +1,5 @@
+name: trading-orchestrateur-prudent
+title: "Trading — orchestrateur prudent"
+description: "Orchestre une session de trading CFD prudente en chaîne audit lecture seule, analyse, plan écrit, validation humaine explicite trade taille SL TP, puis journal. Use when the user veut trader, préparer une session, analyser un actif Capital.com ou décider d'entrer ou non. Not for signaux, promesses de profit ou exécution autonome."
+category: Divers
+include_in_prompt: true

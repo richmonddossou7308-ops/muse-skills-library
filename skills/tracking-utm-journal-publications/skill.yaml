@@ -1,0 +1,5 @@
+name: tracking-utm-journal-publications
+title: "Tracking UTM et journal de publications"
+description: "Construire des liens UTM propres et tenir le journal de publications (date WAT, réseau, compte, URL réelle, fichier, légende, métriques à relever) pour savoir ce qui a été publié où et ce que ça a rapporté. Activer pour "
+category: Réseaux sociaux
+include_in_prompt: true

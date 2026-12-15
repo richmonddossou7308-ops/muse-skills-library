@@ -1,0 +1,5 @@
+name: tournoi-10-titres-miniatures
+title: "Tournoi 10 titres et miniatures"
+description: "Générer exactement 10 couples titre plus miniature différenciés, les noter sur des critères explicites et désigner un vainqueur testable pour une vidéo courte ou longue."
+category: Réseaux sociaux
+include_in_prompt: true

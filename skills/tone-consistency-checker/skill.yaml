@@ -1,0 +1,6 @@
+name: tone-consistency-checker
+title: Tone Consistency Checker
+description: Identifies passages where the tone or register shifts unexpectedly within
+  a piece of writing, and explains how to bring the text back to a consistent voice.
+category: Musique et audio
+include_in_prompt: true

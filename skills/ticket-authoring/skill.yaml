@@ -1,0 +1,8 @@
+name: ticket-authoring
+title: Ticket Authoring
+description: 'Write complete, ready-to-pull work items for an issue tracker: bugs,
+  tasks, stories, spikes, and epics, each with the fields, attachments, and done test
+  its type requires. Use this skill whenever the user wants to write a ticket, create
+  a Jira issue, Linear issue, or GitHub issue, file a bug report,'
+category: Recherche et écriture
+include_in_prompt: true

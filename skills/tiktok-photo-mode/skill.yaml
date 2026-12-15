@@ -1,0 +1,5 @@
+name: tiktok-photo-mode
+title: Tiktok Photo Mode
+description: The TikTok Photo Mode format-execution skill. Use when someone wants a "TikTok photo carousel," "photo mode," "TikTok slideshow," "swipeable TikTok post," or to publish a multi-image TikTok post...
+category: Vidéo et cinéma
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: topic-radar
+title: Topic Radar
+description: Find what to make a reel about today. Searches the web for fresh news, launches and stories in the user's niche, scores every candidate with a simple rubric, and writes a dated brief of greenlit
+  topics with sources. Use when the user says run the radar, what should I post, find me a topic, give me reel ideas, what's new in my niche, any news today, what's trending, or I don't know what to make.
+  Writes briefs/<date>.md and hands the top picks to the reel-script skill.
+category: Vidéo et cinéma
+include_in_prompt: true

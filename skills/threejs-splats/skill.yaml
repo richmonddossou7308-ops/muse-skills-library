@@ -1,0 +1,7 @@
+name: threejs-splats
+title: threejs-splats
+description: 'Gaussian splats in three.js and R3F with Spark: loading SPZ, PLY, SPLAT, KSPLAT and SOG
+  captures, orientation, mixing with meshes, LOD. Use when showing photogrammetry or radiance-field captures.
+  Hands off to `threejs-performance`.'
+category: Développement logiciel
+include_in_prompt: true

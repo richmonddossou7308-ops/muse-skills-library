@@ -1,0 +1,10 @@
+name: tiktok-videos
+title: Tiktok Videos
+description: Download all public videos from a TikTok profile (or a single TikTok
+  video / short link) to a local folder, named with upload date-time (YYYY-MM-DD_HH-MM-SS.mp4).
+  Uses yt-dlp as the primary engine with the tikwm.com no-watermark API as a fallback.
+  Use when the user asks to download TikTok videos, save a TikTok profile's videos
+  locally, grab a TikTok without watermark, or batch-download profile videos with
+  datetime filenames.
+category: Vidéo et cinéma
+include_in_prompt: true

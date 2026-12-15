@@ -1,0 +1,7 @@
+name: timeline-generator-scott-margetts
+title: Timeline Generator Scott Margetts
+description: Build dependency network and critical path from a matter plan. Produce
+  an interactive Gantt, flag near-critical tasks, and run what-if cascade scenarios
+  when delays occur — showing programme impact and drafting communica
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: threejs-webxr
+title: threejs-webxr
+description: 'WebXR in three.js and R3F: AR placement with hit testing, VR sessions, controllers, hands,
+  DOM overlays, XR scale and performance rules. Use when a scene opens in a headset or places a model
+  in a room. Hands off to `web3d-model-viewer`.'
+category: Développement logiciel
+include_in_prompt: true

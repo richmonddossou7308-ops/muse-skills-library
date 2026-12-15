@@ -1,0 +1,7 @@
+name: thumbnails
+title: Thumbnails
+description: Create video thumbnails, cover images, contact sheets and poster frames - extract the best
+  frame with FFmpeg, composite text and logo, and size for YouTube and social. Use when the user asks
+  for a thumbnail, cover, poster frame, preview image or a visual overview of a video.
+category: Vidéo et cinéma
+include_in_prompt: true

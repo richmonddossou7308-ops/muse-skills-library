@@ -1,0 +1,7 @@
+name: tone-rewriter
+title: Tone Rewriter
+description: Rewrite a piece of text in a different tone or register while preserving
+  all factual content, direct quotes, and meaning — adapting the same information
+  for a different audience, publication, or context.
+category: Recherche et écriture
+include_in_prompt: true

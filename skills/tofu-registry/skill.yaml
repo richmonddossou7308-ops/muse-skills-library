@@ -1,0 +1,11 @@
+name: tofu-registry
+title: Tofu Registry
+description: 'Search and inspect the OpenTofu Registry (registry.opentofu.org) through
+  its documentation API: find modules, providers, resources and data sources by keyword,
+  list versions, read a module''s inputs, outputs and providers, or a resource''s
+  documented arguments and attributes (or its exact schema, when the tofu CLI is installed),
+  with no page scraping. Use whenever current OpenTofu module or provider facts are
+  needed for writing or reviewing tofu configurations. Terraform Registry lookups
+  are terraform-registry.'
+category: Développement logiciel
+include_in_prompt: true

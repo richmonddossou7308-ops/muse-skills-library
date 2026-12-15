@@ -1,0 +1,7 @@
+name: tool-design
+title: Tool Design
+description: 'This skill should be used for the tool-interface layer of an agent system
+  specifically: writing tool descriptions agents can route on, designing tool schemas
+  and response formats, naming conventions, actionable error…'
+category: Design et image
+include_in_prompt: true

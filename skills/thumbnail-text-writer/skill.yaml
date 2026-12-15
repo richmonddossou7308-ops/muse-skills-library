@@ -1,0 +1,7 @@
+name: thumbnail-text-writer
+title: Thumbnail Text Writer
+description: Generates short, bold text overlays — five words or fewer — for YouTube
+  and social media video thumbnails that are readable at small sizes and convey the
+  video's core hook at a glance.
+category: Recherche et écriture
+include_in_prompt: true

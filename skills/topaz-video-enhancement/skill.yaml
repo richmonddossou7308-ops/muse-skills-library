@@ -1,0 +1,5 @@
+name: topaz-video-enhancement
+title: Topaz Video Enhancement
+description: 'Enhance and upscale video with Topaz Video AI workflows: upscaling, denoising, deinterlacing, frame interpolation and restoration, with model selection by source defect. Use when Topaz is named or archival/low-resolution footage must be restored for delivery. Not for generating new scenes or editing story structure.'
+category: Vidéo et cinéma
+include_in_prompt: true

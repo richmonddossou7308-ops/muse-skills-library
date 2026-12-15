@@ -1,0 +1,5 @@
+name: transactional-email
+title: Transactional Email
+description: "Set up, diagnose and unify transactional email across projects — SPF/DKIM/DMARC, MX and inbound mail, Spamhaus/blocklist checks, provider choice (Brevo, Resend, SMTP, Postmark, SES), a single sendEmail() module with one env schema, and per-tenant reputation isolation for multi-tenant SaaS. Use whenever email is being added to a project, when mail is not arriving or landing in spam, when a domain is on a blocklist, or when a product needs to send mail on behalf of its customers."
+category: Business et productivité
+include_in_prompt: true

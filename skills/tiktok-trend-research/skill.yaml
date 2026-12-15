@@ -1,0 +1,5 @@
+name: tiktok-trend-research
+title: "TikTok Trend Research"
+description: "Research TikTok trending hashtags, sounds and top niche videos by region, judge a sound's lifecycle stage, and build a niche/trending/branded hashtag mix, using official APIs when approved or manual/CSV evidence otherwise. Use when the user asks \"what sounds are trending\", \"which hashtags\", \"should I jump on this sound\" or wants competitor cadence. Not for publishing (cross-post-video-skill) or paid ads."
+category: Vidéo et cinéma
+include_in_prompt: true

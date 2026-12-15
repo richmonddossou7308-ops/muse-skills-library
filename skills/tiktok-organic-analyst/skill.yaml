@@ -1,0 +1,7 @@
+name: tiktok-organic-analyst
+title: Tiktok Organic Analyst
+description: Analyses an organic TikTok account against its own median video, finds the hooks, topics,
+  lengths and hashtags that win, then writes a monthly report, strategy, video ideas and scripts. Use
+  when asked how a TikTok is doing or for TikTok video ideas. Not for TikTok Ads (use tiktok-ads-analyzer)
+category: Vidéo et cinéma
+include_in_prompt: true
