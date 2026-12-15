@@ -1,0 +1,8 @@
+name: contact-actions
+title: Contact Actions
+description: 'Act on a set of contacts — named contacts, a segment, a filter, or everyone
+  showing a signal: build and clean the audience, preview it, then enroll them in
+  a sequence or Salesforce campaign, add them to a call list, or export them to the
+  CRM, and report results for every contact. Also checks how ear'
+category: Marketing et vente
+include_in_prompt: true

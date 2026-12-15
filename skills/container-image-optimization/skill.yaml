@@ -1,0 +1,7 @@
+name: container-image-optimization
+title: Container Image Optimization
+description: Shrinks container image size and build time — base image choice, layer
+  minimization, dependency pruning, .dockerignore, multi-arch builds, and measuring
+  what actually ends up in the image. Use this whenever the user comp
+category: Design et image
+include_in_prompt: true

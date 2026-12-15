@@ -1,0 +1,5 @@
+name: contact-research
+title: Contact Research
+description: Research a specific person using Common Room data, including people not yet in your workspace.
+category: Recherche et écriture
+include_in_prompt: true

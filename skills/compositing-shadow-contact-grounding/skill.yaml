@@ -1,0 +1,5 @@
+name: compositing-shadow-contact-grounding
+title: "Compositing — ombres de contact et ancrage au sol"
+description: "Use when compositing a cut-out subject or product onto a generated or real background with believable contact shadows, light direction and color matching. Not for background removal itself or 3D rendering."
+category: Motion design et animation
+include_in_prompt: true

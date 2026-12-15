@@ -1,0 +1,8 @@
+name: vercel-composition-patterns
+title: React Composition Patterns
+description: Composition patterns for building flexible, maintainable React components.
+  Avoid boolean prop proliferation by using compound components, lifting state, and
+  composing internals. These patterns make codebases easier for both humans and AI
+  agents to work with as they scale.
+category: IA et agents
+include_in_prompt: true

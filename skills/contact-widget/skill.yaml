@@ -1,0 +1,6 @@
+name: contact-widget
+title: Contact Widget
+description: Self-contained floating chat widget with welcome screen, social links,
+  meeting button, and message input. Single HTML file, zero dependencies.
+category: Réseaux sociaux
+include_in_prompt: true

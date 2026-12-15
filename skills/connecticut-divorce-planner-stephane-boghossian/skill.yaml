@@ -1,0 +1,7 @@
+name: divorce-ct-stephane-boghossian
+title: Connecticut Divorce Planner Stephane Boghossian
+description: Claude skill that turns Claude into a Connecticut-specific divorce planner
+  — nine operating modes from pre-flight intake to post-judgment modification, modeled
+  on Untangle.us's feature surface and grounded in C.G.S. Titl
+category: Business et productivité
+include_in_prompt: true

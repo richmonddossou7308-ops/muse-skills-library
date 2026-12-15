@@ -1,0 +1,5 @@
+name: confirmation-manuelle-transfert-mobile-money-direct
+title: "Confirmation manuelle d'un transfert Mobile Money direct"
+description: "Encaisser par transfert Mobile Money direct sur le numéro de la boutique, sans agrégateur : instructions claires, référence de commande, vérification dans l'historique. Utiliser quand le client paie directement sur MTN MoMo, Moov Money ou Celtiis Cash. Ne pas utiliser pour un checkout hébergé SASPay (voir boutique-saspay-checkout-benin)."
+category: Divers
+include_in_prompt: true

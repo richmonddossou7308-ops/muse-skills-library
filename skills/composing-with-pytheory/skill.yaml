@@ -1,0 +1,5 @@
+name: composing-with-pytheory
+title: Composing with PyTheory
+description: "Compose original music in pure Python with PyTheory: Score, parts, chord progressions, melodies, basslines, drum patterns, expression, effects, alternate tunings, and export to WAV, MIDI, MusicXML, LilyPond, ABC or guitar tab, plus metronome/tempo trainer. Use when writing, sketching or arranging an editable composition in code instead of prompting an audio model. Not for vocal song generation, DAW session control, or mixing existing stems. Requires Python and the pytheory package (not installed by this skill)."
+category: Musique et audio
+include_in_prompt: true

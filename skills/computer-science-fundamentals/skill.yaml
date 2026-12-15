@@ -1,0 +1,5 @@
+name: computer-science-fundamentals
+title: Computer Science Fundamentals
+description: '"Computer-science fundamentals as reasoning tools: Turing and counter machines, undecidability, incompleteness, busy beaver, P vs NP, Big-O; binary search, quicksort, Dijkstra, A*, Monte Carlo tree search, annealing and other algorithms; arrays vs linked lists, B-trees, Bloom filters, Huffman and Reed-Solomon codes; CPU caches, DRAM, page tables, TLB; mutexes, races, deadlock; garbage collection, compiler division trick, OS concepts; TCP slow start and AIMD, Ethernet line coding, DNS; RSA, square-and-multiply, AES, hashes; protocol flaws, double ratchet, blockchain, sessions vs tokens; REST, GraphQL, design patterns; ports and HTTP, password and passkey threat models, beginner programming mental models. Use when the user asks how a machine, algorithm, protocol or cipher works, why code is slow, what cannot be computed, or which structure or algorithm fits a workload. Separates facts from positions and says when each rule stops applying." allowed-tools: - Read - Grep argument-hint: [concept, problem, or chapter number]'
+category: Science et santé
+include_in_prompt: true

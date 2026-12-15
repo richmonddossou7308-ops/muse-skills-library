@@ -1,0 +1,7 @@
+name: consumer-ordering-flow
+title: Consumer Ordering Flow
+description: 'Design consumer ordering experiences: merchant discovery, menu/catalog browsing, customization,
+  cart, checkout, payment, order tracking and reorder flows that convert. Use for ordering apps/websites,
+  checkout conversion, cart abandonment and tracking UX. Not for merchant back-office tooling.'
+category: Développement logiciel
+include_in_prompt: true

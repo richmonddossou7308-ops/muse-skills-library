@@ -1,0 +1,8 @@
+name: conference-presentation-deck
+title: Conference Presentation Deck — exposé de recherche
+description: Builds a research talk that leads with the finding, fits the time slot with room for questions,
+  with appendix, timed script and anticipated-questions sheet. Use to turn a paper/mémoire into slides,
+  prepare a seminar, conference or job-market talk, or rehearse timing. Not for the oral defence itself
+  (use thesis-defense-prep).
+category: Business et productivité
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: compose-multiplatform-patterns
+title: Compose Multiplatform Patterns
+description: Compose Multiplatform and Jetpack Compose patterns for KMP projects —
+  state management, navigation, theming, performance, and platform-specific UI. Use
+  when building Compose or Jetpack Compose UI, state, navigation, or t
+category: Design et image
+include_in_prompt: true

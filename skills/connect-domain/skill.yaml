@@ -1,0 +1,5 @@
+name: connect-domain
+title: Hostinger Connect Domain
+description: Connect a custom domain to Hostinger Shared/Cloud/Agency hosting, preserve email/verification DNS, install SSL, force HTTPS, and verify resolution. Use for Hostinger domain attachment or moving off a free Hostinger subdomain. Not for free domain registration; first-year-free domains require an eligible paid plan.
+category: Développement logiciel
+include_in_prompt: true

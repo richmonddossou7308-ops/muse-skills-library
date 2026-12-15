@@ -1,0 +1,5 @@
+name: compose-graphics
+title: Compose Graphics
+description: Advanced Compose visuals - Material 3 Expressive motion physics, AGSL shaders (Android 13+), Canvas/DrawScope generative, graphicsLayer effects.
+category: Design et image
+include_in_prompt: true

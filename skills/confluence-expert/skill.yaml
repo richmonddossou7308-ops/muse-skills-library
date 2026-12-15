@@ -1,0 +1,7 @@
+name: confluence-expert
+title: Confluence Expert
+description: 'Use when building or restructuring a Confluence space: page hierarchy,
+  permissions, templates, Jira macros or a content audit. Generates structure with
+  space_structure_generator.py and audits with content_audit_analyzer.py.'
+category: IA et agents
+include_in_prompt: true

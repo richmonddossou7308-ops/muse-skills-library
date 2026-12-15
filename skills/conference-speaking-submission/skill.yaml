@@ -1,0 +1,5 @@
+name: "conference-speaking-submission"
+title: "Conference Speaking Submission"
+description: "CFP discovery + abstract drafting + speaker bio + `playwright-mcp` submission across Sessionize, Papercall.io, Pretalx, and bespoke event forms. Match speaker expertise to event audience. Track speaking calendar in Notion + `google-calendar-mcp`. Pull recordings via `youtube-mcp-transcript` for post-event repurposing. Use when planning free, worldwide organic promotion in this area. Not for paid ads, fake engagement, spam, black-hat tactics, or guaranteed virality."
+category: Vidéo et cinéma
+include_in_prompt: true

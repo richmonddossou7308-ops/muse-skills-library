@@ -1,0 +1,5 @@
+name: configure
+title: Configure
+description: In Codex, take arguments from the request. Ask for missing settings through
+category: Recherche et écriture
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: consent-registry
+title: Consent Registry
+description: The canonical consent and live-suppression authority. It records evidence;
+  SEND auditors judge S2/N1 and segment builders enforce exclusions. A withdrawal
+  must never wait as a pending proposal.
+category: Recherche et écriture
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: concert-multicam
+title: Concert Multicam Editor
+description: 'Concert/live-music multicam editor (needs video-studio-core): align 2-4 camera angles of a gig, switch to follow the music, lay board mix under picture, deliver full show, per-song files and vertical clips. Use for edit concert footage, multicam the gig, live set, festival set. Not for a single-camera music video or AI concert clips.'
+category: Vidéo et cinéma
+include_in_prompt: true

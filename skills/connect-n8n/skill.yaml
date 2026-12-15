@@ -1,0 +1,5 @@
+name: connect-n8n
+title: Connect n8n
+description: Set up and verify the n8n MCP connection before using n8n tools, with public-client OAuth and Kiro native MCP settings.
+category: IA et agents
+include_in_prompt: true

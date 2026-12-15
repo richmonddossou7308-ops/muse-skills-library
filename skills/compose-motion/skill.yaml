@@ -1,0 +1,5 @@
+name: compose-motion
+title: Compose Motion
+description: Jetpack Compose animation foundations - animate*AsState, AnimatedVisibility, Crossfade, updateTransition, SharedTransitionLayout, gestures.
+category: Motion design et animation
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: compose-outreach
+title: Compose Outreach
+description: Generate personalized outreach messages using Common Room signals, and enroll the contact in a sequence when the seller wants to send.
+category: Marketing et vente
+include_in_prompt: true

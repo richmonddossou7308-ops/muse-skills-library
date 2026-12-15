@@ -1,0 +1,6 @@
+name: concise-planning
+title: Concise Planning
+description: Use when a user asks for a plan for a coding task, to generate a clear,
+  actionable, and atomic checklist.
+category: Business et productivité
+include_in_prompt: true

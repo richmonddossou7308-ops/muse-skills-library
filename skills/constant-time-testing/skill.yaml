@@ -1,0 +1,5 @@
+name: constant-time-testing
+title: Constant Time Testing
+description: Measures timing side channels in cryptographic implementations by running them, using dudect for statistical analysis and Timecop over Valgrind for dynamic tracing. Covers the formal, symbolic, dynamic, and statistical tool categories and how to read a result. Use when testing whether a running i...
+category: Développement logiciel
+include_in_prompt: true
