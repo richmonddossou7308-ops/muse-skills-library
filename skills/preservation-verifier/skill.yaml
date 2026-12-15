@@ -1,0 +1,8 @@
+name: preservation-verifier
+title: preservation-verifier
+description: Use when the user provides an original and rewritten version, asks whether
+  a rewrite preserved protected content, or wants a deterministic check for code,
+  frontmatter, quotes, tables, links, paths, numbers, headings, and residual AI-pattern
+  regressions.
+category: Développement logiciel
+include_in_prompt: true

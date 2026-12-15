@@ -1,0 +1,5 @@
+name: preparation-colis-controle-expedition-boutique
+title: "Préparation de colis et contrôle avant expédition"
+description: "Préparer et contrôler un colis de boutique avant départ coursier : liste de contrôle, étiquette, photo de preuve, produits fragiles ou périssables. Utiliser quand des erreurs de contenu ou des casses reviennent en plainte. Ne pas utiliser pour l'entrepôt et le pick-pack à grande échelle (voir ecommerce-fulfillment)."
+category: Design et image
+include_in_prompt: true

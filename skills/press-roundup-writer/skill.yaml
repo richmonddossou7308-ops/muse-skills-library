@@ -1,0 +1,8 @@
+name: press-roundup-writer
+title: Press Roundup Writer
+description: Produces a structured press roundup that summarises how multiple outlets
+  covered a single event or topic — organised by editorial angle rather than by outlet
+  — so a reader can quickly understand the full range of media response without reading
+  every article.
+category: Recherche et écriture
+include_in_prompt: true

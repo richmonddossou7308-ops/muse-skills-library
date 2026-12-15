@@ -1,0 +1,5 @@
+name: prepare-regression
+title: Prepare Regression
+description: Use when pinning before/after sources and collecting PR or commit context for a regression investigation.
+category: Développement logiciel
+include_in_prompt: true

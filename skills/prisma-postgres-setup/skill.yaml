@@ -1,0 +1,7 @@
+name: prisma-postgres-setup
+title: Prisma Postgres Setup
+description: Obtain or reuse a Prisma Postgres database and connect an application.
+  Use when the user needs a database and has none configured ("I need a database",
+  "add a Postgres database", "set up a database for this app"), is abo
+category: Développement logiciel
+include_in_prompt: true

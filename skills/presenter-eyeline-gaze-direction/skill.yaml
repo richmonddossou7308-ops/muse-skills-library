@@ -1,0 +1,5 @@
+name: presenter-eyeline-gaze-direction
+title: Direction regard présentateur avatar
+description: "Use when directing an avatar presenter's eyeline and gaze: camera contact, looking at product or slides, blinking, head turns and avoiding uncanny stare. Not for generating the avatar or eye-tracking analytics."
+category: Design et image
+include_in_prompt: true

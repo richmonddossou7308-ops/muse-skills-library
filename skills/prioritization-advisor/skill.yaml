@@ -1,0 +1,6 @@
+name: prioritization-advisor
+title: Prioritization Advisor
+description: Choose a prioritization framework based on stage, team context, and stakeholder
+  needs. Use when deciding between RICE, ICE, value/effort, or another scoring approach.
+category: Développement logiciel
+include_in_prompt: true

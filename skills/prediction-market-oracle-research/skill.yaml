@@ -1,0 +1,9 @@
+name: prediction-market-oracle-research
+title: Prediction Market Oracle Research
+description: Research prediction markets as data sources or oracle signals for products,
+  agents, dashboards, and corporate decision intelligence. Use for source-grounded
+  analysis of market-implied probabilities, caveats, and integration patterns without
+  investment advice. Use when evaluating prediction markets as a data source or oracle
+  signal for a product, agent, or dashboard.
+category: Recherche et écriture
+include_in_prompt: true

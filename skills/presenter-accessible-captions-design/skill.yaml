@@ -1,0 +1,5 @@
+name: presenter-accessible-captions-design
+title: Sous-titres présentateur accessibles
+description: "Use when designing accessible captions for a presenter video: placement away from the face, speaker identification, timing, contrast, transcript and language versions. Not for generic subtitle file conversion alone."
+category: Vidéo et cinéma
+include_in_prompt: true

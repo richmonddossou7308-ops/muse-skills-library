@@ -1,0 +1,7 @@
+name: prisma-driver-adapter-implementation
+title: Prisma Driver Adapter Implementation
+description: Required reference for Prisma ORM 7 SQL driver adapter work. Use when
+  implementing or modifying adapters, adding database drivers, or touching SqlDriverAdapter,
+  Transaction, savepoint, result mapping, or DriverAdapterErr
+category: Développement logiciel
+include_in_prompt: true

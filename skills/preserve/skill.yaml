@@ -1,0 +1,11 @@
+name: preserve
+title: preserve
+description: 'Single write point for the vault. Centralizes entity detection, textual
+  matching, entity creation/update, and bidirectional linking. Accepts structured
+  input (list of entities), free-form input (text, meeting notes, session context),
+  or graphify output (graph.json + obsidian markdown from /graphify pipeline). Use
+  when: "bedrock preserve", "bedrock-preserve", "save to vault", "record in vault",
+  "/bedrock:preserve", or when another skill (e.g., /bedrock:learn) needs to persist
+  entities in the vault.'
+category: Business et productivité
+include_in_prompt: true

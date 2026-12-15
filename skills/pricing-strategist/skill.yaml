@@ -1,0 +1,5 @@
+name: pricing-strategist
+title: pricing-strategist
+description: Choisir le modèle de prix (abonnement, usage, valeur, freemium, hybride) et la fourchette (Van Westendorp).
+category: Marketing et vente
+include_in_prompt: true

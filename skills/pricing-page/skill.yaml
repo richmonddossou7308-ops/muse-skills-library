@@ -1,0 +1,7 @@
+name: pricing-page
+title: Pricing Page
+description: A standalone pricing page — header, plan tiers, feature comparison table,
+  and an FAQ. Use when the brief asks for "pricing", "plans", "subscription tiers",
+  or a "compare plans" page.
+category: Marketing et vente
+include_in_prompt: true

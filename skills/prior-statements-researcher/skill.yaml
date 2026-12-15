@@ -1,0 +1,8 @@
+name: prior-statements-researcher
+title: Prior Statements Researcher
+description: Produces a structured research framework for finding, organising, and
+  verifying a named person's previous public statements on a specific topic, so a
+  journalist can enter an interview or write a story with full command of the subject's
+  record.
+category: Recherche et écriture
+include_in_prompt: true

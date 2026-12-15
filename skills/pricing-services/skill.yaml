@@ -1,0 +1,5 @@
+name: pricing-services
+title: Pricing Services
+description: Help a services-based small business price engagements — hourly vs. value vs. retainer vs. project — with a margin calculator and packaging recommendations. Use when the user says 'how should I price this', 'what should I charge', 'pricing for my services', 'retainer vs. hourly', or 'am I charging enough'.
+category: Marketing et vente
+include_in_prompt: true

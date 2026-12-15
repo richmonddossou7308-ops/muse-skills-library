@@ -1,0 +1,7 @@
+name: prisma-database-setup
+title: Prisma Database Setup
+description: Deprecated compatibility name for prisma-orm-setup. Use only when a user
+  or existing integration explicitly invokes prisma-database-setup; otherwise select
+  prisma-orm-setup.
+category: Développement logiciel
+include_in_prompt: true

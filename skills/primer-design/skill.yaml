@@ -1,0 +1,8 @@
+name: primer-design
+title: Primer Design
+description: Designs and audits PCR and RT-qPCR primers with Primer3, explicit thermodynamic conditions,
+  variant masking, exon-junction or isoform-specific assays, cloning tails, multiplex compatibility and
+  off-target amplification screening. Use for primer pairs and primer checks; not for sequencing-library
+  design.
+category: Design et image
+include_in_prompt: true

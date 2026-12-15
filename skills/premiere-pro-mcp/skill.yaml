@@ -1,0 +1,7 @@
+name: premiere-pro-mcp
+title: premiere-pro-mcp — Adobe Premiere Pro MCP
+description: 'Install, verify, troubleshoot, and operate the Adobe Premiere Pro MCP
+  server: connect Claude Code/Codex/Claude Desktop, control Premiere, import media,
+  build sequences, edit timelines, apply effects, or diagnose bridge issues.'
+category: Vidéo et cinéma
+include_in_prompt: true

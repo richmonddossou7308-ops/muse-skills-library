@@ -1,0 +1,8 @@
+name: press-office-finder
+title: Press Office Finder
+description: Produces a step-by-step guide for locating the correct press office,
+  media contact, or spokesperson for a specific organisation, institution, or public
+  figure — so the journalist sends their request to the right person on the first
+  attempt.
+category: Business et productivité
+include_in_prompt: true

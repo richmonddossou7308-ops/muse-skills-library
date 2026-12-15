@@ -1,0 +1,7 @@
+name: prefect-workflows
+title: Prefect Workflows
+description: 'Prefect 3.x workflows: flows, tasks, deployments, work pools, event triggers, caching, retries
+  and state hooks. Use when building or deploying Prefect data workflows. Not for Airflow DAGs (use airflow-dag-patterns)
+  or Dagster assets (use dagster-assets).'
+category: Business et productivité
+include_in_prompt: true

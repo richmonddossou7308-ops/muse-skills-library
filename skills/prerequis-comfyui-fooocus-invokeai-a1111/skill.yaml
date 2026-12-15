@@ -1,0 +1,5 @@
+name: prerequis-comfyui-fooocus-invokeai-a1111
+title: "Prérequis honnêtes ComfyUI/Fooocus/InvokeAI/A1111 sans installer"
+description: "Use when evaluating whether ComfyUI, Fooocus, InvokeAI or AUTOMATIC1111 can run on a given machine before any installation, with honest VRAM/RAM prerequisites. Not for building workflows in an already-installed UI."
+category: Business et productivité
+include_in_prompt: true

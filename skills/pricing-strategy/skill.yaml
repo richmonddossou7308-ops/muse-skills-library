@@ -1,0 +1,7 @@
+name: pricing-strategy
+title: Pricing Strategy
+description: Use for SaaS pricing tiers, value metric, packaging, a pricing page or
+  a price increase, before proposing numbers. Models revenue across tier options with
+  pricing_modeler.py.
+category: Marketing et vente
+include_in_prompt: true

@@ -1,0 +1,6 @@
+name: press-release-writer
+title: Press Release Writer
+description: Writes a complete, newswire-ready press release from a briefing note,
+  following inverted-pyramid structure and standard AP/PR-wire conventions.
+category: Recherche et écriture
+include_in_prompt: true

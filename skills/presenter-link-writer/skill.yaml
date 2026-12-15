@@ -1,0 +1,7 @@
+name: presenter-link-writer
+title: Presenter Link Writer
+description: Writes natural, conversational presenter links to introduce, bridge,
+  and close segments within a radio programme, matching the show's tone and the presenter's
+  register.
+category: Recherche et écriture
+include_in_prompt: true

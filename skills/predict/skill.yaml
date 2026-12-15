@@ -1,0 +1,10 @@
+name: predict
+title: Predict
+description: 'Pre-implementation multi-persona adversarial analysis for gflow-cli
+  proposals. Five expert personas independently evaluate a proposed change before
+  a single line of code is written, then converge on a GO / CAUTION / STOP verdict.
+  Invoke before any high-stakes decision: new transport, auth change, selector redesign,
+  schema migration, API surface change, or backlog item requiring an investigation
+  gate.'
+category: Développement logiciel
+include_in_prompt: true

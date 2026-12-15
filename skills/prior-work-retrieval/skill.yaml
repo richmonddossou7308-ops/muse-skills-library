@@ -1,0 +1,7 @@
+name: prior-work-retrieval
+title: Prior Work Retrieval
+description: Only for explicit prior-work/reuse/history requests, not status checks.
+  Finds and verifies existing work before new production when reuse is plausible.
+  Use when the user explicitly references earlier work, existing code,
+category: Développement logiciel
+include_in_prompt: true

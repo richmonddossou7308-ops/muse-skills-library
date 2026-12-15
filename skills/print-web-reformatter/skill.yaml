@@ -1,0 +1,7 @@
+name: print-web-reformatter
+title: Print Web Reformatter
+description: Adapts print-formatted article text — including column breaks, orphaned
+  lines, print-specific conventions, and layout-dependent phrasing — for clean web
+  publication, producing copy that reads naturally in a single-column digital environment.
+category: Développement logiciel
+include_in_prompt: true

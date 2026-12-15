@@ -1,0 +1,7 @@
+name: precision-pdf-editing
+title: Precision Pdf Editing
+description: Makes surgical edits to an existing PDF (change every value in one table
+  column, fix a few labels, replace text in fixed cells) while keeping page geometry,
+  fonts, highlights, images, metadata and...
+category: Design et image
+include_in_prompt: true

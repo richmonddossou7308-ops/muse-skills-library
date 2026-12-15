@@ -1,0 +1,7 @@
+name: prisma-compute
+title: Prisma Compute
+description: Deploy and operate apps on Prisma Compute with the Prisma 8 CLI. Use
+  whenever the user mentions Prisma Compute, deploying or hosting a Prisma app, `prisma
+  deploy`, `prisma dev module.ts`, Prisma Composer apps (`module.ts
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,26 @@
+name: presenter_video_qa_gate
+title: Presenter Video QA Gate
+description: Verify an AI presenter video frame by frame against its source photo and agreed sync level before delivery, blocking identity, text and mouth defects.
+category: Creation
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - fd14d22c
+  - bb890e64
+  - bf5c30ab
+  - 1bb265ed
+  - 6c9b7448
+  - 4977526a
+  - 5ebe2904
+  - sirun_3bd5ced021a64e0b935382fd8429070e
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the next 3 presenter or avatar video tasks, each delivery reports frame by frame checks for identity against the source photo, clip starts, text containment and mouth sync level, with no user correction on identity, background flashes, covered text or mouth quality and no rejected version resent.
+    window_days: 30
+  needs_review: false
+  rationale: 'Blomido presenter deliveries on Dec 12 were rejected repeatedly for defects the managed vertical_video_production skill does not gate: character not matching the source photo with blue flashes at clip starts (fd14d22c, bb890e64), blue background that had to be removed before generation plus an envelope panel covering elements and a blurred mouth (bf5c30ab), resending a blurred mouth version after rejection (1bb265ed), first clip differing from later clips and the photo (6c9b7448), and a Wav2Lip extract presented as synced then rejected as unclean with unsynced mouth (4977526a). The user repeatedly required recreating from the same de-blueed photo rather than correcting the old clip (5ebe2904). The in-prompt managed vertical_video_production skill (sirun_3bd5ced021a64e0b935382fd8429070e, still inside its measurement window) covers measured duration, size, loudness, sync points and direct links, but not source locking, per clip identity, text containment, sync level disclosure or the no-resend rule. Harvested presenter QA skills exist but are unmanaged and buried among 10168 custom skills. This separate gate skill operationalizes those checks for presenter tasks only, so the vertical skill measurement remains attributable.'
+  review_after: 2027-01-12T10:02:11.430111+00:00
+  reviewed_at: 2026-12-13T10:02:11.430111+00:00
+  run_id: sirun_8b0d6683990146a9a251ea593d70e658

@@ -1,0 +1,7 @@
+name: prisma-mongodb-upgrade
+title: Prisma Mongodb Upgrade
+description: Decision and migration guide for Prisma ORM MongoDB projects on v6, which
+  have no upgrade path to v7. Use when a MongoDB project asks about upgrading Prisma,
+  when "upgrade to prisma 7" comes up in a project with provider
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: press-release-translator
+title: Press Release Translator
+description: Translates a complete press release from one language to another, preserving
+  corporate terminology, regulatory phrasing, and newswire formatting conventions
+  appropriate to the target market.
+category: Recherche et écriture
+include_in_prompt: true

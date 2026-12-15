@@ -1,0 +1,7 @@
+name: prisma-client-api
+title: Prisma Client Api
+description: Prisma Client API reference covering model queries, filters, operators,
+  and client methods. Use when writing database queries, using CRUD operations, filtering
+  data, or configuring Prisma Client. Triggers on "prisma quer
+category: Développement logiciel
+include_in_prompt: true

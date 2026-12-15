@@ -1,0 +1,7 @@
+name: prisma-postgres
+title: Prisma Postgres
+description: Deprecated compatibility name for prisma-postgres-setup. Use only when
+  a user or existing integration explicitly invokes prisma-postgres; otherwise select
+  prisma-postgres-setup.
+category: Développement logiciel
+include_in_prompt: true

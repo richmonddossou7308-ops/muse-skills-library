@@ -1,0 +1,5 @@
+name: presentation-design
+title: Presentation Design
+description: '"Guidelines for designing effective presentations: message-first process (audience, goal, script, storyboard), deck structure and slide types, layout, a type scale for 1920×1080 slides, message titles, color roles, images, charts, tables, timelines, animation timings, multimedia learning, contexts (school, thesis, corporate, pitch, sales deck, results report, investor deck sequence, team slide, launch, portfolio, training, webinar), redesign method, templates and brand, agent-generated decks (sources, data files, checks), accessible and exportable files. Use whenever you create, generate, review, redesign or critique a slide deck, pitch deck, PowerPoint, Keynote, Google Slides or Canva deck (including .pptx by code or DeckCraft), even if the user only says ''make me a ppt''. Scope: slide design; delivery and persuasion go to public-speaking-persuasion, software clicks to slide-software-techniques." allowed-tools: - Read - Grep argument-hint: [task, topic, or chapter number]'
+category: Design et image
+include_in_prompt: true
