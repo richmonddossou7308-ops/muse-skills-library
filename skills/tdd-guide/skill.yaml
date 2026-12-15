@@ -1,0 +1,8 @@
+name: tdd-guide
+title: tdd-guide
+description: 'Test-first development and test generation for Jest, Pytest, JUnit,
+  Vitest or Mocha: red-green-refactor, fixtures and mocks, coverage gaps. Use whenever
+  the user asks to write tests (before or after the code), mock a dependency or raise
+  coverage.'
+category: Développement logiciel
+include_in_prompt: true

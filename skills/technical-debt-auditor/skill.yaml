@@ -1,0 +1,9 @@
+name: technical-debt-auditor
+title: Technical Debt Auditor
+description: Scans a codebase and produces a quantified technical debt report with
+  a prioritized remediation plan. Analyzes dead code, TODO/FIXME/HACK markers, dependency
+  staleness, complexity hotspots, code duplication signals, test coverage gaps, unused
+  exports, and outdated patterns. Use this skill when the user asks to audit their
+  codebase for tech debt, wants a health check of their code quality, says thi
+category: Développement logiciel
+include_in_prompt: true

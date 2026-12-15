@@ -1,0 +1,5 @@
+name: template-engine
+title: "CLAUDE OFFICE SKILL - Enhanced Metadata v2.0"
+description: "Auto-fill document templates with data - mail merge for any format"
+category: Développement logiciel
+include_in_prompt: true

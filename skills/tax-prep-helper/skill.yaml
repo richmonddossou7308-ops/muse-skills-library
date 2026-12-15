@@ -1,0 +1,5 @@
+name: tax-prep-helper
+title: Tax Prep Helper
+description: '[US tax system only — IRS, 1099, state sales tax; NOT Benin tax/accounting law] Help a small business owner organize for quarterly estimated taxes, 1099 prep, and basic sales-tax-by-state questions — and produce a clean packet to send to the accountant. Use when the user says ''quarterly taxes'', ''1099s'', ''sales tax'', ''prep for my accountant'', ''estimated tax payment'', or ''what do I owe''.'
+category: Marketing et vente
+include_in_prompt: true

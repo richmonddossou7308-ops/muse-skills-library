@@ -1,0 +1,5 @@
+name: telegram-bot
+title: "Telegram Bot"
+description: "Telegram bot development - chatbots, notifications, AI assistants, and group automation"
+category: Réseaux sociaux
+include_in_prompt: true

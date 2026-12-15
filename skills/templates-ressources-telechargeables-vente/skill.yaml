@@ -1,0 +1,5 @@
+name: templates-ressources-telechargeables-vente
+title: "Vendre des templates et ressources téléchargeables"
+description: "Packager et vendre des templates et ressources téléchargeables (affiches, devis, scripts, tableaux, presets, prompts) pour clients francophones payant en FCFA. Use when « vendre mes templates », « pack de modèles téléchargeables ». Not for créer un template Notion en particulier (voir notion-template-business) ni rédiger la licence seule (voir licences-usage-produit-digital-claires)."
+category: Business et productivité
+include_in_prompt: true

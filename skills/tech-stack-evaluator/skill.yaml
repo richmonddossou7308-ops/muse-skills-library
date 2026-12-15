@@ -1,0 +1,7 @@
+name: tech-stack-evaluator
+title: Tech Stack Evaluator
+description: 'Compare frameworks or tech stacks before committing: side-by-side scoring,
+  total cost of ownership, ecosystem health and migration risk. Use whenever the user
+  asks which framework to pick, X vs Y, whether to switch stack'
+category: Développement logiciel
+include_in_prompt: true

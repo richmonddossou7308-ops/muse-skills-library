@@ -1,0 +1,6 @@
+name: temporal-python-testing
+title: Temporal Python Testing
+description: Test Temporal workflows with pytest, time-skipping, and mocking strategies. Covers unit testing, integration testing, replay testing, and local development setup. Use when implementing Temporal
+  workflow tests or debugging test failures.
+category: Développement logiciel
+include_in_prompt: true

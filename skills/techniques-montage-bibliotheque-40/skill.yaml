@@ -1,0 +1,5 @@
+name: techniques-montage-bibliotheque-40
+title: "Bibliothèque de 40 techniques de montage et quand les utiliser"
+description: "Catalogue original de 40 techniques de montage nommées (coupe franche, match cut, J/L-cut, cutaway, raccord regard, montage parallèle, etc.) avec effet recherché, conditions d'usage, pièges et réalisation ffmpeg/Remotion. Activer pour choisir comment enchaîner des plans ou débloquer une transition. Ne pas activer pour le cadrage du format (realisatrice-monteuse-sept-formats) ni pour des effets de motion design décoratifs sans fonction narrative."
+category: Vidéo et cinéma
+include_in_prompt: true

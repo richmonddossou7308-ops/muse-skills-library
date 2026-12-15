@@ -1,0 +1,6 @@
+name: tdd-orchestrator
+title: Tdd Orchestrator
+description: Master TDD orchestrator specializing in red-green-refactor discipline,
+  multi-agent workflow coordination, and comprehensive test-driven development practices.
+category: IA et agents
+include_in_prompt: true

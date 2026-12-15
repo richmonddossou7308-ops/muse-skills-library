@@ -1,0 +1,8 @@
+name: tellurium
+title: Tellurium Kinetic Models
+description: Runs biochemical kinetic simulations from SBML or Antimony models with Tellurium and libRoadRunner,
+  including parameter scans, steady-state and sensitivity analysis, and COMBINE archive export/verification.
+  Use for ODE pathway models; not for flux balance analysis (cobrapy) or stochastic simulation without
+  checking solver support.
+category: Motion design et animation
+include_in_prompt: true

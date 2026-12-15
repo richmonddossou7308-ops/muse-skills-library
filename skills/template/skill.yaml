@@ -1,0 +1,5 @@
+name: template
+title: Template
+description: 'Authoring template for creating a new skill — use when building a skill from scratch, never to answer a user task. Not a runnable skill: do not activate it for coding, writing, or any user request; use the concrete skill that matches the task instead.'
+category: Développement logiciel
+include_in_prompt: true

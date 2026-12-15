@@ -1,0 +1,5 @@
+name: teach
+title: Teach - Enseigner un sujet sur plusieurs sessions
+description: Teach the user a new skill or concept, within this workspace, with a mission, lessons and learning records.
+category: Éducation et formation
+include_in_prompt: true

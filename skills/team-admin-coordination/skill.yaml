@@ -1,0 +1,5 @@
+name: team-admin-coordination
+title: Team Admin Coordination
+description: 'Coordinate a multi-admin social media team: role-based approvals, editorial calendar assignees and reviewers, collision detection and audit logs. Use when several people schedule or approve posts, especially regulated brands. Not for solo creators.'
+category: Réseaux sociaux
+include_in_prompt: true

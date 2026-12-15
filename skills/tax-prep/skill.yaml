@@ -1,0 +1,5 @@
+name: tax-prep
+title: Tax Prep
+description: "Prepares tax materials as a two-link chain — month-end-prep confirms the books are closed and reconciled first, then tax-season-organizer calculates the quarterly estimated payment or builds the year-end 1099-NEC list an"
+category: Business et productivité
+include_in_prompt: true

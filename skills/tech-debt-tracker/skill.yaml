@@ -1,0 +1,7 @@
+name: tech-debt-tracker
+title: Tech Debt Tracker
+description: Find, rank and track tech debt in a codebase. Use whenever the user asks
+  what to refactor first, plans a cleanup sprint, modernizes legacy code or wants
+  to know how messy the code is.
+category: Développement logiciel
+include_in_prompt: true

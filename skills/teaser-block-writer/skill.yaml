@@ -1,0 +1,7 @@
+name: teaser-block-writer
+title: Teaser Block Writer
+description: Writes "read next," "related articles," or "previously on" teaser blocks
+  for web pages, newsletters, or app interfaces — short, click-worthy summaries that
+  drive readers from one piece of content to another.
+category: Recherche et écriture
+include_in_prompt: true

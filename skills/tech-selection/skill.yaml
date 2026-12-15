@@ -1,0 +1,7 @@
+name: tech-selection
+title: Tech Selection
+description: Gated checklist to choose or review a library, framework, storage, data
+  format, model, build-vs-buy or architecture. Run favorites-search before external
+  research when installed. Compare candidates and trade-offs; select
+category: Développement logiciel
+include_in_prompt: true

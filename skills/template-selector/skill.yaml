@@ -1,0 +1,7 @@
+name: template-selector
+title: Template Selector
+description: Recommend the right skill bundle, agent, and workflow sequence for a
+  new project — so media professionals can start producing instead of browsing a 394-skill
+  library.
+category: IA et agents
+include_in_prompt: true

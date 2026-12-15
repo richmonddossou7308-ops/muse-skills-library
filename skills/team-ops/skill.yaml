@@ -1,0 +1,5 @@
+name: team-ops
+title: Team Ops
+description: Ruthless team performance audits (Elon algorithm) and meeting intelligence — extract action items, decisions, and follow-ups from meeting transcripts. Use when auditing team performance or mining a meeting transcript. Not for scheduling meetings or general team chat.
+category: Business et productivité
+include_in_prompt: true

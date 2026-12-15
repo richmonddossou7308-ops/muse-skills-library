@@ -1,0 +1,7 @@
+name: teleprompter-script-writer
+title: Teleprompter Script Writer
+description: Writes a full presenter script formatted for teleprompter delivery —
+  short spoken sentences, natural breath points marked, and pacing tuned for on-camera
+  reading without the script sounding read.
+category: Recherche et écriture
+include_in_prompt: true

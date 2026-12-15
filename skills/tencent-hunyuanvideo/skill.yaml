@@ -1,0 +1,5 @@
+name: tencent-hunyuanvideo
+title: Tencent HunyuanVideo
+description: Orchestrate video generation with Tencent HunyuanVideo across hosted API routes and local open-weight checkpoints. Use when HunyuanVideo is named, when self-hosting video generation is required, or when hosted-versus-local must be decided. Not for image-only generation or consumer-site-only workflows.
+category: Vidéo et cinéma
+include_in_prompt: true

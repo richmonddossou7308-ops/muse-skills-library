@@ -1,0 +1,5 @@
+name: teach-back
+title: Teach Back
+description: 'Help a user teach what they know/built to others: teaching guide, workshop outline, simplification coaching and train-the-trainer handoff kit. Use when training teammates, onboarding colleagues or preparing someone to teach a session. Not for tutoring the user themselves or writing a full curriculum (use curriculum-designer).'
+category: Éducation et formation
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: teams-channel-post-writer
+title: Teams Channel Post Writer
+description: Writes educational Teams channel posts about Claude Code features and
+  best practices, using templates emphasizing concrete examples and underlying principles
+  (e.g. context engineering). Use when writing a Teams post or a
+category: Recherche et écriture
+include_in_prompt: true

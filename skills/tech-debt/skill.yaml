@@ -1,0 +1,5 @@
+name: tech-debt
+title: Tech Debt
+description: Identify, categorize, and prioritize technical debt.
+category: Développement logiciel
+include_in_prompt: true

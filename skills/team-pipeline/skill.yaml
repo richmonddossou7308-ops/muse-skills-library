@@ -1,0 +1,5 @@
+name: team-pipeline
+title: Team Pipeline
+description: Leader view - roll up a team's pipeline by rep and stage, flag at-risk deals, and surface coaching moments.
+category: Business et productivité
+include_in_prompt: true
