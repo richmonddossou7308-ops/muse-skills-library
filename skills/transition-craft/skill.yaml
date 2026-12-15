@@ -1,0 +1,8 @@
+name: transition-craft
+title: 'Transition craft: six transitions timed the way editors cut'
+description: 'Six transitions with exact presets and the editing rules behind them:
+  photo collage burst, Droste recursive zoom into a screen, impact tile-flip mosaic,
+  bokeh light-spot transition, 3D photo cloud gallery and a camera-shake distort cut.
+  Presets give the core length in frames, where the peak lands on'
+category: Design et image
+include_in_prompt: true

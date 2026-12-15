@@ -1,0 +1,6 @@
+name: transcription-automation
+title: Transcription Automation
+description: Automate audio/video transcription, meeting notes, subtitle generation,
+  and content processing.
+category: Vidéo et cinéma
+include_in_prompt: true

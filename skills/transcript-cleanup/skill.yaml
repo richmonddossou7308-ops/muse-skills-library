@@ -1,0 +1,8 @@
+name: transcript-cleanup
+title: Transcript Cleanup
+description: Cleans and formats a raw auto-generated podcast transcript for publication
+  on a website or show page — removing filler words and transcription errors, adding
+  speaker labels, formatting for readability, and preserving the authentic voice of
+  host and guests.
+category: Musique et audio
+include_in_prompt: true

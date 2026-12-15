@@ -1,0 +1,7 @@
+name: transcript-qa-formatter
+title: Transcript Qa Formatter
+description: Cleans a raw interview transcript into a polished Q&A — removing filler
+  words, fixing speaker labels, standardising punctuation, and optionally inserting
+  timestamps — ready to publish or hand to a copy editor.
+category: Business et productivité
+include_in_prompt: true

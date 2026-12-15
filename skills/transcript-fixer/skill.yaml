@@ -1,0 +1,7 @@
+name: transcript-fixer
+title: Transcript Fixer
+description: Corrects ASR/STT transcription errors — homophones, garbled terms, person-name
+  errors, mixed Chinese/English — with dictionary rules plus Claude's built-in AI,
+  no external API key required. Use to clean meeting notes, le
+category: Développement logiciel
+include_in_prompt: true

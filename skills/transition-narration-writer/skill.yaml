@@ -1,0 +1,7 @@
+name: transition-narration-writer
+title: Transition Narration Writer
+description: Writes short presenter or narrator lines that bridge two programme segments
+  smoothly, carrying the audience from one topic, location, or interview to the next
+  without jarring cuts.
+category: Musique et audio
+include_in_prompt: true

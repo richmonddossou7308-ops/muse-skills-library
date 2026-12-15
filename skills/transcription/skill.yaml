@@ -1,0 +1,8 @@
+name: transcription
+title: Transcription
+description: Use when a video/audio task needs OpenChatCut transcription, captions,
+  subtitles, subtitle styling, transcript search, transcript readiness checks, or
+  enabling captions, including local or attached videos where the user asks to add
+  captions/subtitles, transcribe, create bilingual subtitles,...
+category: Vidéo et cinéma
+include_in_prompt: true

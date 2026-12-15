@@ -1,0 +1,7 @@
+name: transformers
+title: Transformers
+description: Hugging Face Transformers for loading Hub models, running pipeline inference,
+  text generation, and Trainer fine-tuning on NLP, vision, audio, and multimodal tasks.
+  Applies when working with AutoModel, pipelines, tokenize
+category: Musique et audio
+include_in_prompt: true

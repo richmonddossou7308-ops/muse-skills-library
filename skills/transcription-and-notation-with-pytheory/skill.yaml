@@ -1,0 +1,5 @@
+name: transcription-and-notation-with-pytheory
+title: Transcription and Notation with PyTheory
+description: "Transcribe and notate with PyTheory: audio to notes/MIDI, chord recognition, MIDI import, and export to MusicXML, LilyPond (including guitar lead sheets), ABC and tab. Use when turning a recording or MIDI file into readable notation or an editable score. Not for stem separation alone, composing from scratch, or engraving layout polish in MuseScore. Requires Python and pytheory; transcription quality depends on the source audio — verify notes by ear."
+category: Musique et audio
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: transcript-intelligence
+title: Transcript Intelligence
+description: Summarize, analyze, or repurpose transcripts from TikTok, Instagram, YouTube, Facebook, X, LinkedIn, Rumble, or Reddit video posts — hooks, claims, quotes, themes, reusable scripts. Use when the user provides or points to a video transcript to analyze. Not for transcribing a video from scratch or for non-video text.
+category: Vidéo et cinéma
+include_in_prompt: true

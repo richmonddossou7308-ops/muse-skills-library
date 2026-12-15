@@ -1,0 +1,10 @@
+name: transcribe-summarize
+title: Transcribe Summarize
+description: 'Transcribe audio or video locally and optionally write it up as meeting
+  notes: "transcribe this", "what was said on the call", "write up this meeting",
+  subtitles or an .srt, a voice memo, interview, lecture or podcast. Runs on-device
+  with Whisper by default; cloud services only when named, after saying what will
+  be sent and what it costs. Also produces factual meeting notes and a PDF. Not for
+  summarising text you already have.'
+category: Vidéo et cinéma
+include_in_prompt: true

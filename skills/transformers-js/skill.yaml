@@ -1,0 +1,7 @@
+name: transformers-js
+title: Transformers Js
+description: Use Transformers.js to run state-of-the-art machine learning models directly
+  in JavaScript/TypeScript. Supports NLP (text classification, translation, summarization),
+  computer vision (image classification, object detecti
+category: Design et image
+include_in_prompt: true

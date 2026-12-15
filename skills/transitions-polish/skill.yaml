@@ -1,0 +1,7 @@
+name: transitions-polish
+title: Transitions Polish
+description: Polish and refine existing motion against the transitions.dev motion-token scale (duration,
+  distance, scale, blur, easing) and when each token applies. Use to polish transitions, tune timing/easing,
+  fix stagger, or audit animations; not for adding whole new transitions.
+category: Motion design et animation
+include_in_prompt: true

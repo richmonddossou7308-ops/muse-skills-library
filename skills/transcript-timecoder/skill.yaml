@@ -1,0 +1,7 @@
+name: transcript-timecoder
+title: Transcript Timecoder
+description: Adds broadcast-standard timecodes to a plain transcript at regular intervals
+  or at speaker changes, producing a timecoded transcript formatted for use in documentary
+  editing, paper edits, and compliance delivery.
+category: Vidéo et cinéma
+include_in_prompt: true

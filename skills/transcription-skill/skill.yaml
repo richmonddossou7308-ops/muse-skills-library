@@ -1,0 +1,5 @@
+name: transcription-skill
+title: "Transcription Skill"
+description: "Transcribe audio/video locally with faster-whisper into structured timestamped transcripts, SRT/VTT export and speech intervals, with optional word timestamps. Use when a transcript, word timings or timed text is needed for subtitles or editing. Not for styling/burning subtitles (use caption-video) or editing decisions."
+category: Vidéo et cinéma
+include_in_prompt: true
