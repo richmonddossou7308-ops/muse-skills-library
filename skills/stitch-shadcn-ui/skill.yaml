@@ -1,0 +1,7 @@
+name: stitch-shadcn-ui
+title: Stitch Shadcn Ui
+description: Expert guidance for integrating and building applications with shadcn/ui
+  components, including component discovery, installation, customization, and best
+  practices.
+category: Design et image
+include_in_prompt: true

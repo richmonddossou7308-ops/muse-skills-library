@@ -1,0 +1,6 @@
+name: stitch-react-vite-dashboard
+title: Stitch React Vite Dashboard
+description: Convert Stitch designs into production React + Vite dashboards with TanStack
+  Query, accessible tokens from DESIGN.md, and Web3-ready patterns (ethers/viem).
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: stock-perissables-seuils-rupture-boutique
+title: "Stock simple : seuils, ruptures et produits périssables"
+description: "Gérer le stock d'une petite boutique en FCFA : seuil d'alerte, rupture annoncée proprement, rotation des périssables et inventaire rapide. Utiliser quand un produit vendu se révèle absent ou périmé. Ne pas utiliser pour le catalogue à variantes logiciel (voir catalogue-produits-variantes-stock) ni la prévision statistique (voir inventory-forecasting)."
+category: Données et analyse
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: stock-analysis
+title: "CLAUDE OFFICE SKILL - Stock Analysis"
+description: "Analyze stocks with fundamental and technical analysis. Supports US, China A-shares, and Hong Kong markets. Generate investment reports with key metrics."
+category: Business et productivité
+include_in_prompt: true

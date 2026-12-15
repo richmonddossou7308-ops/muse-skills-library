@@ -1,0 +1,7 @@
+name: stickman
+title: Stickman
+description: Make cinematic stickman story videos as MP4 from code, plus ElevenLabs
+  voiceover scripts, a free built-in open-source voiceover (no ElevenLabs needed),
+  YouTube titles and thumbnail prompts.
+category: Motion design et animation
+include_in_prompt: true

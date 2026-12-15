@@ -1,0 +1,5 @@
+name: story-writer
+title: "Story Writer"
+description: "Writes Instagram/Facebook Stories as a content type."
+category: Recherche et écriture
+include_in_prompt: true

@@ -1,0 +1,6 @@
+name: stitch-design-md
+title: Stitch Design Md
+description: Analyze Stitch projects and synthesize a semantic design system into
+  DESIGN.md files
+category: Design et image
+include_in_prompt: true

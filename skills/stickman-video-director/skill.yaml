@@ -1,0 +1,5 @@
+name: stickman-video-director
+title: Stickman Video Director
+description: Turn topics, notes, articles or scripts into finished 2D stickman and whiteboard animated MP4 videos for explainers, short stories, faceless YouTube, Shorts and TikTok across 20 styles, with a model engine for video-model prompts and a code engine that renders voiced, captioned videos locally via FFmpeg.
+category: Motion design et animation
+include_in_prompt: true

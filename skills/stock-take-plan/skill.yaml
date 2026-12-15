@@ -1,0 +1,9 @@
+name: stock-take-plan
+title: Stock Take Plan
+description: 'Plan and reconcile a shop stock take: count method, zones and teams,
+  cut-off for deliveries and sales, count sheets, recount rules, and the variance
+  report afterwards. Use when asked to plan a stock take, organise a stock count,
+  reconcile count against the system, or why a stock count is off. Not for setting
+  reorder points or safety stock (use inventory-planner / retail-replenishment).'
+category: Marketing et vente
+include_in_prompt: true

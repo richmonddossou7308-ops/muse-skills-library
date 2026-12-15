@@ -1,0 +1,8 @@
+name: stickman-video
+title: 'Stickman video: a jointed figure, a few rules, a choice'
+description: 'Make a viral stickman video in code, with no video model: a jointed
+  SVG stick figure (round head, two-bone arms and legs with fixed bone lengths, poses
+  written as joint angles) acts out a survival-choice story, a POV story, a "fake
+  friend vs real friend" contrast, a history explainer or a stick figh'
+category: Motion design et animation
+include_in_prompt: true

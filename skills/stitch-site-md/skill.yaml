@@ -1,0 +1,6 @@
+name: stitch-site-md
+title: Stitch Site Md
+description: Analyze a project description or site requirements and synthesize a project
+  constitution into SITE.md for the Stitch Build Loop
+category: Marketing et vente
+include_in_prompt: true

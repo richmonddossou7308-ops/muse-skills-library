@@ -1,0 +1,9 @@
+name: story-to-script-en
+title: Story to Script (Vertical Drama & Narrative Ads)
+description: 'Write screen scripts for vertical short dramas, narrative/brand micro-drama ads and TikTok/Reels/Shorts:
+  locks a shot/word/duration budget before writing, then genre/trope, outline, script, dialogue pass,
+  continuity bible, shot list and per-model video prompts (Veo, Sora, Runway, Kling, Seedance, MiniMax).
+  Use when asked to write a short drama or ad story, fix flat dialogue, or build a shot list. Not for
+  generating the video itself.'
+category: Recherche et écriture
+include_in_prompt: true

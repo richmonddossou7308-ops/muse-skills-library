@@ -1,0 +1,6 @@
+name: stitch-stitch-loop
+title: Stitch Stitch Loop
+description: Teaches agents to iteratively build websites using Stitch with an autonomous
+  baton-passing loop pattern
+category: IA et agents
+include_in_prompt: true

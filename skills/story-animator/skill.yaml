@@ -1,0 +1,11 @@
+name: story-animator
+title: story-animator
+description: Make a narrated 2D animated story video (kids' story, bedtime story,
+  fable, festival story, short animated film) where every frame is drawn in code with
+  Remotion, the narration is an ElevenLabs voice, and there is optional music and
+  sound effects. No AI image or video generation. Use whenever someone asks to make,
+  animate or create a story video, cartoon, 2D animation, animated short or kids'
+  video from an idea, e.g. "use story-animator to make a 60-second story about a little
+  robot who finds a flower".
+category: Motion design et animation
+include_in_prompt: true

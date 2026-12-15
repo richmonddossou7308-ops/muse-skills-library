@@ -1,0 +1,7 @@
+name: stock-footage-brief
+title: Stock Footage Brief
+description: Produces a structured brief for a researcher or footage coordinator to
+  use when sourcing stock or archive footage from libraries, broadcasters, or specialist
+  archives.
+category: Vidéo et cinéma
+include_in_prompt: true

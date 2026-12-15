@@ -1,0 +1,6 @@
+name: story-angle-finder
+title: Story Angle Finder
+description: Generates 6–8 distinct editorial angles from a broad topic or news event,
+  each with a unique perspective, target audience, and reporting approach.
+category: Recherche et écriture
+include_in_prompt: true
