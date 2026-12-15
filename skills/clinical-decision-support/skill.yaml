@@ -1,0 +1,7 @@
+name: clinical-decision-support
+title: Clinical Decision Support
+description: Prepares and validates research-only clinical decision-support evaluation,
+  evidence-profile, cohort, survival, biomarker/model, privacy, and governance artifacts.
+  Supports aggregate or synthetic research documentation an
+category: Business et productivité
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: cli-development
+title: Cli Development
+description: Create, change or test a Python command-line interface, including arguments,
+  streams and exit behavior. Use for Python CLI development with the chosen framework;
+  not merely running a command-line tool.
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: clevr-ai-tips
+title: Clevr AI Tips - Micro-interactions glassmorphism et tips IA en 30 secondes
+description: Créer des composants UI animés (verre dépoli, toggles vivants, docks liquides, sidebars) en HTML/CSS/JS sans librairie, et condenser chaque astuce IA/design en un format court de 30 secondes avec une ressource gratuite.
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: clickhouse-managed-postgres-rca
+title: Clickhouse Managed Postgres Rca
+description: MUST USE when investigating performance issues on a ClickHouse-managed
+  Postgres instance. Provides an evidence-based RCA workflow that scrapes the Prometheus
+  endpoint for system signal, pulls per-digest evidence from the
+category: Business et productivité
+include_in_prompt: true

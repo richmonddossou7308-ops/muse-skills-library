@@ -1,0 +1,5 @@
+name: clerk-swift
+title: Clerk Swift
+description: Implement Clerk authentication UI in native Swift apps on iOS and macOS with ClerkKitUI prebuilt views or custom ClerkKit flows. Set up Clerk first with the iOS setup prompt, which uses the Clerk CLI. Do not use for Expo or React Native projects. Use when working specifically on clerk swift.
+category: Développement logiciel
+include_in_prompt: true

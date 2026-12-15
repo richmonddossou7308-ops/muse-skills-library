@@ -1,0 +1,7 @@
+name: clickhouse-architecture-advisor
+title: Clickhouse Architecture Advisor
+description: MUST USE when designing ClickHouse architectures, selecting between ingestion
+  or modeling patterns, or translating best practices into workload-specific system
+  designs. Complements clickhouse-best-practices with decision
+category: Business et productivité
+include_in_prompt: true

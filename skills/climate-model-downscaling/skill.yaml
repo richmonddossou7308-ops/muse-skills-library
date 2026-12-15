@@ -1,0 +1,8 @@
+name: climate-model-downscaling
+title: Climate Model Downscaling
+description: 'Translating coarse global climate projections to local scales: dynamical vs statistical
+  downscaling, bias correction and added value. Use when producing local climate projections for adaptation,
+  hydrology or agriculture, or judging whether a downscaled product is trustworthy. Not for farm adaptation
+  actions (use s4ag-climate-adaptation) or weather forecasting.'
+category: Données et analyse
+include_in_prompt: true

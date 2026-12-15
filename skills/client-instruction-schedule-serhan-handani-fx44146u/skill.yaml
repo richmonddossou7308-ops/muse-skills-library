@@ -1,0 +1,7 @@
+name: client-instruction-schedule
+title: Client Instruction Schedule Serhan Handani Fx44146U
+description: Build a client instruction schedule — a plain-English, Scott Schedule-style
+  Word table that gathers a struggling client's evidence and instructions issue by
+  issue, with a one-page covering note. Use whenever the user ask
+category: Recherche et écriture
+include_in_prompt: true

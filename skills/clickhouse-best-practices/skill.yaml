@@ -1,0 +1,7 @@
+name: clickhouse-best-practices
+title: Clickhouse Best Practices
+description: 'MUST USE when reviewing ClickHouse schemas, queries, native full-text
+  search, or configurations. Contains 36 rules that MUST be checked before providing
+  recommendations. Always read relevant rule files and cite specific '
+category: Développement logiciel
+include_in_prompt: true

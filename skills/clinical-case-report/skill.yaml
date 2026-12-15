@@ -1,0 +1,7 @@
+name: clinical-case-report
+title: Clinical Case Report
+description: Structured medical case presentation for clinical rounds, conferences,
+  and documentation. Generates SOAP-format or narrative case reports with physiologically
+  accurate vitals, labs, and evidence-based plans. Use when the
+category: Science et santé
+include_in_prompt: true

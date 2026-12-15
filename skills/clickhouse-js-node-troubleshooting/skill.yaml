@@ -1,0 +1,8 @@
+name: clickhouse-js-node-troubleshooting
+title: ClickHouse Node.js Client Troubleshooting
+description: Troubleshoot and resolve common issues with the ClickHouse Node.js client
+  (@clickhouse/client). Use this skill whenever a user reports errors, unexpected
+  behavior, or configuration questions involving the Node.js client specifically —
+  including socket hang-up errors, Keep-Alive problems, stream hand
+category: Développement logiciel
+include_in_prompt: true

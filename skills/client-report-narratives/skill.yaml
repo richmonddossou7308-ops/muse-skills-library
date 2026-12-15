@@ -1,0 +1,10 @@
+name: client-report-narratives
+title: Client Report Narratives
+description: Writes the client-facing summary paragraph for a Google Ads and Meta
+  report from the period's results against the previous period and the client's goal,
+  in plain business language. Use when asked to write the report summary, executive
+  summary, monthly or weekly client update, QBR narrative, or to explain results to
+  a client or stakeholder. Not for the internal team briefing with campaign-level
+  actions (use weekly-account-summary) or finding the cause of a CPA change (use cpa-diagnostics).
+category: Marketing et vente
+include_in_prompt: true

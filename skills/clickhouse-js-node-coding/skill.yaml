@@ -1,0 +1,8 @@
+name: clickhouse-js-node-coding
+title: ClickHouse Node.js Client — Coding
+description: Write idiomatic application code with the ClickHouse Node.js client (`@clickhouse/client`).
+  Use this skill whenever a user is *building* against the Node.js client — configuring
+  the client, pinging, inserting rows in JSON or raw formats, selecting and parsing
+  results, binding query parameters, manag
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: cli-demo-generator
+title: Cli Demo Generator
+description: Generates professional animated CLI demos as GIFs using VHS terminal
+  recordings. Use to create terminal demos, record CLI workflows as GIFs, generate
+  animated documentation, build demo tapes for README files, or showcase
+category: Développement logiciel
+include_in_prompt: true
