@@ -1,0 +1,7 @@
+name: ollama-stack
+title: Ollama Stack
+description: Run local LLM workloads with Ollama, Open WebUI, and GPU-aware tuning
+  for private development environments. Use when setting up private inference, local
+  AI dev environments, or air-gapped LLM deployments.
+category: IA et agents
+include_in_prompt: true

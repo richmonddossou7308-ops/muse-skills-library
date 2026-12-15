@@ -1,0 +1,5 @@
+name: oma-hwp
+title: Oma Hwp
+description: Convert Hangul HWP, HWPX, or HWPML documents to Markdown with
+category: Design et image
+include_in_prompt: true

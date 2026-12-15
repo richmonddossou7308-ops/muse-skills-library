@@ -1,0 +1,5 @@
+name: oma-video
+title: Oma Video
+description: Create videos through the OMA video CLI, or analyze and edit
+category: Vidéo et cinéma
+include_in_prompt: true

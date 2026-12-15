@@ -1,0 +1,5 @@
+name: oma-tf-infra
+title: Oma Tf Infra
+description: Create or review Terraform infrastructure and plans. Use for cloud
+category: Design et image
+include_in_prompt: true

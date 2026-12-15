@@ -1,0 +1,5 @@
+name: openai-automation
+title: Openai Automation
+description: "Automate OpenAI API operations -- generate responses with multimodal and structured output support, create embeddings, generate images, and list models via the Composio MCP integration."
+category: IA et agents
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: oma-db
+title: Oma Db
+description: Design schemas and migrations, tune queries, or plan vector
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: oma-image
+title: Oma Image
+description: Generate raster images or reference-guided variations through the
+category: Design et image
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: oma-observability
+title: Oma Observability
+description: Design or troubleshoot telemetry, SLOs, and incident diagnostics.
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: oma-dev-workflow
+title: Oma Dev Workflow
+description: Configure development tasks, git hooks, CI/CD, or release
+category: Business et productivité
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: oma-explanation
+title: Oma Explanation
+description: Create an offline HTML explanation of a code change (diff, PR,
+category: Développement logiciel
+include_in_prompt: true

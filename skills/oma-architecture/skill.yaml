@@ -1,0 +1,5 @@
+name: oma-architecture
+title: Oma Architecture
+description: Evaluate system boundaries and architectural tradeoffs. Use for
+category: Design et image
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: onnx-cpu-vision-tuiles-threads
+title: "ONNX CPU vision : threads, tuiles, mémoire (upscale/détourage)"
+description: "Use when running ONNX vision models on CPU (Real-ESRGAN upscaling, rembg background removal) and tuning threads, tiling or memory. Not for diffusion generation or speech models."
+category: Réseaux sociaux
+include_in_prompt: true

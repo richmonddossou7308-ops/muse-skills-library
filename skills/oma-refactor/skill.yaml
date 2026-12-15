@@ -1,0 +1,5 @@
+name: oma-refactor
+title: Oma Refactor
+description: Restructure existing code while preserving observable behavior. Use
+category: Développement logiciel
+include_in_prompt: true

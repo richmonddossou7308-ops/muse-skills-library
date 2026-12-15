@@ -1,0 +1,5 @@
+name: open-generative-ai-studio
+title: "Open Generative AI — studio local et en ligne"
+description: "Use when setting up or explaining Open Generative AI (Anil-matcha) desktop studio, its local sd.cpp and Wan2GP engines, or choosing local versus Muapi cloud models. Not for generating media directly, paying Muapi, or other studios such as ComfyUI."
+category: IA et agents
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: oma-orchestration
+title: Oma Orchestration
+description: Dispatch and supervise parallel specialist agents with durable task
+category: IA et agents
+include_in_prompt: true

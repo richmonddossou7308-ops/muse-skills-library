@@ -1,0 +1,5 @@
+name: openapi-to-application-code
+title: Openapi To Application Code
+description: Generate a complete production-ready application from an OpenAPI specification (URL, file, or pasted spec). Use when the user provides an OpenAPI spec and asks to build the app from it. Not for writing an OpenAPI spec, or for small edits to an existing app.
+category: Développement logiciel
+include_in_prompt: true

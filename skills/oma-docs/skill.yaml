@@ -1,0 +1,5 @@
+name: oma-docs
+title: Oma Docs
+description: Check documentation references, sync docs to code changes, and
+category: Développement logiciel
+include_in_prompt: true

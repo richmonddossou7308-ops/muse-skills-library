@@ -1,0 +1,7 @@
+name: on-call-management
+title: On Call Management
+description: Designs a sustainable on-call system — fair rotations, clear escalation
+  paths, clean handoffs, and a humane alert load — and treats on-call health itself
+  as a reliability metric rather than an unmeasured cost absorbed by
+category: Business et productivité
+include_in_prompt: true

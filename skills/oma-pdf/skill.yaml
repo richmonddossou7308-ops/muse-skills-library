@@ -1,0 +1,5 @@
+name: oma-pdf
+title: Oma Pdf
+description: Extract PDF text, headings, tables, and images into Markdown using
+category: Design et image
+include_in_prompt: true

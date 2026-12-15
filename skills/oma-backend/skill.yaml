@@ -1,0 +1,5 @@
+name: oma-backend
+title: Oma Backend
+description: Implement server APIs, authentication, and application data access.
+category: Développement logiciel
+include_in_prompt: true

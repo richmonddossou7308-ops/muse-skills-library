@@ -1,0 +1,5 @@
+name: oma-search
+title: Oma Search
+description: Find external documentation, web sources, or remote code with
+category: Développement logiciel
+include_in_prompt: true

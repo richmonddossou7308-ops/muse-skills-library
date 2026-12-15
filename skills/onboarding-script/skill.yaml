@@ -1,0 +1,18 @@
+name: onboarding-script
+title: Onboarding Script
+description: 'Generate an ordered SERIES of onboarding video scripts (a curriculum)
+  to introduce a new team member to a company — who we are, the tools/accounts we
+  use, our engineering best practices, how to create a new project with the company''s
+  skills/templates, and how we deploy. Auto-discovers the company''s identity, stack,
+  project-creation and deploy flow from whatever is connected (gh CLI org/account
+  + repos + CI workflows; az/gcloud/vercel cloud CLIs; a Notion MCP; a Linear MCP;
+  past chat transcripts) and degrades gracefully when a source is missing. Company-agnostic.
+  Produces text/JSON only (no video, no API key): per topic it writes a shooting script
+  (.script.md), a clean narration track (.narration.txt), an avatar-video-reel script
+  with [DEMO] screen-recording markers (.reel.txt) and an avatar-reel-composer storyboard
+  scaffold (.storyboard.json). Use when the user wants onboarding videos/reels for
+  a new hire, an employee-onboarding series, scripts for "how we work / create a project
+  / deploy", or mentions onboarding, new team member, new hire, or company induction
+  videos.'
+category: Business et productivité
+include_in_prompt: true

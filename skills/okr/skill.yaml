@@ -1,0 +1,6 @@
+name: okr
+title: Okr
+description: 'Generate OKR cascades from company strategy to team objectives. Usage:
+  /okr generate <strategy>'
+category: Business et productivité
+include_in_prompt: true

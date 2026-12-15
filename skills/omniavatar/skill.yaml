@@ -1,0 +1,5 @@
+name: omniavatar
+title: OmniAvatar — corps adaptatif Wan2.1 (14B/1.3B)
+description: Use when audio-driven avatar video with adaptive body animation and prompt control is needed via OmniAvatar 14B or 1.3B. Not for existing-video dubbing or native 720p in the official release.
+category: Design et image
+include_in_prompt: true

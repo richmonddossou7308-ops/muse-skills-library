@@ -1,0 +1,5 @@
+name: oma-skill-creation
+title: Oma Skill Creation
+description: Create or revise OMA skills and their references. Use for skill
+category: Recherche et écriture
+include_in_prompt: true

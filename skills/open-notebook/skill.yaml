@@ -1,0 +1,6 @@
+name: open-notebook
+title: Open Notebook
+description: Organizes research with the self-hosted Open Notebook alternative to
+  NotebookLM.
+category: Recherche et écriture
+include_in_prompt: true

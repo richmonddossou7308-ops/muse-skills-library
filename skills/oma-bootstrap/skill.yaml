@@ -1,0 +1,7 @@
+name: oma-bootstrap
+title: Oma Bootstrap
+description: Install or verify the oma CLI and its runtimes (bun, uv, serena) before
+  any oma-* skill, agent, or workflow runs an `oma` command. Use when `oma` is missing
+  from PATH, when a skill says to run `oma ...` and the shell rep
+category: IA et agents
+include_in_prompt: true

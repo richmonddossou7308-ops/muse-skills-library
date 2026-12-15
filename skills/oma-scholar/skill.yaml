@@ -1,0 +1,5 @@
+name: oma-scholar
+title: Oma Scholar
+description: Search academic literature and generate, validate, or compare Knows
+category: Recherche et écriture
+include_in_prompt: true

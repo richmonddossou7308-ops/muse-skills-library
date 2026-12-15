@@ -1,0 +1,5 @@
+name: oma-debug
+title: Oma Debug
+description: Diagnose a reproducible failure, fix its cause, and verify the
+category: Développement logiciel
+include_in_prompt: true

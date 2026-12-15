@@ -1,0 +1,7 @@
+name: oma-skill-creator
+title: Oma Skill Creator
+description: Create or update OMA skills in the SSL-lite human-readable format. Use
+  when adding a new `.agents/skills/{skill-name}/SKILL.md`, converting an existing
+  skill to the standardized Scheduling / Structural Flow / Logical Ope
+category: IA et agents
+include_in_prompt: true

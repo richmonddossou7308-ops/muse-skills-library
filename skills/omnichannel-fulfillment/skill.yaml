@@ -1,0 +1,5 @@
+name: omnichannel-fulfillment
+title: Omnichannel Fulfillment
+description: When the user wants to optimize omnichannel fulfillment, manage buy-online-pickup-in-store (BOPIS), ship-from-store, or multi-channel inventory. Also use when the user mentions "omnichannel," "BOPIS," "click and collect," "ship from store," "endless aisle," "unified commerce," "store fulfillment," or "buy online return in store." For pure e-commerce, see ecommerce-fulfillment. For last-mile delivery, see last-mile-delivery. Not for pure online-only fulfilment (use ecommerce-fulfillment).
+category: Marketing et vente
+include_in_prompt: true

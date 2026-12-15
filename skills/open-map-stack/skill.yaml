@@ -1,0 +1,5 @@
+name: open-map-stack
+title: Open Map Stack
+description: 'Plan/execute ambiguous multi-stage GIS work: jointly choose authoritative sources, compute, storage, delivery (OSM/Overture/STAC, DuckDB/PostGIS, QGIS/MapLibre, GeoParquet/COG/PMTiles). Use for end-to-end geospatial architecture. Not for a single spatial SQL query (use spatial-sql) or dataset lookup (use geospatial-data-discovery).'
+category: Développement logiciel
+include_in_prompt: true

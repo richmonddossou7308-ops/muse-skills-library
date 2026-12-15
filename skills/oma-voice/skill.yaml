@@ -1,0 +1,5 @@
+name: oma-voice
+title: Oma Voice
+description: Generate or transcribe speech with Voicebox or VoiceStudio, or
+category: Musique et audio
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: oma-pm
+title: Oma Pm
+description: Turn product requirements into scoped tasks with dependencies and
+category: IA et agents
+include_in_prompt: true

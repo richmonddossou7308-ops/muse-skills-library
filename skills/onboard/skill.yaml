@@ -1,0 +1,6 @@
+name: onboard
+title: onboard
+description: Use for /cs-onboard, or when the virtual C-suite lacks company context.
+  Interviews the founder and writes ~/.claude/company-context.md.
+category: Business et productivité
+include_in_prompt: true

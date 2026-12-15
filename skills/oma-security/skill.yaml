@@ -1,0 +1,5 @@
+name: oma-security
+title: Oma Security
+description: Scan application source, agent skills, and MCP components, validate
+category: Développement logiciel
+include_in_prompt: true

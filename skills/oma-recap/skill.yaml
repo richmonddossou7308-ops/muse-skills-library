@@ -1,0 +1,5 @@
+name: oma-recap
+title: Oma Recap
+description: Summarize AI conversation histories for a specified date or period.
+category: Business et productivité
+include_in_prompt: true

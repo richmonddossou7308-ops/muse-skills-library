@@ -1,0 +1,5 @@
+name: okr-planner
+title: Okr Planner
+description: 'Use this skill when defining company, team, or individual OKRs, running a quarterly planning process, scoring key results, or cascading goals across an organization. Trigger phrases: ''write OKRs for'', ''help me set quarterly goals'', ''is this a good key result'', ''how do we cascade OKRs'', ''score my OKRs''. Not for writing job descriptions, building project plans, or creating financial budgets.'
+category: Business et productivité
+include_in_prompt: true

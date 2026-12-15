@@ -1,0 +1,5 @@
+name: onesignal-rest-api-automation
+title: Onesignal Rest Api Automation
+description: "Automate OneSignal tasks via Rube MCP (Composio). Always search tools first for current schemas."
+category: Développement logiciel
+include_in_prompt: true

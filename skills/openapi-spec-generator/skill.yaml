@@ -1,0 +1,5 @@
+name: openapi-spec-generator
+title: Openapi Spec Generator
+description: OpenAPI / Swagger Specification Generator
+category: Développement logiciel
+include_in_prompt: true

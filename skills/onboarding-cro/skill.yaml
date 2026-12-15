@@ -1,0 +1,6 @@
+name: onboarding-cro
+title: Onboarding Cro
+description: Use when activation, time-to-value or a first-run experience after signup
+  needs work, before redesigning it. Finds the activation drop-off with activation_funnel_analyzer.py.
+category: Marketing et vente
+include_in_prompt: true

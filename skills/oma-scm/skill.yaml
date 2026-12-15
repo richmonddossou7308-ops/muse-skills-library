@@ -1,0 +1,5 @@
+name: oma-scm
+title: Oma Scm
+description: Manage Git branches, merges, conflicts, commits, and release
+category: Développement logiciel
+include_in_prompt: true

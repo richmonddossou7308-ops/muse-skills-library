@@ -1,0 +1,5 @@
+name: onboarding
+title: Onboarding
+description: Generate an onboarding checklist and first-week plan for a new hire.
+category: Business et productivité
+include_in_prompt: true

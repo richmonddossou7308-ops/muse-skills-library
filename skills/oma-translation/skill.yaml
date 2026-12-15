@@ -1,0 +1,5 @@
+name: oma-translation
+title: Oma Translation
+description: Translate or revise localized UI strings and prose while preserving
+category: Recherche et écriture
+include_in_prompt: true

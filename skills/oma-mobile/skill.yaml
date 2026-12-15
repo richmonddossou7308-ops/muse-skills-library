@@ -1,0 +1,5 @@
+name: oma-mobile
+title: Oma Mobile
+description: Implement Flutter, React Native, native Swift, or native Kotlin
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: oma-orchestrator
+title: Oma Orchestrator
+description: Automated multi-agent orchestrator that spawns CLI subagents in parallel,
+  coordinates via MCP Memory, and monitors progress. Use for orchestration, parallel
+  execution, and automated multi-agent workflows.
+category: IA et agents
+include_in_prompt: true

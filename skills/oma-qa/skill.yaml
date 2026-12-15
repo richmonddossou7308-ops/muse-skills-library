@@ -1,0 +1,5 @@
+name: oma-qa
+title: Oma Qa
+description: Review changes for correctness, security, accessibility, and
+category: Développement logiciel
+include_in_prompt: true
