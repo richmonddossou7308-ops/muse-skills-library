@@ -1,0 +1,6 @@
+name: org-health-diagnostic
+title: Org Health Diagnostic
+description: Use for a whole-company health check before a board review or when functions
+  seem at risk. Scores 8 dimensions on a traffic light with health_scorer.py.
+category: Science et santé
+include_in_prompt: true

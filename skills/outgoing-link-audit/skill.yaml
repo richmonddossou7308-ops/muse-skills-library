@@ -1,0 +1,6 @@
+name: outgoing-link-audit
+title: Outgoing Link Audit
+description: 'Links to other people''s sites rot: companies rebrand, move domains,
+  or shut down.'
+category: Développement logiciel
+include_in_prompt: true

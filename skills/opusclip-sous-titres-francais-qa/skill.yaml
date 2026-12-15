@@ -1,0 +1,5 @@
+name: opusclip-sous-titres-francais-qa
+title: "OpusClip sous-titres français : support et QA"
+description: "Use when: clipping French speech with OpusClip captions (GCI, eloquence contest, interviews), checking supported languages, caption accuracy claims, or fixing caption errors before publishing. Not for: Fon, Mooré, Dioula or Pular (not officially listed), or trusting captions without word-by-word QA on names and prices."
+category: Vidéo et cinéma
+include_in_prompt: true

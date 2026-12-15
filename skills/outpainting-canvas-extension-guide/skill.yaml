@@ -1,0 +1,5 @@
+name: outpainting-canvas-extension-guide
+title: "Outpainting — étendre le canevas d'une image"
+description: "Use when extending an image beyond its borders (9:16 to 16:9, adding headroom, widening a poster) with outpainting or canvas extension. Not for masked inpainting inside the frame or simple cropping/resizing."
+category: Design et image
+include_in_prompt: true

@@ -1,0 +1,10 @@
+name: optimize
+title: Optimize
+description: 'Make gflow-cli''s tests and CI fast without weakening them: measure
+  the wall clock, find what dominates it, and apply the lever that fits the scenario
+  (cut a per-test cost, -n workers, shards, rebalancing, profile clones for live e2e,
+  cancelling superseded runs). Targets: CI in 3-5 minutes, the local offline suite
+  in 3 minutes, live e2e as close to the slowest single generation as parallelism
+  allows.'
+category: Développement logiciel
+include_in_prompt: true

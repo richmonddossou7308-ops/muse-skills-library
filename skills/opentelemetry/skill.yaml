@@ -1,0 +1,7 @@
+name: opentelemetry
+title: Opentelemetry
+description: Instrument applications and infrastructure with OpenTelemetry for unified
+  traces, metrics, and logs. Use when implementing distributed tracing, service-level
+  troubleshooting, or vendor-neutral observability.
+category: Développement logiciel
+include_in_prompt: true

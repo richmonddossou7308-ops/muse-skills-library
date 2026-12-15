@@ -1,0 +1,7 @@
+name: opentofu-migration
+title: Opentofu Migration
+description: Migrate from Terraform to OpenTofu with state compatibility, provider
+  registry setup, and CI/CD pipeline updates. Use when adopting the open-source Terraform
+  fork or evaluating license-free IaC.
+category: Développement logiciel
+include_in_prompt: true

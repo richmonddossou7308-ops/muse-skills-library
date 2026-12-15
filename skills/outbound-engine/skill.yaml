@@ -1,0 +1,5 @@
+name: outbound-engine
+title: Outbound Engine
+description: 'ICP definition to emails in inbox, fully automated. Cold outbound optimizer, lead pipeline, competitive monitor.'
+category: Marketing et vente
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: operators-and-crds
+title: Operators And Crds
+description: Covers extending Kubernetes with CustomResourceDefinitions and controllers
+  — the reconciliation pattern, a CRD as an API contract, why controllers must be
+  level-triggered not edge-triggered, and when to build an operator
+category: Développement logiciel
+include_in_prompt: true

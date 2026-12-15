@@ -1,0 +1,5 @@
+name: outliers
+title: "Outliers"
+description: "Finds the outlier reels of Instagram accounts or videos of TikTok accounts (3x their own account's median views or more) through Treg and turns the 5 best into remake scripts in the creator's voice. Two modes - /outliers @handle digs one..."
+category: Vidéo et cinéma
+include_in_prompt: true

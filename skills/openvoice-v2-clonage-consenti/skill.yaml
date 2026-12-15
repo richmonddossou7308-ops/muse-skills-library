@@ -1,0 +1,5 @@
+name: openvoice-v2-clonage-consenti
+title: "OpenVoice V2 — clonage consenti"
+description: "Use when cloning your own/consented voice tone color with OpenVoice V2 plus MeloTTS base speech, including native French. Not for unconsented voices; note the built-in watermark behaviour. Clonage uniquement de la voix propre de l'utilisateur ou avec consentement documenté de la personne — jamais d'usurpation ni de deepfake vocal de tiers."
+category: Musique et audio
+include_in_prompt: true

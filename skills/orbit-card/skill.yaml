@@ -1,0 +1,5 @@
+name: orbit-card
+title: Orbit Card
+description: A single feature card orbits a dot sphere on approved Blender camera motion. HyperFrames block, 1920×1080, 10s, 4 variables. HyperFrames registry motion block; adapt to 720p, no watermark.
+category: Motion design et animation
+include_in_prompt: true

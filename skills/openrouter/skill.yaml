@@ -1,0 +1,5 @@
+name: openrouter
+title: Openrouter
+description: OpenRouter is a unified API gateway that reaches hundreds of LLMs from OpenAI, Anthropic, Google, Meta and others through one OpenAI-compatible endpoint and one API key. Use when a user wants to call several models from one codebase, add model fallbacks, route to the cheapest or fastest provider, compare model cost and latency, use free models, or cap spend per key.
+category: IA et agents
+include_in_prompt: true

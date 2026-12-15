@@ -1,0 +1,5 @@
+name: "p-image"
+title: "P Image"
+description: "Generate images with Pruna P-Image models via inference.sh CLI."
+category: Design et image
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: openpiv
+title: OpenPIV Fluid Velocimetry
+description: 'Performs Particle Image Velocimetry with OpenPIV: cross-correlating interrogation windows
+  in image pairs, validating and replacing spurious vectors, and computing vorticity, strain and velocity
+  fields. Use for fluid-flow image pairs; not for CFD simulation.'
+category: Design et image
+include_in_prompt: true

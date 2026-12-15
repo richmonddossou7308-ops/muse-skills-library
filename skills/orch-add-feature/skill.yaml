@@ -1,0 +1,7 @@
+name: orch-add-feature
+title: Orch Add Feature
+description: Orchestrate building a brand-new feature end to end — research, plan,
+  TDD implementation, review, and gated commit — by delegating each phase to the matching
+  ECC agent. Use when adding a capability that does not exist yet.
+category: Marketing et vente
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: opusclip-credits-calcul-source-minutes
+title: "OpusClip crédits : calculer en minutes de source"
+description: "Use when: budgeting OpusClip credits for a long video (GCI course, concert, eloquence contest, podcast), deciding what timeframe to submit, or comparing Free 60 vs Starter 150 vs Pro 300. Not for: Agent Opus generation credits (per-second pricing, separate free allowance) or assuming credits count finished clips."
+category: Vidéo et cinéma
+include_in_prompt: true

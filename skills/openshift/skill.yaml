@@ -1,0 +1,7 @@
+name: openshift
+title: Openshift
+description: Manage Red Hat OpenShift clusters and deployments. Configure projects,
+  routes, builds, and deploy applications using OpenShift-specific features. Use when
+  working with OpenShift Container Platform or OKD for enterprise K
+category: Développement logiciel
+include_in_prompt: true

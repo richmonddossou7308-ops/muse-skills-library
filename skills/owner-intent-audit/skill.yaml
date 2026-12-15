@@ -1,0 +1,7 @@
+name: owner-intent-audit
+title: Owner Intent Audit
+description: Check agent-produced plans, tests, or code against the owner's actual
+  intent. Find missing meaning, unrequested work, stale truth, unreachable decisions,
+  unsupported completion claims, and implementation debt. Use before
+category: IA et agents
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: osint-tool-catalog
+title: Osint Tool Catalog
+description: Produces a categorised catalog of open-source intelligence tools relevant
+  to a journalist's investigation, with practical guidance on what each tool does,
+  when to use it, and what its limitations are.
+category: Recherche et écriture
+include_in_prompt: true

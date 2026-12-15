@@ -1,0 +1,5 @@
+name: owner-dashboard
+title: Owner Dashboard
+description: Weekly owner-operator review that turns pasted-in revenue, cash, customer, and team data into a one-page dashboard with wins, issues, and decisions needed. Use when the user says 'weekly review', 'owner dashboard', 'where am I this week', 'state of the business', or asks for a quick weekly read on the business.
+category: Données et analyse
+include_in_prompt: true

@@ -1,0 +1,6 @@
+name: opinion-piece-writer
+title: Opinion Piece Writer
+description: Constructs a structured, argumentatively coherent opinion article or
+  op-ed from a journalist's or contributor's position, evidence, and intended audience.
+category: Recherche et écriture
+include_in_prompt: true

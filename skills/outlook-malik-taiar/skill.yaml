@@ -1,0 +1,7 @@
+name: outlook-emails-lawvable
+title: Outlook Malik Taiar
+description: 'Read, search, and download emails and attachments from Microsoft Outlook
+  via OAuth2. Use when the user asks to (1) check, read, or fetch emails or messages
+  from Outlook, (2) search emails by keyword, sender, or subject, '
+category: Développement logiciel
+include_in_prompt: true

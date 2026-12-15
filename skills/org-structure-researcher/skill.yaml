@@ -1,0 +1,8 @@
+name: org-structure-researcher
+title: Org Structure Researcher
+description: Produces a structured research framework mapping the internal hierarchy,
+  key decision-makers, departments, and reporting lines of any company, institution,
+  or organisation — so journalists can understand who holds power and how decisions
+  get made before conducting interviews or publishing a story.
+category: Recherche et écriture
+include_in_prompt: true

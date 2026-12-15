@@ -1,0 +1,5 @@
+name: openwa-whatsapp-gateway
+title: OpenWA - Ta propre passerelle API WhatsApp gratuite, auto-hébergée
+description: Envoyer et recevoir des messages WhatsApp par API, avec des webhooks et un serveur MCP pour les agents IA, en auto-hébergeant une passerelle open source gratuite — en connaissant et en acceptant le risque de bannissement du client non officiel.
+category: Réseaux sociaux
+include_in_prompt: true

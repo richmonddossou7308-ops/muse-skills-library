@@ -1,0 +1,5 @@
+name: openshorts-local-clip-pipeline
+title: "Openshorts Local Clip Pipeline"
+description: "Guide an agent to deploy and run mutonby/openshorts (MIT) locally via Docker Compose for watermark-free long-to-short 9:16 video clipping, speaker framing, and safe-zone QC. Use when the task matches openshorts-local-clip-pipeline in video editing/post-production. Not for unrelated generation or publishing tasks."
+category: Vidéo et cinéma
+include_in_prompt: true

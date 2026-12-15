@@ -1,0 +1,7 @@
+name: orch-change-feature
+title: Orch Change Feature
+description: Orchestrate altering an existing, working feature to new desired behavior
+  — update its tests to the new spec, change the implementation to match, review,
+  and gated commit. Use when behavior is not broken but should be different.
+category: Développement logiciel
+include_in_prompt: true

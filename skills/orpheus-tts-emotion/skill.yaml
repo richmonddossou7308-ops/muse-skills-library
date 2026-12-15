@@ -1,0 +1,5 @@
+name: orpheus-tts-emotion
+title: "Orpheus TTS tags émotion streaming"
+description: "Canopy Labs Orpheus 3B speech-LLM (Llama-3.2 backbone, SNAC tokens) expressive English voices tara/leah/jess etc. with <laugh>/<sigh> tags and streaming. Use when near-human English presenter emotion + low latency on GPU. Not for French production (multilingual research preview only), not CPU, not plain Apache without Llama/gating check."
+category: Musique et audio
+include_in_prompt: true

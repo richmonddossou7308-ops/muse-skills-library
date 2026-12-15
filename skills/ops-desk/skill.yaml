@@ -1,0 +1,7 @@
+name: ops-desk
+title: Ops Desk
+description: 'Keeps a small team''s day to day work moving with five agents: Process
+  Writer (talk a job through, get a checklist), Morning Check (overdue, stuck, due
+  today, waiting on whom), Chaser (drafts...'
+category: IA et agents
+include_in_prompt: true

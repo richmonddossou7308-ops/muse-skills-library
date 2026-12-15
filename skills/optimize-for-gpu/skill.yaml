@@ -1,0 +1,6 @@
+name: optimize-for-gpu
+title: Optimize for GPU
+description: GPU-accelerates scientific Python on NVIDIA hardware and verifies that
+  the result is correct and faster.
+category: Développement logiciel
+include_in_prompt: true

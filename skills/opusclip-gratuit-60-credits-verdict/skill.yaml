@@ -1,0 +1,5 @@
+name: opusclip-gratuit-60-credits-verdict
+title: "OpusClip gratuit 60 crédits : verdict filigrane non-commercial"
+description: "Use when: evaluating OpusClip (opus.pro) free plan, checking the 60 credits/month claim, watermark, resolution, licence or export limits before clipping a long video. Not for: delivering free-plan clips (watermarked, non-commercial), paid API/MCP automation, or local clipping (use the Whisper+ffmpeg skill)."
+category: Vidéo et cinéma
+include_in_prompt: true

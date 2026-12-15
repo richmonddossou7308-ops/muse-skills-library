@@ -1,0 +1,8 @@
+name: oss-contribution-research
+title: OSS Contribution Research
+description: 'Research and prepare an outside contribution to an open-source repo,
+  then stop at a queue item for a human to approve: policy check, intake, duplicate
+  check, reproduction, patch, the repo''s own checks, an independent critic rerun,
+  and a disclosed, hashed draft of the exact text to post. Use this ski'
+category: Recherche et écriture
+include_in_prompt: true

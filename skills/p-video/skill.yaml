@@ -1,0 +1,5 @@
+name: "p-video"
+title: "P Video"
+description: "Generate videos with Pruna P-Video 2 and WAN models via inference.sh CLI."
+category: Vidéo et cinéma
+include_in_prompt: true

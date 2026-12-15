@@ -1,0 +1,9 @@
+name: otif-analysis
+title: Otif Analysis
+description: Audit delivery performance from order-level data - compute the OTIF metric
+  ladder (tolerant to strict), find where lateness concentrates, and quantify the
+  gap between the reported KPI and what customers experience. Use when the user mentions
+  OTIF, on-time delivery, delivery performance, late orders, teslimat performansı,
+  zamanında teslimat, or asks why customers complain despite a high on-time sco
+category: Marketing et vente
+include_in_prompt: true

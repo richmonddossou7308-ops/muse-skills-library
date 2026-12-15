@@ -1,0 +1,5 @@
+name: outils-locaux-installes
+title: "Outils Locaux Installes"
+description: "Registre vivant des outils locaux réellement installés et testés sur la machine Muse (~/workspace/tools/) pour exécuter les skills sans compte ni paiement : yt-dlp, faster-whisper small int8 hors-ligne, moviepy, pydub, librosa, sox, mediainfo, opencv-headless, onnxruntime, rembg u2netp, Real-ESRGAN ONNX CPU, pandoc, tesseract OCR fra/eng, exiftool, qpdf, ghostscript, duckdb, plus le système (ffmpeg 8.1.2, LibreOffice, Node 24, Python 3.12, sqlite3). Use when une tâche exige un outil local (transcription, OCR, détourage, upscale, conversion document/PDF, analyse audio/image/données) et qu'il faut savoir quoi utiliser, avec quel venv et quelle commande exacte. Not for les services hébergés à compte/crédits (Veo, Kling, Suno, HeyGen) ni les modèles GPU (LatentSync, MuseTalk, diffusion) : voir les limites dans le registre."
+category: Vidéo et cinéma
+include_in_prompt: true

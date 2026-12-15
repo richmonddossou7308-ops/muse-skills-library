@@ -1,0 +1,5 @@
+name: opus-js-animations
+title: Opus JS Animations
+description: "Direct and render films made entirely in JavaScript, from an idea to a frame-exact MP4, working like a film director: treatment, one HTML page where every frame is a pure function of time, checked frame by frame."
+category: Motion design et animation
+include_in_prompt: true

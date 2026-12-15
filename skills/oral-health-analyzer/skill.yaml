@@ -1,0 +1,9 @@
+name: oral-health-analyzer
+title: Oral Health Analysis Skill
+description: Analyzes oral health data, identifies dental problem patterns, assesses oral health status,
+  and provides personalized dental care recommendations. Supports correlation analysis with nutrition,
+  chronic disease, and medication data. Use when the user wants to evaluate their dental health or track
+  oral conditions. Not for dental diagnosis or treatment. Information only, never diagnosis or prescription;
+  refer medical concerns to a qualified professional.
+category: Science et santé
+include_in_prompt: true

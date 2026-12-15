@@ -1,0 +1,5 @@
+name: opusclip-alternative-locale-whisper-ffmpeg
+title: "Alternative locale à OpusClip : Whisper + ffmpeg + Remotion"
+description: "Use when: producing watermark-free 720p shorts from a long video without OpusClip (free plan is watermarked and non-commercial), or rebuilding locally a moment spotted in OpusClip. Not for: claiming local tools auto-find viral moments like ClipAnything, or skipping human selection of moments."
+category: Vidéo et cinéma
+include_in_prompt: true

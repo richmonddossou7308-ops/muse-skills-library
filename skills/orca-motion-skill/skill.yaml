@@ -1,0 +1,7 @@
+name: orca-motion-skill
+title: Orca Motion
+description: 'Turn a product or data story into in-scene MG animation: elements light
+  up in sequence, list rows collapse, lines draw themselves, cards pop, dot-matrix
+  lettering, rolling numbers, variable-font title waves.'
+category: Motion design et animation
+include_in_prompt: true

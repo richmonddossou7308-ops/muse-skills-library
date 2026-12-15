@@ -1,0 +1,5 @@
+name: ossfuzz
+title: Ossfuzz
+description: Enrolls a project in OSS-Fuzz, Google's free continuous fuzzing service for open source, and drives it locally. Covers project.yaml, Dockerfile and build.sh setup, the helper scripts, reproducing OSS-Fuzz crash reports, and the acceptance criteria. Use when setting up continuous fuzzing for an op...
+category: Développement logiciel
+include_in_prompt: true

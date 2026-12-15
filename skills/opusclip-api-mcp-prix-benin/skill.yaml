@@ -1,0 +1,5 @@
+name: opusclip-api-mcp-prix-benin
+title: "OpusClip API, MCP, prix et paiement depuis le Bénin"
+description: "Use when: considering OpusClip automation (REST API, MCP server, Zapier), paid plans, or whether payment from Benin is possible. Not for: free automation (API/MCP are paid-only), Mobile Money payment (not offered), or creating accounts/keys without explicit user agreement."
+category: Vidéo et cinéma
+include_in_prompt: true

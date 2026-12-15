@@ -1,0 +1,5 @@
+name: "openvoice-crosslingual-clone"
+title: "OpenVoice V2 Cross-Lingual Voice Clone (MIT, French)"
+description: "OpenVoice V2 instant tone-color cloning with native French among six languages, MIT for code and weights, base TTS plus converter. Use when a consented voice must speak French or another supported language. Not for cloning without consent or languages outside the base speakers without testing."
+category: Musique et audio
+include_in_prompt: true
