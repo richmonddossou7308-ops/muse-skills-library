@@ -1,0 +1,5 @@
+name: deck-to-pptx
+title: "Deck to .pptx"
+description: "Build a PowerPoint .pptx file with python-pptx: presentation, deck, slides, pitch deck, keynote or report deck on disk."
+category: Business et productivité
+include_in_prompt: true

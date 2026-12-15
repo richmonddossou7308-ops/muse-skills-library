@@ -1,0 +1,5 @@
+name: demand-forecasting
+title: Demand Forecasting
+description: 'Forecast demand/sales and improve forecast accuracy: demand patterns (incl. intermittent/Croston), hierarchical MinT reconciliation, FVA, safety stock. Use when user mentions "demand planning", "sales forecasting", "forecast accuracy". Not for single-series method choice (use forecast-baselines) or S&OP process.'
+category: Données et analyse
+include_in_prompt: true

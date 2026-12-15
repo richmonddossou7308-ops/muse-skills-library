@@ -1,0 +1,5 @@
+name: deliverability-check
+title: Deliverability Check
+description: "Audit a sending domain's email authentication and deliverability posture (SPF, DKIM, DMARC, MX, BIMI, MTA-STS, blocklists, sending subdomains) with a graded score and a prioritized fix order explained in plain English. Use for a domain-level audit when open rates dropped or before increasing send volume. Do not use for diagnosing a specific bounce/header problem (use email-deliverability-debugger) or for setting up authentication and reputation strategy from scratch (use email-deliverability)."
+category: Business et productivité
+include_in_prompt: true

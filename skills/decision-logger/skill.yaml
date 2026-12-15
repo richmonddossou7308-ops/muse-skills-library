@@ -1,0 +1,7 @@
+name: decision-logger
+title: Decision Logger
+description: Use when logging a decision after a board meeting, reviewing past decisions
+  or checking overdue actions. Keeps raw transcripts and approved decisions separately
+  with decision_tracker.py.
+category: Business et productivité
+include_in_prompt: true

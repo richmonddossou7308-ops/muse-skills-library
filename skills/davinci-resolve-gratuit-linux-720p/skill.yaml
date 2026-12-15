@@ -1,0 +1,5 @@
+name: davinci-resolve-gratuit-linux-720p
+title: "DaVinci Resolve gratuit — Linux, PC adapté, export 720p sans filigrane"
+description: "Use when: installer ou évaluer DaVinci Resolve gratuit sur Linux ou un PC adapté (enregistrement Blackmagic, installeur .run, exigences 32 Go RAM et GPU discret 4 Go VRAM sous Rocky Linux 8.6), connaître les limites du gratuit face à Studio, monter et étalonner, synchroniser une voix Fairlight, ou exporter en 720p sans filigrane malgré l'absence de H.264/H.265 et AAC sous Linux gratuit (DNxHR + ffmpeg). Not for: pilotage Python Studio (davinci-resolve), motion design Fusion détaillé (davinci-fusion-motion-design), installation sur la machine Muse sans GPU, miroirs non officiels ou contournement du formulaire Blackmagic."
+category: Vidéo et cinéma
+include_in_prompt: true

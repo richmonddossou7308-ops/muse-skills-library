@@ -1,0 +1,5 @@
+name: decoupage-voix-en-scenes-5s
+title: "Découpage d'une voix en scènes de 5 secondes"
+description: "Activer pour transformer une transcription horodatée en liste de plans image-to-video d'environ 5 s prêts à générer, avec prompt et image de base par plan. Ne pas activer pour le montage final ni pour la génération elle-même. Voisines : dessin-anime-depuis-voix-enregistree, talking-720p-pipeline-assembly, video-clip-pipeline."
+category: Vidéo et cinéma
+include_in_prompt: true

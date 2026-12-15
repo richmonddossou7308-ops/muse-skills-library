@@ -1,0 +1,7 @@
+name: ddia-systems
+title: Ddia Systems
+description: Design data systems by understanding storage engines, replication, partitioning,
+  transactions, and consistency models. Use when the user mentions "database choice",
+  "which database should I use", "SQL or NoSQL", "replica
+category: Développement logiciel
+include_in_prompt: true

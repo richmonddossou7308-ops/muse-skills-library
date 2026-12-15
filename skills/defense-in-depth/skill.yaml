@@ -1,0 +1,5 @@
+name: defense-in-depth
+title: Defense In Depth
+description: Validate at every layer data passes through to make bugs impossible
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: deck-open-slide-canvas
+title: Deck Open Slide Canvas
+description: 'OpenDesign''s architecture review: the local daemon + agent-runtime
+  design, the tradeoffs, and the decision to lock. Built as a decision-grade product
+  management deck for staff eng, tech leads, security.'
+category: Design et image
+include_in_prompt: true

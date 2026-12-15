@@ -1,0 +1,6 @@
+name: debugging
+title: Debugging
+description: Systematic debugging frameworks for finding and fixing bugs - includes
+  root cause analysis, defense-in-depth validation, and verification protocols
+category: Développement logiciel
+include_in_prompt: true

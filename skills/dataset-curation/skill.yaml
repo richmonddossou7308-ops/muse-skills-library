@@ -1,0 +1,7 @@
+name: dataset-curation
+title: Dataset Curation
+description: Prepare, format, and validate datasets for supervised fine-tuning and
+  preference training. Use when converting raw data into training format, applying
+  chat templates, configuring sequence packing, generating synthetic tr
+category: Données et analyse
+include_in_prompt: true

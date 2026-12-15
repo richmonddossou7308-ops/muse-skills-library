@@ -1,0 +1,6 @@
+name: database-lookup
+title: Database Lookup
+description: Queries documented public database APIs with explicit endpoints, filters,
+  pagination, and provenance.
+category: Développement logiciel
+include_in_prompt: true

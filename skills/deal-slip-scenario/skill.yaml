@@ -1,0 +1,5 @@
+name: deal-slip-scenario
+title: Deal Slip Scenario
+description: Model what happens to your number if a deal slips, shrinks, or dies - quota impact, coverage ratio change, and the substitute pipeline needed to stay on plan.
+category: Développement logiciel
+include_in_prompt: true

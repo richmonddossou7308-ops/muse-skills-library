@@ -1,0 +1,5 @@
+name: debt-payoff
+title: Debt Payoff
+description: Build avalanche or snowball debt payoff plans with payment schedules. General financial education only, not personalized financial advice.
+category: Business et productivité
+include_in_prompt: true

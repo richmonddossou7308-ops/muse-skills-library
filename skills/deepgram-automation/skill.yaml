@@ -1,0 +1,5 @@
+name: deepgram-automation
+title: Deepgram Automation
+description: "Automate Deepgram tasks via Rube MCP (Composio). Always search tools first for current schemas."
+category: IA et agents
+include_in_prompt: true

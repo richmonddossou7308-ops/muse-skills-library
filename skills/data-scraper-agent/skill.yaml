@@ -1,0 +1,7 @@
+name: data-scraper-agent
+title: Data Scraper Agent
+description: Build a fully automated AI-powered data collection agent for any public
+  source — job boards, prices, news, GitHub, sports, anything. Runs on a schedule,
+  enriches data with a free LLM (Gemini Flash), stores results in Not
+category: IA et agents
+include_in_prompt: true

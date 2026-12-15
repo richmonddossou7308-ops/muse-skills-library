@@ -1,0 +1,6 @@
+name: deepfacelive-realtime
+title: DeepFaceLive temps réel
+description: >-
+  Use when: swap temps réel webcam/streaming sous Windows avec modèles DFM entraînés ou photo unique (Insight). Not for: un montage vidéo hors ligne de haute qualité, ou macOS/Linux: Windows uniquement documenté. Consentement obligatoire: uniquement soi-même, personnages fictifs/IA, ou personnes avec consentement documenté; rejeter usurpation, contournement de détection et suppression de filigrane d'autrui.
+category: Vidéo et cinéma
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: data-story-finder
+title: Data Story Finder
+description: Identifies the newsworthy story or stories hidden inside a dataset before
+  any writing begins — surfacing angles, outliers, trends, and comparisons that are
+  genuinely publishable.
+category: Recherche et écriture
+include_in_prompt: true

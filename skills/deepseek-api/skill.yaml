@@ -1,0 +1,5 @@
+name: deepseek-api
+title: Deepseek Api
+description: 'Direct raw-call access to the DeepSeek API (api.deepseek.com) via curl, Python, or Node — OpenAI-compatible and Anthropic-compatible endpoints. Use when the user wants to call DeepSeek models (deepseek-flash = V4.1 Flash, deepseek-v4-pro; legacy names deepseek-v4-flash, deepseek-chat, deepseek-reasoner) by hand without a prebuilt integration: chat completions, thinking/reasoning mode, tool/function calling, image input (vision), JSON output, FIM or chat-prefix completion, streaming, checking models or account balance, or debugging DeepSeek HTTP requests/responses.'
+category: Développement logiciel
+include_in_prompt: true

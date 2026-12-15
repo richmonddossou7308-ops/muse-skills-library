@@ -1,0 +1,7 @@
+name: database-operations
+title: Database Operations
+description: 'Covers the operational discipline of running databases in production
+  — connection pooling and exhaustion, online schema changes, replication topology
+  and read scaling, failover and promotion, and the runbook habits that '
+category: Développement logiciel
+include_in_prompt: true

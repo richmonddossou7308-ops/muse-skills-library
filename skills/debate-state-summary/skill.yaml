@@ -1,0 +1,8 @@
+name: debate-state-summary
+title: Debate State Summary
+description: Produces a structured, neutral summary of the current state of a public
+  debate or controversy — mapping the main positions, the actors behind them, the
+  evidence each side cites, and the unresolved questions — so a journalist can get
+  up to speed quickly and identify the underreported angles.
+category: Recherche et écriture
+include_in_prompt: true

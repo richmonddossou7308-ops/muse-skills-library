@@ -1,0 +1,5 @@
+name: declinaison-multi-reseaux-sans-doublon
+title: "Déclinaison multi-réseaux sans doublon"
+description: "Décliner un contenu vérifié sur plusieurs réseaux en évitant le copier-coller pénalisant : fichier natif sans filigrane d'un autre réseau, légendes adaptées, ordre et délais d'envoi, suivi séparé par réseau. Activer pour"
+category: Réseaux sociaux
+include_in_prompt: true

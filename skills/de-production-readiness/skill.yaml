@@ -1,0 +1,7 @@
+name: de-production-readiness
+title: DE Production Readiness
+description: 'Data pipeline production readiness: idempotency, retries, SLA/freshness monitoring, reconciliation
+  checksums, graceful degradation and blue/green table swaps. Use when hardening an ETL/ELT pipeline before
+  production or reviewing pipeline reliability. Not for general SRE or app deployment.'
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,9 @@
+name: debug-agent-from-traces
+title: Debug Agent From Traces
+description: Diagnose WHY an LLM agent or chain produced a wrong, empty, slow, or expensive result by
+  walking its observability span tree systematically instead of guessing. Use when the user says "my agent
+  gave the wrong answer", "the chain returned nothing", "why is this so slow/expensive", "debug this trace/run",
+  or when a trace tree is available. Not for adding tracing to a multi-agent system (use trace-multi-agent-system)
+  or generic code debugging without a trace (use systematic-debugging).
+category: IA et agents
+include_in_prompt: true

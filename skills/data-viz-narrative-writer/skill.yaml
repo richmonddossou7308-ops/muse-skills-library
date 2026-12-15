@@ -1,0 +1,7 @@
+name: data-viz-narrative-writer
+title: Data Viz Narrative Writer
+description: Writes the explanatory text that accompanies a data visualization — the
+  headline, the introductory sentence, and the annotation or caption that tells readers
+  what to look for and why it matters.
+category: Recherche et écriture
+include_in_prompt: true

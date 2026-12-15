@@ -1,0 +1,5 @@
+name: day-book
+title: Day Book
+description: 'Daily cash and Mobile Money day book for a small seller: opening balance, sales, receipts, payments, owner draws, closing count and variance, closed every day. Use when a shop or bakery needs a simple daily record that ties cash, wallet and sales together. Not for monthly statements (use bookkeeping) or inventory management.'
+category: Recherche et écriture
+include_in_prompt: true

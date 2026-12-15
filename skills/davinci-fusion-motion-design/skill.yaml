@@ -1,0 +1,5 @@
+name: davinci-fusion-motion-design
+title: "DaVinci Fusion — motion design nodal (alternative After Effects)"
+description: "Use when: créer titres animés Text+, cartes glassmorphism, lower thirds, keying Delta Keyer, tracking planaire, particules ou 3D dans la page Fusion gratuite de DaVinci Resolve, synchronisés à une voix off, comme alternative nodale à After Effects sur un PC adapté. Not for: pilotage Python de Resolve Studio (skill davinci-resolve), étalonnage seul (resolve-color-grade), rendu sur la machine Muse sans GPU (Natron/Remotion/Blender y sont les voies testées), ni effets Studio (IA Neural Engine, camera tracker, réduction de bruit) promis en gratuit."
+category: Motion design et animation
+include_in_prompt: true

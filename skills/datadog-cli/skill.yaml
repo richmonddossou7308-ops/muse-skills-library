@@ -1,0 +1,7 @@
+name: datadog-cli
+title: Datadog Cli
+description: Datadog CLI for searching logs, querying metrics, tracing requests, and
+  managing dashboards. Use this when debugging production issues or working with Datadog
+  observability.
+category: Développement logiciel
+include_in_prompt: true

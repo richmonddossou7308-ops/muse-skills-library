@@ -1,0 +1,7 @@
+name: data-table-formatter
+title: Data Table Formatter
+description: Formats raw or messy data into a clean, publication-ready table with
+  appropriate headers, sorted rows, consistent number formatting, and a source note
+  — ready to drop into an article, report, or web page.
+category: Données et analyse
+include_in_prompt: true

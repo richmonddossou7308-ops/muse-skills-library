@@ -1,0 +1,10 @@
+name: day-hour-performance-breakdown
+title: Day Hour Performance Breakdown
+description: Finds the days of week and hours of day where Google Ads and Meta convert
+  well or badly, from day and hour segmented exports, and recommends ad schedule bid
+  adjustments with the spend and conversions at stake. Use when asked about dayparting,
+  the best time to run ads, whether to cut nights or weekends, or how to set an ad
+  schedule. Not for location splits (use geo-performance-analysis), device splits
+  (use device-performance-split) or a one-day spike (use anomaly-detection).
+category: Marketing et vente
+include_in_prompt: true

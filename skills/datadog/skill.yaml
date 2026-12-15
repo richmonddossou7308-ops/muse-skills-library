@@ -1,0 +1,7 @@
+name: datadog
+title: Datadog
+description: Implement Datadog monitoring and APM for infrastructure and applications.
+  Configure agents, create dashboards, set up alerts, and implement distributed tracing.
+  Use when implementing enterprise monitoring, APM, or unifie
+category: IA et agents
+include_in_prompt: true

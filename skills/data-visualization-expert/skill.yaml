@@ -1,0 +1,5 @@
+name: data-visualization-expert
+title: Data Visualization Expert
+description: "Expert guide for data visualization, charts, and dashboards using D3.js, Recharts, Chart.js, Nivo, Tremor, and ECharts. Use when building analytics dashboards or admin panels with charts, creating line/bar/pie/scatter/heatmap/treemap visualizations, implementing real-time updating charts, choosing a charting library, or optimizing chart performance with large datasets (10K+ points). Not for static infographics or 3D spatial visualization."
+category: Données et analyse
+include_in_prompt: true

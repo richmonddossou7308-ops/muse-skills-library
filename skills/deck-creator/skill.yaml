@@ -1,0 +1,5 @@
+name: deck-creator
+title: Deck Creator
+description: "Create presentations and slide decks from content, requirements, or ideas. Use when someone asks to make a presentation, create slides, build a deck, or wants to present information visually. Supports pitch decks, status updates, technical overviews, and training materials. Not for written reports or analyzing an existing presentation."
+category: Business et productivité
+include_in_prompt: true

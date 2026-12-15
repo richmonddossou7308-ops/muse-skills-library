@@ -1,0 +1,7 @@
+name: database-optimization
+title: Database Optimization
+description: Query optimization, indexing strategies, and database performance tuning
+  for PostgreSQL and MySQL. Use when working on this backend/API/database/language
+  area; do not use for unrelated frontend, DevOps, or testing-only tasks.
+category: Développement logiciel
+include_in_prompt: true

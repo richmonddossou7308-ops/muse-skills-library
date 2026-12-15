@@ -1,0 +1,5 @@
+name: deno-deploy
+title: Deno Deploy
+description: "Use when deploying Deno apps to production, asking about Deno Deploy, or working with `deno deploy` CLI commands. Covers deployment workflows, environment variables, KV database access, custom domains, the --tunnel flag for local development, and the `deno deploy` command reference."
+category: Développement logiciel
+include_in_prompt: true

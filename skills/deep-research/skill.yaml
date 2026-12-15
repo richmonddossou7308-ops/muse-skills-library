@@ -1,0 +1,5 @@
+name: deep-research
+title: Deep Research
+description: "Recherche autonome en plusieurs étapes avec l'agent Google Gemini Deep Research : analyses de marché, veille concurrentielle, revues de littérature, due diligence — rapports détaillés et cités."
+category: Recherche et écriture
+include_in_prompt: true

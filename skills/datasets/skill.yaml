@@ -1,0 +1,7 @@
+name: datasets
+title: Datasets
+description: Load, transform, split, stream, cache, or export data with Hugging Face
+  Datasets. Use for Dataset/DatasetDict/IterableDataset workflows and their schema,
+  batching, or reproducibility issues.
+category: Données et analyse
+include_in_prompt: true

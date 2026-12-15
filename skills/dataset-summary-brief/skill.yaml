@@ -1,0 +1,7 @@
+name: dataset-summary-brief
+title: Dataset Summary Brief
+description: Produces a structured summary of what a dataset contains, what it covers,
+  what its limitations are, and what story angles it could plausibly support — written
+  as a briefing document for a journalist or editor.
+category: Données et analyse
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: decision-maker
+title: Decision Maker
+description: Use this skill when you face a complex or high-stakes decision and need a structured framework to evaluate options objectively. Ideal for career choices, product prioritization, vendor selection, or any multi-criteria trade-off. Not for trivial daily decisions or situations that require licensed professional advice.
+category: Business et productivité
+include_in_prompt: true

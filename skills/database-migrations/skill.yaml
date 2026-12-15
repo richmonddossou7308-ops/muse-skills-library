@@ -1,0 +1,7 @@
+name: database-migrations
+title: Database Migrations
+description: 'Safe, reversible database migration patterns: forward-only production
+  changes, expand-contract zero-downtime renames, concurrent indexes, batched backfills,
+  and per-tool workflows for PostgreSQL, Prisma, Drizzle, Kysely,'
+category: Développement logiciel
+include_in_prompt: true

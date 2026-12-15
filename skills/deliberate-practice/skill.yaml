@@ -1,0 +1,8 @@
+name: deliberate-practice
+title: Deliberate Practice
+description: Designs and runs edge-of-ability practice drills (kata, roleplay, constraint exercise) with
+  immediate gap-naming feedback, raising difficulty only on demonstrated competence. Use when the user
+  wants to get better at a performable skill and rehearse with the assistant as opponent/environment.
+  Not for critiquing a finished piece of work or for memorizing facts (use spaced-retrieval-learning).
+category: Éducation et formation
+include_in_prompt: true

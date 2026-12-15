@@ -1,0 +1,5 @@
+name: deck-generator
+title: Deck Generator
+description: 'Generate AI-powered slide decks with consistent visual styles in minutes. Image generation and Google Slides builder.'
+category: Business et productivité
+include_in_prompt: true

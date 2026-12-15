@@ -1,0 +1,6 @@
+name: dependabot
+title: Dependabot
+description: Comprehensive guide for configuring and managing GitHub Dependabot. Use
+  this skill when
+category: Développement logiciel
+include_in_prompt: true

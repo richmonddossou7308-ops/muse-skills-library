@@ -1,0 +1,7 @@
+name: data-vault-2
+title: Data Vault 2.0
+description: 'Data Vault 2.0 modeling: Hubs, Links, Satellites, PIT/bridge tables, hash keys, insert-only
+  load patterns and Information Marts. Use when designing an auditable raw/business vault warehouse. Not
+  for Kimball star schemas (use kimball-data-modeling).'
+category: Données et analyse
+include_in_prompt: true

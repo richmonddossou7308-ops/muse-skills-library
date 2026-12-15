@@ -1,0 +1,8 @@
+name: dbt-macros
+title: dbt Macros
+description: 'dbt Jinja macros: authoring, context variables, run_query, adapter.dispatch cross-database
+  macros, generate_schema_name, hooks, custom materializations and dbt-utils patterns. Use when writing
+  or debugging dbt macros and Jinja in models. Not for running dbt commands (use running-dbt-commands)
+  or semantic layer (use building-dbt-semantic-layer).'
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: deep-reader
+title: Deep Reader
+description: Read, study, and answer questions about long books and papers without
+  loading the whole text into one context window, keeping page-anchored notes as a
+  reusable workspace.
+category: Recherche et écriture
+include_in_prompt: true

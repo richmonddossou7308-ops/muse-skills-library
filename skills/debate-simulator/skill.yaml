@@ -1,0 +1,8 @@
+name: debate-simulator
+title: Debate Simulator
+description: Spin up 2-3 expert personas to debate any topic from different angles, with opening statements,
+  rebuttals, cross-examination and closing arguments. Use when running a structured multi-persona debate
+  to explore a topic, prepare arguments, or practise rebuttal. Not for writing a one-sided essay or checking
+  factual claims.
+category: Recherche et écriture
+include_in_prompt: true

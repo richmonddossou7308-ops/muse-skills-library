@@ -1,0 +1,8 @@
+name: debate-summary-writer
+title: Debate Summary Writer
+description: Produces a structured, neutral summary of an ongoing public debate or
+  controversy — mapping the major positions, the evidence each side draws on, and
+  the key points of genuine disagreement — so a journalist can cover the story without
+  inadvertently taking a side.
+category: Recherche et écriture
+include_in_prompt: true

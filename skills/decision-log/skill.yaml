@@ -1,0 +1,5 @@
+name: decision-log
+title: Decision Log
+description: Capture a decision in ADR (Architecture Decision Record) format — context, options considered, decision, consequences. Use when the user says 'log this decision', 'record this decision', 'decision log', 'ADR', 'capture decision', or wants to document a significant choice for future reference.
+category: Business et productivité
+include_in_prompt: true

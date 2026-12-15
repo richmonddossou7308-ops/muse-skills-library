@@ -1,0 +1,5 @@
+name: debug-execution
+title: Debug Execution
+description: Diagnose an n8n workflow that failed, produced the wrong result, or stopped running. Use for execution errors, unexpected output, intermittent failures, and workflow repairs.
+category: Développement logiciel
+include_in_prompt: true

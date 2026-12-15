@@ -1,0 +1,8 @@
+name: deep-learning-book
+title: Deep Learning Book
+description: Use when studying or applying Goodfellow, Bengio and Courville's Deep
+  Learning, or asking if its advice still holds. Indexes all 20 chapters with a 2016-to-2026
+  delta, plans reading paths with reading_path_planner.py and diagnoses training failures
+  with training_diagnostics.py.
+category: IA et agents
+include_in_prompt: true

@@ -1,0 +1,6 @@
+name: database-schema-designer
+title: Database Schema Designer
+description: Use when asked for an ERD, table relationships, normalization or a schema
+  migration plan. Produces the ERD and normalized DDL with migration steps.
+category: Développement logiciel
+include_in_prompt: true

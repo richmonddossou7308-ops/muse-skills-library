@@ -1,0 +1,5 @@
+name: data-visualization
+title: Data Visualization
+description: Create effective data visualizations with Python (matplotlib, seaborn, plotly) — chart choice, design, accessibility.
+category: Données et analyse
+include_in_prompt: true

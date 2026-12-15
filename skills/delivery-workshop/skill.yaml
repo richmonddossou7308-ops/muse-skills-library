@@ -1,0 +1,5 @@
+name: delivery-workshop
+title: Delivery Workshop
+description: 'Design hands-on training workshops: intensive practice, collaborative problem-solving, peer learning, facilitated activities and coaching. Use when planning a practical workshop, lab session or professional training day. Not for generic meeting facilitation (use workshop-facilitation) or self-paced e-learning (use delivery-self-paced).'
+category: Business et productivité
+include_in_prompt: true

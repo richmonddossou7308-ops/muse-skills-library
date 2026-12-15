@@ -1,0 +1,6 @@
+name: deep-live-cam-face-swap
+title: Deep-Live-Cam temps réel
+description: >-
+  Use when: swap webcam/vidéo/image en une photo, maintenu, avec mouth mask et face mapping multi-personnes. Not for: un usage commercial reposant sur inswapper sans licence, ou contourner son filtre de contenu. Consentement obligatoire: uniquement soi-même, personnages fictifs/IA, ou personnes avec consentement documenté; rejeter usurpation, contournement de détection et suppression de filigrane d'autrui.
+category: Vidéo et cinéma
+include_in_prompt: true

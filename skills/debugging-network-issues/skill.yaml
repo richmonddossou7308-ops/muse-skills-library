@@ -1,0 +1,7 @@
+name: debugging-network-issues
+title: Debugging Network Issues
+description: Investigates network, streaming and protocol failures with falsification-first
+  layered experiments, the general fallback for unknown root causes. Use for ECONNRESET
+  / RST_STREAM / SSE stalls, CDN/CGNAT timeouts or certif
+category: Développement logiciel
+include_in_prompt: true

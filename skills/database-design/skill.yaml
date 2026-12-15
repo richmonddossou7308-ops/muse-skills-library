@@ -1,0 +1,6 @@
+name: database-design
+title: Database Design
+description: Database design principles and decision-making. Schema design, indexing
+  strategy, ORM selection, serverless databases.
+category: Design et image
+include_in_prompt: true

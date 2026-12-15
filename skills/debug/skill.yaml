@@ -1,0 +1,5 @@
+name: debug
+title: Debug
+description: Structured debugging session — reproduce, isolate, diagnose, and fix.
+category: Développement logiciel
+include_in_prompt: true

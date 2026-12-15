@@ -1,0 +1,7 @@
+name: deliverability-qa
+title: Deliverability Qa
+description: One-time pre-flight snapshot before a send — authentication, domain/IP
+  reputation, inbox placement, a spam-content/link/render scan, and point-in-time
+  list hygiene — delivered as a per-qualified-item Pass/Partial/Fail/Un
+category: Marketing et vente
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: data-warehouse-experimentation
+title: Data Warehouse Experimentation
+description: Running experiments out of the data warehouse instead of via dedicated experiment platforms.
+category: Données et analyse
+include_in_prompt: true

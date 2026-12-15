@@ -1,0 +1,6 @@
+name: decide
+title: decide
+description: Use for /c-level-agents:decide, or right after the founder approves a
+  boardroom memo, to log it as a durable decision.
+category: IA et agents
+include_in_prompt: true

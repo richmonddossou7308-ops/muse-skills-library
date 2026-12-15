@@ -1,0 +1,7 @@
+name: demographic-data-brief
+title: Demographic Data Brief
+description: Produces a concise, journalist-ready profile of the population structure,
+  trends, and key demographic characteristics of a specified region, city, country,
+  or community — ready to use as background for a story or segment.
+category: Données et analyse
+include_in_prompt: true

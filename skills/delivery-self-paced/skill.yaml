@@ -1,0 +1,5 @@
+name: delivery-self-paced
+title: Delivery Self-Paced
+description: 'Instructional design for self-paced/asynchronous learning: chunking, motivation, progress tracking, async feedback and autonomy support. Use when designing an online course, MOOC module or independent-study path learners take at their own pace. Not for live classroom delivery (use delivery-classroom) or tutoring one learner.'
+category: Éducation et formation
+include_in_prompt: true

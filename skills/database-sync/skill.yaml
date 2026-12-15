@@ -1,0 +1,5 @@
+name: database-sync
+title: "Database Sync"
+description: "Automate database synchronization, replication, migration, and cross-platform data integration"
+category: Développement logiciel
+include_in_prompt: true

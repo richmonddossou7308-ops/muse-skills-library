@@ -1,0 +1,5 @@
+name: dcf-valuation
+title: "CLAUDE OFFICE SKILL - DCF Valuation"
+description: "Build Discounted Cash Flow (DCF) valuation models. Calculate intrinsic value with customizable assumptions. Generate professional valuation reports."
+category: Business et productivité
+include_in_prompt: true

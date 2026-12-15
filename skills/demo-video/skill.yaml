@@ -1,0 +1,7 @@
+name: demo-video
+title: Demo Video
+description: Use when asked for a demo video, product walkthrough, feature showcase
+  or GIF from screenshots or scene descriptions. Orchestrates playwright, ffmpeg and
+  edge-tts to render it.
+category: Vidéo et cinéma
+include_in_prompt: true

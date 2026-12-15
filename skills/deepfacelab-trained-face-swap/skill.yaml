@@ -1,0 +1,6 @@
+name: deepfacelab-trained-face-swap
+title: DeepFaceLab modèle entraîné
+description: >-
+  Use when: la plus haute qualité sur une paire d'identités précise, avec entraînement dédié et contrôle fin extraction/alignement/conversion. Not for: un swap one-shot rapide ou un nouveau projet sans accepter un dépôt archivé. Consentement obligatoire: uniquement soi-même, personnages fictifs/IA, ou personnes avec consentement documenté; rejeter usurpation, contournement de détection et suppression de filigrane d'autrui.
+category: Vidéo et cinéma
+include_in_prompt: true

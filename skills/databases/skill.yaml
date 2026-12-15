@@ -1,0 +1,6 @@
+name: databases
+title: Databases
+description: Work with MongoDB (document database, BSON documents, aggregation pipelines,
+  Atlas cloud) and PostgreSQL (relational database, SQL queries, psql CLI, pgAdmin).
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: deal-review
+title: Deal Review
+description: Deep-dive on a single opportunity - signal-adjusted health score, risks, gaps in qualification, and recommended next actions.
+category: Business et productivité
+include_in_prompt: true

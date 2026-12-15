@@ -1,0 +1,5 @@
+name: deepfake-detection-triage-evidence
+title: Deepfake Detection Triage and Evidence
+description: "Triage suspected manipulated face, voice or video media with layered evidence: provenance, watermark checks, source tracing, detector scores and human review, reporting uncertainty without false certainty. Use when assessing suspicious synthetic media for a client, newsroom or platform report. Not for evading detection or accusing a person from a single score."
+category: Vidéo et cinéma
+include_in_prompt: true

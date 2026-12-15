@@ -1,0 +1,9 @@
+name: datacommons-client
+title: Datacommons Client
+description: Work with Data Commons, a platform providing programmatic access to public
+  statistical data from global sources. Use this skill when working with demographic
+  data, economic indicators, health statistics, environmental data, or any public
+  datasets available through Data Commons. Applicable for querying population statistics,
+  GDP figures, unemployment rates, disease prevalence, geographic entity res
+category: Développement logiciel
+include_in_prompt: true

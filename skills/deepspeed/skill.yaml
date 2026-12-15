@@ -1,0 +1,7 @@
+name: deepspeed
+title: Deepspeed
+description: Configure or debug DeepSpeed engines, ZeRO stages, offloading, mixed
+  precision, checkpointing, or a supported Transformers/Accelerate integration. Use
+  for an actual DeepSpeed workload.
+category: Développement logiciel
+include_in_prompt: true

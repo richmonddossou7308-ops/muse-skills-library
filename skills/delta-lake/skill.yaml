@@ -1,0 +1,7 @@
+name: delta-lake
+title: Delta Lake
+description: 'Delta Lake tables: DDL/DML, MERGE upsert/SCD2/CDC patterns, schema evolution, OPTIMIZE/Z-ORDER,
+  VACUUM, time travel, clones and Change Data Feed. Use when creating, merging into or maintaining Delta
+  tables. Not for Iceberg catalog/table ops (use iceberg) or lakehouse layer design (use medallion-architecture).'
+category: Données et analyse
+include_in_prompt: true

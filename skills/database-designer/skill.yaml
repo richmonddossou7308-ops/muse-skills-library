@@ -1,0 +1,7 @@
+name: database-designer
+title: Database Designer
+description: 'Design a database schema: tables, relationships, indexes, normalization,
+  SQL vs NoSQL, migration plans. Use whenever the user asks how to structure their
+  data, which database to pick, or before writing DDL.'
+category: Développement logiciel
+include_in_prompt: true
