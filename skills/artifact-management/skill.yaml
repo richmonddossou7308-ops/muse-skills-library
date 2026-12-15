@@ -1,0 +1,7 @@
+name: artifact-management
+title: Artifact Management
+description: Versions, stores, and promotes build outputs — registries, immutability,
+  build-once-promote-many, retention and garbage collection, and provenance metadata.
+  Use this whenever the user sets up an artifact or container reg
+category: Business et productivité
+include_in_prompt: true

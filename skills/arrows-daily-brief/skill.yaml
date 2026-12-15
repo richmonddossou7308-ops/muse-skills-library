@@ -1,0 +1,5 @@
+name: arrows-daily-brief
+title: Arrows Daily Brief
+description: 'Arrows daily brief. A short read for the start of the day, built for a phone: what to do first, what changed since yesterday (new replies, stage changes), today''s calls with deal context, messages waiting on a reply, deals at risk, and open time. Sales leaders also get a line per rep. Pulls calendar, CRM, call recordings, email and chat, and uses the person''s sales profile. Use whenever someone says ''Run my Arrows daily brief'', asks what''s on today, what they missed overnight, what needs them this morning, or wants a rundown of their day and pipeline. Not for a generic calendar agenda without sales deals.'
+category: Marketing et vente
+include_in_prompt: true

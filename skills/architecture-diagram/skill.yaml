@@ -1,0 +1,5 @@
+name: architecture-diagram
+title: Architecture Diagram
+description: Generate dark-themed SVG architecture, cloud and infrastructure diagrams as standalone HTML, no API keys or rendering libraries. Use when asked for a system/cloud architecture diagram. Not for animated dataviz (use d3-animated-data-visualization) or freehand sketch diagrams.
+category: Design et image
+include_in_prompt: true

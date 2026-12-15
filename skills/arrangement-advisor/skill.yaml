@@ -1,0 +1,5 @@
+name: arrangement-advisor
+title: Arrangement Advisor
+description: 'Advises on arrangement: what plays in each section, builds and drops, ear candy, counter-melodies, and fixing a song that feels static or crowded. Use when a track feels repetitive, flat, too busy or too empty, or when the user asks how to arrange a demo into a full production. Not for choosing instruments (instrument-selector) or mix settings (mixing-feedback).'
+category: Musique et audio
+include_in_prompt: true

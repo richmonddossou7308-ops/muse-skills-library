@@ -1,0 +1,5 @@
+name: arize-instrumentation
+title: Arize Instrumentation
+description: 'name: arize-instrumentation'
+category: IA et agents
+include_in_prompt: true

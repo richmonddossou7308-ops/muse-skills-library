@@ -1,0 +1,5 @@
+name: arrows-weekly-pipeline-review
+title: Arrows Weekly Pipeline Review
+description: 'Weekly pipeline review from Sales Skills by Arrows. Scans every open deal in the CRM, cross-checks email, calls and calendar for real activity, and builds a visual one-page report: what needs attention this week, what''s closing, what''s at risk and why, and the pipeline by stage. Sales leaders get a rollup by rep. Ready to share before a 1:1 or team pipeline meeting, and can run itself every Monday. Use this whenever someone says ''Run my weekly pipeline review'', ''show me my pipeline'', ''review my team''s pipeline'', asks what''s closing or at risk across their deals, or wants a pipeline summary for a 1:1, forecast call or team meeting. Not for designing pipeline stages from scratch (use pipeline-management).'
+category: Marketing et vente
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: architecture-optimization
+title: Architecture Optimization
+description: Guided journey from a working codebase grown slow and tangled to one
+  measurably fast, cleanly bounded, and readable. Orchestrates eight skills phase
+  by phase - working-with-legacy-code, clean-architecture, software-desig
+category: Développement logiciel
+include_in_prompt: true

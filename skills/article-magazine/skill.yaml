@@ -1,0 +1,6 @@
+name: article-magazine
+title: Article Magazine
+description: Huashu / huashu-md-html-inspired magazine article layout for turning
+  Markdown or notes into a polished long-form HTML essay.
+category: Développement logiciel
+include_in_prompt: true

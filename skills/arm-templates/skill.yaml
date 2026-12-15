@@ -1,0 +1,6 @@
+name: arm-templates
+title: Arm Templates
+description: Deploy Azure resources with ARM templates and Bicep. Create modular deployments
+  and manage dependencies. Use when deploying Azure-native IaC.
+category: Développement logiciel
+include_in_prompt: true

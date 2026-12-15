@@ -1,0 +1,6 @@
+name: argocd
+title: Argo CD
+description: Deploy Kubernetes apps declaratively with Argo CD applications and projects. Use when tasks
+  mention argocd, Argo CD, argocd app sync, Application CRD, AppProject, or GitOps with Argo CD.
+category: Développement logiciel
+include_in_prompt: true

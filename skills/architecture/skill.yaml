@@ -1,0 +1,5 @@
+name: architecture
+title: Architecture
+description: Create or evaluate an architecture decision record (ADR).
+category: Business et productivité
+include_in_prompt: true

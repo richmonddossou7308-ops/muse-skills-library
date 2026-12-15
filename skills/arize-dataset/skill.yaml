@@ -1,0 +1,7 @@
+name: arize-dataset
+title: Arize Dataset
+description: 'description: Creates, manages, and queries Arize datasets and examples.
+  Covers dataset CRUD, appending examples, exporting data, and file-based dataset
+  creation using the ax CLI. Use when the user needs test data, evalua'
+category: Données et analyse
+include_in_prompt: true

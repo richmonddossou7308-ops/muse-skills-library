@@ -1,0 +1,5 @@
+name: ascii-video
+title: ASCII Video
+description: Convert video, audio, images or generative input into colored ASCII MP4/GIF with audio-reactive and shader effects. Use when asked for ASCII/text-art/terminal-style video or matrix effects. Not for normal video editing or photoreal output.
+category: Vidéo et cinéma
+include_in_prompt: true

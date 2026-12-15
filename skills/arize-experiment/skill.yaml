@@ -1,0 +1,5 @@
+name: arize-experiment
+title: Arize Experiment
+description: 'name: arize-experiment'
+category: Données et analyse
+include_in_prompt: true

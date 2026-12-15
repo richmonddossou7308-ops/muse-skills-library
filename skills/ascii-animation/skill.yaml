@@ -1,0 +1,5 @@
+name: ascii-animation
+title: ASCII Animation
+description: 'Use for ASCII animation, terminal/CLI intros or loaders, image/video-to-ASCII conversion, ASCII post-effects on canvas/Three.js, retro text-character motion, and brightness-ramp character animation. Not for regular typography or text layout.'
+category: Motion design et animation
+include_in_prompt: true

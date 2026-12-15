@@ -1,0 +1,5 @@
+name: archivage-prompts-seeds-reproductibilite
+title: "Archivage prompts, seeds et réglages : reproductibilité"
+description: "Use when archiving generation settings (prompt, seed, sampler, steps, CFG, model file, quantization) so an image or series can be reproduced or audited. Not for prompt engineering itself."
+category: Design et image
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: arquiteto-de-empresa
+title: Arquiteto De Empresa
+description: Use when a founder wants to document or design a whole company as version-controlled
+  markdown (company as code, a company wiki agents can read, an OKF bundle). Runs
+  a 12-phase interview, scaffolds with scaffold_bundle.py
+category: IA et agents
+include_in_prompt: true

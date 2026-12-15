@@ -1,0 +1,8 @@
+name: ask-for-recommendation
+title: Ask for Recommendation — lettre de recommandation
+description: 'Gets recommendation letters asked for properly: picks recommenders who saw real work, builds
+  a one-page brag sheet of verifiable facts, and workshops the ask in the student''s own words. Use when
+  asked who should I ask, help me ask my teacher, or an application requires letters. Not for writing
+  the letter as the recommender.'
+category: Éducation et formation
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: archival-footage-brief
+title: Archival Footage Brief
+description: Produces a detailed brief for archive research, specifying the historical
+  footage, photographs, documents, or audio needed for a documentary and identifying
+  the most likely sources to find them.
+category: Vidéo et cinéma
+include_in_prompt: true

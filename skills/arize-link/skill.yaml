@@ -1,0 +1,7 @@
+name: arize-link
+title: Arize Link
+description: 'description: Generates deep links to the Arize UI for traces, spans,
+  sessions, datasets, labeling queues, evaluators, and annotation configs. Produces
+  clickable URLs for sharing Arize resources with team members. Use whe'
+category: Données et analyse
+include_in_prompt: true

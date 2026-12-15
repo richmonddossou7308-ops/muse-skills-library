@@ -1,0 +1,6 @@
+name: article-translator
+title: Article Translator
+description: Translates a news or feature article from one language to another, preserving
+  journalistic register, factual precision, and the editorial voice of the original.
+category: Recherche et écriture
+include_in_prompt: true

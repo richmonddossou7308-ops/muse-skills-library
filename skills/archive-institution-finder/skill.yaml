@@ -1,0 +1,7 @@
+name: archive-institution-finder
+title: Archive Institution Finder
+description: Identifies which museums, national archives, libraries, film institutes,
+  or specialist collections are most likely to hold historical material relevant to
+  your story or documentary subject.
+category: Vidéo et cinéma
+include_in_prompt: true

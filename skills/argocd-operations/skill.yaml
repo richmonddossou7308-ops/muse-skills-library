@@ -1,0 +1,7 @@
+name: argocd-operations
+title: Argocd Operations
+description: Covers running Argo CD day to day — structuring app-of-apps, choosing
+  sync policies and waves, reading health versus sync status correctly, and unsticking
+  a degraded or hung Application. Use this whenever the user mentio
+category: Business et productivité
+include_in_prompt: true

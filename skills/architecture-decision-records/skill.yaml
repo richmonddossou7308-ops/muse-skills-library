@@ -1,0 +1,7 @@
+name: architecture-decision-records
+title: Architecture Decision Records
+description: Capture architectural decisions as numbered ADR markdown files in docs/adr/
+  with context, alternatives considered, consequences, and an index README. Use when
+  the user says 'record this decision' or 'ADR this', chooses b
+category: Business et productivité
+include_in_prompt: true
