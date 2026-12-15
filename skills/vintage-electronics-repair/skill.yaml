@@ -1,0 +1,5 @@
+name: vintage-electronics-repair
+title: Vintage Electronics Repair
+description: '"Evergreen method for restoring and repairing vintage consumer electronics: triage and diagnosis order (mechanical and contact faults before electronic), service manuals, isolating variables, evaluating and shipping used units; safety reasoning and when to stop (mains, stored charge, valves, CRT and high voltage, fumes, batteries, lasers); tape transports (cassette, reel, DAT, ADAT, DCC, cartridges, VCRs: belts, rollers, gears, heads, alignment); power supplies, electrolytic capacitors and failing parts; turntables, amplifiers, mixers, valve gear, speakers; analog video, capture and CRT sets; retrocomputers, backup batteries, storage, old servers; instruments, 3D printing and laser for parts. Use when the user wants to diagnose, restore, buy, ship or reason about old audio, video or computer hardware. Gives method and caveats, not a safety guarantee; high voltage and CRT work go to a qualified technician." allowed-tools: - Read - Grep argument-hint: [device type, symptom, repair step, safety question, or chapter number]'
+category: Vidéo et cinéma
+include_in_prompt: true

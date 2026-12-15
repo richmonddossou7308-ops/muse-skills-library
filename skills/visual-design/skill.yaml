@@ -1,0 +1,5 @@
+name: visual-design
+title: "Visual Design"
+description: "Use when auditing or choosing how a UI, screen, or page looks — colour palette, typography, spacing, cards, buttons, icons, imagery, dark mode — or when it looks generic, flat, cluttered, dated, or inconsistent, or should look premium or modern. Picks a visual direction as tokens for web, Apple plat"
+category: Design et image
+include_in_prompt: true

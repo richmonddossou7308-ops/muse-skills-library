@@ -1,0 +1,5 @@
+name: vidnavigator-api
+title: VidNavigator API
+description: 'Write code using the VidNavigator API/SDKs (API key required, not connected): video transcripts, summaries, structured extraction, YouTube/TikTok search and live transcription. Use when building an app/script/pipeline needing social-video data or code imports vidnavigator. Not for directly searching or watching videos (use vidnavigator-search).'
+category: Développement logiciel
+include_in_prompt: true

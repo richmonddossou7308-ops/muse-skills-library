@@ -1,0 +1,5 @@
+name: vidou-gratuit-basse-resolution-vigilance
+title: "Vidou.ai gratuit : sans connexion mais basse résolution 16:9, hors chaîne"
+description: "Use when evaluating Vidou.ai's free no-login image-to-video tool and explaining why its low-resolution 16:9 5-second output cannot enter the 720x1280 deliverable chain. Not for generating deliverable vertical 720p clips, and not to be confused with Vidu by Shengshu."
+category: Vidéo et cinéma
+include_in_prompt: true

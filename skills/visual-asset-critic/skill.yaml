@@ -1,0 +1,7 @@
+name: visual-asset-critic
+title: Visual Asset Critic
+description: Critique a generated image against its source storyboard shot and prompt,
+  producing revision notes. Use when the user has generated an image and wants feedback
+  before committing. Triggers on "does this match the brief", "review this rend...
+category: Vidéo et cinéma
+include_in_prompt: true

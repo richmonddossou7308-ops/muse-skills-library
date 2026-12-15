@@ -1,0 +1,14 @@
+name: viral-video-script
+title: Viral Video Script
+description: Write short-form video scripts / dialogue that follow Tuan Le's "3 billion
+  views" viral formula — the six psychological principles (familiarity / format-steal,
+  curiosity-gap hook, identity over product via the Means-End Chain, the credential
+  / authority shortcut, built-in shareability, and the Hook→Problem→Story→Payoff story
+  skeleton with fast cuts + captions). Produces a beat sheet (JSON), a shooting script
+  (Markdown) and a clean narration track (txt) ready to feed voice-clone / avatar-reel-composer.
+  Use when the user wants to write a script, dialogue, hook, or voice-over for a reel
+  / short / TikTok, make a brand or product go viral, repurpose a boring product into
+  engaging content, or mentions "guion", "guión", "script para un reel", "diálogo",
+  "hook viral", "voz en off", or the viral / psychology content formula.
+category: Vidéo et cinéma
+include_in_prompt: true

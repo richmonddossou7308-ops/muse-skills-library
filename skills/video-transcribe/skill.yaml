@@ -1,0 +1,11 @@
+name: video-transcribe
+title: Video Transcribe
+description: Download a single video by URL (Instagram reel/post, or any yt-dlp-supported
+  link) and transcribe its spoken audio to text with faster-whisper — or transcribe
+  a local media file. Writes plain text, an SRT subtitle file, and a JSON with per-segment
+  timecodes. Uses yt-dlp for download and faster-whisper (default `small`, CPU/int8)
+  for transcription. Use when the user wants the spoken text / transcript / subtitles
+  of an Instagram reel or other video, wants to turn a reel's audio into a script,
+  or wants to transcribe a local audio/video file.
+category: Vidéo et cinéma
+include_in_prompt: true

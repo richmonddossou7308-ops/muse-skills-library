@@ -1,0 +1,11 @@
+name: video-transcode
+title: Video Transcode
+description: Video transcoding and codec conversion using FFmpeg with GPU acceleration. Converts between
+  H.264, H.265, AV1, VP9, ProRes, and DNxHR. Handles compression, quality optimization, two-pass encoding,
+  container remuxing, and batch processing. Use when user says "convert", "transcode", "compress", "encode",
+  "change format", "h264", "h265", "hevc", "av1", "prores", "mkv to mp4", "reduce file size", "remux",
+  "make smaller", "file too big", "shrink video", "smaller file", "video too large", "reduce quality",
+  or "change codec". Also trigger when user describes needing a video in a different format or wanting
+  to reduce file size for email, upload, or storage.
+category: Vidéo et cinéma
+include_in_prompt: true

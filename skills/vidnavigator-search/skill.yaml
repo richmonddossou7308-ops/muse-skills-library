@@ -1,0 +1,5 @@
+name: vidnavigator-search
+title: VidNavigator Search
+description: 'Search online videos via VidNavigator (API key required, not connected): TikTok by keyword/account, YouTube results/channel videos, and the exact passage matching a claim. Use when asked to find/trending videos on TikTok or YouTube or video sources for a statement. Not for a spreadsheet from many videos (use video-dataset) or live broadcasts (use tiktok-live/youtube-live).'
+category: Vidéo et cinéma
+include_in_prompt: true

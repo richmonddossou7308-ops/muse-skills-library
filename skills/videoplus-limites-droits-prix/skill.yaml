@@ -1,0 +1,5 @@
+name: videoplus-limites-droits-prix
+title: "VideoPlus limites, droits commerciaux, prix et privacy"
+description: "Use when checking VideoPlus.ai free-versus-paid limits, commercial-use rights, pricing, privacy and upload risks before using a clip in client or monetized work. Not for generating clips or for paid-plan purchase decisions without explicit user agreement."
+category: Vidéo et cinéma
+include_in_prompt: true

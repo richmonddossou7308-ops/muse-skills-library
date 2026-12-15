@@ -1,0 +1,7 @@
+name: viral-hook-reels-skill
+title: Viral Hook Reels Skill
+description: 'Make short hook-breakdown reels from a viral video link: replay the
+  opening, explain why it worked with an AI voice, word-timed captions, replays and
+  number cards (frontmatter name: hook-reel).'
+category: Vidéo et cinéma
+include_in_prompt: true

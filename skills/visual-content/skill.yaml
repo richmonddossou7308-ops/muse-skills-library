@@ -1,0 +1,5 @@
+name: visual-content
+title: Visual Content
+description: 'Plan cross-channel visual systems for web, social and email: UI annotations, comparison diagrams, carousels, aspect ratios and safe zones. Use when one visual idea must adapt cleanly across formats. Not for one-off social creative production (use social-creative-designer) or web UI design.'
+category: Recherche et écriture
+include_in_prompt: true

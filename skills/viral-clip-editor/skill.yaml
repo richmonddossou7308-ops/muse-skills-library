@@ -1,0 +1,5 @@
+name: viral-clip-editor
+title: Viral Clip Editor
+description: 'Turn long-form video into viral-ready vertical clips or one stitched recap: transcript-first clip selection, smart crop, word-synced captions, transitions, URL or local source. Use for clip maker, highlight/recap reel, podcast clips with smart crop. Not for rubric-scored shorts with posting plan (use video-to-shorts-skill) or a single talking-head edit (use short-editing).'
+category: Vidéo et cinéma
+include_in_prompt: true

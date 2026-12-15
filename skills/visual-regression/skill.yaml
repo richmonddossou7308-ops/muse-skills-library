@@ -1,0 +1,5 @@
+name: visual-regression
+title: "Visual Regression - captures et diffs classés"
+description: "Visual regression testing with Playwright screenshot walkthroughs and release-time comparison. Use after user-facing UI changes, before releases, or when QA is a bottleneck and human review must be prioritised. Requires Playwright; complements accessibility and performance checks."
+category: Design et image
+include_in_prompt: true

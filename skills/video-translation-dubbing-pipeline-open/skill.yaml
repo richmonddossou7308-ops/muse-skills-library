@@ -1,0 +1,5 @@
+name: "video-translation-dubbing-pipeline-open"
+title: "Full Video Translation and Dubbing Pipeline (Open)"
+description: "Complete open video localization: Whisper transcription, translation, duration adaptation, cloned or neutral voice, lip-sync and subtitles, watermark-free. Use when translating an existing talking video into French or another language end to end. Not for certified legal translation or dubbing a person without rights."
+category: Vidéo et cinéma
+include_in_prompt: true

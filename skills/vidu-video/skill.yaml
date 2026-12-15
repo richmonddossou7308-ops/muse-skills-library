@@ -1,0 +1,5 @@
+name: vidu-video
+title: Vidu Video Generation
+description: Generate short AI videos with Vidu, including reference-to-video and image-to-video workflows for character/subject consistency. Use when Vidu is named or multi-reference consistency is the deciding feature. Not for long-form generation in one pass or unconsented likeness use.
+category: Vidéo et cinéma
+include_in_prompt: true

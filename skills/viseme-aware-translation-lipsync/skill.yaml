@@ -1,0 +1,5 @@
+name: viseme-aware-translation-lipsync
+title: "Traduction adaptée lip-sync : visèmes et articulation visible"
+description: "Use when close-up lip-sync needs translation choices matching visible mouth shapes. Not for off-screen narration or animated characters without realistic lips."
+category: Recherche et écriture
+include_in_prompt: true

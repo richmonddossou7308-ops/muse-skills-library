@@ -1,0 +1,5 @@
+name: viral-breakdown
+title: "Viral Breakdown"
+description: "Researches a creator's niche: finds the creators actually winning, computes each creator's baseline views and keeps only videos that beat it by 3x or more, breaks down why each outlier worked from its transcript, adapts the best ideas in..."
+category: Réseaux sociaux
+include_in_prompt: true

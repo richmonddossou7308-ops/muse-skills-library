@@ -1,0 +1,5 @@
+name: "virtual-presenter-pipeline-open"
+title: "Virtual Presenter Pipeline (Open, Watermark-Free)"
+description: "End-to-end open pipeline replacing HeyGen/Synthesia: script to voice to animated presenter to scene, subtitles and 720p export without watermark. Use when building a presenter video from a script with free/open tools. Not for paid SaaS avatar libraries or impersonating a real person without consent."
+category: Motion design et animation
+include_in_prompt: true

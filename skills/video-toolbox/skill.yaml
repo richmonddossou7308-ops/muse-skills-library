@@ -1,0 +1,5 @@
+name: video-toolbox
+title: "Video Toolbox"
+description: "Build and edit video from a prompt - storyboard, AI images or stock footage, TTS voiceover, Ken Burns motion with focus zoom, callout annotations, typography cards, music with ducking, subtitles, ffmpeg render, CapCut draft export, Premiere Pro / DaVinci Resolve / VEGAS Pro project export. Also finds and downloads photos, music and sfx, and can look at frames and listen to audio to verify results. Use for any request about making, cutting, voicing, subtitling, reframing or assembling video and audio files. Use when the task matches video-toolbox in video editing/post-production. Not for unrelated generation or publishing tasks."
+category: Vidéo et cinéma
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: video-to-shorts-skill
+title: Video to Shorts
+description: 'Turn a long video (podcast, interview, talk, webinar, stream) into vertical TikTok/Reels/Shorts clips: word-timestamp transcription, rubric-scored moment selection, 1080x1920 ffmpeg cuts, pause removal, speaker framing, word-by-word captions and hook line. Use when asked to clip a podcast, turn a video into shorts/reels, or repurpose a long video. Not for editing a single raw talking-head take (use short-editing) or posting without user approval.'
+category: Vidéo et cinéma
+include_in_prompt: true

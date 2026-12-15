@@ -1,0 +1,5 @@
+name: video-toolkit
+title: Video toolkit
+description: "Make short explainer videos from a brief with agent-video-toolkit: submit a scene spec, poll a job, get a QC-checked MP4."
+category: Vidéo et cinéma
+include_in_prompt: true

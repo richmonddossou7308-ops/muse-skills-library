@@ -1,0 +1,7 @@
+name: visual-prompt-forge
+title: Visual Prompt Forge
+description: Write model-specific image and video prompts for the shots in a storyboard
+  or shot list (shots.json). Outputs copy-paste-ready prompts for stills (Midjourney,
+  Flux, Ideogram, GPT Image, Nano Banana, Seedream) and motion video (Kling, Veo...
+category: Motion design et animation
+include_in_prompt: true

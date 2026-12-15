@@ -1,0 +1,5 @@
+name: "viral-coefficient-k-measurement"
+title: "Viral Coefficient K Measurement"
+description: "Use this when the user says: - \"What's our K?\" - \"Is our product viral?\" - \"How do we grow K?\" - \"Should we add a referral program?\" (K = self-driven viral; referral = incentivized — different math) - \"Why isn't our viral loop compounding?\" - \"What is the value of an invite?"
+category: Réseaux sociaux
+include_in_prompt: true

@@ -1,0 +1,6 @@
+name: viewport-audit
+title: Viewport Audit
+description: Audits your app at every width from phone to desktop, fixes what breaks or looks awkward
+  and saves annotated before and after screenshots to your desktop.
+category: Divers
+include_in_prompt: true

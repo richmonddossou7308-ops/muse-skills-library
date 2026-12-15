@@ -1,0 +1,5 @@
+name: vignelli-canon-design-system
+title: Vignelli Canon Design System
+description: '- Massimo Vignelli''s complete design discipline — distilled from The Vignelli Canon (his own book). Encodes the Intangibles (semantics, discipline, appropriateness, timelessness, equity) and the Tangibles (the grid, the six basic typefaces, two-size type scale, rulers, primary-color-as-identifier, white space) into an applyable methodology, plus the railway-signage module logic from his Grandi Stazioni / NYC Subway work, a deterministic token generator, AND production notes for taking the system faithfully from code into images and the real world. Use to design or critique identity systems, editorial layouts, wayfinding/transit signage, posters, and web pages in rigorous, timeless, Swiss-modernist Vignelli discipline.'
+category: Design et image
+include_in_prompt: true

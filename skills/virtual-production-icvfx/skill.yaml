@@ -1,0 +1,9 @@
+name: virtual-production-icvfx
+title: Virtual Production Icvfx
+description: Plan, troubleshoot, and hand off provider-independent in-camera VFX and LED volume virtual-production
+  work, with Unreal Engine/nDisplay/Live Link awareness. Use for ICVFX suitability, LED stage geometry,
+  frustums, tracking, lens calibration, sync, render nodes, color, lighting/reflections, artifact mitigation,
+  rehearsal, live-composite fallback, monitoring, records, QA, and handoff. Do not use for ordinary offline
+  post compositing, generic storyboards, or full game production.
+category: Vidéo et cinéma
+include_in_prompt: true
