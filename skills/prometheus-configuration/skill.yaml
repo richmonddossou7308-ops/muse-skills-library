@@ -1,0 +1,6 @@
+name: prometheus-configuration
+title: Prometheus Configuration
+description: Complete guide to Prometheus setup, metric collection, scrape configuration,
+  and recording rules.
+category: Développement logiciel
+include_in_prompt: true

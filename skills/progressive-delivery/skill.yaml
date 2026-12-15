@@ -1,0 +1,7 @@
+name: progressive-delivery
+title: Progressive Delivery
+description: Automates canary and blue-green rollouts so promotion and rollback are
+  driven by live metrics, not a timer or a human watching a dashboard, using controllers
+  like Argo Rollouts or Flagger. Use this whenever the user want
+category: Marketing et vente
+include_in_prompt: true

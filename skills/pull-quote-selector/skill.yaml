@@ -1,0 +1,7 @@
+name: pull-quote-selector
+title: Pull Quote Selector
+description: Select the 3-5 strongest pull quotes from an article — the sentences
+  or short passages that would stop a scanning reader and draw them into the full
+  text, with a brief rationale for each selection.
+category: Design et image
+include_in_prompt: true

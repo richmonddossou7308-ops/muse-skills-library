@@ -1,0 +1,7 @@
+name: proof-point-packager
+title: Proof Point Packager
+description: 'Turns claims-ledger-approved proofs into reusable proof modules — stat
+  cards, case snippets, testimonial blocks, and comparison proofs — each pinned to
+  a message-house pillar and to the ledger claim ID it substantiates, '
+category: Divers
+include_in_prompt: true

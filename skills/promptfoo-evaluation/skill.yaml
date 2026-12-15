@@ -1,0 +1,7 @@
+name: promptfoo-evaluation
+title: Promptfoo Evaluation
+description: Configures and runs LLM evaluation using Promptfoo framework. Use when
+  setting up prompt testing, creating evaluation configs (promptfooconfig.yaml), writing
+  Python custom assertions, implementing llm-rubric for LLM-as-j
+category: IA et agents
+include_in_prompt: true

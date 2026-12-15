@@ -1,0 +1,7 @@
+name: prune-tests
+title: Prune Tests
+description: Delete low-signal tests (tests that restate the code, always pass, or
+  break on every refactor) one test area at a time, keeping coverage, and open one
+  PR per area. Every run takes an area no earlier run touched.
+category: Développement logiciel
+include_in_prompt: true

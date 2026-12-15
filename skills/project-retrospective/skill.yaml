@@ -1,0 +1,6 @@
+name: project-retrospective
+title: Project Retrospective
+description: 'Generate a LESSONS.md from a finished project: what worked, what didn''t,
+  what to reuse, what to retire — formatted for next-project carry-over.'
+category: Éducation et formation
+include_in_prompt: true

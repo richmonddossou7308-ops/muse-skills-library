@@ -1,0 +1,5 @@
+name: pulumi-preview-local-sans-compte
+title: Pulumi — preview local sans compte
+description: Prévisualiser/déployer avec Pulumi en backend DIY local sans compte, preview avant up.
+category: Développement logiciel
+include_in_prompt: true

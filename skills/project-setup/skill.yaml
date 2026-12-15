@@ -1,0 +1,7 @@
+name: project-setup
+title: Project Setup
+description: Scaffold a new Python library or modernize its package structure and
+  selected tooling. Use for explicit setup work; preserve an existing project’s backend,
+  Python support and conventions unless migration is requested.
+category: Développement logiciel
+include_in_prompt: true

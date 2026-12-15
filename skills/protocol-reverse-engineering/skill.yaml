@@ -1,0 +1,7 @@
+name: protocol-reverse-engineering
+title: Protocol Reverse Engineering
+description: Master network protocol reverse engineering including packet analysis,
+  protocol dissection, and custom protocol documentation. Use when analyzing network
+  traffic, understanding proprietary protocols, or debugging network
+category: Développement logiciel
+include_in_prompt: true

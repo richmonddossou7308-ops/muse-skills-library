@@ -1,0 +1,7 @@
+name: pydeseq2
+title: Pydeseq2
+description: Performs bulk RNA-seq differential expression analysis with PyDESeq2,
+  including count validation, formula designs, explicit contrasts, Wald tests, FDR
+  correction, coefficient-matched LFC shrinkage, and result visualizati
+category: Développement logiciel
+include_in_prompt: true

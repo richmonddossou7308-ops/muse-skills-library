@@ -1,0 +1,7 @@
+name: public-database-guide
+title: Public Database Guide
+description: Produces a step-by-step guide — tailored to a journalist's specific story
+  angle — for finding, filtering, and downloading the right data from a named public
+  database.
+category: Développement logiciel
+include_in_prompt: true

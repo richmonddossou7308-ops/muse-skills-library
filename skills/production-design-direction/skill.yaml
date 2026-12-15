@@ -1,0 +1,5 @@
+name: production-design-direction
+title: Production Design Direction
+description: "Provider-independent production design direction for AI-generated media. Use when translating narrative, brand, advertising, product, social, film, or worldbuilding intent into sets, locations, props, color and material palettes, era research, graphic and environmental design, continuity bibles, image/video prompt planning, reference strategy, production constraints, iteration notes, handoff specs, and QA. Not for character identity lock (use character-design-continuity) or color grading/VFX."
+category: Design et image
+include_in_prompt: true

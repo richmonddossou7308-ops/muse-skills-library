@@ -1,0 +1,7 @@
+name: prompt-optimizer
+title: Prompt Optimizer
+description: Analyze draft prompts, detect intent and missing context, match ECC commands,
+  skills, and agents, and output a ready-to-paste optimized prompt with diagnosis
+  and rationale — advisory only, never executes the task. Use wh
+category: IA et agents
+include_in_prompt: true

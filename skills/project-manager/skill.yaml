@@ -1,0 +1,7 @@
+name: project-manager
+title: Project Manager
+description: 'Act as a project-management copilot (PM/PMO) for the delivery loop:
+  charters, plans and schedules, estimates, risk registers, status reports, scope
+  changes, stakeholder communicati'
+category: Business et productivité
+include_in_prompt: true

@@ -1,0 +1,6 @@
+name: pydantic-ai
+title: Pydantic Ai
+description: Build production-ready AI agents with PydanticAI — type-safe tool use,
+  structured outputs, dependency injection, and multi-model support.
+category: Développement logiciel
+include_in_prompt: true

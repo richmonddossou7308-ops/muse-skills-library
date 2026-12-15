@@ -1,0 +1,10 @@
+name: proof-craft
+title: Proof Craft
+description: Write, revise, explain, and review human-readable mathematical and logical proofs for papers.
+  Favor introductory explanations, explicit prerequisites, and rigorous reasoning with minimal assumed
+  background. Informed by Chartrand, Polimeni, and Zhang, Mathematical Proofs, fourth edition, and Paul
+  Halmos's mathematical exposition. Not a formal-certificate or proof-assistant workflow. Use when writing,
+  revising, explaining or reviewing a human-readable mathematical proof. Not for formal proof assistants
+  such as Lean (use writing-lean-proofs).
+category: Développement logiciel
+include_in_prompt: true

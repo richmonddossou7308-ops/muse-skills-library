@@ -1,0 +1,8 @@
+name: productivity
+title: Personal Productivity
+description: 'Diagnose and repair personal productivity: overwhelm, procrastination,
+  scattered priorities, capacity math, WIP limits, shutdown and weekly review. Use
+  when overwhelmed, behind, unable to start, or replanning instead of working. Not
+  for running the daily task list (task-list) or calendar API automation.'
+category: Business et productivité
+include_in_prompt: true

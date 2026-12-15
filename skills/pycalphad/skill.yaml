@@ -1,0 +1,10 @@
+name: pycalphad
+title: PyCalphad Phase Equilibria
+description: Computes finite-temperature CALPHAD equilibria, phase fractions, and
+  phase compositions from thermodynamic TDB databases using pycalphad. Use for alloy
+  phase stability, equilibrium temperature sweeps, tie lines, lever-rule checks, or
+  reproducible phase-fraction calculations with explicit components and mole-fraction
+  conditions. Real-material predictions require a suitable assessed database; dependencies
+  installed only with user agreement.
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: prompt-preflight-qa
+title: Prompt Preflight QA — hook check before credits
+description: Review storyboard prompts and short-form video drafts before generation to catch weak openings,
+  drift risk, bad reveal timing and missing constraints. Use before spending generation credits. Not for
+  writing hooks from scratch.
+category: Vidéo et cinéma
+include_in_prompt: true

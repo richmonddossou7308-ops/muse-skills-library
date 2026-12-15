@@ -1,0 +1,5 @@
+name: provenance-preserving-export-pipeline
+title: Provenance Preserving Export Pipeline
+description: "Export and publish AI video without destroying provenance: masters, metadata, captions, platform labels, archive and re-upload discipline at 720p. Use when delivering synthetic or face-replaced marketing video across platforms. Not for stripping credentials, watermarks or AI labels to appear human-made."
+category: Développement logiciel
+include_in_prompt: true

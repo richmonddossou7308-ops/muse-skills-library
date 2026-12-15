@@ -1,0 +1,8 @@
+name: publication-history-researcher
+title: Publication History Researcher
+description: Produces a structured research framework for building a verified publication
+  history for a named author, journalist, scientist, or academic — listing where to
+  look, what to record, and how to assess the significance and credibility of their
+  output.
+category: Recherche et écriture
+include_in_prompt: true

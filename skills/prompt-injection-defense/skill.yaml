@@ -1,0 +1,6 @@
+name: prompt-injection-defense
+title: Prompt Injection Defense
+description: Defend AI systems against prompt injection and indirect prompt attacks
+  using input controls, tool permissions, output validation, and isolation boundaries.
+category: IA et agents
+include_in_prompt: true

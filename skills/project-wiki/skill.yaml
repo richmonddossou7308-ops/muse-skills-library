@@ -1,0 +1,6 @@
+name: project-wiki
+title: project-wiki
+description: Build and keep a Karpathy-style LLM wiki inside a repo, as a project
+  record or
+category: IA et agents
+include_in_prompt: true

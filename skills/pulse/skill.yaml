@@ -1,0 +1,7 @@
+name: pulse
+title: pulse
+description: Use for what people are saying right now about a topic (trends, sentiment,
+  complaints, tool comparisons) across Reddit, Hacker News and the web in a recent
+  window. Returns a cited briefing with engagement signals.
+category: Réseaux sociaux
+include_in_prompt: true

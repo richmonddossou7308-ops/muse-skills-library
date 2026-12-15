@@ -1,0 +1,7 @@
+name: pydantic-models-py
+title: Pydantic Models Py
+description: 'Create Pydantic models following the multi-model pattern with Base,
+  Create, Update, Response, and InDB variants. Use when defining API request/response
+  schemas, database models, or data validation in Python applications '
+category: Développement logiciel
+include_in_prompt: true

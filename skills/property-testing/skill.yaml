@@ -1,0 +1,5 @@
+name: property-testing
+title: "Property Testing - règles pour toutes les entrées"
+description: "Write property tests that find bugs examples miss. Use for property-based/generative tests, Hypothesis, fast-check, proptest, jqwik, FsCheck or QuickCheck, and for parsers, money math, encode/decode, sorting and state machines. Not for single example unit tests or mutation-testing a suite."
+category: Développement logiciel
+include_in_prompt: true

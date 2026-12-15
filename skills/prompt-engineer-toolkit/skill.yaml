@@ -1,0 +1,5 @@
+name: prompt-engineer-toolkit
+title: prompt-engineer-toolkit
+description: Tester, versionner et gouverner les prompts IA (tests A/B, versions, régressions).
+category: Données et analyse
+include_in_prompt: true

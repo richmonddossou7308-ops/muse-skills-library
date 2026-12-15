@@ -1,0 +1,7 @@
+name: production-status-update-writer
+title: Production Status Update Writer
+description: Writes a clear, professional status update on a media production for
+  commissioners, editors, funders, or executive stakeholders who need to know where
+  a project stands without reading through internal working documents.
+category: Recherche et écriture
+include_in_prompt: true

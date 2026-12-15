@@ -1,0 +1,8 @@
+name: progressive-hint-ladder
+title: Progressive Hint Ladder
+description: Graduated help from abstract conceptual nudge to concrete procedural step, with reflection
+  required before each escalation, preventing direct-answer shortcuts. Use when a student is stuck on
+  homework or a problem and must keep ownership of the solution. Not for giving the final answer or writing
+  graded work.
+category: Éducation et formation
+include_in_prompt: true

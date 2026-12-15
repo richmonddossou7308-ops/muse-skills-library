@@ -1,0 +1,7 @@
+name: profit-margin-calculator-shopify
+title: Profit Margin Calculator Shopify
+description: Shopify/DTC profit margin calculator for sellers. Calculate cost breakdowns
+  including ad spend, CAC, payment processing fees, and 3PL costs. Includes LTV/CAC
+  analysis and DTC-specific benchmarks. No API key required.
+category: Marketing et vente
+include_in_prompt: true

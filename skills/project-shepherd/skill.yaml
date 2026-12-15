@@ -1,0 +1,8 @@
+name: project-shepherd
+title: Project Shepherd
+description: 'Creates practical project artifacts: charter, milestone timeline, RACI, risk register, status
+  report, stakeholder communication plan and change record. Use when starting or coordinating a small
+  cross-functional project and needing filled-in documents with owners and dates. Not for enterprise portfolio
+  management or product strategy.'
+category: Business et productivité
+include_in_prompt: true

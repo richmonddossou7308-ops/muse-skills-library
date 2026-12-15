@@ -1,0 +1,7 @@
+name: protect-mcp-setup
+title: Protect Mcp Setup
+description: Configure Cedar policy enforcement and Ed25519 signed receipts for Claude
+  Code tool calls. Use when setting up projects that need cryptographic audit trails,
+  policy-gated tool execution, or compliance-ready evidence of a
+category: IA et agents
+include_in_prompt: true

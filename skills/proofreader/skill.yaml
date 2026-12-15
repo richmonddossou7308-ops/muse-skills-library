@@ -1,0 +1,7 @@
+name: proofreader
+title: Proofreader
+description: Proofread a piece of text and return it with all spelling, grammar, punctuation,
+  and typographical errors corrected — preserving the author's voice and intentional
+  style choices throughout.
+category: Recherche et écriture
+include_in_prompt: true

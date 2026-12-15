@@ -1,0 +1,5 @@
+name: project-structure
+title: "Project Structure"
+description: "Use when deciding where code should live, organising files, or auditing project structure. Checks colocation, grouping, and directory anti-patterns."
+category: Développement logiciel
+include_in_prompt: true

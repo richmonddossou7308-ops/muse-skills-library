@@ -1,0 +1,7 @@
+name: promo-reviewer
+title: Promo Reviewer
+description: Interactive review and polish of social media copy in album promo/ files.
+  Walk through each post, approve or revise, and write polished results back to the
+  file.
+category: Réseaux sociaux
+include_in_prompt: true

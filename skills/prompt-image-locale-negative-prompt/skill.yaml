@@ -1,0 +1,5 @@
+name: prompt-image-locale-negative-prompt
+title: "Prompt image locale — SD 1.5 vs Z-Image"
+description: "Use when writing local image prompts and negative prompts, adapting tag-style SD 1.5/Dreamshaper prompts to natural-language Z-Image Turbo prompts, or fixing hands, text and composition defects. Not for video prompts, Midjourney syntax, or cloud-only parameters."
+category: Design et image
+include_in_prompt: true

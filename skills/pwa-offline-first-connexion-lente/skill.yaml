@@ -1,0 +1,5 @@
+name: pwa-offline-first-connexion-lente
+title: "PWA offline-first pour connexions lentes"
+description: "PWA offline-first pour connexions lentes. Use when une application web au Bénin doit rester utilisable hors ligne et sur 2G/3G : catalogue, cours, formulaires ou commandes synchronisés au retour du réseau. Not for valider la qualité PWA avant stores (pwa-quality), ajouter manifest/service worker générique (enhance-pwa/progressive-web-app), ou promettre l'offline sur des données temps réel critiques."
+category: Développement logiciel
+include_in_prompt: true

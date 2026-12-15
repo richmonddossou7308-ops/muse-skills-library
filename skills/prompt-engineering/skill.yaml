@@ -1,0 +1,5 @@
+name: prompt-engineering
+title: Prompt Engineering
+description: "Écrire et optimiser des prompts, commandes, hooks et skills pour agents et sous-agents, et concevoir des modèles de prompts de production."
+category: IA et agents
+include_in_prompt: true

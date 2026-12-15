@@ -1,0 +1,8 @@
+name: prototype-to-figma
+title: Prototype To Figma
+description: 'Convert a working code prototype into a structured, reviewable Figma file: explode interaction
+  flows into separate frames, reconcile elements to design-system components and bound variables, and
+  annotate state transitions. Use to turn a prototype into Figma frames or specs for asynchronous review.
+  Not for designing a new interface from a brief.'
+category: Design et image
+include_in_prompt: true

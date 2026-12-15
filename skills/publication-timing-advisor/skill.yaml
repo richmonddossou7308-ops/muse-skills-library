@@ -1,0 +1,7 @@
+name: publication-timing-advisor
+title: Publication Timing Advisor
+description: Recommends the best day and time to publish a piece of content based
+  on the content type, platform, and intended audience — without requiring access
+  to live analytics data.
+category: Données et analyse
+include_in_prompt: true

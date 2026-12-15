@@ -1,0 +1,5 @@
+name: proposal-builder
+title: Proposal Builder
+description: Turn discovery notes, transcripts or photos into a branded, costed proposal, estimate or statement of work.
+category: Design et image
+include_in_prompt: true

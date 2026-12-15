@@ -1,0 +1,5 @@
+name: prototype
+title: Prototype - Un prototype jetable pour répondre à une question de conception
+description: Build a throwaway prototype to answer a design question, whether a state model feels right or what a UI should look like.
+category: Design et image
+include_in_prompt: true

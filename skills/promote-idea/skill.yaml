@@ -1,0 +1,5 @@
+name: promote-idea
+title: Promote Idea
+description: Convert a Pending idea from IDEAS.md into a full album project in one
+category: Musique et audio
+include_in_prompt: true

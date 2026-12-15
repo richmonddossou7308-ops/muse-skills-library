@@ -1,0 +1,5 @@
+name: pwa-service-worker-update-flow
+title: PWA Service Worker Update Flow
+description: 'Use when a deployed PWA serves stale versions or users stay stuck on old builds: service worker lifecycle, waiting worker detection, update prompt UX, skipWaiting risks, versioned cache cleanup, stale HTML prevention. Not for initial PWA setup or manifest work (use enhance-pwa).'
+category: Développement logiciel
+include_in_prompt: true

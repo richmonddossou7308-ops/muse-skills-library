@@ -1,0 +1,7 @@
+name: push-notification-writer
+title: Push Notification Writer
+description: Writes three push notification variants for a news story or content update,
+  each optimized for different urgency levels and character limits, ready to paste
+  directly into a CMS or notification platform.
+category: Recherche et écriture
+include_in_prompt: true

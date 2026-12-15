@@ -1,0 +1,7 @@
+name: prove-it
+title: Prove It
+description: Use before claiming work is done, fixed, working or passing, and before
+  committing or opening a PR. Runs the smallest real check that could prove the claim
+  wrong, shows the evidence, and states exactly what was checked a
+category: Développement logiciel
+include_in_prompt: true

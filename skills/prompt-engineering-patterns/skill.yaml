@@ -1,0 +1,6 @@
+name: prompt-engineering-patterns
+title: Prompt Engineering Patterns
+description: Master advanced prompt engineering techniques to maximize LLM performance,
+  reliability, and controllability.
+category: IA et agents
+include_in_prompt: true

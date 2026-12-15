@@ -1,0 +1,5 @@
+name: public-speaking-persuasion
+title: Public Speaking Persuasion
+description: '"Public speaking and persuasion: persuasion fundamentals, storytelling and attention, argumentation and logical fallacies, cognitive biases, voice and delivery, speech structure and openings, stage anxiety, audience analysis, objection handling, persuasive writing, sales pitching, calls to action, leadership communication, client conversations, rehearsal, Q&A and tough questions, interviews, video calls and spoken English for work. Use when the user prepares a speech, talk, pitch or presentation script, wants to open or close strongly, needs to handle objections or a hostile audience, asks how to persuade someone, wants a text or argument checked for fallacies or bias, is nervous about speaking, rehearses or reviews a talk, answers audience questions, speaks on video, or prepares for a client conversation. Slides: presentation-design; interviews as job search: career-and-job-search." allowed-tools: - Read - Grep argument-hint: [topic, framework name, or chapter number]'
+category: Vidéo et cinéma
+include_in_prompt: true

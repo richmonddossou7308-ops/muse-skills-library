@@ -1,0 +1,7 @@
+name: production-schedule-writer
+title: Production Schedule Writer
+description: Writes a structured documentary production schedule from a list of scenes,
+  interview subjects, and locations, organized by shooting day with time blocks, crew
+  notes, and logistics flags.
+category: Recherche et écriture
+include_in_prompt: true

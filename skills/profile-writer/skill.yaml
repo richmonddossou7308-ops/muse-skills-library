@@ -1,0 +1,7 @@
+name: profile-writer
+title: Profile Writer
+description: Writes a magazine-style profile piece on a person from interview notes,
+  biographical background, and a stated editorial angle — delivering a polished draft
+  that balances character, narrative, and context.
+category: Recherche et écriture
+include_in_prompt: true

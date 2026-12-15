@@ -1,0 +1,7 @@
+name: pronunciation-specialist
+title: Pronunciation Specialist
+description: 'When invoked with a track file path, first check the track''s frontmatter
+  for instrumental: true or the Track Details table for Instrumental | Yes. If the
+  track is instrumental:'
+category: Musique et audio
+include_in_prompt: true

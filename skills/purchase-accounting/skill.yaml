@@ -1,0 +1,5 @@
+name: purchase-accounting
+title: Purchase Accounting
+description: 'Purchase register and payables control for a small business: supplier, bill, goods received, amount, tax only when applicable, due date, payments and balance, with three-way check before paying. Use when setting up supplier tracking or answering what must be paid this week. Not for procurement negotiation, inventory valuation policy, or tax filing.'
+category: Business et productivité
+include_in_prompt: true

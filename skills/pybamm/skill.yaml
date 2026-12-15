@@ -1,0 +1,10 @@
+name: pybamm
+title: PyBaMM Battery Modelling
+description: Use when the user is working with physics-based battery modeling, lithium-ion
+  or lead-acid models, SPM/SPMe/DFN/MSMR/MPM models, battery experiments, charge/discharge
+  protocols, degradation models, parameter sets, PyBaMM Simulation objects, processed
+  battery variables, or solver/mesh choices for electrochemical battery simulations.
+  Prefer PyBaMM over generic ODE solvers for battery model setup, simulation, comparison,
+  or analysis. Dependencies installed only with user agreement.
+category: Développement logiciel
+include_in_prompt: true

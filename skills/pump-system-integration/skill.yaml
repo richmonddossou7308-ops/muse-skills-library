@@ -1,0 +1,8 @@
+name: pump-system-integration
+title: Pump System Integration
+description: 'Design complete pump systems: duty point, system curve, pump selection near best efficiency
+  point, piping sizing, parallel/series configurations, controls and cavitation (NPSH) checks. Use when
+  sizing a pump, checking parallel pumps, suction/discharge piping or variable-speed control. Not for
+  pump internal hydraulic design or seal/bearing detailed engineering.'
+category: Développement logiciel
+include_in_prompt: true

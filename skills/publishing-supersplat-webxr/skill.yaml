@@ -1,0 +1,12 @@
+name: publishing-supersplat-webxr
+title: Publishing SuperSplat WebXR
+description: Publishes SEM 3D Gaussian Splat scenes as no-install HTTPS URLs renderable in desktop browsers,
+  Quest 3 Browser, Pico 4 Browser, and Apple Vision Pro Safari, with optional WebXR immersive-vr entry.
+  Use when an autonomous agent needs to send a single HTTPS link that opens a SEM digital twin in any
+  modern headset browser without app installation. Defaults to PlayCanvas SuperSplat Viewer (@playcanvas/supersplat-viewer
+  v1.21.0, URL parameters for content, settings, budget, nofx) for the static path and PlayCanvas Engine
+  2.18.1 for custom viewers (teleport locomotion, hand tracking, in-scene labels, foveation, frame-rate
+  targets). Excludes asset compilation (cat 26 compiling-splat-assets), Quest native APK packaging (cat
+  26 deploying-quest-spatial-splats), and Unity/Unreal scene logic.
+category: Design et image
+include_in_prompt: true

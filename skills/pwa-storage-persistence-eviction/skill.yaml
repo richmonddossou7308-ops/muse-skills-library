@@ -1,0 +1,5 @@
+name: pwa-storage-persistence-eviction
+title: PWA Storage Persistence and Eviction
+description: 'Use when a PWA stores meaningful data locally: Cache Storage vs IndexedDB roles, storage quotas and navigator.storage.estimate/persist, browser eviction policies including Safari, backup and export strategies. Not for the offline action queue itself (use pwa-background-sync-offline-queue).'
+category: Développement logiciel
+include_in_prompt: true

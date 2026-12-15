@@ -1,0 +1,5 @@
+name: pwa-background-sync-offline-queue
+title: PWA Background Sync Offline Queue
+description: 'Use when a PWA must queue user actions offline (orders, forms, messages) and send them when connectivity returns: IndexedDB outbox, Background Sync API registration, online-event fallback, retry and idempotency. Not for caching pages/assets (use pwa-quality) or native Flutter sync.'
+category: Développement logiciel
+include_in_prompt: true

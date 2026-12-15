@@ -1,0 +1,5 @@
+name: publish
+title: "Publish"
+description: "Gets a finished video out on YouTube (Shorts or long), Instagram Reels and TikTok - picks the video, makes the light export for Instagram and TikTok, the cover, the caption and the YouTube title, sets the time, shows the plan, then after..."
+category: Vidéo et cinéma
+include_in_prompt: true

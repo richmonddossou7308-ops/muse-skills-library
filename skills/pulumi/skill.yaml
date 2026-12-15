@@ -1,0 +1,7 @@
+name: pulumi
+title: Pulumi
+description: Manage cloud infrastructure with Pulumi using general-purpose programming languages. Use
+  when tasks mention pulumi commands, Pulumi stacks, infrastructure as code in TypeScript/Python/Go/C#,
+  or deploying with pulumi up.
+category: Développement logiciel
+include_in_prompt: true

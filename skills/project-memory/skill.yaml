@@ -1,0 +1,6 @@
+name: project-memory
+title: Project Memory
+description: Generate a project-specific context file from a brief so an AI assistant
+  remembers your editorial constraints, voice, audience, and quality bar across sessions.
+category: Musique et audio
+include_in_prompt: true

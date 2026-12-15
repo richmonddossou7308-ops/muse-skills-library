@@ -1,0 +1,7 @@
+name: prompt-caching
+title: Prompt Caching
+description: 'Caching strategies for LLM prompts including Anthropic prompt caching,
+  response caching, and CAG (Cache Augmented Generation) Use when: prompt caching,
+  cache prompt, response cache, cag, cache augmented.'
+category: IA et agents
+include_in_prompt: true

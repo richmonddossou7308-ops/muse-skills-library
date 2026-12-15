@@ -1,0 +1,10 @@
+name: provisioning
+title: Provisioning
+description: 'Provision and operate Elastic Cloud infrastructure: create, connect
+  to, update, and delete Serverless projects (Elasticsearch, Observability, Security);
+  manage traffic filters (IP and AWS PrivateLink network security); and manage the
+  lifecycle of Elastic Cloud Hosted deployments. Use when creating or performing day-2
+  operations on serverless projects or hosted deployments, or restricting their network
+  access.'
+category: Développement logiciel
+include_in_prompt: true

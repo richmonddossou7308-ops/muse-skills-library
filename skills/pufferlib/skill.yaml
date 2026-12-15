@@ -1,0 +1,6 @@
+name: pufferlib
+title: PufferLib
+description: Version-aware guidance for PufferLib reinforcement-learning environments,
+  vectorization, policies, and training.
+category: IA et agents
+include_in_prompt: true

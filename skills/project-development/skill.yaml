@@ -1,0 +1,7 @@
+name: project-development
+title: Project Development
+description: 'This skill should be used for project-level decisions about LLM-powered
+  systems: whether an LLM is the right primitive for the task at hand, the shape of
+  a multi-stage batch or agent pipeline, token and cost estimation,…'
+category: IA et agents
+include_in_prompt: true

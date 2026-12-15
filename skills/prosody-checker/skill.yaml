@@ -1,0 +1,5 @@
+name: prosody-checker
+title: Prosody Checker
+description: 'Checks how lyrics sit on a melody or beat: word stress on strong beats, held notes on singable vowels, breaths, and whether the music shape matches what the words mean. Use when the user asks if a line sings well, why a line sounds awkward when sung, or to check lyrics against a melody or drill beat. Not for rhyme search (rhyme-checker).'
+category: Musique et audio
+include_in_prompt: true

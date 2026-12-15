@@ -1,0 +1,7 @@
+name: promote
+title: promote
+description: Graduate a proven pattern from auto-memory (MEMORY.md) to CLAUDE.md or
+  .claude/rules/ for permanent enforcement. Use when the user runs /si:promote or
+  asks to make a learned behavior permanent.
+category: Éducation et formation
+include_in_prompt: true

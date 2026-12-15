@@ -1,0 +1,7 @@
+name: pymc
+title: Pymc
+description: Builds and checks Bayesian models with PyMC, including hierarchical models,
+  NUTS MCMC, variational inference, mutable-data predictions, posterior predictive
+  checks, diagnostics, and PSIS-LOO model comparison. Use for pro
+category: Développement logiciel
+include_in_prompt: true

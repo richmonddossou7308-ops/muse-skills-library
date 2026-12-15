@@ -1,0 +1,7 @@
+name: promo-director
+title: Promo Director
+description: Generate professional promo videos for social media from mastered audio.
+  Creates 15-second vertical videos (9:16, 1080x1920) optimized for Instagram Reels,
+  Twitter, and TikTok.
+category: Vidéo et cinéma
+include_in_prompt: true

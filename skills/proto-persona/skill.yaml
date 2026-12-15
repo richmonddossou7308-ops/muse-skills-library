@@ -1,0 +1,6 @@
+name: proto-persona
+title: Proto Persona
+description: Create a proto-persona from current research, market signals, and team
+  knowledge. Use when you need a working customer profile before deeper validation.
+category: Marketing et vente
+include_in_prompt: true

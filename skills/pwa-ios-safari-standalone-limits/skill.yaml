@@ -1,0 +1,5 @@
+name: pwa-ios-safari-standalone-limits
+title: PWA iOS Safari Standalone Limits
+description: 'Use when a PWA works on Android but misbehaves on iPhone: no beforeinstallprompt on iOS, manual Add to Home Screen, storage eviction, Web Push only for installed PWAs since iOS 16.4, safe areas and standalone display quirks. Not for Android install prompts or native iOS apps.'
+category: Développement logiciel
+include_in_prompt: true

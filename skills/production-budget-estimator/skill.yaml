@@ -1,0 +1,7 @@
+name: production-budget-estimator
+title: Production Budget Estimator
+description: Produces a structured line-item budget estimate for a documentary production
+  or a specific production phase, using standard industry rate ranges and the project
+  specification you provide.
+category: Business et productivité
+include_in_prompt: true

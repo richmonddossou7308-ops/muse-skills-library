@@ -1,0 +1,7 @@
+name: prometheus-grafana
+title: Prometheus Grafana
+description: Set up metrics collection and visualization with Prometheus and Grafana.
+  Configure scrape targets, create PromQL queries, build dashboards, and implement
+  alerting. Use when implementing monitoring, metrics collection, or
+category: Développement logiciel
+include_in_prompt: true
