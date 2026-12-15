@@ -1,0 +1,7 @@
+name: pymoo
+title: Pymoo
+description: Solves and validates single-, multi-, and many-objective optimization
+  with pymoo, including NSGA-II, NSGA-III, MOEA/D, constraints, Pareto approximations,
+  reference directions, and ZDT/DTLZ benchmarks for engineering and
+category: Développement logiciel
+include_in_prompt: true

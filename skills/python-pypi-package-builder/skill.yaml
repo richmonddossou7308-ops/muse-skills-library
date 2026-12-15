@@ -1,0 +1,5 @@
+name: python-pypi-package-builder
+title: Python Pypi Package Builder
+description: 'name: python-pypi-package-builder'
+category: Développement logiciel
+include_in_prompt: true

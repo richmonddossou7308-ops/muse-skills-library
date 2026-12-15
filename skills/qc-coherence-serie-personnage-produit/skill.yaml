@@ -1,0 +1,5 @@
+name: qc-coherence-serie-personnage-produit
+title: "QC cohérence de série : personnage, produit, tenue, décor"
+description: "Use when checking consistency across a set of generated images or clips (same person, product, outfit, set) before assembly. Not for prompting a consistent character from scratch."
+category: Vidéo et cinéma
+include_in_prompt: true

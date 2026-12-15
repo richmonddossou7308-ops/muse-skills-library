@@ -1,0 +1,5 @@
+name: qr-paiement-whatsapp-local
+title: "QR codes paiement et WhatsApp en local"
+description: "Use when: créer un QR code wa.me avec message prérempli, un QR de paiement texte ou un code-barres EAN-13/Code128 hors ligne pour une boutique. Not for: encaisser réellement (passerelle SASPay/Mobile Money) ni scanner des QR (expo-camera-qr-scanning-permissions)."
+category: Réseaux sociaux
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: qdrant-model-migration
+title: Qdrant Model Migration
+description: 'name: qdrant-model-migration'
+category: Développement logiciel
+include_in_prompt: true

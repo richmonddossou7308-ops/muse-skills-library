@@ -1,0 +1,5 @@
+name: python-azure-iot-edge-modules
+title: Python Azure Iot Edge Modules
+description: 'name: python-azure-iot-edge-modules'
+category: Développement logiciel
+include_in_prompt: true

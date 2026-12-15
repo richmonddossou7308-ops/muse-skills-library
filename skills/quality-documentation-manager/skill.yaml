@@ -1,0 +1,7 @@
+name: quality-documentation-manager
+title: quality-documentation-manager
+description: 'Use for QMS document control: numbering, versioning, change control
+  or 21 CFR Part 11 e-signatures. Validates documents with document_validator.py and
+  tracks versions with document_version_control.py.'
+category: Recherche et écriture
+include_in_prompt: true

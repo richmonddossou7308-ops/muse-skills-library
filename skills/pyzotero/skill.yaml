@@ -1,0 +1,6 @@
+name: pyzotero
+title: PyZotero
+description: Python interface to the Zotero reference manager API for libraries, items,
+  and collections.
+category: Développement logiciel
+include_in_prompt: true

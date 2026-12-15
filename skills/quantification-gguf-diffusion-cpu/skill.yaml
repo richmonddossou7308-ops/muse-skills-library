@@ -1,0 +1,5 @@
+name: quantification-gguf-diffusion-cpu
+title: "Quantification GGUF pour diffusion CPU : Q4/Q5/Q8/F16"
+description: "Use when picking a GGUF quantization level for a diffusion image model on CPU, balancing RAM, speed and visible quality loss. Not for LLM GGUF serving or training-time quantization."
+category: Design et image
+include_in_prompt: true

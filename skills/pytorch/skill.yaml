@@ -1,0 +1,7 @@
+name: pytorch
+title: Pytorch
+description: Implement or debug PyTorch tensor operations, nn.Module models, autograd,
+  custom training loops, checkpoints, and device or precision issues. Use for concrete
+  PyTorch development; prefer a project-specific model skill…
+category: IA et agents
+include_in_prompt: true

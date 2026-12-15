@@ -1,0 +1,7 @@
+name: pytorch-lightning
+title: Pytorch Lightning
+description: Deep learning framework (PyTorch Lightning / lightning package). Organize
+  PyTorch code into LightningModules, configure Trainers for multi-GPU/TPU, implement
+  data pipelines, callbacks, logging (W&B, TensorBoard, MLflow),
+category: IA et agents
+include_in_prompt: true

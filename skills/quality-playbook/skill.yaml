@@ -1,0 +1,5 @@
+name: quality-playbook
+title: Quality Playbook
+description: 'name: quality-playbook'
+category: Développement logiciel
+include_in_prompt: true

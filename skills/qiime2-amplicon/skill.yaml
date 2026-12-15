@@ -1,0 +1,7 @@
+name: qiime2-amplicon
+title: QIIME 2 Amplicon
+description: Processes paired-end 16S amplicon reads into QIIME 2 ASVs and taxonomy with retained artifact
+  provenance, validating manifests, primer orientation, read overlap, denoising and classifier compatibility.
+  Use for 16S microbiome tables; not for shotgun metagenomics or bulk RNA-seq.
+category: Science et santé
+include_in_prompt: true

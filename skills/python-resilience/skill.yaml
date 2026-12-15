@@ -1,0 +1,7 @@
+name: python-resilience
+title: Python Resilience
+description: Python resilience patterns including automatic retries, exponential backoff,
+  timeouts, and fault-tolerant decorators. Use when adding retry logic, implementing
+  timeouts, building fault-tolerant services, or handling tran
+category: Développement logiciel
+include_in_prompt: true

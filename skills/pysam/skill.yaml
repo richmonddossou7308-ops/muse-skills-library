@@ -1,0 +1,7 @@
+name: pysam
+title: Pysam
+description: Genomic file toolkit. Read/write SAM/BAM/CRAM alignments, VCF/BCF variants,
+  FASTA/FASTQ sequences, extract regions, calculate coverage, for NGS data processing
+  pipelines.
+category: Développement logiciel
+include_in_prompt: true

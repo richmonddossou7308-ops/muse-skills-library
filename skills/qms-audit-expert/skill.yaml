@@ -1,0 +1,7 @@
+name: qms-audit-expert
+title: qms-audit-expert
+description: 'Use for ISO 13485 internal audits: planning the program, running an
+  audit, classifying findings or preparing for an external audit. Optimizes the schedule
+  with audit_schedule_optimizer.py.'
+category: Business et productivité
+include_in_prompt: true

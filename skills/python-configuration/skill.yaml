@@ -1,0 +1,7 @@
+name: python-configuration
+title: Python Configuration
+description: Python configuration management via environment variables and typed settings.
+  Use when externalizing config, setting up pydantic-settings, managing secrets, or
+  implementing environment-specific behavior.
+category: Développement logiciel
+include_in_prompt: true

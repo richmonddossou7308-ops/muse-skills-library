@@ -1,0 +1,5 @@
+name: quartz
+title: Quartz
+description: Quartz design-system rules for this project's UI — black-and-white chassis, muted hues, warm trouble colors. Use when building or changing any screen, component, form, or style, or porting a screen onto Quartz. Not for other design systems or non-UI work.
+category: Design et image
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: quality-manager-qms-iso13485
+title: quality-manager-qms-iso13485
+description: 'Build or maintain an ISO 13485 medical device QMS: design, documentation,
+  CAPA, audit prep. Use whenever the user faces a 13485 certification audit or needs
+  quality procedures.'
+category: Recherche et écriture
+include_in_prompt: true

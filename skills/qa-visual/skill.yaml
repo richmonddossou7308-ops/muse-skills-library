@@ -1,0 +1,8 @@
+name: qa-visual
+title: Visual QA
+description: 'Visual regression testing: screenshot comparison, pixel diffs, golden-file management and
+  WCAG accessibility checks that catch layout shifts, z-index bugs, invisible controls and contrast failures.
+  Use for UI appearance testing and screenshot diffs. Not for functional E2E flow testing or performance
+  audits.'
+category: Développement logiciel
+include_in_prompt: true

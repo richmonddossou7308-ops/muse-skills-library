@@ -1,0 +1,7 @@
+name: pytdc
+title: Pytdc
+description: Provides Therapeutics Data Commons workflows through PyTDC for registry
+  discovery, dataset access, task-aware splits, evaluator metrics, benchmark groups,
+  and bounded molecular-oracle scoring. Use when working with TDC t
+category: Développement logiciel
+include_in_prompt: true

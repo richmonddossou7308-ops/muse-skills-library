@@ -1,0 +1,7 @@
+name: python-observability
+title: Python Observability
+description: Python observability patterns including structured logging, metrics,
+  and distributed tracing. Use when adding logging, implementing metrics collection,
+  setting up tracing, or debugging production systems.
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: pytest-skill
+title: Pytest Skill
+description: 'with pytest.raises(ValueError, match="invalid"):'
+category: Développement logiciel
+include_in_prompt: true

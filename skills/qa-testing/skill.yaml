@@ -1,0 +1,5 @@
+name: qa-testing
+title: Qa Testing
+description: Run QA testing on a page, feature, or full site at one of three depth tiers (smoke, standard, full).
+category: Développement logiciel
+include_in_prompt: true

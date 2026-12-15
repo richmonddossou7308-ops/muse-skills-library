@@ -1,0 +1,5 @@
+name: qc-visuel-mains-texte-visage
+title: "QC visuel : mains, texte, visage sur image générée"
+description: "Use when inspecting a generated image before delivery for hand anatomy, rendered text and face defects, with a pass/fail grid. Not for prompt writing or character consistency across a series."
+category: Design et image
+include_in_prompt: true

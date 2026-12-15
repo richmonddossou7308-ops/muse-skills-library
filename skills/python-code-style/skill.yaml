@@ -1,0 +1,7 @@
+name: python-code-style
+title: Python Code Style
+description: Python code style, linting, formatting, naming conventions, and documentation
+  standards. Use when writing new code, reviewing style, configuring linters, writing
+  docstrings, or establishing project standards.
+category: Développement logiciel
+include_in_prompt: true

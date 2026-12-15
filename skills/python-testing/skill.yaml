@@ -1,0 +1,7 @@
+name: python-testing
+title: Python Testing
+description: Python testing strategies using pytest, TDD methodology, fixtures, mocking,
+  parametrization, and coverage requirements. Use when writing pytest tests — fixtures,
+  mocks, parametrization, or coverage.
+category: Développement logiciel
+include_in_prompt: true

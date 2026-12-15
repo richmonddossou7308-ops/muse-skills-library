@@ -1,0 +1,10 @@
+name: quality-score-breakdown
+title: Quality Score Breakdown
+description: Explains low Google Ads Quality Scores from the keyword report, names
+  the weak component for each keyword (expected CTR, ad relevance, landing page experience)
+  and groups fixes by ad group and landing page. Use when asked why Quality Score
+  is low, why CPCs rose without more competition, or which landing pages hurt Google
+  Ads. Not for a full account audit (use google-ads-audit) or for page conversion
+  problems (use landing-page-audit).
+category: Marketing et vente
+include_in_prompt: true

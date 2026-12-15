@@ -1,0 +1,5 @@
+name: quantization-format-expert
+title: "Quantization Format Expert"
+description: "Pick between GGUF K/IQ quants, AWQ, GPTQ, bitsandbytes NF4, EXL2, MLX 4-bit and NVFP4 by hardware and serving stack. Use when creating, converting or publishing quantized model files, choosing AWQ vs GPTQ for vLLM, or shipping sub-4-bit edge models. Not for training-time QLoRA recipes."
+category: Éducation et formation
+include_in_prompt: true

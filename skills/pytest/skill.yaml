@@ -1,0 +1,6 @@
+name: pytest
+title: pytest
+description: 'Pytest testing patterns for Python. Trigger: When writing Python tests
+  - fixtures, mocking, markers.'
+category: Développement logiciel
+include_in_prompt: true

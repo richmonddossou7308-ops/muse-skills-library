@@ -1,0 +1,7 @@
+name: qcm-generateur-christophe-quezel-ambrunaz
+title: Qcm Generateur Christophe Quezel Ambrunaz
+description: AI-assisted generation of MCQs (multiple-choice questionnaires) with
+  export to Moodle (GIFT, XML), Wooclap (Excel), Kahoot!, and Word. Supports light
+  MCQs (gamified) and in-depth MCQs (evaluative), with single-answer and
+category: Développement logiciel
+include_in_prompt: true

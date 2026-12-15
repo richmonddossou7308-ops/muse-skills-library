@@ -1,0 +1,7 @@
+name: qa-expert
+title: Qa Expert
+description: 'Sets up QA testing processes: test strategies, Google Testing Standards
+  test cases, P0-P4 bug tracking, quality metrics, progress reports, autonomous execution
+  via master prompts, and OWASP security testing, with third-p'
+category: Développement logiciel
+include_in_prompt: true

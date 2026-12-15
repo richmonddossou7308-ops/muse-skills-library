@@ -1,0 +1,5 @@
+name: qa-identite-visuelle-episode-createur
+title: "QA identité visuelle d'un épisode des [chaîne]"
+description: "Activer pour le contrôle final image par image d'un épisode des [chaîne] avant publication IG/FB ou TikTok : personnages, lieux de Cotonou, texte, accroche, cliffhanger. Ne pas activer pour écrire l'épisode ni pour publier. Voisines : gardien-style-shorts-charte-verifiable, video-qa, presenter_video_qa_gate."
+category: Vidéo et cinéma
+include_in_prompt: true

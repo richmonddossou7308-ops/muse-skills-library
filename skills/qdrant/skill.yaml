@@ -1,0 +1,6 @@
+name: qdrant
+title: Qdrant
+description: High-performance vector similarity search engine for RAG and semantic search. Use when building production RAG systems requiring fast nearest neighbor search, hybrid search with filtering,
+  or scalable vector storage with Rust-powered performance.
+category: IA et agents
+include_in_prompt: true

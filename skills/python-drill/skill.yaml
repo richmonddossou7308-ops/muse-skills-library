@@ -1,0 +1,16 @@
+name: python-drill
+title: Python Drill
+description: 'Python refresher and interview drill coach, one question at a time with
+  spaced repetition on weak topics. Modes: daily drill (predict-the-output quick-fires,
+  small coding tasks run against tests written before the problem is shown), review
+  round (read an unfamiliar script: would it run, what does it print, what would you
+  change; mailbox, CSV, JSON, logs, regex, SQL), and mock coding or interview round.
+  Covers core Python (data structures, strings, classes/OOP, functions, exceptions),
+  algorithms, automation and pandas. Use for "python drill", "daily refresher", "quiz
+  me on Python", "brush up on pandas", "review round", "code reading", "spot the bug",
+  "would this script run", "what does this script print", "mock coding round", "interview
+  round", "test me on Python", "Python challenge", "drill me on a topic", "string
+  drill", "drill me on split / slicing", "my python progress", or practising for a
+  Python coding test.'
+category: Développement logiciel
+include_in_prompt: true

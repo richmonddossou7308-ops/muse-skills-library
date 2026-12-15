@@ -1,0 +1,6 @@
+name: python-coder
+title: Python Coder
+description: Implement and refactor production Python, FastAPI, Pydantic, async, and
+  migrations.
+category: Développement logiciel
+include_in_prompt: true

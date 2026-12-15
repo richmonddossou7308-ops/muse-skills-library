@@ -1,0 +1,7 @@
+name: quality-check
+title: quality-check — ContentSkills video QA
+description: 'Check a finished video before calling it done, and keep fixing the storyboard
+  and re-making until it passes: captions, face, format, loudness, dead air and frozen
+  frames.'
+category: Vidéo et cinéma
+include_in_prompt: true

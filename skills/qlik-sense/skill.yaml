@@ -1,0 +1,7 @@
+name: qlik-sense
+title: Qlik Sense
+description: 'Qlik Sense BI: associative QIX engine, data modeling, set analysis, load scripts/QVDs, app design (DAR), Insight
+  Advisor, embedding and section access. Use when building or debugging a Qlik Sense app, set analysis expression or load
+  script. Not for Tableau/Power BI dashboards.'
+category: Données et analyse
+include_in_prompt: true

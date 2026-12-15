@@ -1,0 +1,5 @@
+name: qc-artefacts-resolution-720p
+title: "QC artefacts et résolution : du natif 512 au livrable 720p"
+description: "Use when checking upscaled or generated visuals for artifacts and verifying final resolution/sharpness against a 720p delivery target. Not for choosing an upscaler model."
+category: Vidéo et cinéma
+include_in_prompt: true

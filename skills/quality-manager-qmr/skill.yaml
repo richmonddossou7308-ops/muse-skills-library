@@ -1,0 +1,7 @@
+name: quality-manager-qmr
+title: quality-manager-qmr
+description: 'Use for QMR duties under ISO 13485 5.5.2: management review, quality
+  policy and objectives, quality KPIs and cost of quality. Tracks reviews with management_review_tracker.py
+  and monitors effectiveness with quality_effectiveness_monitor.py.'
+category: Développement logiciel
+include_in_prompt: true

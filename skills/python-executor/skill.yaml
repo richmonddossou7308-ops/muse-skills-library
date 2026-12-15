@@ -1,0 +1,5 @@
+name: "python-executor"
+title: "Python Executor"
+description: "Execute Python code in a safe sandboxed environment via [inference.sh](https://inference.sh)."
+category: Développement logiciel
+include_in_prompt: true
