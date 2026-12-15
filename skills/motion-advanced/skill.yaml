@@ -1,0 +1,7 @@
+name: motion-advanced
+title: Motion Advanced
+description: Advanced motion patterns for React / Next.js — drag & drop, gestures,
+  text animations, SVG path drawing, custom hooks, imperative sequences (useAnimate),
+  loaders, and the full API decision tree. Requires motion-foundatio
+category: Motion design et animation
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: montage-son-actions-sfx-discrets
+title: "Son du montage : effets discrets par action, ducking et niveau final"
+description: "Design sonore d'un montage court : un son discret par action réelle (pop, clic, page), musique en ducking sous la voix, normalisation loudnorm vers -14 LUFS, interdiction du whoosh systématique. Activer quand une vidéo muette ou mal mixée doit recevoir son son. Ne pas activer pour composer une musique originale ni pour un mixage de concert multipiste."
+category: Musique et audio
+include_in_prompt: true

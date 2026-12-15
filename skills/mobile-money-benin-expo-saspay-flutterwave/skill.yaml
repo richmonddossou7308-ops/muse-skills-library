@@ -1,0 +1,5 @@
+name: mobile-money-benin-expo-saspay-flutterwave
+title: Mobile Money Bénin en app Expo — SASPay / Flutterwave
+description: "Use when: encaisser en Mobile Money (MTN/Moov/Celtiis) depuis une app RN/Expo au Bénin via SASPay ou Flutterwave, webhooks, réconciliation. Not for: Stripe direct (non disponible au Bénin en direct) ni paiement par carte internationale seul."
+category: Développement logiciel
+include_in_prompt: true

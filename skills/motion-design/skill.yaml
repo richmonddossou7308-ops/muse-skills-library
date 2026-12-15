@@ -1,0 +1,7 @@
+name: motion-design
+title: Motion Design
+description: 'Code-only motion design pipeline (no After Effects): brief to beat map
+  to stills to seek(t) HTML engine to Playwright render to ffmpeg, music and SFX,
+  QA flow.'
+category: Motion design et animation
+include_in_prompt: true

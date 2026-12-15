@@ -1,0 +1,7 @@
+name: modal
+title: Modal
+description: Modal is a serverless cloud platform for running Python on demand, including
+  on-demand GPUs. Use when deploying or serving AI/ML models, running GPU-accelerated
+  workloads (training, fine-tuning, inference), serving web e
+category: IA et agents
+include_in_prompt: true

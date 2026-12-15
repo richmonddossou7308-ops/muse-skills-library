@@ -1,0 +1,7 @@
+name: mobile-capacitor-platform
+title: Mobile Capacitor Platform
+description: 'Capacitor native layer: system bars, keyboard, back, plugins, push,
+  deep links, OTA, native CI. Use for "keyboard covers the input", "status bar overlaps",
+  "add push", or "OTA update".'
+category: Développement logiciel
+include_in_prompt: true

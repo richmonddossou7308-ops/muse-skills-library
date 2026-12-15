@@ -1,0 +1,5 @@
+name: mochi-1-comfyui-fp8
+title: "Mochi 1 dans ComfyUI en FP8"
+description: "Use when: faire tourner Mochi 1 Preview sur un GPU grand public 16 à 24 Go VRAM via les noeuds natifs ComfyUI et les poids FP8 repackagés Comfy-Org. Not for: Diffusers, GGUF Kijai, CPU seul, ou entraînement."
+category: Vidéo et cinéma
+include_in_prompt: true

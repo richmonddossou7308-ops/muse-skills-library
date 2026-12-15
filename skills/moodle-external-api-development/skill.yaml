@@ -1,0 +1,8 @@
+name: moodle-external-api-development
+title: Moodle External Api Development
+description: Create custom external web service APIs for Moodle LMS. Use when implementing
+  web services for course management, user tracking, quiz operations, or custom plugin
+  functionality. Covers parameter validation, database operations, error handling,
+  service registration, and Moodle coding standards.
+category: Développement logiciel
+include_in_prompt: true

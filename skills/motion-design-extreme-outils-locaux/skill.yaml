@@ -1,0 +1,5 @@
+name: motion-design-extreme-outils-locaux
+title: Motion design extrême — outils locaux installés
+description: "Use when producing extreme/impressive design or motion design LOCALLY on this machine (no account, no payment, no watermark): choose among the actually installed and proof-tested tools — Remotion, HyperFrames, GSAP, three.js, Motion Canvas, Manim, python-lottie, ModernGL shaders, Blender Cycles, Playwright capture, Natron, VapourSynth, resvg, Inkscape, vtracer, potrace, ImageMagick, sharp, OFL fonts — with exact paths, commands, licences and measured limits. Not for: hosted AI video generation (Veo/Kling/Runway/HeyGen cloud), paid editors (After Effects, Cavalry), or design theory without rendering — use ultramotion/motion-direction for creative direction, then this skill to execute locally."
+category: Motion design et animation
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: mobile-touch-controls-virtual-joystick
+title: "Contrôles tactiles mobiles pour jeux web"
+description: "Use when designing touch controls for a mobile web game: virtual joystick, buttons, multi-touch, safe areas and preventing scroll/zoom. Not for native app gestures or gamepad mapping."
+category: Design et image
+include_in_prompt: true

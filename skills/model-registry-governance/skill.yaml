@@ -1,0 +1,6 @@
+name: model-registry-governance
+title: Model Registry Governance
+description: Establish model registry standards, governance controls, metadata schemas,
+  approvals, and lifecycle policies for enterprise AI deployments.
+category: Développement logiciel
+include_in_prompt: true

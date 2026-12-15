@@ -1,0 +1,7 @@
+name: model-serving-kubernetes
+title: Model Serving Kubernetes
+description: Deploy ML models on Kubernetes with KServe (formerly KFServing) and NVIDIA
+  Triton Inference Server. Includes canary deployments, autoscaling, model versioning,
+  A/B testing, and GPU resource management for production mode
+category: Développement logiciel
+include_in_prompt: true

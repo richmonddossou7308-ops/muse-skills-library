@@ -1,0 +1,5 @@
+name: motion-depth
+title: Motion Depth
+description: Depth and 3D space animations including z-axis translation, perspective, parallax layers, and depth-of-field effects. Use when creating layered interfaces, 3D card effects, or spatial UI hierarchies. Provides tokens for depth values, perspective, and layer ordering. Part of soilmass motion-design-agent token system; tokens/ files not bundled. Adapt to 720p video, no watermark.
+category: Motion design et animation
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: mobile-rn-performance
+title: Mobile Rn Performance
+description: 'Fix React Native / Expo speed, size, and upgrade issues: Hermes, FlashList,
+  Reanimated, 16KB alignment, SDK upgrades. Use when "janky scroll", "slow cold start",
+  "app size too big", or "memory leak". Layout → mobile-rn-screen.'
+category: Développement logiciel
+include_in_prompt: true

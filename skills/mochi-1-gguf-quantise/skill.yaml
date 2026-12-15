@@ -1,0 +1,5 @@
+name: mochi-1-gguf-quantise
+title: "Mochi 1 GGUF quantifié communautaire"
+description: "Use when: évaluer les variantes GGUF Q3/Q4/Q8 de Mochi 1 Preview pour GPU 8 à 16 Go VRAM via ComfyUI-MochiWrapper, avec tailles et limites réelles. Not for: chemin officiel Genmo, Diffusers, ou promesse CPU sans GPU."
+category: Vidéo et cinéma
+include_in_prompt: true

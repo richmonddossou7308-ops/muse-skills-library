@@ -1,0 +1,7 @@
+name: ml-pipeline-workflow
+title: Ml Pipeline Workflow
+description: Build end-to-end MLOps pipelines from data preparation through model
+  training, validation, and production deployment. Use when creating ML pipelines,
+  implementing MLOps practices, or automating model training and deploym
+category: Business et productivité
+include_in_prompt: true

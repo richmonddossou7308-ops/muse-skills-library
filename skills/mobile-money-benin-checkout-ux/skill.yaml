@@ -1,0 +1,5 @@
+name: mobile-money-benin-checkout-ux
+title: Mobile Money Benin Checkout UX
+description: 'Use when designing Mobile Money payment in Benin (MTN MoMo, Moov Money, Celtiis) via an aggregator: pending states, USSD push timeouts, polling vs webhook truth, XOF amounts without decimals, idempotency, reconciliation. Not for a specific provider API reference (use saspay-checkout-integration or flutterwave-integration).'
+category: Design et image
+include_in_prompt: true

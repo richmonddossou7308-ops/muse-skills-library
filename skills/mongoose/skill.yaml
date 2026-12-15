@@ -1,0 +1,5 @@
+name: mongoose
+title: Mongoose — MongoDB ODM for Node.js
+description: 'Mongoose is an object modeling library (ODM) for MongoDB in Node.js: schemas declare fields, validation, and defaults, and models built from them run typed queries, middleware hooks, population, and transactions. Use when a user asks to define a Mongoose schema or model, validate MongoDB documents, add pre/post hooks, populate references, run a transaction, type models in TypeScript, or migrate code to Mongoose 9.'
+category: Développement logiciel
+include_in_prompt: true

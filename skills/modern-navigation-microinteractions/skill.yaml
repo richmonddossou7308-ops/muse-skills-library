@@ -1,0 +1,11 @@
+name: modern-navigation-microinteractions
+title: Modern Navigation Microinteractions
+description: Design and build floating navigation bars, pill/dock tab bars, liquid cutout indicators,
+  morphing icons, and physics-driven micro-interactions across Jetpack Compose (Android), React/Tailwind/Motion
+  (Web), SwiftUI (iOS), and Flutter. Use this skill whenever the user asks for a nav bar, tab bar, bottom
+  bar, dock, sidebar, segmented control, animated icon, glassmorphism/blur UI, spring animation, page
+  transition, or "make this UI feel more alive / less default" — even if they never say the words "navigation"
+  or "micro-interaction". Also use it when reviewing existing nav/animation code for jank, accessibility,
+  or RTL correctness, and when the user asks where to find good animated component libraries or icon sets.
+category: Motion design et animation
+include_in_prompt: true

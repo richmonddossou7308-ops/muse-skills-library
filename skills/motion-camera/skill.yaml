@@ -1,0 +1,5 @@
+name: motion-camera
+title: Motion Camera
+description: Camera movement and cinematography animations including pan, tilt, dolly, zoom, shake, orbit, parallax, and tracking shots. Use when creating cinematic sequences, 3D scene navigation, virtual camera effects, or depth-based motion. Part of soilmass motion-design-agent token system; tokens/ files not bundled. Adapt to 720p video, no watermark.
+category: Motion design et animation
+include_in_prompt: true

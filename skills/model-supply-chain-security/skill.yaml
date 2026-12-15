@@ -1,0 +1,6 @@
+name: model-supply-chain-security
+title: Model Supply Chain Security
+description: Secure the AI model supply chain with artifact signing, provenance attestation,
+  SBOM workflows, dependency controls, and trusted model promotion.
+category: Développement logiciel
+include_in_prompt: true

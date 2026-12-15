@@ -1,0 +1,5 @@
+name: model-check-design
+title: "Model-Check Design - races et ordonnancements TLA+"
+description: "Model-check a design for race and ordering bugs with TLA+/TLC. Use when steps can interleave, repeat, crash halfway or arrive out of order: retries, timeouts, idempotency, webhooks, queues, locks, sagas, caches, state machines, double submits, check-then-act. Not for single-function input verification (use bounded model checking)."
+category: Design et image
+include_in_prompt: true

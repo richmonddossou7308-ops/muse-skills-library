@@ -1,0 +1,8 @@
+name: motion-design-craft
+title: Motion Design Craft
+description: Motion design rules for programmatic and edited video - durations, easing, springs, staggering,
+  read time for on-screen text, beat grids, transitions and visual hierarchy, plus the defaults that make
+  a video look AI-generated. Use when animating scenes, choosing timings, or reviewing a video that feels
+  off.
+category: Motion design et animation
+include_in_prompt: true

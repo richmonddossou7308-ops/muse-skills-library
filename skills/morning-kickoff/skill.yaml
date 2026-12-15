@@ -1,0 +1,7 @@
+name: morning-kickoff
+title: Morning Kickoff
+description: Create a daily morning page with calendar events, task priorities and
+  yesterday's carry-forwards. Use at the start of the day to plan priorities. Do not
+  use for evening review or weekly planning.
+category: Business et productivité
+include_in_prompt: true

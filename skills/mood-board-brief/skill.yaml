@@ -1,0 +1,7 @@
+name: mood-board-brief
+title: Mood Board Brief
+description: Writes a structured mood board brief for a visual project — a document
+  that specifies visual references, tone, palette, texture, and the visual language
+  a designer, photographer, or AI image generator should work within.
+category: Design et image
+include_in_prompt: true

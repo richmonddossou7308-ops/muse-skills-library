@@ -1,0 +1,5 @@
+name: motion-director
+title: Motion Director
+description: Design motion concepts, timing, easing and choose the right motion stack (CSS, GSAP, Rive, Lottie, Remotion, Three.js).
+category: Motion design et animation
+include_in_prompt: true

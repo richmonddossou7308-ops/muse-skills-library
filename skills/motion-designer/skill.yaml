@@ -1,0 +1,7 @@
+name: motion-designer
+title: Motion Designer
+description: 'Author motion like a motion designer instead of with named presets:
+  hand-shaped curves per property, duration from distance and weight, a lead with
+  uneven reactions, and text that mostly cuts on.'
+category: Motion design et animation
+include_in_prompt: true

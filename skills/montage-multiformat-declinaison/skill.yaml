@@ -1,0 +1,5 @@
+name: montage-multiformat-declinaison
+title: "Déclinaison multi-format d'un montage (9:16, 16:9, 1:1, 4:5)"
+description: "Décliner un montage vidéo maître vers 9:16, 16:9, 1:1 et 4:5 par recadrage suivi (visage/produit), fond flou assorti ou recomposition, avec ffmpeg et OpenCV, en gardant texte et prix dans les safe zones. Activer quand une vidéo doit vivre sur plusieurs plateformes. Ne pas activer pour décliner une image fixe de campagne (format-declination-safe-zones) ni pour un simple redimensionnement sans recomposition."
+category: Vidéo et cinéma
+include_in_prompt: true

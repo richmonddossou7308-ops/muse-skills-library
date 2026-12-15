@@ -1,0 +1,6 @@
+name: modular-scale-typography
+title: Modular Scale Typography
+description: Ratio-based type scale where every size relates to the others. Use when defining font sizes
+  or type tokens, or when typography feels arbitrary.
+category: Design et image
+include_in_prompt: true

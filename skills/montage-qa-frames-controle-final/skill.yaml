@@ -1,0 +1,5 @@
+name: montage-qa-frames-controle-final
+title: "QA frames : contrôle final d'un montage avant livraison"
+description: "Contrôle final d'un montage court avant envoi : extraction de frames horodatées en planche contact, mesures ffprobe et loudnorm, grille de défauts (texte débordant, visage faux, filigrane, bouche, safe zones, prix) et verdict livrable ou à corriger. Activer avant toute livraison vidéo à l'utilisateur ou publication. Ne pas activer pour l'audit d'un site ou d'un document."
+category: Vidéo et cinéma
+include_in_prompt: true

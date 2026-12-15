@@ -1,0 +1,7 @@
+name: mobile-emulator-test
+title: Mobile Emulator Test
+description: 'QA a native Android or Expo dev-client build on the emulator: UI, Supabase,
+  Sentry per CRUD step. Use for "test on emulator", "QA Android build", "white screen",
+  or "adb reverse".'
+category: Développement logiciel
+include_in_prompt: true

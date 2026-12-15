@@ -1,0 +1,5 @@
+name: montage-rythme-respiration-coupes
+title: "Rythme de montage : densité de coupes et respirations dramatiques"
+description: "Régler le rythme d'un montage court : courbes de densité de coupes par format, durées de plans cibles, silences volontaires à garder, détection des temps morts mesurés sur la timeline. Activer quand une vidéo semble lente, saccadée ou sans tension. Ne pas activer pour couper les silences d'une prise unique (montage-silences-faux-departs-meilleure-prise) ni pour synchroniser sur la musique seule (beat-sync-editing)."
+category: Vidéo et cinéma
+include_in_prompt: true

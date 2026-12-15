@@ -1,0 +1,5 @@
+name: mochi-1-diffusers-gpu
+title: "Mochi 1 via Diffusers sur GPU"
+description: "Use when: générer un clip Mochi 1 Preview avec MochiPipeline Diffusers sur une machine NVIDIA 22 Go VRAM ou plus, en bf16 ou pleine précision. Not for: machine sans GPU, ComfyUI, GGUF, ou fine-tuning LoRA."
+category: Vidéo et cinéma
+include_in_prompt: true

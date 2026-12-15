@@ -1,0 +1,5 @@
+name: motion-distortion
+title: Motion Distortion
+description: Distortion effects including warps, glitches, waves, and digital artifacts. Use when creating glitch art, VHS effects, ripple animations, or visual disruption. Provides intensity levels, wave parameters, and glitch configurations. Part of soilmass motion-design-agent token system; tokens/ files not bundled. Adapt to 720p video, no watermark.
+category: Motion design et animation
+include_in_prompt: true

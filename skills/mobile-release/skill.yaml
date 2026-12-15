@@ -1,0 +1,7 @@
+name: mobile-release
+title: Mobile Release
+description: Use when shipping an iOS or Android app update to the App Store or Google
+  Play - Apple or Google rejected or warned about a build (ITMS-91053 privacy manifest,
+  required reason API, missing usage description, target API l
+category: Développement logiciel
+include_in_prompt: true

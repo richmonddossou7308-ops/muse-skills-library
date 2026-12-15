@@ -1,0 +1,5 @@
+name: mochi-1-preview-faisabilite
+title: "Mochi 1 Preview — faisabilité et verdict matériel"
+description: "Use when: décider si Genmo Mochi 1 Preview peut tourner sur une machine donnée, corriger l'idée gratuit illimité, ou comparer VRAM officielle et machine réelle. Not for: générer une vidéo, installer ComfyUI, ou fine-tuner un LoRA."
+category: Vidéo et cinéma
+include_in_prompt: true

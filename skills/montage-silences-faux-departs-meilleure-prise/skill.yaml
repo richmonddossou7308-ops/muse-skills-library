@@ -1,0 +1,5 @@
+name: montage-silences-faux-departs-meilleure-prise
+title: "Silences, faux départs et meilleure prise"
+description: "Choisir la meilleure prise parmi plusieurs enregistrements de la même réplique française et nettoyer faux départs, répétitions et silences morts avec faster-whisper et ffmpeg, seuils chiffrés et grille de notation des prises. Activer pour prises multiples d'une voix off ou d'un dialogue à départager. Ne pas activer pour un simple retrait de silences d'un fichier unique (auto-editor, silence-removal-audio-cleanup) ni pour des sous-titres karaoké (faster-whisper-karaoke-silence-cutter)."
+category: Vidéo et cinéma
+include_in_prompt: true

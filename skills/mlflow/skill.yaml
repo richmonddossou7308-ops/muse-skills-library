@@ -1,0 +1,5 @@
+name: mlflow
+title: Mlflow
+description: Track ML experiments, manage model registry with versioning, deploy models to production, and reproduce experiments with MLflow - framework-agnostic ML lifecycle platform
+category: Développement logiciel
+include_in_prompt: true

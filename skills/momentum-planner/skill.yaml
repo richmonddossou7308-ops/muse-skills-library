@@ -1,0 +1,7 @@
+name: momentum-planner
+title: Momentum Planner
+description: Fights the second-week cliff after a launch. Most launches lose the bulk
+  of their spike traffic within days; this skill plans the T+1→T+30 window as a calendar
+  of launch moments — milestone announcements, shipped-loop re
+category: Business et productivité
+include_in_prompt: true

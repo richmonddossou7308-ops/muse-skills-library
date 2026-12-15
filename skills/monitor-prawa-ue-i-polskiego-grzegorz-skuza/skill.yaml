@@ -1,0 +1,7 @@
+name: eu-pl-law-tracker
+title: Monitor Prawa Ue I Polskiego Grzegorz Skuza
+description: Wyszukiwanie, pobieranie i analiza aktów prawnych UE oraz polskich aktów
+  i projektów wdrażających regulacje UE (np. PPWR, CBAM, EUDR, ESPR, CSRD, CSDDD,
+  GPSR, AI Act, baterie, ekoprojekt). Używaj, gdy użytkownik potrzebu
+category: Développement logiciel
+include_in_prompt: true

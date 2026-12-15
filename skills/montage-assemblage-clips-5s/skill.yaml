@@ -1,0 +1,5 @@
+name: montage-assemblage-clips-5s
+title: "Assemblage complet : de clips de 5 s à l'épisode vertical livrable"
+description: "Pipeline complet d'assemblage d'un épisode ou d'une pub verticale 720×1280 depuis des clips de 5 s : journal de montage, ordre, voix entière synchronisée, sous-titres, son, QA et livraison mesurée. Activer pour produire une partie d'épisode ou une pub de bout en bout. Ne pas activer pour une seule étape isolée (utiliser la skill de l'étape) ni pour générer les clips sources."
+category: Vidéo et cinéma
+include_in_prompt: true

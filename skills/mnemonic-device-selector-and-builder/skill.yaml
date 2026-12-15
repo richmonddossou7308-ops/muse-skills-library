@@ -1,0 +1,8 @@
+name: mnemonic-device-selector-and-builder
+title: Mnemonic Device Selector and Builder
+description: Builds a mnemonic or memory palace (acronyms, peg method, chunking, method of loci) for lists,
+  sequences, terms or dates that must be recalled in order or under pressure. Use on 'help me memorize
+  this' or 'make a mnemonic'. Not for teaching the subject itself or for spaced review scheduling (use
+  flashcards-srs).
+category: Éducation et formation
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: model-provider-intel
+title: Model Provider Intel
+description: Scan provider availability, pricing, and benchmarks for new LLM models. Also covers API key audit patterns, credit drain diagnostics, and free model catalog maintenance. Use when the user asks about this provider/service or needs its API integration. Not for other providers (use their dedicated skill).
+category: Marketing et vente
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: month-end-prep
+title: Month End Prep
+description: "Reconciles the accounting ledger (MYOB, NetSuite, QuickBooks, Xero, or Zoho Books) against PayPal, Shopify, Square, and Stripe settlements, flags transactions that need attention, suspicious duplicates, and missing recei"
+category: Marketing et vente
+include_in_prompt: true

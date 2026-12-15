@@ -1,0 +1,5 @@
+name: motion-blur
+title: Motion Blur
+description: Motion blur techniques for video and high-performance animation. Disney-quality blur simulation for cinematic renders. Use when creating video content, game-like motion, or film-quality animation. Part of soilmass motion-design-agent token system; tokens/ files not bundled. Adapt to 720p video, no watermark.
+category: Motion design et animation
+include_in_prompt: true

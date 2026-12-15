@@ -1,0 +1,5 @@
+name: montage-continuite-raccords-clips-ia
+title: "Continuité et raccords entre clips IA de 5 secondes"
+description: "Assembler des clips IA image-to-video de 5 s en scène continue : continuité personnage/décor/lumière, ordre des plans, cutaways et inserts pour masquer les défauts de génération, transitions franches sans whoosh. Activer pour les drames et pubs construits en clips IA courts. Ne pas activer pour générer les clips eux-mêmes ni pour un tournage réel multi-caméras."
+category: Vidéo et cinéma
+include_in_prompt: true

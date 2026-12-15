@@ -1,0 +1,7 @@
+name: monorepo-navigator
+title: Monorepo Navigator
+description: Use for Turborepo, Nx, pnpm-workspace or Lerna setup, affected-only builds,
+  remote caching or a multi-repo to monorepo move. Maps packages and the dependency
+  graph with monorepo_analyzer.py.
+category: Développement logiciel
+include_in_prompt: true

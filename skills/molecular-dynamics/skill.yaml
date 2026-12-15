@@ -1,0 +1,7 @@
+name: molecular-dynamics
+title: Molecular Dynamics
+description: 'Runs and analyzes molecular dynamics with OpenMM and MDAnalysis: system setup, force fields,
+  minimization, NVT/NPT equilibration, production MD and trajectory analysis (RMSD, RMSF, contacts, free-energy
+  surfaces). Use for protein stability and ligand binding dynamics; not for docking poses alone (diffdock).'
+category: IA et agents
+include_in_prompt: true

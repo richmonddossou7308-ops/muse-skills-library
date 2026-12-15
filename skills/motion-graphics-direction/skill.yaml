@@ -1,0 +1,5 @@
+name: motion-graphics-direction
+title: Motion Graphics Direction
+description: Provider-independent motion graphics direction for title sequences, lower thirds, explainer graphics, kinetic typography, data callouts and social ads. Use when planning, specifying or QAing motion graphics before choosing a renderer. Not for data-driven D3 encoding (use d3-animated-data-visualization) or pure editing/montage.
+category: Motion design et animation
+include_in_prompt: true

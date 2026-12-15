@@ -1,0 +1,5 @@
+name: mocha-skill
+title: Mocha Skill
+description: const { expect } = require('chai');
+category: Développement logiciel
+include_in_prompt: true

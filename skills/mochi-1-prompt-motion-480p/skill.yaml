@@ -1,0 +1,5 @@
+name: mochi-1-prompt-motion-480p
+title: "Prompts et motion Mochi 1 en 480p"
+description: "Use when: écrire des prompts text-to-video Mochi 1 Preview qui bougent bien, choisir frames et seed, puis préparer un upscale 720p sans filigrane. Not for: installation, choix de GPU, image-to-video, ou lip-sync."
+category: Vidéo et cinéma
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: motion-compositing
+title: Motion Compositing
+description: Multi-layer compositing animations including blend modes, layer effects, glass morphism, split screens, and picture-in-picture. Use when creating layered visual effects, overlay animations, or complex multi-element compositions. Part of soilmass motion-design-agent token system; tokens/ files not bundled. Adapt to 720p video, no watermark.
+category: Motion design et animation
+include_in_prompt: true

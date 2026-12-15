@@ -1,0 +1,8 @@
+name: model-split-screen
+title: Same prompt, two models
+description: 'Make the "same prompt, two models" comparison video that every model
+  launch produces (Claude Fable 5.2 vs Opus 5.5, Seedance vs Kling, Eevee vs Cycles):
+  run one prompt twice under the same rules, log the real time and cost of each run,
+  then lay the two results side by side (1920×1080) or stacked (10'
+category: Vidéo et cinéma
+include_in_prompt: true

@@ -1,0 +1,6 @@
+name: model-routing
+title: Model Routing
+description: Select fal models by production role when no model is named. Verify current
+  published routing first; static endpoint lists are fallback candidates.
+category: Marketing et vente
+include_in_prompt: true

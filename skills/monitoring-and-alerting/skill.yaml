@@ -1,0 +1,5 @@
+name: monitoring-and-alerting
+title: Monitoring And Alerting
+description: Design and run a monitoring system for a website or web app.
+category: Développement logiciel
+include_in_prompt: true

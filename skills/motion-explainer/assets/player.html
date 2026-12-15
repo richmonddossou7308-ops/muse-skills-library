@@ -1,0 +1,322 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Motion Explainer</title>
+  <style>
+    /* motion-explainer-fonts */
+    :root { color-scheme: light; --ink: #202723; --muted: #687069; --accent: #ffe066; --path: #1769c2; --paper: #f8f7f2;
+      --me-font-display: "HanziPen SC", "Hannotate SC", "Motion Hand", "Animatic Hand", "Kaiti SC", "STKaiti", cursive;
+      --me-font-body: "LXGW WenKai", "Motion Hand", "Animatic Hand", "Kaiti SC", "STKaiti", "PingFang SC", serif;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; width: 100%; height: 100%; overflow: hidden; background: var(--paper); }
+    body { font-family: var(--me-font-body); color: var(--ink); }
+    #stage { width: 1280px; height: 720px; transform-origin: top left; position: relative; overflow: hidden; background: radial-gradient(#20272312 1px, transparent 1px) 0 0 / 24px 24px, var(--paper); }
+    .scene { position: absolute; inset: 68px 76px 112px; transform-origin: 50% 45%; }
+    .accent { width: 72px; height: 7px; border-radius: 3px 8px 4px 6px; background: var(--accent); transform-origin: left; rotate: -1deg; margin-bottom: 24px; }
+    h1 { font-family: var(--me-font-display); font-size: 46px; line-height: 1.3; letter-spacing: -1px; margin: 0 0 28px; font-weight: 650; white-space: pre-wrap; }
+    .intro h1 { position: relative; width: fit-content; max-width: 100%; padding: 28px 38px; font-size: 76px; line-height: 1.25; letter-spacing: -2px; margin-top: 33px; margin-bottom: 25px; border: 2px solid #202723d9; border-radius: 255px 15px 225px / 15px 225px 15px 255px; background: #fffdf8; box-shadow: 4px 5px 0 #20272312; }
+    .intro h1::before, .code-panel::before { content: ''; position: absolute; top: -13px; left: 42px; width: 80px; height: 24px; background: #eadab8b3; border: 1px solid #20272315; rotate: -3deg; }
+    .title-line { display: block; position: relative; width: fit-content; isolation: isolate; }
+    .title-line:first-child::after { content: ''; position: absolute; z-index: -1; left: -5px; right: -5px; bottom: 10%; height: 25%; border-radius: 3px 8px 4px 6px; background: var(--accent); transform: scaleX(var(--mark, 1)) rotate(-1deg); transform-origin: left; }
+    .support { display: inline-block; margin: 0; padding: 10px 18px; font-size: 27px; line-height: 1.5; color: var(--muted); white-space: pre-wrap; background: #fff4ca; border: 1px solid #20272366; border-radius: 2px 15px; box-shadow: 3px 4px 0 #2027230c; rotate: -.4deg; }
+    .flow { position: relative; display: flex; align-items: center; gap: 12px; margin-top: 85px; min-height: 148px; }
+    .node { --lit: 0%; font-family: var(--me-font-display); flex: 1; min-width: 0; height: 148px; padding: 18px; display: flex; flex-direction: column; gap: 8px; align-items: center; justify-content: center; text-align: center; font-size: 32px; font-weight: 600; line-height: 1.4; border: 2px solid #202723b8; border-radius: 100px 12px 85px / 12px 85px 12px 100px; background: color-mix(in srgb, #fffdf8, #ffe88e var(--lit)); box-shadow: 4px 4px 0 #20272312; color: var(--ink); }
+    .node:nth-of-type(even) { border-radius: 14px 8px 18px 7px / 7px 18px 8px 14px; }
+    .flow.compact .node { font-size: 28px; }
+    .node-label { max-width: 100%; }
+    .sticker { display: inline-flex; flex: none; align-items: center; justify-content: center; width: 44px; height: 44px; border: 1.5px dashed #20272366; border-radius: 50%; background: #fffdf8; font: 30px/1 "Apple Color Emoji", "Segoe UI Emoji", "Noto Color Emoji", sans-serif; }
+    .connector { flex: none; width: 52px; height: 70px; overflow: visible; }
+    .wire-base { stroke: #20272340; stroke-dasharray: 4 5; }
+    .wire-lit { stroke: var(--path); stroke-dasharray: 64; }
+    .wire-base, .wire-lit { fill: none; stroke-width: 2.3; stroke-linecap: round; stroke-linejoin: round; }
+    .packet { fill: var(--path); }
+    .focus-ring { position: absolute; top: -3px; left: 0; height: 154px; border: 1.5px dashed #202723a6; border-radius: 100px 12px 85px / 12px 85px 12px 100px; pointer-events: none; }
+    .code-panel { position: relative; border: 2px solid #202723b8; border-radius: 14px 8px 18px 7px; padding: 18px 0; background: #fffdf8; box-shadow: 4px 5px 0 #20272312; margin-top: 18px; font: 27px/1.5 "SFMono-Regular", Consolas, monospace; }
+    .code-line { position: relative; padding: 0 26px; min-height: 1.5em; white-space: pre; z-index: 1; }
+    .line-number { display: inline-block; width: 40px; color: #7d837c; }
+    .code-text { display: inline-block; vertical-align: top; }
+    .token-string { color: var(--path); }
+    .token-number { color: #8a4a04; }
+    .code-focus { position: absolute; left: 0; right: 0; background: #ffe06699; border-left: 4px solid #d6ae23; pointer-events: none; }
+    #caption { position: absolute; left: 76px; right: 76px; bottom: 40px; margin: 0; max-height: 76px; font-size: 27px; line-height: 1.4; color: var(--ink); white-space: pre-wrap; }
+    .caption-word { color: #73766f; }
+    .caption-word.said { color: var(--ink); }
+    .caption-word.now { color: var(--ink); background: linear-gradient(transparent 48%, #ffe066b3 48% 92%, transparent 92%); }
+  </style>
+</head>
+<body>
+  <main id="stage">
+    <div id="back" class="scene" aria-hidden="true"></div>
+    <div id="front" class="scene"></div>
+    <p id="caption"></p>
+  </main>
+  <script>
+    const stage = document.getElementById('stage');
+    const front = document.getElementById('front');
+    const back = document.getElementById('back');
+    const caption = document.getElementById('caption');
+    const clamp = (v, lo = 0, hi = 1) => Math.max(lo, Math.min(hi, v));
+    const mix = (a, b, p) => a + (b - a) * p;
+    const ease = t => 1 - Math.pow(1 - clamp(t), 3);
+    const el = (tag, cls, text) => {
+      const node = document.createElement(tag);
+      if (cls) node.className = cls;
+      if (text !== undefined) node.textContent = text;
+      return node;
+    };
+    const spring = (age, settled) => {
+      if (settled) return 1;
+      if (age <= 0) return 0;
+      return 1 - Math.exp(-9 * age) * (Math.cos(10 * age) + 0.9 * Math.sin(10 * age));
+    };
+
+    let board = null;
+    let timeline = [];
+    let scenes = [];
+    let visualTracks = [];
+    let captionBeat = -1;
+    let captionWords = [];
+    let captionNodes = [];
+
+    function codeTokens(text) {
+      const frag = document.createDocumentFragment();
+      const pattern = /"(?:[^"\\]|\\.)*"|-?\b\d+(?:\.\d+)?\b/g;
+      let offset = 0;
+      for (const m of text.matchAll(pattern)) {
+        frag.append(document.createTextNode(text.slice(offset, m.index)));
+        frag.append(el('span', m[0].startsWith('"') ? 'token-string' : 'token-number', m[0]));
+        offset = m.index + m[0].length;
+      }
+      frag.append(document.createTextNode(text.slice(offset)));
+      return frag;
+    }
+
+    function mount(layer, index) {
+      if (layer.dataset.scene === String(index)) return;
+      const scene = board.scenes[index];
+      layer.dataset.scene = String(index);
+      layer.className = `scene${scene.layout === 'title' ? ' intro' : ''}`;
+      layer.replaceChildren(el('div', 'accent'));
+      const title = el('h1', '');
+      if (scene.layout === 'title') {
+        scene.title.split('\n').forEach(line => title.append(el('span', 'title-line', line)));
+      } else title.textContent = scene.title;
+      layer.append(title);
+      if (scene.text) layer.append(el('p', 'support', scene.text));
+      if (scene.layout === 'flow') {
+        const flow = el('div', 'flow');
+        flow.classList.toggle('compact', (scene.items || []).length === 5);
+        (scene.items || []).forEach((item, i) => {
+          if (i) {
+            const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+            svg.setAttribute('viewBox', '0 0 52 70');
+            svg.setAttribute('class', 'connector');
+            for (const cls of ['wire-base', 'wire-lit']) {
+              const path = document.createElementNS(svg.namespaceURI, 'path');
+              path.setAttribute('d', 'M 1 35 C 16 31 33 39 50 35 M 43 29 L 50 35 L 43 41');
+              path.setAttribute('class', cls);
+              svg.append(path);
+            }
+            const packet = document.createElementNS(svg.namespaceURI, 'circle');
+            packet.setAttribute('class', 'packet');
+            packet.setAttribute('r', '3');
+            packet.setAttribute('cy', '35');
+            svg.append(packet);
+            flow.append(svg);
+          }
+          const node = el('div', 'node');
+          const parts = item.match(/^(\S+)\s+(.+)$/u);
+          if (parts && /\p{Extended_Pictographic}/u.test(parts[1])) {
+            const sticker = el('span', 'sticker', parts[1]);
+            sticker.setAttribute('aria-hidden', 'true');
+            node.append(sticker, el('span', 'node-label', parts[2]));
+          } else node.append(el('span', 'node-label', item));
+          flow.append(node);
+        });
+        flow.append(el('div', 'focus-ring'));
+        layer.append(flow);
+      }
+      if (scene.layout === 'code') {
+        const panel = el('div', 'code-panel');
+        const lines = (scene.code || '').split('\n');
+        panel.style.fontSize = `${Math.max(20, Math.min(28, 350 / Math.max(1, lines.length) / 1.5))}px`;
+        panel.append(el('div', 'code-focus'));
+        lines.forEach((line, i) => {
+          const row = el('div', 'code-line');
+          const text = el('span', 'code-text');
+          text.append(codeTokens(line));
+          row.append(el('span', 'line-number', String(i + 1)), text);
+          panel.append(row);
+        });
+        layer.append(panel);
+      }
+    }
+
+    function bounds(nodes, focus) {
+      const selected = focus.map(i => nodes[i]).filter(Boolean);
+      if (!selected.length) return null;
+      const left = Math.min(...selected.map(n => n.offsetLeft));
+      const top = Math.min(...selected.map(n => n.offsetTop));
+      return {
+        left, top,
+        width: Math.max(...selected.map(n => n.offsetLeft + n.offsetWidth)) - left,
+        height: Math.max(...selected.map(n => n.offsetTop + n.offsetHeight)) - top,
+      };
+    }
+
+    function paint(layer, index, beatIndex, seconds, settled) {
+      mount(layer, index);
+      const meta = scenes[index];
+      const prev = timeline[beatIndex - 1];
+      const sameScene = prev?.scene === index;
+      const age = Math.max(0, seconds - meta.start);
+      const track = visualTracks[beatIndex];
+      const evIdx = settled ? track.length - 1 : Math.max(0, track.findLastIndex(e => seconds >= e.start));
+      const state = track[evIdx];
+      const old = evIdx ? track[evIdx - 1] : sameScene ? visualTracks[beatIndex - 1].at(-1) : { focus: state.focus, show: 0 };
+      const evAge = Math.max(0, seconds - state.start);
+      const tr = clamp(spring(evAge, settled));
+      const reveal = (i, count) => {
+        const shown = state.show ?? count;
+        const oldShown = old.show ?? count;
+        if (i >= shown) return 0;
+        if (settled || i < oldShown) return 1;
+        return clamp(spring(evAge - Math.max(0, i - oldShown) * 0.11, false));
+      };
+      layer.querySelector('.accent').style.transform = `scaleX(${clamp(spring(age, settled))})`;
+      layer.querySelectorAll('.title-line').forEach((line, i) => {
+        const p = clamp(spring(age - 0.12 - i * 0.16, settled));
+        line.style.opacity = p;
+        line.style.transform = `translateY(${(1 - p) * 32}px)`;
+        line.style.setProperty('--mark', settled ? 1 : ease((age - 0.25) / 0.7));
+      });
+      const support = layer.querySelector('.support');
+      if (support) {
+        const p = clamp(spring(age - 0.35, settled));
+        support.style.opacity = p;
+        support.style.transform = `translateY(${(1 - p) * 14}px)`;
+      }
+      const nodes = [...layer.querySelectorAll('.node')];
+      nodes.forEach((node, i) => {
+        const p = reveal(i, nodes.length);
+        const lit = mix(old.focus.includes(i) ? 1 : 0, state.focus.includes(i) ? 1 : 0, tr);
+        node.style.opacity = p;
+        node.style.transform = `translateY(${(1 - p) * 24}px) scale(${0.96 + 0.04 * p})`;
+        node.style.setProperty('--lit', `${lit * 100}%`);
+      });
+      if (nodes.length) {
+        const ring = layer.querySelector('.focus-ring');
+        const target = bounds(nodes, state.focus);
+        const origin = bounds(nodes, old.focus) || target;
+        ring.style.opacity = target ? (settled ? 1 : ease(age / 0.55)) : 0;
+        if (target) {
+          ring.style.left = `${mix(origin.left, target.left, tr) - 3}px`;
+          ring.style.width = `${Math.max(0, mix(origin.width, target.width, tr) + 6)}px`;
+        }
+        [...layer.querySelectorAll('.connector')].forEach((wire, i) => {
+          const p = reveal(i + 1, nodes.length);
+          wire.style.opacity = p;
+          wire.querySelector('.wire-lit').style.strokeDashoffset = `${64 * (1 - p)}`;
+          const pkt = wire.querySelector('.packet');
+          pkt.style.opacity = p > 0.2 && !settled ? 0.9 : 0;
+          pkt.setAttribute('cx', String(4 + ((seconds * 28 + i * 17) % 42)));
+        });
+      }
+      const rows = [...layer.querySelectorAll('.code-line')];
+      rows.forEach((row, i) => {
+        const p = reveal(i, rows.length);
+        row.style.opacity = p;
+        row.style.transform = `translateX(${(1 - p) * 16}px)`;
+      });
+      if (rows.length) {
+        const band = layer.querySelector('.code-focus');
+        const target = bounds(rows, state.focus);
+        const origin = bounds(rows, old.focus) || target;
+        band.style.opacity = target ? (settled ? 1 : ease(age / 0.55)) : 0;
+        if (target) {
+          band.style.top = `${mix(origin.top, target.top, tr)}px`;
+          band.style.height = `${Math.max(0, mix(origin.height, target.height, tr))}px`;
+        }
+      }
+    }
+
+    function updateCaption(beatIndex, seconds, settled) {
+      const beat = timeline[beatIndex];
+      const src = board.scenes[beat.scene].beats[beat.beat];
+      if (captionBeat !== beatIndex) {
+        captionBeat = beatIndex;
+        captionWords = src.words || [];
+        if (captionWords.length) {
+          captionNodes = captionWords.map(w => el('span', 'caption-word', w.text));
+          caption.replaceChildren(...captionNodes);
+        } else {
+          captionNodes = [];
+          caption.textContent = beat.narration;
+        }
+      }
+      if (!captionWords.length) return;
+      const local = Math.max(0, seconds - beat.start);
+      let active = settled ? captionWords.length - 1 : -1;
+      if (!settled) {
+        for (let i = 0; i < captionWords.length; i++) {
+          if (local >= captionWords[i].start) active = i;
+        }
+      }
+      captionNodes.forEach((node, i) => {
+        node.classList.toggle('said', settled || i < active);
+        node.classList.toggle('now', !settled && i === active);
+      });
+    }
+
+    const controller = {
+      load(data) {
+        board = data.storyboard;
+        timeline = data.timeline;
+        stage.style.transform = `scale(${(data.width || 1280) / 1280})`;
+        scenes = board.scenes.map((_, idx) => {
+          const items = timeline.filter(b => b.scene === idx);
+          return { start: items[0]?.start ?? 0, end: items.at(-1)?.end ?? 0 };
+        });
+        visualTracks = timeline.map(b => {
+          const src = board.scenes[b.scene].beats[b.beat];
+          const base = { start: b.start, focus: b.focus || [], show: b.show };
+          const cues = (src.cues || []).map(c => ({
+            start: b.start + c.start,
+            focus: c.focus ?? base.focus,
+            show: c.show ?? base.show,
+          }));
+          return [base, ...cues];
+        });
+        front.dataset.scene = '';
+        back.dataset.scene = '';
+        captionBeat = -1;
+      },
+      seek(seconds, settled = false) {
+        const total = timeline.at(-1)?.end ?? 0;
+        const t = clamp(seconds, 0, Math.max(0, total - 1e-4));
+        const beatIndex = Math.max(0, timeline.findLastIndex(b => t >= b.start));
+        const beat = timeline[beatIndex];
+        const meta = scenes[beat.scene];
+        const sceneAge = Math.max(0, t - meta.start);
+        const alpha = settled ? 1 : ease(sceneAge / 0.45);
+        paint(front, beat.scene, beatIndex, t, settled);
+        front.style.opacity = alpha;
+        front.style.transform = `translateX(${(1 - clamp(spring(sceneAge, settled))) * 36}px)`;
+        back.style.opacity = 0;
+        if (!settled && beat.scene > 0 && sceneAge < 0.6) {
+          const lastIdx = timeline.findLastIndex(b => b.scene === beat.scene - 1);
+          paint(back, beat.scene - 1, lastIdx, meta.start - 0.001, true);
+          back.style.opacity = 1 - alpha;
+          back.style.transform = `translateX(${-24 * alpha}px)`;
+        }
+        updateCaption(beatIndex, t, settled);
+      },
+    };
+    window.motionExplainer = controller;
+    window.animatic = controller;
+  </script>
+</body>
+</html>

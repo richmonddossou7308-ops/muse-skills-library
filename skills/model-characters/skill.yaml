@@ -1,0 +1,8 @@
+name: model-characters
+title: Model Characters
+description: 'Model 3D characters from a 2D image, turnaround, sketch or idea in any style: low-poly (PS1,
+  chibi, anime), stylized sculpt, clean quad base mesh, and realistic humans from generators and scans,
+  then hand off to rigging, texturing and animation. Works in Blender, three.js, Crucible, Godot, Unity
+  and Unreal. Use for "model a character", "3D character from this drawing", "low poly character", "base '
+category: Motion design et animation
+include_in_prompt: true

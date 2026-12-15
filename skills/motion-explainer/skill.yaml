@@ -1,0 +1,9 @@
+name: motion-explainer
+title: Motion Explainer
+description: Direct narrated animated explainer videos scene by scene with bespoke HTML/SVG/Canvas stage
+  compositions, paper-and-ink engineering visuals (plus opt-in alternate styles), stateless deterministic
+  motion, word-synced captions, fast keyframe preview, and offline MP4 export. Self-contained with cloud
+  Doubao 2.0, local offline Qwen3-TTS MLX, zero-key Edge TTS, or supplied audio. Trigger when explicitly
+  requested for animated video explainers of concepts, code changes, or supplied material.
+category: Motion design et animation
+include_in_prompt: true

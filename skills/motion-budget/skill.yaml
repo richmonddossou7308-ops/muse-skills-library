@@ -1,0 +1,9 @@
+name: motion-budget
+title: Motion Budget
+description: Audit every animation and transition in a web or React Native app against how often people
+  see it. Census all motion sites with a scanner, tag each with frequency tier, purpose and role, give
+  each a verdict (CUT, SWAP, TRIM, GUARD, CHECK, KEEP) with a suggested duration, and price the waiting
+  it causes in seconds per day on real user flows. Use when an interface feels slow or "floaty", before
+  a motion polish pass, when reviewing a PR that adds animation, or when you need a reduced-motion story.
+category: Motion design et animation
+include_in_prompt: true

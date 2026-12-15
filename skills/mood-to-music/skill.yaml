@@ -1,0 +1,5 @@
+name: mood-to-music
+title: Mood to Music
+description: 'Converts a feeling, scene, image, colour or memory into concrete musical choices: tempo, key and mode, instruments, texture, dynamics, and a ready prompt in the named model format. Use when the user describes a vibe, a moment or an emotion rather than a genre and wants music for it. Not for a named genre/style prompt (music-prompt-engineer, genre-translator).'
+category: Musique et audio
+include_in_prompt: true

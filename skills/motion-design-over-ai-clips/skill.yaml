@@ -1,0 +1,5 @@
+name: motion-design-over-ai-clips
+title: "Motion design par-dessus des clips IA"
+description: "Use when layering motion design over generated AI clips: glassmorphism cards, price/contact panels, subtitles and logo, rendered locally with Remotion or HyperFrames without covering faces or text overflowing. Not for generating the underlying AI clip."
+category: Motion design et animation
+include_in_prompt: true
