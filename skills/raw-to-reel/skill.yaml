@@ -1,0 +1,5 @@
+name: raw-to-reel
+title: "Raw To Reel"
+description: "Turns one raw talking-head take into a finished 1080x1920 vertical reel in Claude Code with free local tools (ffmpeg, whisper.cpp, headless Playwright): transcribes, keeps the last take of repeated lines, cuts pauses, captions every word..."
+category: Vidéo et cinéma
+include_in_prompt: true

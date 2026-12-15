@@ -1,0 +1,10 @@
+name: quick-fea
+title: Quick FEA
+description: Runs quick linear-static and modal finite-element analysis on a STEP
+  part (gmsh mesh plus scikit-fem quadratic tets), reports max stress, deflection,
+  natural frequencies, and always checks against a hand calculation and a mesh-convergence
+  run. Use when the user asks for FEA, stress analysis, deflection, stiffness, natural
+  frequency, or whether a part will survive a load. Linear elastic small-deflection
+  scope only.
+category: Développement logiciel
+include_in_prompt: true

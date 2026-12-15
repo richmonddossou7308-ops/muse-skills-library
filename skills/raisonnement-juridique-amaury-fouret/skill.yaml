@@ -1,0 +1,7 @@
+name: raisonnement-juridique
+title: Raisonnement Juridique Amaury Fouret
+description: Modélise le raisonnement juridique d'un magistrat français pour l'analyse
+  de dossiers civils. Utiliser ce skill pour analyser un litige et identifier les
+  questions juridiques, construire un raisonnement juridique structu
+category: Business et productivité
+include_in_prompt: true

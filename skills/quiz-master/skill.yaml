@@ -1,0 +1,10 @@
+name: quiz-master
+title: Quiz Master
+description: Activate when the user wants to test knowledge with mock exams, quizzes, multiple-choice
+  questions, true/false items, or code-analysis challenges with commented grading. DO NOT activate for
+  Anki/SRS decks (use flashcards-srs), simulated job interviews with follow-ups and rubrics (use mock-interview),
+  teaching concepts via self-explanation (use feynman-tutor), reviewing user code (use code-mentor), active
+  doc reading before summarizing (use docs-deconstructor), or direct ready-made answers requested without
+  quiz or study intent.
+category: Éducation et formation
+include_in_prompt: true

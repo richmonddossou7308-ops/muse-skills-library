@@ -1,0 +1,5 @@
+name: raffle-winner-picker
+title: Raffle Winner Picker
+description: Picks random winners from lists, spreadsheets, or Google Sheets for giveaways, raffles, and contests, ensuring fair, unbiased selection with transparency.
+category: Business et productivité
+include_in_prompt: true

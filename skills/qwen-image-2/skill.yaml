@@ -1,0 +1,5 @@
+name: "qwen-image-2"
+title: "Qwen Image 2"
+description: "Generate and edit images with Alibaba Qwen-Image-2.0 models via inference.sh CLI."
+category: Design et image
+include_in_prompt: true

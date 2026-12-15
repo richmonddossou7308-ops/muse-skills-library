@@ -1,0 +1,5 @@
+name: rag-systems
+title: "RAG Systems (Production Retrieval)"
+description: "Build retrieval that works: chunking strategy, embeddings, hybrid dense+BM25 search, cross-encoder reranking and RAG-triad evals. Use when building RAG pipelines, chunking documents, or designing vector search. Not for GraphRAG community synthesis or a single vendor vector DB setup."
+category: IA et agents
+include_in_prompt: true

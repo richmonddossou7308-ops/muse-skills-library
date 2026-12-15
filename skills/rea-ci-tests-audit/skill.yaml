@@ -1,0 +1,7 @@
+name: rea-ci-tests-audit
+title: Rea Ci Tests Audit
+description: Audit REA CI and test suites for correctness, fixture drift, false passes,
+  and measured performance; use for suite or workflow investigations and efficiency
+  changes, rather than ordinary feature testing or a single test failure.
+category: Business et productivité
+include_in_prompt: true

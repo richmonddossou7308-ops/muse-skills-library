@@ -1,0 +1,10 @@
+name: raise-prices
+title: Raise Prices
+description: 'Rank what must change on the product and the page for a higher price
+  to hold: price writing, unit, media, quality signals and announcement. Use when
+  someone wants to charge more without losing sales, customers say the product looks
+  cheap, the shop wants to move upmarket, or a price above the category norm needs
+  justification. Not for working out what the price should be or wording a markdown
+  (use discounts).'
+category: Marketing et vente
+include_in_prompt: true

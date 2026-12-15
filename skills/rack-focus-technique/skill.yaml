@@ -1,0 +1,5 @@
+name: rack-focus-technique
+title: "Rack Focus Technique"
+description: "Pull focus between foreground/background planes to shift story attention: focus-pull timing, depth-of-field setup, rack-focus prompt templates and common failure modes. Use when a shot must redirect attention between subjects/planes without cutting. Not for general camera movement (use camera-movements)."
+category: Vidéo et cinéma
+include_in_prompt: true

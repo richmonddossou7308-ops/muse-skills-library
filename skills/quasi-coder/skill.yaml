@@ -1,0 +1,7 @@
+name: quasi-coder
+title: Quasi Coder
+description: 'description: ''Expert 10x engineer skill for interpreting and implementing
+  code from shorthand, quasi-code, and natural language descriptions. Use when collaborators
+  provide incomplete code snippets, pseudo-code, or descr'
+category: Développement logiciel
+include_in_prompt: true

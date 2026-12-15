@@ -1,0 +1,5 @@
+name: react-component-performance
+title: React Component Performance
+description: Diagnose slow React components and suggest targeted performance fixes.
+category: Développement logiciel
+include_in_prompt: true

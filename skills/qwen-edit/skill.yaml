@@ -1,0 +1,5 @@
+name: qwen-edit
+title: Qwen image editing
+description: "AI image editing prompting patterns for Qwen-Image: editing photos while preserving identity, reframing cropped images and more."
+category: Design et image
+include_in_prompt: true

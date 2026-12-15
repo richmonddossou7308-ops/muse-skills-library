@@ -1,0 +1,7 @@
+name: rag-architect
+title: Rag Architect
+description: 'Design a RAG pipeline: chunk size, embedding model, vector database
+  and retrieval quality metrics. Use whenever the user builds search over their docs,
+  picks a vector store or finds answers miss the right context.'
+category: IA et agents
+include_in_prompt: true

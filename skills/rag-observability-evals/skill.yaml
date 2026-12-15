@@ -1,0 +1,6 @@
+name: rag-observability-evals
+title: Rag Observability Evals
+description: Monitor and evaluate RAG systems with retrieval quality metrics, groundedness
+  checks, hallucination detection, and continuous regression testing.
+category: IA et agents
+include_in_prompt: true

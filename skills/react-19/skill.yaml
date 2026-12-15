@@ -1,0 +1,6 @@
+name: react-19
+title: react-19
+description: 'React 19 patterns with React Compiler. Trigger: When writing React components
+  - no useMemo/useCallback needed.'
+category: Développement logiciel
+include_in_prompt: true

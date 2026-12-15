@@ -1,0 +1,5 @@
+name: quickdesign
+title: QuickDesign AI Media CLI
+description: Use the quickdesign CLI to generate AI media — UGC promo videos, image edits, product creatives, video upscales — through Seedance, Kling, Sora 2, Nano Banana, and GPT Image.
+category: Vidéo et cinéma
+include_in_prompt: true

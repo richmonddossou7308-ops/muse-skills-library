@@ -1,0 +1,7 @@
+name: querying-the-dbt-information-schema
+title: Querying The Dbt Information Schema
+description: Use when answering questions about a dbt v2 project's own metadata —
+  which models, sources, tests, columns, configs, tags, packages or lineage exist,
+  what is untested or undocumented, what depends on what, how long model
+category: Développement logiciel
+include_in_prompt: true

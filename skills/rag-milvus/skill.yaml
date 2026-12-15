@@ -1,0 +1,7 @@
+name: rag-milvus
+title: Rag Milvus
+description: Builds and evaluates persistent document retrieval with Milvus and Milvus
+  Lite. Use when implementing semantic search, metadata-filtered RAG, repeatable ingestion,
+  or moving a local retrieval experiment to a server.
+category: IA et agents
+include_in_prompt: true

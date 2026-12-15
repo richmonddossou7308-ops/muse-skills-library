@@ -1,0 +1,7 @@
+name: quote-translator
+title: Quote Translator
+description: Translates individual quotes or quoted passages from one language to
+  another, preserving the speaker's voice, intent, and attribution context while following
+  target-language journalistic conventions.
+category: Recherche et écriture
+include_in_prompt: true

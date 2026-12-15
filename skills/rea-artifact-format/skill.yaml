@@ -1,0 +1,7 @@
+name: rea-artifact-format
+title: Rea Artifact Format
+description: Add or change a file format that inspect_artifact recognizes and extract_artifact
+  extracts, such as a firmware image, ROM or compiled program container; not for provider-backed
+  native analysis.
+category: Design et image
+include_in_prompt: true

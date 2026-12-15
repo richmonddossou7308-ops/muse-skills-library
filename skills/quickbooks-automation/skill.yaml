@@ -1,0 +1,6 @@
+name: quickbooks-automation
+title: QuickBooks Automation
+description: Automate QuickBooks accounting workflows including invoicing, expenses,
+  reporting, and bank reconciliation.
+category: Business et productivité
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: rag-infrastructure
+title: Rag Infrastructure
+description: Build and operate Retrieval-Augmented Generation (RAG) infrastructure
+  with vector stores, embedding pipelines, and hybrid search. Covers ingestion, chunking
+  strategies, reranking, and production deployment patterns.
+category: IA et agents
+include_in_prompt: true

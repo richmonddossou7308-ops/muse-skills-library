@@ -1,0 +1,21 @@
+name: quiz-funnel-expert
+title: Quiz Funnel Expert
+description: Expert end-to-end pour concevoir, auditer et coder des quiz funnels haute-conversion (mobile
+  apps + SaaS web) couplés à des paywalls optimisés. Couvre la stratégie (croyances → questions → personnalisation
+  → paywall), le copywriting des questions et résultats, l'intégration paywall (hard/soft, trial mechanics,
+  RevenueCat/Superwall/Adapty patterns), les benchmarks 2026 (RevenueCat 115k apps, Adapty 16k apps),
+  30+ teardowns (Cal AI, Noom, Duolingo, Blinkist, Flo, Opal, Stoic, Calm, Headspace, MyFitnessPal, Linear,
+  Notion, Anthropic, Cursor, Superhuman), le A/B test playbook par win-rate, l'instrumentation analytics,
+  la stack technique (Next.js + Zustand + Stripe/RevenueCat/Superwall) ET un sous-skill "Dashboard Réponse"
+  pour générer un back-office admin complet (KPI, funnel par étape, drop-off, distribution réponses, détail
+  session, export CSV) schema-agnostic et production-ready. Use when the user asks for "quiz funnel",
+  "onboarding quiz", "tunnel de quiz", "quiz d'audit", "quiz personnalisation", "questionnaire de conversion",
+  "paywall", "tunnel d'abonnement", "subscription funnel", "trial conversion", "freemium vs hard paywall",
+  "Noom-style funnel", "web-to-app funnel", "personalized paywall", "quiz to paywall handoff", "augmenter
+  mon trial-to-paid", "concevoir un onboarding mobile", "pricing page SaaS", "review trial mechanics",
+  "dashboard réponse", "back-office quiz", "admin quiz funnel", "voir les réponses du quiz", "drop-off
+  rate par étape", "completion rate quiz", "analytics interne quiz", or names a benchmark app (Cal AI,
+  Noom, BetterMe, Flo, Blinkist, Calm, Headspace, Duolingo, Strava, MyFitnessPal, Linear, Notion, Anthropic,
+  Cursor, Superhuman, Vercel, Stripe, Raycast).
+category: Marketing et vente
+include_in_prompt: true

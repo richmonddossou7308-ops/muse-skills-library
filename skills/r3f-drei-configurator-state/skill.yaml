@@ -1,0 +1,5 @@
+name: r3f-drei-configurator-state
+title: Configurateur R3F drei état produit
+description: 'Structurer un configurateur React Three Fiber avec drei, état options, variantes matériaux, prix et partage de configuration. Use when React state drives product options. Not for vanilla sites or price logic alone.'
+category: Développement logiciel
+include_in_prompt: true

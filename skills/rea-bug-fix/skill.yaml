@@ -1,0 +1,7 @@
+name: rea-bug-fix
+title: Rea Bug Fix
+description: Fix a reproduced REA defect at its owning boundary; use when a tool,
+  contract, recovery, lifecycle, or result is wrong, not for new features or suite-wide
+  CI audits.
+category: Design et image
+include_in_prompt: true

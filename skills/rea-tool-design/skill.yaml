@@ -1,0 +1,6 @@
+name: rea-tool-design
+title: Rea Tool Design
+description: Audit, investigate, design, or change REA investigation tools, CLI/MCP
+  contracts, provider capabilities, and Evidence semantics.
+category: Design et image
+include_in_prompt: true

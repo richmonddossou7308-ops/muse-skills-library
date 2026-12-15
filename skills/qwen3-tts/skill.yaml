@@ -1,0 +1,5 @@
+name: qwen3-tts
+title: Qwen3-TTS
+description: Produce text-to-speech with Alibaba/Qwen Qwen3-TTS through DashScope/Model Studio or open-weight Qwen3-TTS checkpoints. Use when Qwen3-TTS is named, when its language coverage fits, or when self-hosting the open checkpoint is preferred. Not for unconsented voice cloning; verify current model names and licences in live docs.
+category: Musique et audio
+include_in_prompt: true
