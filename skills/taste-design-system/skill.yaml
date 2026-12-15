@@ -1,0 +1,8 @@
+name: taste-design-system
+title: Taste Design System
+description: 'Build and audit design systems as a decision inventory: three-tier tokens (primitive, semantic,
+  component), W3C DTCG format, spacing/type scales, color ramps, component anatomy, documentation, governance
+  and adoption metrics. Use when creating tokens or scaffolding/auditing a component library. Not for
+  a one-off page style.'
+category: Design et image
+include_in_prompt: true
