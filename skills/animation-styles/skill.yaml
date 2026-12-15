@@ -1,0 +1,6 @@
+name: animation-styles
+title: Animation Styles
+description: Makes short silent animated videos (MP4) in 39 animation styles drawn
+  entirely in code with Remotion, with no image or video model.
+category: Motion design et animation
+include_in_prompt: true

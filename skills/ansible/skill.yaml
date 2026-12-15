@@ -1,0 +1,7 @@
+name: ansible
+title: Ansible
+description: Automate configuration management and application deployment with Ansible. Use when tasks
+  mention ansible-playbook, inventory files, Ansible roles, ad-hoc commands, ansible-galaxy, or agentless
+  SSH automation.
+category: Marketing et vente
+include_in_prompt: true

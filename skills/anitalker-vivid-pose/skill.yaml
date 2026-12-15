@@ -1,0 +1,5 @@
+name: anitalker-vivid-pose
+title: "AniTalker — mouvement vif, pose contrôlable"
+description: "Use when animating a single portrait from audio with vivid diverse facial motion and optional head pose, location and scale control. Not for non-English-first work without a sync test: training is primarily English speech. Personnes réelles : consentement documenté uniquement (photo, voix et vidéo de conduite), jamais d'usurpation."
+category: Motion design et animation
+include_in_prompt: true

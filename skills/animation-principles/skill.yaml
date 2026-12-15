@@ -1,0 +1,7 @@
+name: animation-principles
+title: Animation Principles
+description: This skill should be used when the user asks to "make this animation
+  feel natural", "fix motion that feels stiff/floaty/cheap", "my animation looks robotic",
+  "choose an easing curve", "how do I use the Graph Editor", "add overshoot or bo...
+category: Motion design et animation
+include_in_prompt: true

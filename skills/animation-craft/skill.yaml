@@ -1,0 +1,8 @@
+name: animation-craft
+title: Animation Craft
+description: Use when creating, refining, or reviewing animation videos, animated shorts, storyboards,
+  animatics, AI-video shots, character performance, scene timing, camera motion, action beats, continuity,
+  editing rhythm, sound cues, or image-to-video prompt plans for Seedance/即梦/可灵/海螺 style workflows. Do
+  not use this as a frontend/UI motion skill unless the user explicitly asks for interface animation.
+category: Motion design et animation
+include_in_prompt: true

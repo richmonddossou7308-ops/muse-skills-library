@@ -1,0 +1,5 @@
+name: anthropic-administrator-automation
+title: Anthropic Administrator Automation
+description: "Automate Anthropic Admin tasks via Rube MCP (Composio). Always search tools first for current schemas."
+category: IA et agents
+include_in_prompt: true

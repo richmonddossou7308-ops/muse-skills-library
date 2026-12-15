@@ -1,0 +1,5 @@
+name: antfu-dispatcher
+title: Antfu Dispatcher
+description: "Turns a session into a master dispatcher that delegates tasks to isolated worker subagents, tracks branches and PRs on a persistent board, and auto-heals CI failures, conflicts, and review comments."
+category: IA et agents
+include_in_prompt: true

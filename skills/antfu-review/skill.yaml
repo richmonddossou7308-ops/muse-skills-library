@@ -1,0 +1,5 @@
+name: antfu-review
+title: Antfu Review
+description: "Reviews single or batched GitHub PRs in isolated worktrees, closes spam or malicious PRs, resolves merge conflicts, and labels reviewed PRs for the maintainer."
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: anitalker
+title: AniTalker — mouvement facial découplé de l'identité
+description: Use when vivid diverse talking-face animation from a portrait and audio with identity-decoupled motion encoding is needed. Not for half-body presenters, dubbing, or modern diffusion quality expectations.
+category: Motion design et animation
+include_in_prompt: true

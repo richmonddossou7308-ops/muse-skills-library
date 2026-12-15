@@ -1,0 +1,6 @@
+name: animating-icons
+title: Animating Icons
+description: Author, review, or batch-produce SVG icon hover gestures and icon-to-icon morphs. Use for
+  animated icons and icon morphs; not for page transitions or Lottie.
+category: Motion design et animation
+include_in_prompt: true

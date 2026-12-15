@@ -1,0 +1,5 @@
+name: animatediff-lightning-cpu-sd15-4steps
+title: "AnimateDiff-Lightning CPU SD1.5 : seul T2V local réaliste"
+description: "Use when running or evaluating AnimateDiff-Lightning 2/4/8-step SD1.5 text-to-video on CPU-only hardware, choosing checkpoint, resolution, frames and honest time per second. Not for photorealistic product I2V or audio-synced dialogue."
+category: Vidéo et cinéma
+include_in_prompt: true

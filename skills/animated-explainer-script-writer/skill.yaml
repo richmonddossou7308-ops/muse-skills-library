@@ -1,0 +1,6 @@
+name: animated-explainer-script-writer
+title: Animated Explainer Script Writer
+description: Writes a timed, scene-by-scene narration script for an animated explainer
+  video, matched to a specified duration and keyed to on-screen visual cues.
+category: Motion design et animation
+include_in_prompt: true

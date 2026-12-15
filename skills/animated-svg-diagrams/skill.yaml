@@ -1,0 +1,5 @@
+name: animated-svg-diagrams
+title: Animated Svg Diagrams
+description: 'Turn a description or an existing diagram (PNG/SVG) into a choreographed, cinema-quality animation: semantic SVG scene + GSAP 3 timeline + HyperFrames deterministic rendering (HTML → frame-seeked headless Chrome → FFmpeg). Use for choreographed animated diagrams/explainers with camera rig and voice sync. Adapt to 720p, no watermark.'
+category: Motion design et animation
+include_in_prompt: true

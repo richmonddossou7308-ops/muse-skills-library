@@ -1,0 +1,7 @@
+name: antfu-upgrade-deps
+title: Antfu Upgrade Deps
+description: Upgrade the dependencies of the current project with taze, migrate code
+  for major versions by reading their changelogs, dedupe the lockfile, verify tests,
+  lint, and typecheck, then open a PR. Use when asked to upgrade, u
+category: Développement logiciel
+include_in_prompt: true

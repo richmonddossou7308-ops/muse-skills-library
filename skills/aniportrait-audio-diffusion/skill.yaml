@@ -1,0 +1,5 @@
+name: aniportrait-audio-diffusion
+title: "AniPortrait — diffusion photoréaliste audio/vidéo"
+description: "Use when generating a photorealistic 512x512 talking portrait from a reference image plus audio, or reenacting from a reference video, with pose templates. Not for lightweight machines: SD1.5 diffusion stack, GPU required, VRAM not stated in official README. Personnes réelles : consentement documenté uniquement (photo, voix et vidéo de conduite), jamais d'usurpation."
+category: Musique et audio
+include_in_prompt: true

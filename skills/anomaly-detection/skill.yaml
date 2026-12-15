@@ -1,0 +1,10 @@
+name: anomaly-detection
+title: Anomaly Detection
+description: Flags Google Ads and Meta campaigns whose latest day breaks from their
+  own 14-day baseline on spend, CPC, CTR, conversion rate, CPA or impressions, from
+  daily campaign exports. Use when asked for a daily check, whether anything broke
+  overnight, or to watch accounts after a site release or during a sale. Not for explaining
+  a CPA change over weeks (use cpa-diagnostics) or spend against the monthly budget
+  (use pacing-monitor).
+category: Marketing et vente
+include_in_prompt: true

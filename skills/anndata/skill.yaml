@@ -1,0 +1,7 @@
+name: anndata
+title: Anndata
+description: Handles annotated matrices in single-cell analysis, .h5ad and Zarr files,
+  and integration with the scverse ecosystem. This is the data format skill—for analysis
+  workflows use scanpy; for probabilistic models use scvi-too
+category: Business et productivité
+include_in_prompt: true

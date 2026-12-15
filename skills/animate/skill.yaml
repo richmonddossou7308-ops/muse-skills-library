@@ -1,0 +1,9 @@
+name: animate
+title: animate
+description: Motion design pass — adds purposeful animations or removes excessive
+  ones, respecting MOTION_INTENSITY and the project's animation stack. Use when the
+  user asks to add animation, \"make it feel smoother\", fix janky transitions, or
+  trim motion that's distracting. Invoke when the user asks for animate on their UI,
+  or mentions 'animate' alongside design / UI / frontend work.
+category: Motion design et animation
+include_in_prompt: true

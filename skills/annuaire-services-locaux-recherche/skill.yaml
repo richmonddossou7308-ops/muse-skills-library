@@ -1,0 +1,5 @@
+name: annuaire-services-locaux-recherche
+title: "Annuaire de services locaux avec recherche"
+description: "Annuaire de services locaux avec recherche. Use when une communauté, ville ou association veut un annuaire cherchable de prestataires vérifiés avec fiches, catégories et contact direct. Not for un annuaire national exhaustif, vendre des positions sans le dire, ou publier des numéros sans consentement."
+category: Réseaux sociaux
+include_in_prompt: true

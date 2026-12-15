@@ -1,0 +1,10 @@
+name: anti-patterns
+title: Anti Patterns
+description: Reviews test code to identify and fix common testing anti-patterns including
+  flaky tests, over-mocking, brittle assertions, test interdependency, and hidden
+  test logic. Flags bad patterns, explains the specific defect, and provides corrected
+  implementations. Use when reviewing test code, debugging intermittent or unreliable
+  test failures, or when the user mentions flaky tests, test smells, brittle tests,
+  test isolation issues, mock overuse, slow tests, or test maintenance problems.
+category: Développement logiciel
+include_in_prompt: true

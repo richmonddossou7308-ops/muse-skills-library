@@ -1,0 +1,7 @@
+name: antfu-simplify
+title: Antfu Simplify
+description: 'Simplify the changes of the current PR or working tree with an ablation
+  study - remove each piece of the diff and keep only what is proven needed - so the
+  result has just-right abstraction, minimal clean code, and stays '
+category: Développement logiciel
+include_in_prompt: true

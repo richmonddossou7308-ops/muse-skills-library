@@ -1,0 +1,5 @@
+name: animation-recipes
+title: Animation Recipes
+description: Pre-built animation recipes for common UI scenarios. Use when implementing button press, success notifications, error shake, modal entrance, page transitions, list stagger, card hover, hero reveal, or form animations. Part of soilmass motion-design-agent token system; tokens/ files not bundled. Adapt to 720p video, no watermark.
+category: Motion design et animation
+include_in_prompt: true

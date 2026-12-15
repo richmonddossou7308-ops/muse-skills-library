@@ -1,0 +1,5 @@
+name: aniportrait-audio-reenactment
+title: AniPortrait Audio and Face Reenactment
+description: SD1.5 diffusion landmarks pipeline, wav2vec audio2mesh plus pose guider, motion module, reference UNet, 512 square output, vid2pose and pose_temp.npy workflows. Uniquement soi-même, personnages fictifs/IA, ou consentement documenté de la personne; jamais usurpation, contournement de détection, ni suppression de filigrane. Use when Tencent AniPortrait YAML configs are the chosen stack. Not for lightweight keypoint warping.
+category: Musique et audio
+include_in_prompt: true

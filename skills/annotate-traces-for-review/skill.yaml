@@ -1,0 +1,9 @@
+name: annotate-traces-for-review
+title: Annotate Traces For Review
+description: Set up human review and annotation of LLM/agent traces so people (often domain experts) can
+  label outputs, do error analysis, and build a trustworthy golden dataset. Use when the user says "review
+  my LLM outputs", "have an expert label these", "error analysis", "annotate traces", "build a golden
+  dataset", or when automated evals are not enough for a high-stakes or specialized domain. Not for calibrating
+  the automated judge itself (use llm-as-judge) or assembling the dataset structure (use build-eval-dataset).
+category: IA et agents
+include_in_prompt: true

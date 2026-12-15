@@ -1,0 +1,8 @@
+name: anki
+title: Anki Flashcards
+description: 'Build and repair Anki decks: card writing, FSRS/SM-2 options, leeches,
+  review workload, imports and sync, including language vocabulary decks. Use when
+  making flashcards from notes or word lists, or reviews pile up and retention drops.
+  Not for generic study planning or spaced-repetition theory alone.'
+category: Business et productivité
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: animation-studio
+title: Animation Studio
+description: This skill should be used when the user asks to "make an animated video
+  about X with music", "make a cartoon / animated short", "animate this story", "make
+  a video like the Opus animations", "make an explainer...
+category: Motion design et animation
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: annuaires-locaux-fiches-coherentes-benin
+title: "Annuaires locaux légitimes et fiches cohérentes Bénin"
+description: "Inscrire une boutique béninoise dans les annuaires locaux légitimes avec des fiches cohérentes nom/adresse/téléphone et suivre leur statut. Utiliser quand on demande « mettre [boulangerie] sur les annuaires », « fiches locales ». Ne pas utiliser pour construire un annuaire (annuaire-services-locaux-recherche) ni soumettre un SaaS aux annuaires startup (directory-submissions)."
+category: Business et productivité
+include_in_prompt: true

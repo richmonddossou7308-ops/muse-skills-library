@@ -1,0 +1,7 @@
+name: answering-natural-language-questions-with-dbt
+title: Answering Natural Language Questions With Dbt
+description: Writes and executes SQL queries against the data warehouse using dbt's
+  Semantic Layer or ad-hoc SQL to answer business questions. Use when a user asks
+  about analytics, metrics, KPIs, or data (e.g., "What were total sales
+category: Recherche et écriture
+include_in_prompt: true

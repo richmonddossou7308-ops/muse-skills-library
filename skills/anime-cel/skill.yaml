@@ -1,0 +1,14 @@
+name: anime-cel
+title: Anime Cel
+description: Make Japanese TV-anime style videos (MP4) with code — cel-shaded characters
+  with tapered line art, big detailed eyes, hair clumps with a specular band, comedic
+  anime reactions (sweat drop, anger vein, sparkle eyes, ≥< eyes, dot eyes, tears),
+  painted skies with cumulus clouds, school/street/classroom/rooftop sets with time-of-day
+  palettes, speed/focus lines, impact frames, dramatic zooms, smears, sakura petals
+  and anime subtitles (CJK). Canvas 2D rendered frame by frame in headless Chrome,
+  encoded with ffmpeg. Use when a reference video or brief calls for anime / 動畫 /
+  日系動畫 / アニメ / cel-shaded / slice-of-life / school romance / shōnen-style reactions,
+  or when the video-clone router picks the anime-cel style. 2D only; characters are
+  original (Hina, Ren) or new ones built on the same rig.
+category: Motion design et animation
+include_in_prompt: true

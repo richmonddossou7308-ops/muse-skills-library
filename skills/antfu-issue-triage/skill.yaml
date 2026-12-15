@@ -1,0 +1,7 @@
+name: antfu-issue-triage
+title: Antfu Issue Triage
+description: Triage open issues and PRs of the current GitHub repo - find already-fixed,
+  duplicate, and spam items, suggest labels, gauge demand from reactions and comments,
+  then present a table of proposed actions and comments for c
+category: Développement logiciel
+include_in_prompt: true

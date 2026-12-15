@@ -1,0 +1,5 @@
+name: annulation-remboursement-mobile-money-litige
+title: "Annulation, remboursement Mobile Money et litiges de paiement"
+description: "Traiter une annulation ou un remboursement Mobile Money en FCFA : qui décide, quel canal, quel délai annoncé, quelle preuve. Utiliser quand un client annule après paiement ou conteste un débit. Ne pas utiliser pour la politique de retours produits (voir retours-echanges-boutique-fcfa-operationnel)."
+category: Divers
+include_in_prompt: true

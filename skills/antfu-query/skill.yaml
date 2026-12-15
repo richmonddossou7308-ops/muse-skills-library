@@ -1,0 +1,7 @@
+name: antfu-query
+title: Antfu Query
+description: 'Interview the user relentlessly about a plan, decision, or idea until
+  reaching a shared understanding, using the agent''s interactive question tool (not
+  plain text). Use when the user wants to stress-test their thinking, '
+category: Développement logiciel
+include_in_prompt: true

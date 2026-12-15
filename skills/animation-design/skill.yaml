@@ -1,0 +1,9 @@
+name: animation-design
+title: Animation Design
+description: Search LottieFiles and Rive Marketplace for brand-coherent animations and embed them into
+  web projects. Use when the user asks to add animations, find Lotties, embed Rive components, search
+  for motion assets, pull in an animation series, or add loading/success/error/interactive animations.
+  Detects brand context from DESIGN.md, CSS variables, or Tailwind config. Routes to Lottie (decorative
+  motion) or Rive (interactive components) based on use case.
+category: Motion design et animation
+include_in_prompt: true

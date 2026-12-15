@@ -1,0 +1,7 @@
+name: animation-performance
+title: Animation Performance
+description: Keep web animations inside the frame budget — animate composite-only
+  properties, keep motion off the main thread when the page is busy, and find the
+  cause when an animation drops frames. Use when an animation is janky, c
+category: Motion design et animation
+include_in_prompt: true
