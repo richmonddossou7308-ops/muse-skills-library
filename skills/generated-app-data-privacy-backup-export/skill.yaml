@@ -1,0 +1,5 @@
+name: generated-app-data-privacy-backup-export
+title: "Données, sauvegarde et sortie d'une app générée"
+description: "Use when: protéger les données d'une app générée : minimisation, sauvegarde testée, export complet et plan de sortie du builder ou de l'hébergeur. Not for: la conformité juridique complète (RGPD ou loi locale) qui exige un conseil dédié."
+category: Développement logiciel
+include_in_prompt: true

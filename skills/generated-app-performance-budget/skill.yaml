@@ -1,0 +1,5 @@
+name: generated-app-performance-budget
+title: "Budget performance des apps générées"
+description: "Use when: mesurer et corriger la lenteur des apps générées par IA : poids des pages, images, scripts, requêtes et fluidité perçue sur mobile et connexion lente. Not for: l'optimisation SEO (voir core-web-vitals et frontend-lighthouse pour les métriques détaillées)."
+category: Business et productivité
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: general-counsel-advisor
+title: General Counsel Advisor
+description: 'Legal review of contracts and term sheets (MSA, SaaS, NDA, DPA, employment),
+  IP strategy and regulatory exposure (HIPAA, GDPR, FDA, fintech). Use whenever the
+  user asks if a contract is risky or what to watch in a deal; '
+category: Développement logiciel
+include_in_prompt: true

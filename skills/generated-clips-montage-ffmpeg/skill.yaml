@@ -1,0 +1,5 @@
+name: generated-clips-montage-ffmpeg
+title: "Monter des clips IA générés avec ffmpeg"
+description: "Use when assembling generated 5-second clips from mixed tools into one conformed 720p montage with ffmpeg: normalization, hard cuts, loudness, subtitles and size control. Not for generating clips or for color grading a feature film."
+category: Vidéo et cinéma
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: generate-security-sample-data
+title: Generate Security Sample Data
+description: Generate sample security events, attack scenarios, and synthetic alerts
+  for Elastic Security. Use when demoing, populating dashboards, testing detection
+  rules, or setting up a POC.
+category: Développement logiciel
+include_in_prompt: true

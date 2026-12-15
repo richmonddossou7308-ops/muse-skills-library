@@ -1,0 +1,6 @@
+name: generate-post
+title: Generate Post
+description: 'description: Generate a ready-to-publish LinkedIn post. Usage: /generate-post
+  <topic> [in <niche>] [tone: controversial|storytelling|educational|motivational|professional]'
+category: Réseaux sociaux
+include_in_prompt: true

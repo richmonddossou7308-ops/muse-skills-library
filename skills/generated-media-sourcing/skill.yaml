@@ -1,0 +1,5 @@
+name: generated-media-sourcing
+title: Generated Media Sourcing
+description: "Generate or plan media assets for beat-synced edits when real footage is missing: AI video/images or procedural audio-reactive GPU renders."
+category: Vidéo et cinéma
+include_in_prompt: true

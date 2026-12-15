@@ -1,0 +1,5 @@
+name: generated-code-ownership-terms-check
+title: "Propriété du code généré et CGU du builder"
+description: "Use when: vérifier avant usage commercial qui possède le code et les contenus générés par un builder IA, et ce que ses CGU imposent ou interdisent. Not for: un avis juridique formel ni la rédaction de contrats (voir legal-vibe-coding-checklist pour le légal du site livré)."
+category: Développement logiciel
+include_in_prompt: true

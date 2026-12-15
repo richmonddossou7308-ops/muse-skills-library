@@ -1,0 +1,5 @@
+name: generated-app-accessibility-mobile-first
+title: "Accessibilité et mobile-first des apps générées"
+description: "Use when: corriger les défauts d'accessibilité et de mise en page mobile typiques des apps générées : débordements de texte, zones tactiles, contraste, navigation clavier, retour partout. Not for: un audit WCAG complet et formel (voir a11y-audit et accessibility)."
+category: Divers
+include_in_prompt: true

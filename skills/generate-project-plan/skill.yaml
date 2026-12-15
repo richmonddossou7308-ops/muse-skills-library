@@ -1,0 +1,8 @@
+name: generate-project-plan
+title: Generate Project Plan
+description: 'Generate a FigJam project plan board from a PRD plus codebase context.
+  Interactive flow: research → propose sections → per-section deep research → per-section
+  content + block-shape proposal → create FigJam → skeleton → fill → diagrams → wrap.
+  Each content block (section, nested section, intro cal...'
+category: Design et image
+include_in_prompt: true

@@ -1,0 +1,11 @@
+name: generate-video
+title: Generate Video
+description: Generate video via fal.ai — MiniMax H3 Max, Kling 4 and Seedance 2.5
+  (text-to-video, image-to-video, start+end frame transitions, multi-keyframe clips,
+  seamless loops) and Veo 3.1 (extending an existing clip). Use whenever the user
+  asks for a video background, a looping/seamless hero animation, a transition or
+  morph between images, or media for a scroll- or cursor-driven page (scroll sequence,
+  exploded product view, a character whose head or eyes follow the cursor, a camera
+  j
+category: Vidéo et cinéma
+include_in_prompt: true

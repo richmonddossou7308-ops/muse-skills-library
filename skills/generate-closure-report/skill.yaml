@@ -1,0 +1,8 @@
+name: generate-closure-report
+title: Project Closure Report
+description: Generates a project closure report from charter, plan-versus-actual data, risk register and
+  lessons learned. Use when closing a project, summarising outcomes and deviations, or preparing handover
+  and lessons for the next project. Not for a mid-project status report or a retrospective facilitation
+  alone.
+category: Éducation et formation
+include_in_prompt: true

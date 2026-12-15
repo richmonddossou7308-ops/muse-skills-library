@@ -1,0 +1,6 @@
+name: generate-newsletter
+title: Generate Newsletter
+description: 'description: Generate a long-form LinkedIn Newsletter edition. Usage:
+  /generate-newsletter <topic> [in <niche>] [length: short|medium|long] [title: "<title>"]'
+category: Réseaux sociaux
+include_in_prompt: true

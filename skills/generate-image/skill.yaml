@@ -1,0 +1,6 @@
+name: generate-image
+title: Generate Image
+description: Generates or edits images with AI models through the OpenRouter Image
+  API.
+category: Design et image
+include_in_prompt: true

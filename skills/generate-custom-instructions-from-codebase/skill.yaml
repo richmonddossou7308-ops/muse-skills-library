@@ -1,0 +1,5 @@
+name: generate-custom-instructions-from-codebase
+title: Generate Custom Instructions From Codebase
+description: 'name: generate-custom-instructions-from-codebase'
+category: Développement logiciel
+include_in_prompt: true

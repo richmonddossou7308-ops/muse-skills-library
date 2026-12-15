@@ -1,0 +1,6 @@
+name: generate-calendar
+title: Generate Calendar
+description: 'description: Generate a LinkedIn content calendar. Usage: /generate-calendar
+  [niche: <niche>] [days: <n>] [frequency: <freq>] [goal: awareness|engagement|leads|authority|growth]'
+category: Business et productivité
+include_in_prompt: true

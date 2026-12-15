@@ -1,0 +1,6 @@
+name: generate
+title: generate
+description: Use when asked to write Playwright or e2e tests for a page, component
+  or feature ('write tests', 'add tests for', 'e2e test').
+category: Développement logiciel
+include_in_prompt: true
