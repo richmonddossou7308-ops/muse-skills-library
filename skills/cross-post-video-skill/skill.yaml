@@ -1,0 +1,5 @@
+name: cross-post-video-skill
+title: "Cross Post Video Skill"
+description: "Cross-post one finished vertical video (or a batch) to TikTok, Instagram Reels and YouTube Shorts: check the file against each platform's current limits, write a native text per platform with lengths counted as each platform counts, ask owner-only settings, show one plan, then post via a connected publisher or hand over by-hand pages. Use for \"cross-post this video\", \"post this everywhere\", \"schedule on all platforms\". Not for editing the video or repurposing a long asset (ig-repurpose)."
+category: Vidéo et cinéma
+include_in_prompt: true

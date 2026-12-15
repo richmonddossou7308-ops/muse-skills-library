@@ -1,0 +1,5 @@
+name: csv-data-summarizer
+title: CSV Data Summarizer
+description: "Analyse des fichiers CSV, statistiques résumées et visualisations rapides en Python avec pandas."
+category: Données et analyse
+include_in_prompt: true

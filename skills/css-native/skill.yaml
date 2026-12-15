@@ -1,0 +1,5 @@
+name: css-native
+title: Css Native
+description: Zero-dependency animations and visual techniques - scroll-driven, View Transitions, @starting-style, modern CSS.
+category: Développement logiciel
+include_in_prompt: true

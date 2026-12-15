@@ -1,0 +1,7 @@
+name: crowdfunding-campaign-writer
+title: Crowdfunding Campaign Writer
+description: Writes the campaign description, reward tier copy, and campaign update
+  text for a crowdfunding campaign for a media project on platforms like Kickstarter,
+  Indiegogo, or Seed&Spark.
+category: Marketing et vente
+include_in_prompt: true

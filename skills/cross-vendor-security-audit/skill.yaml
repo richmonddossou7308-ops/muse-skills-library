@@ -1,0 +1,7 @@
+name: cross-vendor-security-audit
+title: Cross Vendor Security Audit
+description: Security guidance and vulnerability review for codebases, APIs, services,
+  CLI tools, libraries, and daemons, in which a model from another vendor re-reads
+  everything the audit set aside. Use for security questions, focus
+category: Développement logiciel
+include_in_prompt: true

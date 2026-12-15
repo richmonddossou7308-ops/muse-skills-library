@@ -1,0 +1,7 @@
+name: cs-onboard
+title: Cs Onboard
+description: Use when setting up the C-suite advisors for the first time, or when
+  company context is missing or stale after a raise or pivot. Interviews the founder
+  across 7 dimensions and writes ~/.claude/company-context.md.
+category: Business et productivité
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: cto-advisor
+title: Cto Advisor
+description: 'CTO decisions: tech debt, architecture direction, scaling the engineering
+  team, technology evaluation, DORA metrics. Use whenever the user asks whether to
+  rewrite, how to grow the eng team or which tech to bet on.'
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,6 @@
+name: cross-eval
+title: cross-eval
+description: Use for /c-level-agents:cross-eval, or when a high-stakes memo needs
+  independent review by several models before the boardroom.
+category: IA et agents
+include_in_prompt: true

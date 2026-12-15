@@ -1,0 +1,6 @@
+name: csharp-docs
+title: Csharp Docs
+description: 'description: ''Ensure that C types are documented with XML comments
+  and follow best practices for documentation.'''
+category: Recherche et écriture
+include_in_prompt: true

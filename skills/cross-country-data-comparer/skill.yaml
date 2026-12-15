@@ -1,0 +1,7 @@
+name: cross-country-data-comparer
+title: Cross Country Data Comparer
+description: Takes a specific indicator or metric and produces a structured, journalist-ready
+  comparison of how multiple countries perform on that measure, including context
+  on what the differences mean.
+category: Données et analyse
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: crypto-report
+title: "CLAUDE OFFICE SKILL - Crypto Report"
+description: "Analyze cryptocurrency projects with tokenomics, on-chain metrics, and market analysis. Generate comprehensive crypto research reports."
+category: Recherche et écriture
+include_in_prompt: true
