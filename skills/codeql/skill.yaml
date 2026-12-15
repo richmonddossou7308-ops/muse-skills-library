@@ -1,0 +1,5 @@
+name: codeql
+title: Codeql
+description: Scans a codebase for security vulnerabilities using CodeQL's interprocedural data flow and taint tracking analysis. Triggers on "run codeql", "codeql scan", "build codeql database", "SAST scan", "taint analysis", "dataflow analysis", or "find vulnerabilities in this repo". Covers Python, JavaScri...
+category: Développement logiciel
+include_in_prompt: true

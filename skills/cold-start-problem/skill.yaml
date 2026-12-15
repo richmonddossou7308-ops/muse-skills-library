@@ -1,0 +1,7 @@
+name: cold-start-problem
+title: Cold Start Problem
+description: Start and scale networked products using Andrew Chen''s "The Cold Start
+  Problem" framework for network effects. Use when the user mentions "network effects",
+  "chicken and egg", "cold start", "two-sided marketplace", "ato
+category: Marketing et vente
+include_in_prompt: true

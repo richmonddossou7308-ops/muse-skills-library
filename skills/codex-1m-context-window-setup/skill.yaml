@@ -1,0 +1,7 @@
+name: codex-1m-context-window-setup
+title: Codex 1M Context Window Setup
+description: 'Configures and verifies an expanded, model-aware context window for
+  OpenAI Codex CLI and Desktop. Use to inspect local context settings, lower or set
+  the auto-compaction threshold, expand ~258K context to 500K or 1M, or '
+category: IA et agents
+include_in_prompt: true

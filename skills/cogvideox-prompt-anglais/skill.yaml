@@ -1,0 +1,5 @@
+name: cogvideox-prompt-anglais
+title: "CogVideoX : prompt anglais long et optimisation"
+description: "Use when writing CogVideoX prompts in English within 224-226 tokens, long detailed descriptions as trained, translating French briefs first. Not for Hunyuan bilingual glyph prompts."
+category: Vidéo et cinéma
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: codex-image-gallery
+title: Codex Image Gallery
+description: 'Start or reuse a self-contained local web gallery for browsing Codex-generated
+  images. Use when the user asks to browse Codex generated images, open a local image
+  gallery, inspect ~/.codex/generated_images, view a Codex '
+category: Design et image
+include_in_prompt: true

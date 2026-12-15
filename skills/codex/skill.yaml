@@ -1,0 +1,7 @@
+name: codex
+title: Codex
+description: Delegate an explicitly requested task to the Codex CLI and inspect its
+  result. Use when the user wants another Codex run or CLI automation; not for ordinary
+  coding already handled by the current agent.
+category: IA et agents
+include_in_prompt: true

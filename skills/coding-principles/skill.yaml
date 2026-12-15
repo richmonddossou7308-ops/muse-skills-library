@@ -1,0 +1,7 @@
+name: coding-principles
+title: Coding Principles
+description: Language-agnostic coding principles for maintainability, readability,
+  and quality. Use when implementing features, refactoring code, or reviewing code
+  quality.
+category: Développement logiciel
+include_in_prompt: true

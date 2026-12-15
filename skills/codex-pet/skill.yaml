@@ -1,0 +1,5 @@
+name: codex-pet
+title: Codex Pet Generator
+description: Build a Codex Pet spritesheet and pet.json from a single reference image via RunComfy.
+category: Design et image
+include_in_prompt: true

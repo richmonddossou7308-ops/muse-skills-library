@@ -1,0 +1,7 @@
+name: codex-skill
+title: Codex Skill
+description: 'Claude Code sessions in this workspace are peers you can collaborate
+  with: delegate a task, divide implementation work, or review each other''s output.
+  Each is a separate agent with its own context, working in the same di'
+category: IA et agents
+include_in_prompt: true

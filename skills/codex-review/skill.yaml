@@ -1,0 +1,6 @@
+name: codex-review
+title: Codex Review
+description: Professional code review with auto CHANGELOG generation, integrated with
+  Codex AI
+category: Développement logiciel
+include_in_prompt: true

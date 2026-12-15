@@ -1,0 +1,5 @@
+name: cogvideox-en-ligne
+title: "CogVideoX en ligne uniquement : plateformes, gratuit, filigrane"
+description: "Use when using CogVideoX only as a hosted online route (Zhipu Qingying, Hugging Face THUDM Space, ModelScope, Zhipu API) with free limits, watermark, account and license checks, never as a local CPU install. Not for local CogVideoX weights or INT8 offload."
+category: Vidéo et cinéma
+include_in_prompt: true

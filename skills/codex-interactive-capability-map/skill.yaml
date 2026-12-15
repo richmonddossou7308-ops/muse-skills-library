@@ -1,0 +1,7 @@
+name: codex-interactive-capability-map
+title: Codex Interactive Capability Map
+description: Turn a long-form article, thread, memo, or product narrative into a compact
+  clickable capability map with a workflow loop, use-case matrix, and responsive detail
+  panel.
+category: Business et productivité
+include_in_prompt: true

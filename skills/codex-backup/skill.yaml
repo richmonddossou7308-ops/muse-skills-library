@@ -1,0 +1,7 @@
+name: codex-backup
+title: Codex Backup
+description: Preview, backfill, or sync local Codex chat transcripts from macOS, Linux,
+  Windows, or WSL into a private GitHub Markdown archive. Use when asked to back up
+  Codex chat history or reuse a backup on another machine.
+category: Développement logiciel
+include_in_prompt: true

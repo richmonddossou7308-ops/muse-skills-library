@@ -1,0 +1,9 @@
+name: cognitive-toolkit
+title: Cognitive Toolkit
+description: Guided CBT and DBT practice exercises (thought record, opposite action, TIPP, DEAR MAN, wise
+  mind, chain analysis, behavioral activation) with configurable Socratic pushback. Use when the user
+  wants to work through a thought, is spiraling, needs to calm down, or asks for a CBT/DBT exercise. Not
+  a therapist and not for crisis care; use mental-wellness for gentle journaling/grounding. Information
+  only, never diagnosis or prescription; refer medical concerns to a qualified professional.
+category: Science et santé
+include_in_prompt: true

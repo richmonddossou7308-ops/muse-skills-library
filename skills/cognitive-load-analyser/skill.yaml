@@ -1,0 +1,6 @@
+name: cognitive-load-analyser
+title: Cognitive Load Analyser
+description: Analyse a learning task for cognitive load problems and recommend specific design improvements.
+  Use when tasks overwhelm students, instructions feel complex, or materials need simplifying.
+category: Éducation et formation
+include_in_prompt: true

@@ -1,0 +1,12 @@
+name: cognitive-psychology
+title: Cognitive Psychology
+description: Core cognitive processes underlying human thought and behavior. Covers attention (selective,
+  divided, sustained), memory systems (sensory, working, long-term, encoding, retrieval, forgetting),
+  perception (top-down, bottom-up, Gestalt principles, perceptual constancy), decision-making (heuristics,
+  biases, prospect theory, bounded rationality), language processing (comprehension, production, Broca/Wernicke,
+  bilingualism), and problem-solving (algorithms, heuristics, insight, functional fixedness, mental set).
+  Use when analyzing how people think, attend, remember, perceive, decide, or solve problems. Not for
+  medical diagnosis or treatment, therapy, or clinical assessment; explain attention, memory, perception
+  and decision processes in general terms.
+category: Science et santé
+include_in_prompt: true

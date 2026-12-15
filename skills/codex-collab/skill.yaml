@@ -1,0 +1,7 @@
+name: codex-collab
+title: Codex Collab
+description: 'codex-collab is a bridge between Claude and Codex. It communicates with
+  Codex via the codex app-server JSON-RPC protocol, giving you structured, event-driven
+  access to Codex''s capabilities — prompting, code review, tool '
+category: Développement logiciel
+include_in_prompt: true

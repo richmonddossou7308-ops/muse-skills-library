@@ -1,0 +1,7 @@
+name: cold-outbound-sequencer
+title: Cold Outbound Sequencer
+description: 'Designs a B2B cold-outbound program: the multi-step sequence with reply-triage
+  branching, the domain/mailbox warmup ramp and per-mailbox send throttle that keep
+  it out of spam, and the CAN-SPAM / opt-in jurisdiction guar'
+category: Design et image
+include_in_prompt: true

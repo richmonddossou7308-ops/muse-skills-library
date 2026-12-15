@@ -1,0 +1,5 @@
+name: cogvideox-2b-local-apache
+title: "CogVideoX-2B en local : le seul Apache-2.0"
+description: "Use when Apache-2.0 commercial freedom matters most and a small entry-level text-only CogVideoX checkpoint suffices despite 480p output. Not for animating a supplied product photo or for higher-quality 5B generation."
+category: Vidéo et cinéma
+include_in_prompt: true

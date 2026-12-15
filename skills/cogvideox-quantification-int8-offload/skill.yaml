@@ -1,0 +1,5 @@
+name: cogvideox-quantification-int8-offload
+title: "CogVideoX : INT8, offload, T4 — ce que ça coûte"
+description: "Use when sizing CogVideoX INT8 torchao/quanto quantization and sequential CPU offload for small-VRAM GPUs, including RAM cost and slowdown. Not for GGUF video models or CPU-only inference."
+category: Vidéo et cinéma
+include_in_prompt: true

@@ -1,0 +1,8 @@
+name: coffee-recipe-generator
+title: Coffee Recipe Generator
+description: Generate specialty coffee brewing recipes with detailed pour steps, timing, and adjustment
+  guidance. Produces recipes for V60, Chemex, Kalita, French Press, AeroPress, and more. Use when creating
+  a specialty coffee recipe for V60, Chemex, Kalita, French Press, AeroPress or similar, with dose, origin,
+  process and grind guidance. Not for espresso-bar operations or general drink menus (use bartender).
+category: Business et productivité
+include_in_prompt: true

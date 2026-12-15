@@ -1,0 +1,5 @@
+name: cogvideox15-5b-720p
+title: "CogVideoX1.5-5B : 720p natif, 5-10 s"
+description: "Use when evaluating CogVideoX1.5-5B and 1.5-5B-I2V for native 1360x768, 16fps, 5-10s clips and their 10 GB diffusers / 7 GB INT8 VRAM floors. Not for the original 720x480 CogVideoX-5B."
+category: Vidéo et cinéma
+include_in_prompt: true

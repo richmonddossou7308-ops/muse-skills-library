@@ -1,0 +1,5 @@
+name: cogvideox-5b-i2v-local
+title: "CogVideoX-5B et 5B-I2V en local"
+description: "Use when animating a supplied still image into a short clip with the larger CogVideoX image-to-video checkpoint on a BF16-capable NVIDIA card. Not for unrestricted commercial use without registration, nor for native 720p output."
+category: Vidéo et cinéma
+include_in_prompt: true
