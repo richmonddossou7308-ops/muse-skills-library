@@ -1,0 +1,5 @@
+name: seo-firecrawl
+title: "Seo Firecrawl"
+description: "Full-site crawling, scraping, and site mapping via Firecrawl MCP. Use when user says 'crawl site', 'map site', 'full crawl', 'find all pages', 'broken links', 'site structure', 'discover pages', 'JS rendering', or needs site-wide analysis."
+category: Marketing et vente
+include_in_prompt: true

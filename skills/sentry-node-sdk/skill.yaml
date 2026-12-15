@@ -1,0 +1,5 @@
+name: sentry-node-sdk
+title: Sentry Node Sdk
+description: Full Sentry SDK setup for Node.js, Bun, and Deno. Use when asked to "add Sentry to Node.js", "add Sentry to Bun", "add Sentry to Deno", "install @sentry/node", "@sentry/bun", or "@sentry/deno", or configure error monitoring, tracing, logging, profiling, metrics, crons, or AI monitoring for server...
+category: Développement logiciel
+include_in_prompt: true

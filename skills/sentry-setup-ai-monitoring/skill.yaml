@@ -1,0 +1,5 @@
+name: sentry-setup-ai-monitoring
+title: Sentry Setup Ai Monitoring
+description: Setup Sentry AI Agent Monitoring in any project. Use when asked to monitor LLM calls, track AI agents, track conversations, or instrument OpenAI/Anthropic/Vercel AI/LangChain/Google GenAI/Pydantic AI/Laravel AI. Detects installed AI SDKs and configures appropriate integrations.
+category: IA et agents
+include_in_prompt: true

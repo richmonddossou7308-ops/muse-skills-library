@@ -1,0 +1,5 @@
+name: seo-content
+title: "Seo Content"
+description: "Evaluate page content for usefulness, E-E-A-T, readability, thinness, and AI citation readiness, plus last-mile draft cleanup (AI-typical phrasing and invisible Unicode watermark characters). Use for content-only analysis, not full-page technical checks."
+category: Marketing et vente
+include_in_prompt: true

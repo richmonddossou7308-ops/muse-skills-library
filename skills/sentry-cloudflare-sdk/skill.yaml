@@ -1,0 +1,5 @@
+name: sentry-cloudflare-sdk
+title: Sentry Cloudflare Sdk
+description: Full Sentry SDK setup for Cloudflare Workers and Pages. Use when asked to "add Sentry to Cloudflare Workers", "install @sentry/cloudflare", or configure error monitoring, tracing, logging, crons, or AI monitoring for Cloudflare Workers, Pages, Durable Objects, Queues, Workflows, or Hono on Cloudf...
+category: Développement logiciel
+include_in_prompt: true

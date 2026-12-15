@@ -1,0 +1,5 @@
+name: sentry-tanstack-start-sdk
+title: Sentry Tanstack Start Sdk
+description: Full Sentry SDK setup for TanStack Start React. Use when asked to "add Sentry to TanStack Start", "install @sentry/tanstackstart-react", or configure error monitoring, tracing, session replay, logs, or user feedback in a TanStack Start React app.
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: senior-security
+title: Senior Security
+description: 'Check if a design or code is secure: STRIDE threat model, DREAD risk
+  scores, leaked secret scan. Use whenever the user asks what could be attacked, how
+  risky a feature is, or to find exposed keys.'
+category: Développement logiciel
+include_in_prompt: true

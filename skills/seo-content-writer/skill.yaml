@@ -1,0 +1,6 @@
+name: seo-content-writer
+title: Seo Content Writer
+description: Use when the user asks to "write SEO content"; drafts new posts, articles, and landing pages with keywords, headers, snippets, and evidence boundaries. Not for AI-citation/GEO readiness scoring
+  — use geo-content-optimizer; not for updating decaying existing content — use content-refresher. SEO文章写作/内容优化
+category: Marketing et vente
+include_in_prompt: true

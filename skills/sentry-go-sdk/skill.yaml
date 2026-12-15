@@ -1,0 +1,5 @@
+name: sentry-go-sdk
+title: Sentry Go Sdk
+description: Full Sentry SDK setup for Go. Use when asked to "add Sentry to Go", "install sentry-go", "setup Sentry in Go", or configure error monitoring, tracing, logging, metrics, or crons for Go applications. Supports net/http, Gin, Echo, Fiber, FastHTTP, Iris, Negroni, and gRPC.
+category: Développement logiciel
+include_in_prompt: true

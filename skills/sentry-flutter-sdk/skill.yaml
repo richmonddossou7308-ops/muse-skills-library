@@ -1,0 +1,5 @@
+name: sentry-flutter-sdk
+title: Sentry Flutter Sdk
+description: Full Sentry SDK setup for Flutter and Dart. Use when asked to "add Sentry to Flutter", "install sentry_flutter", "setup Sentry in Dart", or configure error monitoring, tracing, profiling, session replay, or logging for Flutter applications. Supports Android, iOS, macOS, Linux, Windows, and Web.
+category: Développement logiciel
+include_in_prompt: true

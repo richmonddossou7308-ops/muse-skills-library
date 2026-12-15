@@ -1,0 +1,5 @@
+name: sentiment-mention-triage
+title: Sentiment Mention Triage
+description: Triage brand mentions by sentiment and urgency, with response queues and escalation thresholds. Use when sorting a surge of mentions or comments. Not for long-term social listening reports (use social-listening-brief).
+category: Réseaux sociaux
+include_in_prompt: true

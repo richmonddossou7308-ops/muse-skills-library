@@ -1,0 +1,5 @@
+name: seo-bing
+title: "Seo Bing"
+description: "Bing Webmaster Tools + IndexNow extension. Microsoft Copilot citations are fed by the Bing index; this skill makes Bing visibility, link data, and IndexNow URL submission first-class."
+category: Marketing et vente
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: sentry-python-sdk
+title: Sentry Python Sdk
+description: Full Sentry SDK setup for Python. Use when asked to "add Sentry to Python", "install sentry-sdk", "setup Sentry in Python", or configure error monitoring, tracing, profiling, logging, metrics, crons, or AI monitoring for Python applications. Supports Django, Flask, FastAPI, Celery, Starlette, AIO...
+category: Développement logiciel
+include_in_prompt: true

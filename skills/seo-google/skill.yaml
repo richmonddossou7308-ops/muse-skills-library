@@ -1,0 +1,5 @@
+name: seo-google
+title: "Seo Google"
+description: "Google SEO APIs: Search Console (Search Analytics, URL Inspection, Sitemaps), PageSpeed Insights v5, CrUX field data with 25-week history, Indexing API v3, and GA4 organic traffic. Provides real Google field data for Core Web Vitals, indexation status, search performance, and organic traffic trends."
+category: Marketing et vente
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: sentry-sdk-skill-creator
+title: Sentry Sdk Skill Creator
+description: Create a complete Sentry SDK skill bundle for any platform. Use when asked to "create an SDK skill", "add a new platform skill", "write a Sentry skill for X", or build a new sentry-<platform>-sdk skill bundle with wizard flow and feature reference files.
+category: Développement logiciel
+include_in_prompt: true

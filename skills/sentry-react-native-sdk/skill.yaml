@@ -1,0 +1,5 @@
+name: sentry-react-native-sdk
+title: Sentry React Native Sdk
+description: Full Sentry SDK setup for React Native and Expo. Use when asked to "add Sentry to React Native", "install @sentry/react-native", "setup Sentry in Expo", or configure error monitoring, tracing, profiling, session replay, or logging for React Native applications. Supports Expo managed, Expo bare, a...
+category: Développement logiciel
+include_in_prompt: true

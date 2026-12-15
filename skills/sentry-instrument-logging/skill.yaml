@@ -1,0 +1,5 @@
+name: sentry-instrument-logging
+title: Sentry Instrument Logging
+description: Instruments structured Sentry logs in a new or existing application.
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: sentry-prompt-optimizer
+title: Sentry Prompt Optimizer
+description: Creates, optimizes, and iteratively refines agent prompts, system prompts,
+  developer prompts, and reusable prompt templates. Use when asked to improve a prompt,
+  optimize a system prompt, rewrite an agent prompt, tune pro
+category: IA et agents
+include_in_prompt: true

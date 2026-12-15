@@ -1,0 +1,6 @@
+name: seo-agent
+title: Seo Agent
+description: Daily SEO audit-and-fix loop for a website you own, driven by one config
+  file per site.
+category: Marketing et vente
+include_in_prompt: true

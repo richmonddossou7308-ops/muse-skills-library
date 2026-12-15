@@ -1,0 +1,5 @@
+name: sentry-react-sdk
+title: Sentry React Sdk
+description: Full Sentry SDK setup for React. Use when asked to "add Sentry to React", "install @sentry/react", or configure error monitoring, tracing, session replay, profiling, or logging for React applications. Supports React 16+, React Router v5-v7 non-framework mode, TanStack Router, Redux, Vite, and web...
+category: Développement logiciel
+include_in_prompt: true

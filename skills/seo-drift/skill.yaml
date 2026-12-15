@@ -1,0 +1,5 @@
+name: seo-drift
+title: "Seo Drift"
+description: "SEO drift monitoring: capture baselines of SEO-critical elements, detect changes, and track regressions over time. Git for SEO: baseline, diff, and track changes to your on-page SEO. Use when user says 'SEO drift', 'baseline', 'track changes', 'did anything break', 'SEO regression', 'compare SEO', '"
+category: Marketing et vente
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: sentry-snapshots-cocoa
+title: Sentry Snapshots Cocoa
+description: Full Sentry Snapshots setup for Apple/Cocoa projects. Use when asked to "setup SnapshotPreviews", "setup Apple snapshot testing", "upload Apple snapshots to Sentry", "setup Apple snapshot GitHub Actions", or "setup Apple selective snapshot testing".
+category: Développement logiciel
+include_in_prompt: true
