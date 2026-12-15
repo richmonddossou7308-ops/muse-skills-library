@@ -1,0 +1,7 @@
+name: officecli-docx
+title: Officecli Docx
+description: Inspect or edit DOCX through OfficeCLI when that backend is requested,
+  selected by the project or already in use. Not a universal router for every Word
+  document or a substitute for a chosen document backend.
+category: Business et productivité
+include_in_prompt: true

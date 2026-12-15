@@ -1,0 +1,7 @@
+name: oauth2-jwt
+title: OAuth 2.0 & JWT
+description: Implements OAuth 2.0 authentication and JWT-based authorization with refresh-token rotation.
+  Use when securing an API, adding OAuth login with PKCE, or validating JWTs (iss/aud/exp, JWKS). Not
+  for a hosted provider setup (use auth0, workos or descope-auth) or session-only web auth (use lucia-auth).
+category: Développement logiciel
+include_in_prompt: true

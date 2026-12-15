@@ -1,0 +1,7 @@
+name: nuget-manager
+title: Nuget Manager
+description: 'description: ''Manage NuGet packages in .NET projects/solutions. Use
+  this skill when adding, removing, or updating NuGet package versions. It enforces
+  using dotnet CLI for package management and provides strict procedures'
+category: Développement logiciel
+include_in_prompt: true

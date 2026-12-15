@@ -1,0 +1,5 @@
+name: odoo-accounting-setup
+title: Odoo Accounting Setup
+description: 'Configures Odoo Accounting correctly from scratch: chart of accounts, journals, tax rules, fiscal positions, payment terms, bank and Mobile Money reconciliation workflow. Use when setting up or fixing Odoo accounting for a small business. Not for general bookkeeping theory (use bookkeeping) or tax advice for a specific jurisdiction.'
+category: Business et productivité
+include_in_prompt: true

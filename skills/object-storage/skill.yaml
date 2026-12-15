@@ -1,0 +1,6 @@
+name: object-storage
+title: Object Storage
+description: Configure object storage with S3, GCS, and MinIO. Implement lifecycle
+  policies and access controls. Use when managing object storage.
+category: Développement logiciel
+include_in_prompt: true

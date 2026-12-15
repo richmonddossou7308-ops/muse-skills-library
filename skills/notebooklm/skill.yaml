@@ -1,0 +1,7 @@
+name: notebooklm
+title: notebooklm
+description: 'Use for anything in Google NotebookLM: querying notebooks, adding sources,
+  generating Audio or Video Overviews, reports, flashcards or slides. Drives the browser;
+  needs browser automation.'
+category: Vidéo et cinéma
+include_in_prompt: true

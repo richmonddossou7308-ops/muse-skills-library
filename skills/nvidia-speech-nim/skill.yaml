@@ -1,0 +1,5 @@
+name: nvidia-speech-nim
+title: NVIDIA Speech NIM
+description: 'Use NVIDIA Speech NIM microservices for self-hosted speech production: ASR/STT, TTS, speech translation and speech-to-speech pipeline design with Riva client integration. Use when speech must run on own GPU infrastructure with deployment, sizing, licensing and privacy review. Not for a quick hosted TTS call with no infrastructure to operate.'
+category: Musique et audio
+include_in_prompt: true

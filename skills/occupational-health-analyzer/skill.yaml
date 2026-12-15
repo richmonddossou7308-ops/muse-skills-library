@@ -1,0 +1,9 @@
+name: occupational-health-analyzer
+title: Occupational Health Analysis Skill
+description: Analyzes occupational health data, identifies work-related health risks, assesses occupational
+  health status, and provides personalized workplace wellness recommendations. Supports correlation analysis
+  with sleep, exercise, and mental health data. Use when the user wants to evaluate workplace ergonomics
+  or track occupational health issues. Not for diagnosing work-related illness or legal compliance advice.
+  Information only, never diagnosis or prescription; refer medical concerns to a qualified professional.
+category: Science et santé
+include_in_prompt: true

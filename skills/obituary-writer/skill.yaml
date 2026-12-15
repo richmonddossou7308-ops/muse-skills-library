@@ -1,0 +1,6 @@
+name: obituary-writer
+title: Obituary Writer
+description: Transforms a set of facts about a deceased person into a structured,
+  dignified obituary suitable for publication in a newspaper, magazine, or website.
+category: Recherche et écriture
+include_in_prompt: true

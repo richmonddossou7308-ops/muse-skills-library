@@ -1,0 +1,7 @@
+name: odui-dev
+title: Odui Dev
+description: Run and use the local Open Design UI catalogue while designing or reviewing
+  components. Use when a designer or developer needs live previews, tokens, states,
+  examples, code, HMR or screenshots.
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: official-data-finder
+title: Official Data Finder
+description: Identifies the most authoritative official source for a given statistical
+  indicator and tells you exactly where to find the most recent figures, what the
+  data covers, and what to watch out for when using it.
+category: Données et analyse
+include_in_prompt: true

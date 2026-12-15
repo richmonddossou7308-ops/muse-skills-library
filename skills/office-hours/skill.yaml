@@ -1,0 +1,6 @@
+name: office-hours
+title: office-hours
+description: Founder advice after six YC-style questions. Use whenever a founder is
+  stuck or unsure what to ask, or /c-level-agents:office-hours.
+category: Business et productivité
+include_in_prompt: true

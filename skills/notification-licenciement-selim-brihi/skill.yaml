@@ -1,0 +1,7 @@
+name: notification-licenciement-selim-brihi
+title: Notification Licenciement Selim Brihi
+description: Guide pour la rédaction de notifications de licenciement conformes au
+  droit du travail français. Utiliser ce skill quand l'utilisateur demande de rédiger,
+  préparer, créer ou éditer une lettre de notification de licenciem
+category: Développement logiciel
+include_in_prompt: true

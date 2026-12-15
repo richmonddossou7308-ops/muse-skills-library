@@ -1,0 +1,7 @@
+name: obsidian-cli
+title: Obsidian Cli
+description: Interact with Obsidian vaults using the Obsidian CLI to read, create,
+  search, and manage notes, tasks, properties, and more. Also supports plugin and
+  theme development with commands to reload plugins, run JavaScript,…
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: offer-claims-registry
+title: Offer Claims Registry
+description: The canonical record of marketing claims and offers across every discipline.
+  It records exact wording and provenance; auditors decide whether a concrete use
+  passes its claim/disclosure gate.
+category: Marketing et vente
+include_in_prompt: true

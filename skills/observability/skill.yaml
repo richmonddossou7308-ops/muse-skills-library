@@ -1,0 +1,7 @@
+name: observability
+title: Observability
+description: Frames the mental model for making a running system explain itself —
+  metrics, logs, and traces as complementary signals, RED and USE checklists, SLOs
+  and error budgets, cardinality as the tax paid for detail. Use this wh
+category: Business et productivité
+include_in_prompt: true

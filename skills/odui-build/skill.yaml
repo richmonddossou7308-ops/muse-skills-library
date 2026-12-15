@@ -1,0 +1,7 @@
+name: odui-build
+title: Odui Build
+description: Create or evolve an Open Design UI component and its catalogue entry.
+  Use when a designer or developer adds a control, changes its API, states, tokens,
+  examples or adoption status.
+category: Développement logiciel
+include_in_prompt: true

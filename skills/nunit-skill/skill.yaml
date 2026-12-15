@@ -1,0 +1,5 @@
+name: nunit-skill
+title: Nunit Skill
+description: public class CalculatorTests
+category: Développement logiciel
+include_in_prompt: true

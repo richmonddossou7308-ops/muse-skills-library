@@ -1,0 +1,8 @@
+name: observe-whatsapp
+title: Observe WhatsApp
+description: 'Observe and troubleshoot WhatsApp in Kapso: search Logs across API,
+  Meta webhook, workflow, and webhook-delivery events; debug message delivery; inspect
+  webhook retries; triage API errors; and run health checks. Use when investigating
+  production issues, message failures, workflow behavior, or webhoo'
+category: Réseaux sociaux
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: odui-apply
+title: Odui Apply
+description: Apply an existing Open Design UI component in OpenMotion Studio. Use
+  when wiring a shared control into a Studio feature, replacing a native button or
+  range input, or reviewing whether a call site reuses the component lib
+category: Design et image
+include_in_prompt: true

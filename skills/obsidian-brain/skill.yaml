@@ -1,0 +1,7 @@
+name: obsidian-brain
+title: Obsidian Brain
+description: 'Lets Claude think with your business notes: sets up a free Obsidian
+  vault of plain-text markdown notes, points Claude Code at the vault folder, then
+  turns raw thoughts into clear ideas with next...'
+category: Développement logiciel
+include_in_prompt: true

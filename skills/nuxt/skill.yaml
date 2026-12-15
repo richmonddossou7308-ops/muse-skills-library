@@ -1,0 +1,7 @@
+name: nuxt
+title: Nuxt
+description: Nuxt full-stack Vue framework with SSR, auto-imports, and file-based
+  routing. Use when working with Nuxt apps, server routes, useFetch, middleware, or
+  hybrid rendering.
+category: Développement logiciel
+include_in_prompt: true

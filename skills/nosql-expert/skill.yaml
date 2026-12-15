@@ -1,0 +1,7 @@
+name: nosql-expert
+title: Nosql Expert
+description: Expert guidance for distributed NoSQL databases (Cassandra, DynamoDB).
+  Focuses on mental models, query-first modeling, single-table design, and avoiding
+  hot partitions in high-scale systems.
+category: Développement logiciel
+include_in_prompt: true

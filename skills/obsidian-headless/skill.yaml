@@ -1,0 +1,7 @@
+name: obsidian-headless
+title: Obsidian Headless
+description: 'Use Obsidian Headless (ob) to run Obsidian Sync and Obsidian Publish
+  from the command line. It doesn''t need the desktop app, so it works on servers,
+  in CI, and in sandboxes. It''s in open beta. Docs: https://help.obsidian'
+category: Recherche et écriture
+include_in_prompt: true

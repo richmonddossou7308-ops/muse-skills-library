@@ -1,0 +1,7 @@
+name: officecli-pptx
+title: Officecli Pptx
+description: Create or edit PPTX through OfficeCLI when that backend is requested,
+  selected by the project or already in use. Exclude Marp source decks and presentations
+  being handled through another chosen backend.
+category: Business et productivité
+include_in_prompt: true

@@ -1,0 +1,8 @@
+name: og-social-image-template-system
+title: OG / social images — système de templates
+description: Use when building Open Graph and social share image templates (1200×630, square, story) generated
+  from brand tokens with real photo, title and logo, plus the meta tags to serve them. Not for designing
+  one-off social posts (use social-post skills), not for video thumbnails (use thumbnail skills), not
+  for ad banners (use ad-banner-format-matrix).
+category: Design et image
+include_in_prompt: true

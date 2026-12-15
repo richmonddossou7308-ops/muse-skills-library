@@ -1,0 +1,10 @@
+name: nuke-cattery-inference
+title: Nuke Cattery Inference
+description: Verified Cattery traps in Nuke 17 - CatFileCreator knob is torchScriptFile (capital S), Inference
+  tileSize only takes None/1024/2048/4096 (512 errors), torch is not importable from Nuke Python, cat.json
+  minimum_nuke_version_required gates discovery, setting modelFile blocks the bridge. Use when tracing
+  a PyTorch model for Nuke, building a .cat, installing a Cattery package or setting up an Inference node.
+  Requires a licensed Nuke 17 install with Cattery; no extra account. Not for general compositing (vfx-compositing,
+  nuke).
+category: Vidéo et cinéma
+include_in_prompt: true

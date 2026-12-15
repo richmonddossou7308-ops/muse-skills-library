@@ -1,0 +1,8 @@
+name: northflank
+title: Northflank
+description: Northflank is a cloud platform that deploys containers from Git or a registry with managed
+  databases, cron jobs and preview environments, on its own Kubernetes-based infrastructure or in your
+  own cloud account. Use when the user wants to deploy a service, add a Postgres or Redis addon, schedule
+  a job, manage secrets, or script Northflank with the CLI, API or JSON templates.
+category: Développement logiciel
+include_in_prompt: true

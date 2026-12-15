@@ -1,0 +1,9 @@
+name: nuke-particle-blinkscript
+title: Nuke Particle Blinkscript
+description: Verified ParticleBlinkScript and procedural-particle traps in Nuke - loads kernels via kernelFile
+  + loadKernelFile and makes no param knobs headless, bundled Particle* gizmo params have no kernel prefix
+  (paDirection), ParticleEmitter takes emit geo on input 1, image y points up. Use for custom Nuke particles,
+  Particle* gizmos, or BlinkScript snow, embers, dust or sparks overlays. Requires a licensed Nuke install;
+  no extra account. Not for general compositing (vfx-compositing, nuke) or Blender particles.
+category: Motion design et animation
+include_in_prompt: true

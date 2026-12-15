@@ -1,0 +1,5 @@
+name: npm-automation
+title: Npm Automation
+description: "Automate NPM tasks via Rube MCP (Composio). Always search tools first for current schemas."
+category: Développement logiciel
+include_in_prompt: true

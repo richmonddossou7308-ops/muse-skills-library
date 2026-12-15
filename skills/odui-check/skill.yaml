@@ -1,0 +1,7 @@
+name: odui-check
+title: Odui Check
+description: Audit Open Design UI usage and component contributions before review.
+  Use when checking design tokens, component boundaries, native controls, registry
+  adoption, theme parity or a component PR.
+category: Design et image
+include_in_prompt: true

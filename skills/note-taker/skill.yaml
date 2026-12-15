@@ -1,0 +1,5 @@
+name: note-taker
+title: Note Taker
+description: 'Use this skill when capturing, organizing, or restructuring notes from meetings, research, lectures, or brainstorms. Trigger phrases: ''take notes on this'', ''organize my notes'', ''summarize this meeting'', ''structure these notes''. Do NOT use for formal minutes requiring legal accuracy or verbatim transcription.'
+category: Business et productivité
+include_in_prompt: true

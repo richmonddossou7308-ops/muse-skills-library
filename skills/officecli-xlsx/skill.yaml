@@ -1,0 +1,7 @@
+name: officecli-xlsx
+title: Officecli Xlsx
+description: Inspect or edit XLSX through OfficeCLI when that backend is requested,
+  selected by the project or already in use. Not a universal spreadsheet router or
+  a requirement to recalculate unrelated workbook ranges.
+category: Business et productivité
+include_in_prompt: true

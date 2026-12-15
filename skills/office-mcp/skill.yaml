@@ -1,0 +1,5 @@
+name: office-mcp
+title: "CLAUDE OFFICE SKILL - Enhanced Metadata v2.0"
+description: "MCP server with 39 tools for Word, Excel, PowerPoint, PDF, OCR operations"
+category: IA et agents
+include_in_prompt: true

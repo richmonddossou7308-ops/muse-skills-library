@@ -1,0 +1,5 @@
+name: nx-workspace-patterns
+title: Nx Workspace Patterns
+description: Configure and optimize Nx monorepo workspaces. Use when setting up Nx, configuring project boundaries, optimizing build caching, or implementing affected commands.
+category: Développement logiciel
+include_in_prompt: true

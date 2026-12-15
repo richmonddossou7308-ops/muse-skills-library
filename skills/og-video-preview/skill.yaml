@@ -1,0 +1,6 @@
+name: og-video-preview
+title: OG Video Preview
+description: Turn any approved Open Graph image into a looping og:video so link previews
+  move, while every other app shows the matching still.
+category: Vidéo et cinéma
+include_in_prompt: true

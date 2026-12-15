@@ -1,0 +1,7 @@
+name: observability-designer
+title: Observability Designer
+description: Use when adding metrics, logs and traces to a service, fixing noisy alerts
+  or designing dashboards. Designs SLIs with slo_designer.py, tunes alerts with alert_optimizer.py
+  and generates dashboards with dashboard_generato
+category: Design et image
+include_in_prompt: true

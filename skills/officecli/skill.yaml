@@ -1,0 +1,7 @@
+name: officecli
+title: Officecli
+description: Use the local OfficeCLI backend to inspect or modify Office files when
+  OfficeCLI is requested, selected by the project, or already in use. Route format-specific
+  work to its adapter; do not override a requested Marp,…
+category: Business et productivité
+include_in_prompt: true

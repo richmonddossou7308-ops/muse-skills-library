@@ -1,0 +1,9 @@
+name: nutrition-analyzer
+title: Nutrition Analyzer Skill
+description: Analyzes nutrition data, identifies dietary patterns, evaluates nutritional status, and provides
+  personalized nutrition recommendations. Supports correlation analysis with exercise, sleep, and chronic
+  disease data. Use when the user wants to review nutrient intake trends, assess RDA achievement, or get
+  dietary improvement advice. Not for clinical diet therapy or eating-disorder care. Information only,
+  never diagnosis or prescription; refer medical concerns to a qualified professional.
+category: Science et santé
+include_in_prompt: true
