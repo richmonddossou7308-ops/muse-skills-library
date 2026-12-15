@@ -1,0 +1,7 @@
+name: markitdown
+title: Markitdown
+description: 'Converts heterogeneous documents and selected URIs to Markdown with
+  Microsoft MarkItDown for text analysis, search, and LLM/RAG ingestion. Covers safe
+  local conversion, streams, Office/PDF/data formats, batch workflows, '
+category: IA et agents
+include_in_prompt: true

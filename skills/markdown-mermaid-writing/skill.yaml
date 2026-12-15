@@ -1,0 +1,6 @@
+name: markdown-mermaid-writing
+title: Markdown Mermaid Writing
+description: Writes scientific Markdown documentation and Mermaid diagrams for workflows,
+  relationships, timelines, and schemas.
+category: Recherche et écriture
+include_in_prompt: true

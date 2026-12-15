@@ -1,0 +1,5 @@
+name: matterjs
+title: Matterjs
+description: Use when implementing 2D physics interactions with Matter.js, including Engine/World setup, Render/Runner configuration, adding bodies and constraints, and scroll/interaction-friendly canvas scenes.
+category: Design et image
+include_in_prompt: true

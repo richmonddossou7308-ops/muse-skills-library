@@ -1,0 +1,7 @@
+name: matplotlib
+title: Matplotlib
+description: Creates and customizes scientific plots with Matplotlib. Used for fine-grained
+  control over plot elements, novel plot types, and scientific workflows. Export to
+  PNG/PDF/SVG for publication. For quick statistical plots us
+category: Développement logiciel
+include_in_prompt: true

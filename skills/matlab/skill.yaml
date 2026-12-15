@@ -1,0 +1,5 @@
+name: matlab
+title: MATLAB
+description: Builds, reviews, migrates, and plans MATLAB or GNU Octave numerical workflows.
+category: Données et analyse
+include_in_prompt: true

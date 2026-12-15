@@ -1,0 +1,9 @@
+name: material-selection
+title: Material Selection
+description: Selects engineering materials with the Ashby method — translate function,
+  constraints, objectives into a performance index, screen, rank, and justify a shortlist
+  with charts. Use when the user asks which material to use, compares materials, wants
+  a lighter/cheaper/stiffer alternative, or mentions Ashby charts or performance indices.
+  Do not use as a substitute for supplier datasheets in final design.
+category: Développement logiciel
+include_in_prompt: true

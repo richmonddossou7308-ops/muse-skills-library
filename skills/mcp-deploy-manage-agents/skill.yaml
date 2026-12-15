@@ -1,0 +1,5 @@
+name: mcp-deploy-manage-agents
+title: Mcp Deploy Manage Agents
+description: 'name: mcp-deploy-manage-agents'
+category: IA et agents
+include_in_prompt: true

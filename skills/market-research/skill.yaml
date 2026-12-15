@@ -1,0 +1,5 @@
+name: market-research
+title: market-research
+description: Taille de marché (TAM/SAM/SOM), taille d'échantillon d'enquête, segmentation — jamais un chiffre sans source.
+category: Recherche et écriture
+include_in_prompt: true

@@ -1,0 +1,8 @@
+name: material-expressive
+title: Material Expressive
+description: 'Material Design 3 Expressive - motion, animation, shape morphing, and expressive components
+  for emotionally impactful UX. Use this when implementing animations, transitions, shape morphing, motion
+  physics, or expressive design patterns. Triggers: "motion", "animation", "transition", "shape morph",
+  "expressive", "easing", "duration", "physics-based motion"'
+category: Motion design et animation
+include_in_prompt: true

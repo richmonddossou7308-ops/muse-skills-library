@@ -1,0 +1,7 @@
+name: marketing-demand-acquisition
+title: Marketing Demand Acquisition
+description: Use when planning demand generation, paid acquisition across Google,
+  LinkedIn and Meta, or a marketing budget, before allocating spend. Computes blended
+  and per-channel CAC with calculate_cac.py and sets MQL to SQL handoffs.
+category: Marketing et vente
+include_in_prompt: true

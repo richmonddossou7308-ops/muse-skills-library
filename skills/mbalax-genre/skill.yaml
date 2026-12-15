@@ -1,0 +1,5 @@
+name: mbalax-genre
+title: Mbalax Genre Guide
+description: 'Mbalax sabar rhythms, Senegalese pop structure, Wolof chant hooks and Suno tags. Use when making a mbalax track. Not for afrobeats (afrobeats-genre) or soukous (soukous-genre).'
+category: Musique et audio
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: marketplace-vendeurs-locaux-benin
+title: "Marketplace vendeurs locaux Bénin"
+description: "Use when: construire une marketplace béninoise multi-vendeurs : boutiques vendeurs, catalogue commun, commande par vendeur, commission et reversement Mobile Money. Not for: une boutique mono-vendeur (voir boutique-whatsapp-fcfa-benin) ou une marketplace internationale avec expédition transfrontalière."
+category: Marketing et vente
+include_in_prompt: true

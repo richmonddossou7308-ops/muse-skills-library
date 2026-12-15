@@ -1,0 +1,5 @@
+name: mastering-prep
+title: Mastering Prep
+description: Use when the user is finishing a track and wants to check it's ready to send to a mastering engineer or for self-mastering. Audits headroom, peak levels, mono compatibility, frequency balance, LUFS. Examples - "is this ready to master?", "audit my mix before export", "check my levels".
+category: Musique et audio
+include_in_prompt: true

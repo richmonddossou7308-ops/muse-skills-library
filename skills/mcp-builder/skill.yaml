@@ -1,0 +1,5 @@
+name: mcp-builder
+title: MCP Builder - Créer des serveurs MCP de qualité
+description: Guide for creating high-quality MCP (Model Context Protocol) servers that enable LLMs to interact with external services through well-designed tools, in Python (FastMCP) or TypeScript.
+category: IA et agents
+include_in_prompt: true

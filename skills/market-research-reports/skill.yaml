@@ -1,0 +1,6 @@
+name: market-research-reports
+title: Market Research Reports
+description: Builds evidence-traceable market research reports and assumption-driven
+  market sizing or forecast scenarios.
+category: Recherche et écriture
+include_in_prompt: true

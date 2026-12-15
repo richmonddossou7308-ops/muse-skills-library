@@ -1,0 +1,7 @@
+name: marketplace-health-check
+title: Marketplace Health Check
+description: 'Runs an evidence-based health audit of this skills marketplace repo
+  — code safety, docs/SSOT, security/PII, PR/issue triage, manifest integrity — via
+  a parallel workflow, then verifies findings by priority. Use for 全面体检 '
+category: Marketing et vente
+include_in_prompt: true

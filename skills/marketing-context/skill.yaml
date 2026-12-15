@@ -1,0 +1,7 @@
+name: marketing-context
+title: Marketing Context
+description: Use at the start of any marketing project, or when ICP, positioning or
+  brand voice are missing, before other marketing skills. Writes the shared context
+  file the other skills read and validates it with context_validator.py.
+category: Marketing et vente
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: maskgct-clonage-consenti
+title: "MaskGCT — clonage consenti"
+description: "Use when researching MaskGCT non-autoregressive zero-shot cloning in English/Chinese. Not for commercial use of released weights, nor unconsented voices. Clonage uniquement de la voix propre de l'utilisateur ou avec consentement documenté de la personne — jamais d'usurpation ni de deepfake vocal de tiers."
+category: Vidéo et cinéma
+include_in_prompt: true

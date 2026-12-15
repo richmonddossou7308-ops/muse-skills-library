@@ -1,0 +1,8 @@
+name: markdown-converter
+title: Markdown Converter
+description: 'Convert a file or URL you already have to Markdown with markitdown,
+  once: PDF, Word, PowerPoint, Excel, HTML, CSV, JSON, XML, images (EXIF and OCR),
+  audio (transcription), ZIP, EPub, Outlook .msg and YouTube URLs. To fetch a source
+  and keep it as a pinned, re-readable snapshot, use source-snapshot.'
+category: Vidéo et cinéma
+include_in_prompt: true

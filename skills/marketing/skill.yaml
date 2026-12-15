@@ -1,0 +1,7 @@
+name: marketing
+title: Marketing
+description: Plan fal marketing asset matrices, hooks and channel variants. Use for
+  campaign strategy; use product-ad-campaign when the deliverable is the produced
+  asset package.
+category: Marketing et vente
+include_in_prompt: true

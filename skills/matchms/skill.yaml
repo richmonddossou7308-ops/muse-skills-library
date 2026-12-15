@@ -1,0 +1,7 @@
+name: matchms
+title: Matchms
+description: Mass spectrometry analysis. Process mzML/MGF/MSP, spectral similarity
+  (cosine, modified cosine), metadata harmonization, compound ID, for metabolomics
+  and MS data processing.
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: master-prompt-reecriture-brouillon
+title: "Master Prompt Muse : réécrire un brouillon sans trahir l'intention"
+description: "Use when the user gives a rough draft, voice note transcription or vague request and wants it rewritten into a precise, executable Muse instruction (master prompt) before execution. Preserves dictated wording, facts, prices, dates and contacts verbatim; never invents missing values. Not for prompts aimed at external image/video tools."
+category: IA et agents
+include_in_prompt: true

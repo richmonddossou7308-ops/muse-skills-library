@@ -1,0 +1,5 @@
+name: mcp-hub
+title: "CLAUDE OFFICE SKILL - Enhanced Metadata v2.0"
+description: "Access 1200+ AI Agent tools via Model Context Protocol (MCP)"
+category: IA et agents
+include_in_prompt: true
