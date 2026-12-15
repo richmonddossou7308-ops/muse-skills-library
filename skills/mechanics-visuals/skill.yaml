@@ -1,0 +1,9 @@
+name: mechanics-visuals
+title: Mechanics Visuals
+description: Produces clean, correct mechanics teaching figures — Mohr circle, shear/moment/deflection
+  diagrams, S-N curves, stress-strain curves, and free-body diagrams — as PNG/SVG
+  for slides, notes, or exams. Use when the user asks to draw, plot, or visualize
+  a mechanics concept, an FBD, a beam diagram, or a stress state. Numbers in the figure
+  must match the calculations shown.
+category: Design et image
+include_in_prompt: true

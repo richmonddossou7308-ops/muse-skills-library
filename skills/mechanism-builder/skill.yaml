@@ -1,0 +1,5 @@
+name: mechanism-builder
+title: Mechanism Builder
+description: Explain why your solution works and others failed, and name the unique mechanism.
+category: Développement logiciel
+include_in_prompt: true

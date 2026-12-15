@@ -1,0 +1,5 @@
+name: mention-monitor
+title: Mention Monitor
+description: Monitors brand/creator mentions across Instagram, TikTok, X and LinkedIn, categorises by sentiment and priority, sets reply-time targets and logs unanswered mentions. Use for a daily mention sweep, after a post takes off, or to make sure no tag, shoutout or complaint is ignored. Not for drafting the replies themselves (use reply-and-comment-writer) or crisis escalation (use crisis-respond).
+category: Vidéo et cinéma
+include_in_prompt: true

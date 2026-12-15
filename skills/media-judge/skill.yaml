@@ -1,0 +1,5 @@
+name: media-judge
+title: media-judge
+description: Judge a finished AI-made video, image or track by measuring it, then rank takes on the defects found.
+category: Vidéo et cinéma
+include_in_prompt: true

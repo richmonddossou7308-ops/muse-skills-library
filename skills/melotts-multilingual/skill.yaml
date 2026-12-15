@@ -1,0 +1,5 @@
+name: melotts-multilingual
+title: "MeloTTS multilingue CPU FR/EN"
+description: "MeloTTS (MyShell/MIT) multilingual VITS-family TTS: English accents, Spanish, French, Chinese mixed-EN, Japanese, Korean, real-time CPU claim. Use when free commercial-friendly French/English presenter prototype without GPU. Not for African languages, voice cloning, or modern Python without checking pinned deps (repo quiet since 2024)."
+category: Musique et audio
+include_in_prompt: true

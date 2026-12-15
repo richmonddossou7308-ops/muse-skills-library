@@ -1,0 +1,6 @@
+name: metabase-react-sdk-setup
+title: metabase-react-sdk-setup
+description: First-time setup for the Metabase React SDK — instance detection, API
+  key, dashboard discovery, JWT auth, SDK installation, and initial embedding code.
+category: Développement logiciel
+include_in_prompt: true

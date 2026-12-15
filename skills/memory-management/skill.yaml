@@ -1,0 +1,5 @@
+name: memory-management
+title: Memory Management
+description: Two-tier memory system that makes Claude a true workplace collaborator.
+category: Business et productivité
+include_in_prompt: true

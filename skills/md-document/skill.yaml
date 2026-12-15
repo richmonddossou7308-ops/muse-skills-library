@@ -1,0 +1,7 @@
+name: md-document
+title: md-document
+description: Use when converting long-form markdown (spec, RFC, report, plan) into
+  a single-file HTML page with sticky TOC, search and code-copy. Parses with markdown_parser.py
+  and renders with html_renderer.py using the design-system brand.
+category: Marketing et vente
+include_in_prompt: true

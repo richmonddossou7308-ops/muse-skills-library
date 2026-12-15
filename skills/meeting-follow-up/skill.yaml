@@ -1,0 +1,6 @@
+name: meeting-follow-up
+title: Meeting Follow Up
+description: Turns one or more meetings into a verified follow-up plan and review-ready
+  email drafts.
+category: Business et productivité
+include_in_prompt: true

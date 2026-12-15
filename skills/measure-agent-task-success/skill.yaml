@@ -1,0 +1,9 @@
+name: measure-agent-task-success
+title: Measure Agent Task Success
+description: Measure whether an AI agent actually completed its task end to end, not just whether individual
+  LLM calls looked fine. Use when the user asks "is my agent working", "measure agent success rate", "evaluate
+  my agent", "how good is my agent", "agent completion rate", or is evaluating a multi-step/tool-using
+  agent; score the outcome of the whole task plus the path it took. Not for scoring open-ended text quality
+  (use llm-as-judge) or reporting results with denominators (use agent-evaluation-reporting).
+category: IA et agents
+include_in_prompt: true

@@ -1,0 +1,14 @@
+name: metabase-whats-new
+title: metabase-whats-new
+description: Help a Metabase user discover new features in their current release and
+  in later releases, with a focus on encouraging feature adoption and upgrades. Use
+  whenever a user asks what's new in Metabase, what features they're missing, whether
+  to upgrade, "what can I do with Metabase 51?", "what's new since v49?", "should
+  I upgrade to the latest Metabase?", "walk me through Metabase 56 features", "what
+  did I miss?", "show me the latest Metabase features", "I'm on an older version —
+  what am I missing?", or anything like "metabase releases", "metabase changelog",
+  "metabase upgrade guide". Covers versions 48 through the current release (it checks
+  metabase.com for any release newer than its bundled notes). Also helps users figure
+  out their current version if they don't know it.
+category: Données et analyse
+include_in_prompt: true

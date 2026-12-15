@@ -1,0 +1,5 @@
+name: melody-writer
+title: Melody Writer
+description: 'Writes vocal melodies and toplines as real notes: every syllable gets a pitch and a beat, shaped to the chords and the singer range, with note names, scale degrees and rhythm per syllable. Use when the user asks for a melody, a topline, a tune for their lyrics, or how a line should be sung. Not for chord progressions alone (chord-progression-builder).'
+category: Musique et audio
+include_in_prompt: true

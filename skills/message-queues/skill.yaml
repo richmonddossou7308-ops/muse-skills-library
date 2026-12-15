@@ -1,0 +1,7 @@
+name: message-queues
+title: Message Queues
+description: 'Design, diagnose, and safely operate brokered delivery with Kafka, RabbitMQ,
+  and compatible queues: acknowledgements, retries, dead letters, ordering, lag, and
+  replay.'
+category: Recherche et écriture
+include_in_prompt: true

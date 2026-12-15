@@ -1,0 +1,7 @@
+name: metabase
+title: Metabase
+description: 'Metabase BI in depth: questions, models and semantic layer, dashboards, embedding (static, full-app, SDK), permissions/sandboxing,
+  caching and subscriptions. Use when building Metabase questions, models, dashboards or embeds beyond the existing metabase-*
+  task skills. Not for Superset/Looker or warehouse modeling.'
+category: Données et analyse
+include_in_prompt: true

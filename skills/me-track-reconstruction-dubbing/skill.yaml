@@ -1,0 +1,5 @@
+name: me-track-reconstruction-dubbing
+title: "Reconstruction piste M&E et ambiance pour doublage"
+description: "Use when rebuilding music, effects and room ambience under a dubbed voice. Not for simple vocal separation or composing an original soundtrack."
+category: Musique et audio
+include_in_prompt: true

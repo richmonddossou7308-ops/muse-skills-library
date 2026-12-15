@@ -1,0 +1,6 @@
+name: mermaid-diagram-specialist
+title: Mermaid Diagram Specialist
+description: Mermaid diagram specialist for creating flowcharts, sequence diagrams,
+  ERDs, and architecture visualizations
+category: Design et image
+include_in_prompt: true

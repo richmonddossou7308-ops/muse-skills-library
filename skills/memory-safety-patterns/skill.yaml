@@ -1,0 +1,7 @@
+name: memory-safety-patterns
+title: Memory Safety Patterns
+description: Implement memory-safe programming with RAII, ownership, smart pointers,
+  and resource management across Rust, C++, and C. Use when writing safe systems code,
+  managing resources, or preventing memory bugs.
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: mcp-oauth-triage
+title: Mcp Oauth Triage
+description: Use when an MCP connector that used to authenticate now fails (tool calls
+  401 after a good token exchange, breaks after refresh, returns another account's
+  data), before changing code. Classifies the fault with oauth_tria
+category: IA et agents
+include_in_prompt: true

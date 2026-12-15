@@ -1,0 +1,9 @@
+name: mermaid-diagrams
+title: Mermaid Diagrams
+description: Comprehensive guide for creating software diagrams using Mermaid syntax.
+  Use when users need to create, visualize, or document software through diagrams
+  including class diagrams (domain modeling, object-oriented design), sequence diagrams
+  (application flows, API interactions, code execution), flowcharts (processes, algorithms,
+  user journeys), entity relationship diagrams (database schemas), C4 arc
+category: Design et image
+include_in_prompt: true

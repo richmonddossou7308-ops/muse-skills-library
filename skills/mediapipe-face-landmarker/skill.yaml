@@ -1,0 +1,5 @@
+name: mediapipe-face-landmarker
+title: MediaPipe Face Landmarker — 478 landmarks + blendshapes
+description: "Use when: tracker un visage en vidéo avec MediaPipe Face Landmarker (478 landmarks 3D, 52 blendshapes, matrice de transformation), pour soi-même, un personnage fictif ou une personne avec consentement documenté. Not for: identification biométrique, restauration de pixels, usurpation."
+category: Vidéo et cinéma
+include_in_prompt: true

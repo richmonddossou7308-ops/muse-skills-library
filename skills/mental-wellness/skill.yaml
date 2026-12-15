@@ -1,0 +1,9 @@
+name: mental-wellness
+title: Mental Wellness Companion
+description: Guides journaling, mood-pattern tracking, breathing and grounding exercises, CBT-inspired
+  reframing, and self-care routines. Use when the user mentions stress, anxiety, mindfulness, or emotional
+  wellbeing and wants gentle support. Not therapy, diagnosis, or crisis care; use cognitive-toolkit for
+  structured CBT/DBT exercises. Information only, never diagnosis or prescription; refer medical concerns
+  to a qualified professional.
+category: Science et santé
+include_in_prompt: true

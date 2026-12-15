@@ -1,0 +1,7 @@
+name: memory-engineering
+title: Memory Engineering
+description: Use before adding memory to an agent or when a memory store keeps growing
+  (long context vs RAG vs graph vs agentic memory, what to expire). Prices the design
+  with memory_cost_profiler.py and refuses one without a forgett
+category: Développement logiciel
+include_in_prompt: true

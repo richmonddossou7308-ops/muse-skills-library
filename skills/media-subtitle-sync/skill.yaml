@@ -1,0 +1,5 @@
+name: media-subtitle-sync
+title: "Media Subtitle Sync"
+description: "Automatic subtitle synchronization with alass and ffsubsync: align SRT/ASS/VTT timings to video audio, fix out-of-sync captions, shift by fixed offset, handle variable drift, framerate mismatch correction. Use when the user asks to sync subtitles, fix out-of-sync SRT, auto-align captions to audio, correct subtitle drift, match translated subs to original video timing, or batch-align a season of subtitle files."
+category: Vidéo et cinéma
+include_in_prompt: true

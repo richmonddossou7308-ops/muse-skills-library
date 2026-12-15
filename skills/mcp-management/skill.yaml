@@ -1,0 +1,6 @@
+name: mcp-management
+title: Mcp Management
+description: Manage Model Context Protocol (MCP) servers - discover, analyze, and
+  execute tools/prompts/resources from configured MCP servers.
+category: IA et agents
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: medchem
+title: Medchem
+description: Medicinal chemistry filters. Apply drug-likeness rules (Lipinski, Veber),
+  PAINS filters, structural alerts, complexity metrics, for compound prioritization
+  and library filtering.
+category: Science et santé
+include_in_prompt: true

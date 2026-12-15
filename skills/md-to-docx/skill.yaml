@@ -1,0 +1,7 @@
+name: md-to-docx
+title: Md To Docx
+description: 'description: Convert Markdown files to professionally formatted Word
+  (.docx) documents with embedded PNG images — pure JavaScript, no external tools
+  required'
+category: Design et image
+include_in_prompt: true

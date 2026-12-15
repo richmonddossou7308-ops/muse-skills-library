@@ -1,0 +1,8 @@
+name: medical-device-software
+title: medical-device-software
+description: Use for any question about the software inside a medical device, SaMD
+  or regulated health app - which IEC 62304 safety class (A/B/C) it is and how much
+  process and documentation that class needs, what to record about open-source or
+  third-party libraries (SOUP, SBOM), trace matrix and release test...
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,9 @@
+name: mechanical-engineering
+title: Mechanical Engineering
+description: 'Solve mechanical engineering hand calculations: statics, stress/strain, beam bending and
+  deflection, factor of safety, column buckling, bolt preload/torque, gear ratios and pressure vessels.
+  Use when asked to size a beam, shaft or bolt, find stress or deflection, or check if a part is strong
+  enough. Not for stamped safety-critical design (licensed engineer/FEA) or CAD modelling (use parametric
+  CAD skills).'
+category: Développement logiciel
+include_in_prompt: true

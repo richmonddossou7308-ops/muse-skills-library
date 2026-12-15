@@ -1,0 +1,5 @@
+name: mermaidjs-v11
+title: Mermaidjs V11
+description: Create diagrams and visualizations using Mermaid.js v11 syntax.
+category: Design et image
+include_in_prompt: true

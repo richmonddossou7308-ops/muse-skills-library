@@ -1,0 +1,6 @@
+name: media-alert-writer
+title: Media Alert Writer
+description: Writes a short, factual media alert inviting journalists to a press conference,
+  launch event, or photo opportunity, formatted for fast scanning.
+category: Recherche et écriture
+include_in_prompt: true

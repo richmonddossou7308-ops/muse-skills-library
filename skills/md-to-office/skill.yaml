@@ -1,0 +1,5 @@
+name: md-to-office
+title: "CLAUDE OFFICE SKILL - Enhanced Metadata v2.0"
+description: "This skill enables conversion from Markdown to various Office formats using **Pandoc** - the universal document converter. Convert your Markdown files to professional Word documents, PowerPoint presentations, PDFs, and more while preserving formatting and structure."
+category: Business et productivité
+include_in_prompt: true

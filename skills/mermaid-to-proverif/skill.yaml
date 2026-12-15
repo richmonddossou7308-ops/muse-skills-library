@@ -1,0 +1,5 @@
+name: mermaid-to-proverif
+title: Mermaid To Proverif
+description: Translates Mermaid sequenceDiagrams describing cryptographic protocols into ProVerif formal verification models (.pv files). Use when generating a ProVerif model, formally verifying a protocol, converting a Mermaid diagram to ProVerif, verifying protocol security properties (secrecy, authenticati...
+category: Design et image
+include_in_prompt: true

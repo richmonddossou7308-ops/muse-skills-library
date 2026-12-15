@@ -1,0 +1,9 @@
+name: metabase-database-metadata
+title: metabase-database-metadata
+description: Understands the Metabase Database Metadata Format — a YAML-based on-disk
+  representation of databases, tables, and fields synced from a Metabase instance.
+  Use when the user needs to read, edit, or understand metadata files produced by
+  `@metabase/database-metadata`, or when reasoning about a project's schema (columns,
+  types, FK relationships) through the `.metadata/databases` folder.
+category: Développement logiciel
+include_in_prompt: true

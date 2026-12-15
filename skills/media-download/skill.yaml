@@ -1,0 +1,5 @@
+name: media-download
+title: media-download
+description: Download videos, audio and images to local files from a link.
+category: Vidéo et cinéma
+include_in_prompt: true

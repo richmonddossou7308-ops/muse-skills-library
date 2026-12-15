@@ -1,0 +1,5 @@
+name: media-pipeline-router
+title: "Media Pipeline Router"
+description: "Routes media production requests to the right Media OS specialist subagent. ALWAYS use this skill when the user expresses ANY media production intent — \"go live\", \"start streaming\", \"OBS broadcast\", \"wire up live rig\", \"NDI to stream\", \"PTZ camera setup\", \"DeckLink capture stream\", \"HLS deliver\", \"DASH package\", \"encode for streaming\", \"CDN upload\", \"make a HLS manifest\", \"multi-bitrate ladder\", \"CMAF package\", \"LL-HLS\", \"low-latency stream\", \"Widevine package\", \"DRM package\", \"package for streaming\", \"broadcast deliver\", \"MXF master\", \"IMF package\", \"ProRes master\", \"DPP deliver\", \"AS-11 deli. Use when the task matches media-pipeline-router in video editing/post-production. Not for unrelated generation or publishing tasks."
+category: Motion design et animation
+include_in_prompt: true

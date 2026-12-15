@@ -1,0 +1,7 @@
+name: memory-systems
+title: Memory Systems
+description: 'This skill should be used for persistent semantic memory in agent systems:
+  cross-session knowledge retention, entity tracking, temporal validity, graph or
+  vector retrieval, memory consolidation, and memory benchmark…'
+category: IA et agents
+include_in_prompt: true

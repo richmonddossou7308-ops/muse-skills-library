@@ -1,0 +1,11 @@
+name: mechanical-teardown
+title: Mechanical Teardown
+description: Reverse-engineers a physical product (power tool, appliance, consumer
+  device, mechanism, vehicle part) as an engineering system — function structure,
+  costed BOM, materials and processes, Boothroyd DFA index, should-cost, repairability,
+  FMEA, design decisions worth copying, benchmark and redesign opportunities. Use
+  when the user says tear down, teardown, reverse engineer, how is this made, what
+  would this cost to make, why is this designed this way, or shares photos of a disassembled
+  product. Respect IP and safety interlocks.
+category: Design et image
+include_in_prompt: true

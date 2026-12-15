@@ -1,0 +1,5 @@
+name: memo-avatar
+title: MEMO — diffusion expressive guidée par mémoire (preview)
+description: Use when evaluating expressive talking video from one image and audio with MEMO preview research model. Not for commercial delivery without licence clarification or dubbing.
+category: Design et image
+include_in_prompt: true

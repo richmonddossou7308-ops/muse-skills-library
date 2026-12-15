@@ -1,0 +1,5 @@
+name: media-moviepy
+title: "Media Moviepy"
+description: "Programmatic video editing in Python with MoviePy: build videos from clips, text overlays, transitions, compositing, audio manipulation, frame-by-frame custom effects via numpy, concatenate / subclip / fx / resize / rotate. Use when the user asks to build a video programmatically, use MoviePy, make a video from Python code, do numpy frame manipulation, build a template video pipeline in Python, or generate videos dynamically from data."
+category: Vidéo et cinéma
+include_in_prompt: true

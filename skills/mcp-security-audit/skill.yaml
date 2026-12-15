@@ -1,0 +1,5 @@
+name: mcp-security-audit
+title: Mcp Security Audit
+description: 'name: mcp-security-audit'
+category: IA et agents
+include_in_prompt: true

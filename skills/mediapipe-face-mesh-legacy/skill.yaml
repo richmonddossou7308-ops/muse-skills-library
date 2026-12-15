@@ -1,0 +1,5 @@
+name: mediapipe-face-mesh-legacy
+title: MediaPipe Face Mesh (legacy Solutions) — 468/478 points
+description: "Use when: maintenir ou migrer un code MediaPipe Face Mesh legacy (mp.solutions.face_mesh, 468 points, iris en option), pour soi-même, un personnage fictif ou une personne avec consentement documenté. Not for: nouveau projet (préférer Face Landmarker), identification."
+category: Développement logiciel
+include_in_prompt: true

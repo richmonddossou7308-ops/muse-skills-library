@@ -1,0 +1,7 @@
+name: medallion-architecture
+title: Medallion Architecture
+description: 'Medallion Bronze/Silver/Gold lakehouse architecture: layer DDL/DML, incremental loads, deduplication,
+  schema evolution, quality gates and partitioning. Use when designing lakehouse layers or incremental
+  ingestion into Iceberg/Delta. Not for dimensional marts design (use kimball-data-modeling).'
+category: Données et analyse
+include_in_prompt: true

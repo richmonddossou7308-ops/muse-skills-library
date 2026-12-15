@@ -1,0 +1,7 @@
+name: mcp-server-builder
+title: Mcp Server Builder
+description: Use when exposing an API as an MCP server or scaffolding a new MCP server
+  in Python or TypeScript, before hand-writing tool wrappers. Generates tools from
+  OpenAPI with openapi_to_mcp.py and validates them with mcp_validator.py.
+category: IA et agents
+include_in_prompt: true

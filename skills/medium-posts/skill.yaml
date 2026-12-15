@@ -1,0 +1,5 @@
+name: medium-posts
+title: Medium Posts
+description: 'When the user wants to write, publish, republish, or optimize posts on Medium.com (canonical tags, distribution, Medium SEO). Also use when the user mentions "Medium," "Medium article," "Medium story," "Medium publishing," "canonical Medium," or "publish on Medium." Not for general parasite SEO when Medium is not the target platform—use parasite-seo. For AI search visibility strategy, use generative-engine-optimization.'
+category: Marketing et vente
+include_in_prompt: true

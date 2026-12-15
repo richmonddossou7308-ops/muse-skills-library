@@ -1,0 +1,11 @@
+name: metabase-representation-format
+title: metabase-representation-format
+description: Understands the Metabase Representation Format — a YAML-based serialization
+  format for Metabase content (collections, cards, dashboards, documents, segments,
+  measures, snippets, transforms, actions, and data apps). Use when the user needs
+  to create, edit, understand, or validate Metabase representation YAML files, or
+  when working with Metabase serialization/deserialization (serdes). Covers entity
+  schemas, MBQL and native queries, visualization settings, parameters, and folder
+  structure.
+category: Business et productivité
+include_in_prompt: true

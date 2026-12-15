@@ -1,0 +1,7 @@
+name: meeting-minutes-taker
+title: Meeting Minutes Taker
+description: Transforms raw meeting transcripts into structured, evidence-based meeting
+  minutes — merges multiple versions without losing content, reviews existing minutes
+  against the transcript for missing items, and identifies anon
+category: Business et productivité
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: "meta-upload"
+title: "Meta Upload"
+description: "使用 sau CLI 登录 Facebook Page，发布视频或图文、设置北京时间排期、查询原作品并删除。"
+category: Réseaux sociaux
+include_in_prompt: true

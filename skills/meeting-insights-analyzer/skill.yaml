@@ -1,0 +1,5 @@
+name: meeting-insights-analyzer
+title: Meeting Insights Analyzer
+description: Analyzes meeting transcripts and recordings to uncover behavioral patterns, communication insights, and actionable feedback.
+category: Business et productivité
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: mcp-musescore
+title: Mcp Musescore
+description: Use the ghchen99/mcp-musescore MCP server to inspect, navigate, compose, and edit an open MuseScore score through its QML WebSocket plugin.
+category: IA et agents
+include_in_prompt: true

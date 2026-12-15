@@ -1,0 +1,7 @@
+name: meta-ads
+title: Meta Ads
+description: This skill tells you how to create, edit, and report on Facebook and
+  Instagram ads through AdKit. It covers the steps. For what to build (objective,
+  audience, creative, budget), read the meta-ads-strategy skill.
+category: Marketing et vente
+include_in_prompt: true

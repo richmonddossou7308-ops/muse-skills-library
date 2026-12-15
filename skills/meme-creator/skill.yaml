@@ -1,0 +1,7 @@
+name: meme-creator
+title: Meme Creator
+description: Creates video/GIF memes by overlaying images (logos, avatars, stickers)
+  onto moving objects in a clip with frame-accurate tracking, then exports MP4 + GIF.
+  Use whenever the user wants a meme, 梗图, 表情包, or reaction GIF fro
+category: Motion design et animation
+include_in_prompt: true

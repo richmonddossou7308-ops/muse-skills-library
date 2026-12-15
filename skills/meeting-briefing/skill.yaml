@@ -1,0 +1,5 @@
+name: meeting-briefing
+title: Meeting Briefing
+description: Prepare structured briefings for meetings with legal relevance and track resulting action items.
+category: Business et productivité
+include_in_prompt: true

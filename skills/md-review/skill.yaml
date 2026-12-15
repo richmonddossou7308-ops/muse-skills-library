@@ -1,0 +1,7 @@
+name: md-review
+title: md-review
+description: Use when converting a markdown code review with diff blocks and severity
+  callouts into a two-column HTML review. Parses diffs with diff_parser.py and annotations
+  with annotation_extractor.py; requires a named reviewer.
+category: Développement logiciel
+include_in_prompt: true

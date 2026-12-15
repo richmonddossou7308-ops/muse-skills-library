@@ -1,0 +1,5 @@
+name: "meta-speech-text-translation-limits"
+title: "SeamlessM4T and NLLB-200: Power With Non-Commercial Limits"
+description: "SeamlessM4T v2 speech/text translation around 100 languages and NLLB-200 text translation in 200 languages, both CC-BY-NC weights. Use when prototyping multilingual dubbing or subtitle translation and checking commercial rights. Not for commercial products with these weights or certified translation."
+category: Musique et audio
+include_in_prompt: true

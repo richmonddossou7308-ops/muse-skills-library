@@ -1,0 +1,6 @@
+name: merge
+title: Merge
+description: Use to land the winning AgentHub branch, archive the others and clean
+  up worktrees.
+category: IA et agents
+include_in_prompt: true

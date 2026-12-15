@@ -1,0 +1,7 @@
+name: metabase-full-app-to-modular-embedding-upgrade
+title: metabase-full-app-to-modular-embedding-upgrade
+description: Migrates a project from Metabase Full App / Interactive (iframe-based)
+  embedding to Modular (web-component-based) embedding. Use when the user wants to
+  replace Metabase iframes with Modular embedding web components.
+category: Données et analyse
+include_in_prompt: true

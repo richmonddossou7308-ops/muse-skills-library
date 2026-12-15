@@ -1,0 +1,5 @@
+name: media-communautaire-podcast-video
+title: "Média communautaire : articles, podcast, vidéo"
+description: "Média communautaire : articles, podcast, vidéo. Use when un média local ou une chaîne communautaire publie articles, épisodes audio et vidéos avec grille de programmes et audience WhatsApp. Not for héberger soi-même de grosses vidéos sans budget bande passante, copier des contenus d'autres médias, ou promettre des audiences non mesurées."
+category: Vidéo et cinéma
+include_in_prompt: true

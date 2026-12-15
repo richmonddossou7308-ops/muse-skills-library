@@ -1,0 +1,10 @@
+name: metabase-learning
+title: metabase-learning
+description: 'A learning coach that teaches Metabase through a structured, session-by-session
+  course. Use this skill whenever the user wants to: learn Metabase, start or continue
+  a Metabase training session, practice Metabase concepts, get quizzed on Metabase,
+  or follow a structured learning program for data analytics software. Trigger this
+  skill even if the user just says "let''s do my Metabase session", "next Metabase
+  lesson", or "quiz me on Metabase" in a Metabase learning context.'
+category: Données et analyse
+include_in_prompt: true

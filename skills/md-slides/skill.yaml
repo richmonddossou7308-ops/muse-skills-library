@@ -1,0 +1,5 @@
+name: md-slides
+title: "CLAUDE OFFICE SKILL - Enhanced Metadata v2.0"
+description: "This skill enables creation of presentations from pure Markdown using **Marp**. Write slides in familiar Markdown syntax and export to PDF, PPTX, or HTML with professional themes."
+category: Business et productivité
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: meeting-analyzer
+title: Meeting Analyzer
+description: Use when the user shares meeting transcripts (.vtt, .srt, .txt, Otter,
+  Granola, Zoom) or asks how they come across in meetings. Measures speaking ratio,
+  filler words and avoidance patterns and gives coaching.
+category: Business et productivité
+include_in_prompt: true

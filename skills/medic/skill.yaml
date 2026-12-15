@@ -1,0 +1,7 @@
+name: medic
+title: Medic
+description: 'Check that this machine''s agent team can work and say what is wrong
+  in plain lines: tools installed, core skills installed, skill commands runnable,
+  hooks configured, Reach seat live, a heartbeat running, both vendors'' q'
+category: IA et agents
+include_in_prompt: true

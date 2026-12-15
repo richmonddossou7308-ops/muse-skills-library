@@ -1,0 +1,5 @@
+name: meta-mms-tts-multilingual
+title: "Meta MMS-TTS 1107 langues"
+description: "Meta Massively Multilingual Speech TTS: per-language VITS checkpoints for 1107 languages via fairseq/Hugging Face facebook/mms-tts. Use when coverage of a low-resource language matters more than presenter polish, for prototypes/research in Fon/Yoruba/Hausa/French/English. Not for commercial/client/monetised use: code and weights CC-BY-NC 4.0, and not for expressive female presenter narration."
+category: Musique et audio
+include_in_prompt: true

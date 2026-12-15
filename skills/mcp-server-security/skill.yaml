@@ -1,0 +1,6 @@
+name: mcp-server-security
+title: Mcp Server Security
+description: Secure Model Context Protocol (MCP) servers with transport encryption,
+  tool authorization, input validation, and audit logging for safe AI agent integrations.
+category: IA et agents
+include_in_prompt: true

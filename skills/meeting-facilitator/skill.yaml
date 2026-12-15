@@ -1,0 +1,5 @@
+name: meeting-facilitator
+title: Meeting Facilitator
+description: 'Use this skill when designing meeting agendas, facilitating team sessions, writing post-meeting notes, or improving meeting effectiveness. Trigger phrases: ''design an agenda for'', ''facilitate a retrospective'', ''write meeting notes for'', ''how do I run a decision meeting'', ''make our standups better''. Not for writing project plans, OKRs, or business requirements documents.'
+category: Business et productivité
+include_in_prompt: true

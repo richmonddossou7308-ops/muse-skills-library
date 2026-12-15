@@ -1,0 +1,7 @@
+name: memory-review
+title: memory-review
+description: 'Review what the agent has learned in auto-memory: what to promote to
+  permanent rules, stale entries to prune, duplicates to merge. Use whenever the user
+  runs /si:memory-review or asks what you learned or what to keep.'
+category: IA et agents
+include_in_prompt: true

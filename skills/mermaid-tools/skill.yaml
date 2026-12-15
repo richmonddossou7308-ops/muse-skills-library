@@ -1,0 +1,7 @@
+name: mermaid-tools
+title: Mermaid Tools
+description: Extracts Mermaid diagrams from markdown files and generates high-quality
+  PNG images using bundled scripts. Activates when working with Mermaid diagrams,
+  converting diagrams to PNG, extracting diagrams from markdown, or p
+category: Design et image
+include_in_prompt: true

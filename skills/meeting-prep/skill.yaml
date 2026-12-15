@@ -1,0 +1,5 @@
+name: meeting-prep
+title: Meeting Prep
+description: Research a company and person, then produce a scannable meeting briefing. Use when the user says 'prep me for my call', 'meeting prep', 'brief me on [company]', 'I have a call with [company]', 'research [company] before my meeting', or mentions an upcoming sales call they need to prepare for.
+category: Business et productivité
+include_in_prompt: true

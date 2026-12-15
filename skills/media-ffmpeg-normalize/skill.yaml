@@ -1,0 +1,5 @@
+name: media-ffmpeg-normalize
+title: "Media Ffmpeg Normalize"
+description: "Higher-level EBU R128 loudness normalization with ffmpeg-normalize: 2-pass loudnorm batch wrapper, target loudness/TP/LRA, preserves streams, works across directories, output format selection, dry-run plan. Use when the user asks to batch-normalize audio loudness, apply EBU R128 across many files, use ffmpeg-normalize (not raw loudnorm), set-and-forget loudness processing for a podcast library, or do broadcast-compliant loudness normalization at scale."
+category: Vidéo et cinéma
+include_in_prompt: true

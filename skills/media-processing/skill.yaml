@@ -1,0 +1,7 @@
+name: media-processing
+title: Media Processing
+description: Process multimedia files with FFmpeg (video/audio encoding, conversion,
+  streaming, filtering, hardware acceleration) and ImageMagick (image manipulation,
+  format conversion, batch p
+category: Vidéo et cinéma
+include_in_prompt: true

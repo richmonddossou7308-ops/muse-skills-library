@@ -1,0 +1,7 @@
+name: memory-status
+title: memory-status
+description: 'Health check of agent auto-memory: line counts, topic files, capacity,
+  stale entries and what to prune. Use whenever the user asks how full or healthy
+  memory is, or runs /si:memory-status.'
+category: IA et agents
+include_in_prompt: true
