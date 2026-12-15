@@ -1,0 +1,6 @@
+name: iso13485-audit-prep
+title: iso13485-audit-prep
+description: Use for /compliance-os:iso13485-audit-prep, or before an ISO 13485 internal
+  audit or DHF closure.
+category: Science et santé
+include_in_prompt: true

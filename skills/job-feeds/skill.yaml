@@ -1,0 +1,10 @@
+name: job-feeds
+title: Job Feeds
+description: 'Aggregate sanctioned public job boards (Arbeitnow, Jobicy, Remotive,
+  Remote OK, Working Nomads, 4 Day Week, We Work Remotely, Python.org) into one deduplicated
+  local database, match postings to the user''s career lanes, and render a filterable
+  HTML report. Use to search or monitor job boards: "find me remote platform roles",
+  "what jobs came up this week", "what''s new since I last looked". Not LinkedIn;
+  never scrapes HTML.'
+category: Réseaux sociaux
+include_in_prompt: true

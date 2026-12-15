@@ -1,0 +1,6 @@
+name: janitor-value
+title: Janitor Value
+description: Show whether each installed skill is earning the context-window tokens
+  it costs.
+category: Développement logiciel
+include_in_prompt: true

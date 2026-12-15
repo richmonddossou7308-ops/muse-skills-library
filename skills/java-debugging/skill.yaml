@@ -1,0 +1,7 @@
+name: java-debugging
+title: Java Debugging
+description: 'description: ''Debug Java applications systematically: JDWP remote debugging,
+  jdb, VS Code and IntelliJ attach, debugging Maven/Gradle tests, Spring Boot and
+  Quarkus dev mode, containers, breakpoints/logpoints, and readin'
+category: Développement logiciel
+include_in_prompt: true

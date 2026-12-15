@@ -1,0 +1,7 @@
+name: jev-question-translator
+title: Jev Question Translator Seth Chandler
+description: Turns a legal question, a set of draft questions, or source material
+  such as a statute, jury instruction, rubric, contract checklist, or coding manual
+  into a battery of narrow questions that TypeSafe's Jev, a fast classi
+category: Développement logiciel
+include_in_prompt: true

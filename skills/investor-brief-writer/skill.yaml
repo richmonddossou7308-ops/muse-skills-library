@@ -1,0 +1,7 @@
+name: investor-brief-writer
+title: Investor Brief Writer
+description: Writes a concise investor brief for a commercial media project, covering
+  market opportunity, revenue model, production plan, and the investment case — structured
+  for a private investor or media investment fund, not a broadcaster or arts council.
+category: Recherche et écriture
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: java-refactoring-remove-parameter
+title: Java Refactoring Remove Parameter
+description: Refactor Java methods with the Remove Parameter technique, with before/after examples. Use when a Java method has an unused or unnecessary parameter to remove. Not for other refactorings or other languages.
+category: Développement logiciel
+include_in_prompt: true

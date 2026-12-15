@@ -1,0 +1,5 @@
+name: ionic-expert
+title: Ionic Expert
+description: A comprehensive starting point for AI agents to work with the Ionic Framework. Covers core concepts, version requirements and the differences between Ionic 8 and Ionic 9, components, CLI, theming, layout, lifecycle, navigation, and framework-specific patterns for Angular, React, and Vue. Pair with the other Ionic skills in this collection for deeper topic-specific guidance like app creation, framework integration, and upgrades. Do not use for Capacitor plugin APIs, native iOS or Android configuration, or…
+category: IA et agents
+include_in_prompt: true

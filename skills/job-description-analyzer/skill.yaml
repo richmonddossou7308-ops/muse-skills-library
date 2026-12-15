@@ -1,0 +1,7 @@
+name: job-description-analyzer
+title: Job Description Analyzer
+description: Analyze job postings, calculate match scores, identify gaps, and create
+  an application strategy. Use when the user shares a job description or asks to evaluate
+  fit, match score, or gaps against a posting.
+category: Business et productivité
+include_in_prompt: true

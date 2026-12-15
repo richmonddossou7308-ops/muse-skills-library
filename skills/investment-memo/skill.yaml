@@ -1,0 +1,5 @@
+name: investment-memo
+title: "CLAUDE OFFICE SKILL - Investment Memo"
+description: "Write professional investment memorandums for VC, PE, or public market investments. Structure thesis, risks, and recommendations clearly."
+category: Recherche et écriture
+include_in_prompt: true

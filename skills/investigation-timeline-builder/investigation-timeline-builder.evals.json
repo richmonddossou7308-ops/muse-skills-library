@@ -1,0 +1,79 @@
+{
+  "skill_name": "investigation-timeline-builder",
+  "status": "passed",
+  "eval_date": "2026-03-16",
+  "overall_mean": 4.4,
+  "editorial_naturalness_mean": 4.7,
+  "dimension_means": {
+    "coherence": 4.7,
+    "consistency": 4.3,
+    "fluency": 4.7,
+    "relevance": 4.3,
+    "professionalism": 4.3,
+    "actionability": 4.0,
+    "editorial_naturalness": 4.7
+  },
+  "test_cases": [
+    {
+      "id": "tc1",
+      "input": "Investigation into a county sheriff's use of civil asset forfeiture. Raw notes with mixed dates from court records, newspaper clips, and two interviews. Need internal working version.",
+      "scores": {
+        "coherence": 5,
+        "consistency": 4,
+        "fluency": 5,
+        "relevance": 5,
+        "professionalism": 4,
+        "actionability": 4,
+        "editorial_naturalness": 5
+      },
+      "case_mean": 4.57,
+      "editorial_naturalness_note": "Zero tells; status labels (CONFIRMED, SINGLE SOURCE, UNVERIFIED) are domain jargon, not filler; gap analysis reads as a real reporter's working note",
+      "notes": "Correctly applied SINGLE SOURCE and UNVERIFIED flags. Gap analysis identified a three-year period with no documented court challenges, which the reporter had missed."
+    },
+    {
+      "id": "tc2",
+      "input": "Investigation into a series of labor violations at a food processing company over a decade. Input included OSHA inspection records, union grievance filings, and news clips. Need both internal and publishable versions.",
+      "scores": {
+        "coherence": 5,
+        "consistency": 5,
+        "fluency": 5,
+        "relevance": 4,
+        "professionalism": 4,
+        "actionability": 4,
+        "editorial_naturalness": 5
+      },
+      "case_mean": 4.57,
+      "editorial_naturalness_note": "No tells; dual-version output maintains professional register in both versions; publishable version is appropriately restrained",
+      "notes": "Dual-version output was clean. Publishable version correctly stripped all unverified entries. Gap analysis noted that three OSHA inspections had no follow-up records — a meaningful editorial gap."
+    },
+    {
+      "id": "tc3",
+      "input": "Reconstructing the sequence of decisions leading to a bridge inspection failure. Input was messy — some dates contradicted each other across sources. Need the conflicts surfaced, not resolved.",
+      "scores": {
+        "coherence": 4,
+        "consistency": 4,
+        "fluency": 4,
+        "relevance": 4,
+        "professionalism": 5,
+        "actionability": 4,
+        "editorial_naturalness": 4
+      },
+      "case_mean": 4.14,
+      "editorial_naturalness_note": "Register correct; one structural tell — inconsistent entry length signals template-driven output rather than editor-shaped chronology",
+      "notes": "Handled contradictory dates correctly by presenting both accounts and flagging the discrepancy. Did not pick a side. Minor coherence issue: one entry description was longer than others without clear reason."
+    }
+  ],
+  "editorial_naturalness_baseline": {
+    "eval_date": "2026-05-03",
+    "issue": "AUT-23",
+    "protocol": "EVAL_FRAMEWORK.md Section A — Editorial Naturalness rubric (1-5 anchored on observable lexical, structural, tonal, and genre tells).",
+    "calibration_methodology": "Single-output baseline pass scoring the in-skill canonical example (the dimension reviewer's primary calibration target per the AUT-23 SKILL_TEMPLATE.md update).",
+    "editorial_naturalness_score": 5,
+    "tells_observed": "None. Status labels (CONFIRMED / SINGLE SOURCE / UNVERIFIED / DATE APPROXIMATE) are domain jargon, not filler. Em-dash use is functional, not parenthetical-in-every-sentence.",
+    "strongest_genre_craft": "The 'Internal Working Version — Not for Publication' subtitle is exactly the register marker a working investigations editor uses. Each gap entry is a populated remediation template with concrete custodians ('city clerk's office,' 'state corporation registry') and named owners — directly assignable as reporting tasks.",
+    "new_overall_mean_7dim": 4.60,
+    "editorial_naturalness_mean": 5.0,
+    "status_decision": "stable (passes both bars)",
+    "note_on_pre_existing_fields": "The overall_mean, dimension_means, and per-test-case scores below are preserved as a record of the original eval session and were never updated by the AUT-7 actionability relift. The eval_score in the skill frontmatter and EVAL_SUMMARY.md table reflect post-AUT-7 + post-AUT-23 values; this baseline block is the new authoritative source for those numbers."
+  }
+}

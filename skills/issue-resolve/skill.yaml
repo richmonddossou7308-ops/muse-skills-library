@@ -1,0 +1,9 @@
+name: issue-resolve
+title: Issue Resolve
+description: 'Use when an assessed gflow-cli issue (verdict CONFIRMED-BUG or LIKELY-BUG)
+  has localized, verifiable scope and should be driven to a fix. Mutating and gated:
+  it works in an isolated worktree, fixes test-first, and opens a DRAFT PR for human
+  review. Built to run autonomously (hermes-ops) within a strict action envelope —
+  never merges, never spends credits, never claims unverified.'
+category: Développement logiciel
+include_in_prompt: true

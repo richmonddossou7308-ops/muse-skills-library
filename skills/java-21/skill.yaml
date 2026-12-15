@@ -1,0 +1,6 @@
+name: java-21
+title: java-21
+description: 'Java 21 language and runtime patterns for modern, safe code. Trigger:
+  When writing Java 21 code using records, sealed types, or virtual threads.'
+category: Développement logiciel
+include_in_prompt: true

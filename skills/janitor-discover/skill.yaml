@@ -1,0 +1,5 @@
+name: janitor-discover
+title: Janitor Discover
+description: Skill Discovery & Pre-Install Check
+category: Développement logiciel
+include_in_prompt: true

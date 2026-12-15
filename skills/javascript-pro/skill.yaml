@@ -1,0 +1,6 @@
+name: javascript-pro
+title: Javascript Pro
+description: Master modern JavaScript with ES6+, async patterns, and Node.js APIs.
+  Handles promises, event loops, and browser/Node compatibility.
+category: Développement logiciel
+include_in_prompt: true

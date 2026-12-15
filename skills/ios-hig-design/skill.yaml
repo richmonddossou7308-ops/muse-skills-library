@@ -1,0 +1,7 @@
+name: ios-hig-design
+title: Ios Hig Design
+description: Design native iOS interfaces following Apple Human Interface Guidelines.
+  Use when the user mentions "iPhone app", "iPad layout", "SwiftUI", "UIKit", "Dynamic
+  Island", "safe areas", "HIG compliance", "SF Symbols", "haptic
+category: Design et image
+include_in_prompt: true

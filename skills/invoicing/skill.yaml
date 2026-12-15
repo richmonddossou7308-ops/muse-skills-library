@@ -1,0 +1,5 @@
+name: invoicing
+title: Invoicing
+description: 'Issuing invoices, quotes and credit notes and running their draft-to-paid lifecycle: required fields, gap-free numbering, due dates, partial payments and polite-to-firm dunning. Use when asked to create a valid bill, fix invoice numbering, or chase overdue payment. Not for recording a paid invoice in the books (use bookkeeping), payment-gateway code, or setting prices.'
+category: Développement logiciel
+include_in_prompt: true

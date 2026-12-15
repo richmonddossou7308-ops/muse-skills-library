@@ -1,0 +1,5 @@
+name: job-post-builder
+title: Job Post Builder
+description: "Builds end-to-end hiring packets — job post, structured interview guide with scoring rubric, and offer letter template — from a hiring brief. Triggers on: 'help me hire', 'we're hiring for', 'write a job post', 'job desc"
+category: Business et productivité
+include_in_prompt: true

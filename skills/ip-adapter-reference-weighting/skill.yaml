@@ -1,0 +1,5 @@
+name: ip-adapter-reference-weighting
+title: "IP-Adapter — pondérer une image de référence"
+description: "Use when guiding generation with a reference image via IP-Adapter (style, product, character) and tuning adapter weight against the text prompt. Not for ControlNet structure control, LoRA training, or face-swap of real people without consent."
+category: Design et image
+include_in_prompt: true

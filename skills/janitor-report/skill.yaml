@@ -1,0 +1,6 @@
+name: janitor-report
+title: Janitor Report
+description: Generate a comprehensive health report combining inventory, quality checks,
+  duplicate detection, and broken skill findings.
+category: Science et santé
+include_in_prompt: true

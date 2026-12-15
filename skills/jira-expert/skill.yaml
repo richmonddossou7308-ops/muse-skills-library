@@ -1,0 +1,7 @@
+name: jira-expert
+title: Jira Expert
+description: 'Jira setup and queries: JQL, workflows, custom fields, automation, dashboards.
+  Use whenever the user needs a Jira search, filter, dashboard or rule set up, or
+  a workflow fixed.'
+category: Développement logiciel
+include_in_prompt: true

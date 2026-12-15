@@ -1,0 +1,5 @@
+name: invoice-aging
+title: Invoice Aging
+description: Track unpaid invoices by age bucket and flag overdue payments.
+category: Business et productivité
+include_in_prompt: true

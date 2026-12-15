@@ -1,0 +1,7 @@
+name: java-helidon
+title: Java Helidon
+description: 'description: ''Get best practices for developing applications with Helidon
+  4 (SE and MP). Use when working with Helidon SE or Helidon MP, HttpService routing,
+  Helidon DB Client, MicroProfile Config, Helidon Security, or H'
+category: Développement logiciel
+include_in_prompt: true

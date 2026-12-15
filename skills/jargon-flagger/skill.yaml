@@ -1,0 +1,7 @@
+name: jargon-flagger
+title: Jargon Flagger
+description: Scans a draft and flags every instance of technical jargon, unexplained
+  acronyms, and insider language that a general-audience reader would not understand
+  — with a plain-language alternative for each.
+category: Recherche et écriture
+include_in_prompt: true

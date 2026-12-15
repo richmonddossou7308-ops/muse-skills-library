@@ -1,0 +1,6 @@
+name: jira-integration
+title: Jira Integration
+description: Retrieves Jira tickets, analyzes requirements, updates ticket status,
+  adds comments, or transitions issues via MCP or direct REST API patterns.
+category: IA et agents
+include_in_prompt: true

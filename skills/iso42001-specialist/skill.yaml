@@ -1,0 +1,7 @@
+name: iso42001-specialist
+title: iso42001-specialist
+description: 'Use for ISO/IEC 42001 AI management system work: gap analysis against
+  Clauses 4-10, the AI risk register and Annex A controls, or the internal audit plan.
+  Runs aims_gap_analyzer.py, ai_risk_register_builder.py and aims_audit_scheduler.py.'
+category: Développement logiciel
+include_in_prompt: true

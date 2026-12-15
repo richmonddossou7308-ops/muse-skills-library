@@ -1,0 +1,6 @@
+name: invoice-automation
+title: Invoice Automation
+description: Automate invoice generation, sending, tracking, and payment reconciliation
+  across accounting platforms.
+category: Business et productivité
+include_in_prompt: true

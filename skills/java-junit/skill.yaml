@@ -1,0 +1,7 @@
+name: java-junit
+title: Java Junit
+description: 'description: ''Write, review and fix Java unit tests with JUnit 5 and
+  JUnit 6 (Jupiter), AssertJ and Mockito: assertions, parameterized and nested tests,
+  mocking rules, deterministic time and randomness, Surefire vs Fails'
+category: Développement logiciel
+include_in_prompt: true

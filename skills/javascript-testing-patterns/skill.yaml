@@ -1,0 +1,6 @@
+name: javascript-testing-patterns
+title: Javascript Testing Patterns
+description: Comprehensive guide for implementing robust testing strategies in JavaScript/TypeScript
+  applications using modern testing frameworks and best practices.
+category: Développement logiciel
+include_in_prompt: true

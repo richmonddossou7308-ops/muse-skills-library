@@ -1,0 +1,6 @@
+name: jira-automation
+title: Jira Automation
+description: Automate Jira project management workflows, sprint planning, issue tracking,
+  and reporting.
+category: Business et productivité
+include_in_prompt: true

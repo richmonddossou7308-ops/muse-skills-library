@@ -1,0 +1,7 @@
+name: jargon-translator
+title: Jargon Translator
+description: Rewrites scientific, legal, financial, or technical jargon into plain
+  language suitable for a general news audience — preserving accuracy while making
+  the meaning immediately clear to a non-specialist reader.
+category: Business et productivité
+include_in_prompt: true

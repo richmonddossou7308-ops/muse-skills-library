@@ -1,0 +1,8 @@
+name: javascript-animation
+title: Javascript Animation
+description: This skill should be used when the user asks to "draw every frame in
+  JavaScript", "make an animation with no image assets", "animate this in code / on
+  a canvas", "make a hand-drawn style animated video", "turn this into a short animated
+  ...
+category: Motion design et animation
+include_in_prompt: true

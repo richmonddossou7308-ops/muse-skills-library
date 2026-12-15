@@ -1,0 +1,7 @@
+name: java-upgrade
+title: Java Upgrade
+description: 'description: ''Upgrade a Java project to a newer JDK (11 to 17, 17 to
+  21, 21 to 25) and adopt the new language and library features. Detects the current
+  Java version from the build files, then loads only the matching per-'
+category: Développement logiciel
+include_in_prompt: true

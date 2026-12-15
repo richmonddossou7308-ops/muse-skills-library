@@ -1,0 +1,5 @@
+name: isochrony-duration-adaptation-dubbing
+title: "Isochronie : adapter la traduction à la durée des lèvres"
+description: "Use when translated lines must fit the original mouth-open duration. Not for free voice-over without visible timing or subtitle-only work."
+category: Vidéo et cinéma
+include_in_prompt: true

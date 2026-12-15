@@ -1,0 +1,5 @@
+name: invoice-organizer
+title: Invoice Organizer
+description: Automatically organizes invoices and receipts for tax preparation by reading messy files, extracting key information, renaming them consistently, and sorting them into logical folders.
+category: Business et productivité
+include_in_prompt: true

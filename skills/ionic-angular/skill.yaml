@@ -1,0 +1,5 @@
+name: ionic-angular
+title: Ionic Angular
+description: Guides the agent through Angular-specific patterns for Ionic app development. Covers project structure, standalone vs NgModule architecture detection, the Ionic 9 import paths (@ionic/angular and @ionic/angular/lazy) and the Ionic 8 paths, Angular Router integration with Ionic navigation (tabs, side menu, modals), lazy loading, Ionic page lifecycle hooks, zoneless change detection, reactive forms with Ionic input components, Angular services for state management, route guards, performance optimization, and…
+category: IA et agents
+include_in_prompt: true

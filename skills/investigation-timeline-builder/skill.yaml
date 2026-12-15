@@ -1,0 +1,7 @@
+name: investigation-timeline-builder
+title: Investigation Timeline Builder
+description: Builds a structured, annotated chronological timeline from raw notes,
+  documents, or source interview summaries, formatted for both internal reporting
+  use and potential publication as a graphic.
+category: Business et productivité
+include_in_prompt: true

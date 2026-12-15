@@ -1,0 +1,5 @@
+name: invoice-template
+title: "CLAUDE OFFICE SKILL - Enhanced Metadata v2.0"
+description: "Generate professional PDF invoices from templates"
+category: Business et productivité
+include_in_prompt: true

@@ -1,0 +1,6 @@
+name: janitor-fix
+title: Janitor Fix
+description: Automatically fix common skill issues. Dry-run by default — shows what
+  would change without modifying files.
+category: Développement logiciel
+include_in_prompt: true

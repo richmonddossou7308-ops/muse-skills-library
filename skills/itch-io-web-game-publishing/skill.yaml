@@ -1,0 +1,5 @@
+name: itch-io-web-game-publishing
+title: "itch.io Web Game Publishing"
+description: "Use when publishing a browser game on itch.io: HTML5 embed settings, page presentation, pricing, analytics and updates. Not for Steam or mobile store publishing."
+category: Développement logiciel
+include_in_prompt: true

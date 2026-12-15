@@ -1,0 +1,7 @@
+name: jepa-pytorch-development
+title: Jepa Pytorch Development
+description: Design, implement, adapt, or debug JEPA representation learners and latent
+  world models in PyTorch. Use for masked EMA-teacher JEPA, V-JEPA dense/deep supervision,
+  teacher-free LeJEPA/SIGReg, or action-conditioned…
+category: IA et agents
+include_in_prompt: true

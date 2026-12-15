@@ -1,0 +1,9 @@
+name: issue-assessment
+title: Issue Assessment
+description: 'Use when triaging a GitHub issue for gflow-cli — a reporter''s bug claim,
+  a freshly-filed issue, or deciding whether and how to act on one. Also use when
+  an autonomous agent (hermes-ops) picks up a labelled issue. Read-only: produces
+  a verdict, an end-to-end-verifiability judgment, and a reporter-facing reply. Does
+  not modify code or post anything on its own.'
+category: IA et agents
+include_in_prompt: true

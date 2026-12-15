@@ -1,0 +1,5 @@
+name: java-add-graalvm-native-image-support
+title: Java Add Graalvm Native Image Support
+description: 'name: java-add-graalvm-native-image-support'
+category: Design et image
+include_in_prompt: true

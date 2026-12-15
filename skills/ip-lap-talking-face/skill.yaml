@@ -1,0 +1,5 @@
+name: ip-lap-talking-face
+title: IP-LAP Talking Face
+description: "Use when identity preservation is the priority and IP-LAP landmark plus appearance priors are evaluated on a talking-face video. Not for CPU-only production, not for commercial use without rights check, not when a simple Wav2Lip draft suffices."
+category: Vidéo et cinéma
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: isms-audit-expert
+title: isms-audit-expert
+description: 'Use for ISO 27001 audit work: internal or surveillance audits, Annex
+  A control evidence, Statement of Applicability, nonconformities, Stage 1 and 2 prep.
+  Plans risk-based audits with isms_audit_scheduler.py.'
+category: Développement logiciel
+include_in_prompt: true

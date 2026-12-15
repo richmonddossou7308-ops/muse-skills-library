@@ -1,0 +1,7 @@
+name: isds-arbitrators
+title: Isds Arbitrators Cameron Russell
+description: Arbitrator research tool for investor-State dispute settlement (ISDS).
+  The tool can summarize arbitrators' experience, with deliverables grounded in primary
+  documents; it can also help find arbitrators based on the issue
+category: Recherche et écriture
+include_in_prompt: true

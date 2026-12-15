@@ -1,0 +1,6 @@
+name: iso27001-audit-prep
+title: iso27001-audit-prep
+description: Use for /compliance-os:iso27001-audit-prep, or before an ISO 27001 internal,
+  surveillance or stage 1 audit.
+category: Divers
+include_in_prompt: true
