@@ -1,0 +1,9 @@
+name: gdoc-to-markdown
+title: gdoc-to-markdown
+description: Internal fetcher module for Google Docs and Sheets. Fetches content via
+  MCP (preferred, when available), Google API with bearer token or public URL export
+  (fallback), or browser DOM extraction via Claude in Chrome (last resort) and returns
+  Markdown. Used by /bedrock:learn and /bedrock:sync — not intended for direct user
+  invocation.
+category: IA et agents
+include_in_prompt: true

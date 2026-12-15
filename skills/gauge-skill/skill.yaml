@@ -1,0 +1,5 @@
+name: gauge-skill
+title: Gauge Skill
+description: Specification (specs/login.spec)
+category: Développement logiciel
+include_in_prompt: true

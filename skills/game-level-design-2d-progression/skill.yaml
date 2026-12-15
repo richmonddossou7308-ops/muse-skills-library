@@ -1,0 +1,5 @@
+name: game-level-design-2d-progression
+title: "Level design 2D — progression et lisibilité"
+description: "Use when designing 2D levels: teaching through layout, landmarks, pacing, secrets and readable silhouettes for platformer or top-down games. Not for 3D level design or procedural generation systems."
+category: Design et image
+include_in_prompt: true

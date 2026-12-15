@@ -1,0 +1,7 @@
+name: gateway-workers
+title: Gateway Workers
+description: Build, debug, or review Cloudflare Workers invoked by the Forward action
+  in Gateway HTTP policies, including the GatewayMiddleware entrypoint, Gateway types,
+  context, and continuation.
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,6 @@
+name: gather-context
+title: Gather Context
+description: Gather context from Slack, Notion, and Mintlify to build a comprehensive understanding of
+  a design problem before planning begins. Use when starting a design project or feature.
+category: Business et productivité
+include_in_prompt: true

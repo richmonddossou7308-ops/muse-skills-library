@@ -1,0 +1,6 @@
+name: gcp-networking
+title: Gcp Networking
+description: Configure VPCs, firewall rules, and Cloud NAT. Implement shared VPC and
+  private service connect. Use when designing GCP network infrastructure.
+category: Développement logiciel
+include_in_prompt: true

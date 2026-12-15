@@ -1,0 +1,8 @@
+name: gcp-cloud-storage
+title: GCP Cloud Storage
+description: 'Manage Google Cloud Storage for scalable object storage: create and configure buckets, upload
+  and organize objects, generate signed URLs, set lifecycle rules and configure access control. Use when
+  a user asks about GCS buckets, gs:// paths, gcloud storage commands, storage classes or signed URLs
+  on Google Cloud. Not for AWS S3 (use aws-s3) or Firebase Storage rules.'
+category: Divers
+include_in_prompt: true

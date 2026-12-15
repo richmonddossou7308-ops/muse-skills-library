@@ -1,0 +1,5 @@
+name: garde-fous-compte-reel-trading
+title: "Garde-fous compte réel et coupe-circuits trading"
+description: "Coupe-circuits d'un compte de trading réel CFD : limites 0,5 % par trade et 1 % par jour, SL obligatoire, max 2 positions, interdiction martingale et renforcement perdant, arrêts après pertes, fatigue ou tilt. Use when the user trade en réel, veut des règles de protection, dépasse ses limites ou veut se refaire. Not for contourner une limite."
+category: Vidéo et cinéma
+include_in_prompt: true

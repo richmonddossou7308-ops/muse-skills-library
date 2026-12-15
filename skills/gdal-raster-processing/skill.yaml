@@ -1,0 +1,5 @@
+name: gdal-raster-processing
+title: Gdal Raster Processing
+description: Inspect, clip, reproject, resample, mosaic and convert rasters (GeoTIFF, DEM, orthophotos, satellite) with GDAL CLI, incl. COG and zonal stats per polygon. Use to clip/reproject/mosaic a raster or build a COG. Not for vector analysis (use geopandas-vector-analysis).
+category: Vidéo et cinéma
+include_in_prompt: true

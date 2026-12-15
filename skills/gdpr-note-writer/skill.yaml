@@ -1,0 +1,7 @@
+name: gdpr-note-writer
+title: Gdpr Note Writer
+description: Drafts a GDPR compliance note for a specific piece of journalistic content
+  or data collection activity — documenting the lawful basis for processing personal
+  data, what data is held, how long it is retained, and who has access.
+category: Recherche et écriture
+include_in_prompt: true

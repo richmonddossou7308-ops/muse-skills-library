@@ -1,0 +1,7 @@
+name: gdpr-data-handling
+title: Gdpr Data Handling
+description: Implement GDPR-compliant data handling with consent management, data
+  subject rights, and privacy by design. Use when building systems that process EU
+  personal data, implementing privacy controls, or conducting GDPR compl
+category: Données et analyse
+include_in_prompt: true

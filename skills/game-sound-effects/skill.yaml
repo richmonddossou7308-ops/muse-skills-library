@@ -1,0 +1,5 @@
+name: game-sound-effects
+title: Game Sound Effects (Layered Synthesis)
+description: "Design original game/app sound effects as editable layers — transient, body, low layer, tail — from oscillators, FM, chip voices, noise, struck modes and CC0 field recordings, with variants, seamless ambience loops, set-wide loudness levelling, audition page and exports for Godot, Unity, Unreal, Roblox and web. Use when a game or app needs UI sounds, impacts, magic, sci-fi, footsteps, doors or ambience with a shared style. Not for music composition, voice acting, or one-off AI-generated SFX prompts. Requires Python/NumPy and FFmpeg to render (scripts not installed here); optional Surge XT via music-production."
+category: Musique et audio
+include_in_prompt: true

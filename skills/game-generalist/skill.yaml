@@ -1,0 +1,8 @@
+name: game-generalist
+title: Game Generalist
+description: 'Playable-game studio for creators: from a one-sentence promise to a greybox the user plays,
+  a locked look, a built original game and a measured playtest report, on web (three.js, Phaser, canvas),
+  Godot, Unity or Unreal. Scripted bots gate errors, win and lose paths, restart, frame time and softlocks.
+  Use for "make a game", "game prototype", "game jam entry", "web game", "playtest my game", "game f'
+category: Design et image
+include_in_prompt: true

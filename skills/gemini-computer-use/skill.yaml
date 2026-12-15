@@ -1,0 +1,5 @@
+name: gemini-computer-use
+title: Gemini Computer Use Browser Agent
+description: 'Build and run Gemini Computer Use browser-control agents with Playwright: screenshot to function_call to action to function_response loop. Use when automating web browser tasks via the Gemini Computer Use model or designing a computer-use agent loop with safety confirmations. Not for deterministic Playwright tests with stable selectors, and not for bypassing access controls.'
+category: IA et agents
+include_in_prompt: true

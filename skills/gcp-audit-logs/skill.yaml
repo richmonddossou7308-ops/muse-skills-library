@@ -1,0 +1,6 @@
+name: gcp-audit-logs
+title: Gcp Audit Logs
+description: Configure GCP Cloud Audit Logs for compliance. Set up log routing and
+  BigQuery analysis. Use when auditing GCP activity.
+category: Développement logiciel
+include_in_prompt: true

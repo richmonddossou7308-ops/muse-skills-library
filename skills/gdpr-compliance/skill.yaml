@@ -1,0 +1,6 @@
+name: gdpr-compliance
+title: Gdpr Compliance
+description: Implement GDPR data protection requirements. Configure consent management,
+  data subject rights, and privacy by design. Use when processing EU personal data.
+category: Design et image
+include_in_prompt: true

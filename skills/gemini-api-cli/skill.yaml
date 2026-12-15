@@ -1,0 +1,7 @@
+name: gemini-api-cli
+title: Gemini Api Cli
+description: Call the Gemini API from the shell with gemini-api. Use for media generation
+  (images, TTS, music, video), file and YouTube analysis, audio/video transcription,
+  Deep Research, and sandboxed agents.
+category: Développement logiciel
+include_in_prompt: true

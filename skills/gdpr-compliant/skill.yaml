@@ -1,0 +1,7 @@
+name: gdpr-compliant
+title: Gdpr Compliant
+description: 'description: ''Apply GDPR-compliant engineering practices across your
+  codebase. Use this skill whenever you are designing APIs, writing data models, building
+  authentication flows, implementing logging, handling user data,'
+category: Développement logiciel
+include_in_prompt: true

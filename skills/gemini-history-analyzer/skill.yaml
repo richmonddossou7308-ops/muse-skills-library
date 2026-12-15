@@ -1,0 +1,7 @@
+name: gemini-history-analyzer
+title: Gemini History Analyzer
+description: Analyze Google Takeout exports of Gemini conversation history. Use when
+  the user mentions Gemini takeout, Gemini export, Gemini history, Gemini conversation
+  analysis, Google Takeout zip analysis, or drags a takeout zip i
+category: Développement logiciel
+include_in_prompt: true

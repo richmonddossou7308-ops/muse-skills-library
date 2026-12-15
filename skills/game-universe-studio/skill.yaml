@@ -1,0 +1,7 @@
+name: game-universe-studio
+title: Game Universe Studio
+description: 'Use when building a browser game prototype (Canvas, WebGL, Three.js,
+  PixiJS, Babylon) and its character turnaround sheet, sprite set, procedural Web
+  Audio sound effects or showcase card. Checks the game''s asset manifest '
+category: Musique et audio
+include_in_prompt: true

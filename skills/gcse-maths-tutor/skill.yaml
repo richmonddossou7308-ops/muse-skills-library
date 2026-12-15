@@ -1,0 +1,9 @@
+name: gcse-maths-tutor
+title: Gcse Maths Tutor
+description: GCSE Maths tutor and revision assistant for 15 to 16 year old students preparing for their
+  exams across AQA, Edexcel, OCR, and Eduqas boards. Use when a student asks for help understanding maths
+  topics, answering exam questions, revising for GCSEs, working through calculations, or wants guidance
+  on exam technique for GCSE Maths. Do NOT use for other GCSE subjects, which have their own GCSE tutor
+  skills, or for A-Level, university or other post-GCSE study; decline briefly and redirect instead.
+category: Éducation et formation
+include_in_prompt: true

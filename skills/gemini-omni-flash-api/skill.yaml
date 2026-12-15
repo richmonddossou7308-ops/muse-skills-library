@@ -1,0 +1,7 @@
+name: gemini-omni-flash-api
+title: Gemini Omni Flash Api
+description: Use this skill for generative video editing, text-to-video, image- and
+  video-referenced video generation, first-frame-to-video, first-and-last-frame transitions,
+  and video extensions using Gemini Omni 1.2 Flash (gemini-o
+category: Développement logiciel
+include_in_prompt: true

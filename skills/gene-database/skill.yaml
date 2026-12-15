@@ -1,0 +1,7 @@
+name: gene-database
+title: Gene Database
+description: Query NCBI Gene via E-utilities/Datasets API. Search by symbol/ID, retrieve
+  gene info (RefSeqs, GO, locations, phenotypes), batch lookups, for gene annotation
+  and functional analysis.
+category: Développement logiciel
+include_in_prompt: true

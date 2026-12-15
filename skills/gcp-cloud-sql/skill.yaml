@@ -1,0 +1,6 @@
+name: gcp-cloud-sql
+title: Gcp Cloud Sql
+description: Provision Cloud SQL and Spanner databases. Configure high availability,
+  backups, and security. Use when deploying managed databases on GCP.
+category: Développement logiciel
+include_in_prompt: true

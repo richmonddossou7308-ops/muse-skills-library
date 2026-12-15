@@ -1,0 +1,6 @@
+name: gcp-gke
+title: Gcp Gke
+description: Deploy and manage Google Kubernetes Engine clusters. Configure node pools,
+  networking, and workload identity. Use when running Kubernetes on GCP.
+category: Développement logiciel
+include_in_prompt: true

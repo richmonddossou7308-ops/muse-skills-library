@@ -1,0 +1,7 @@
+name: gemini-api-dev
+title: Gemini Api Dev
+description: Use this skill when writing code that calls the Gemini API for text generation,
+  multi-turn chat, multimodal understanding, image generation, video generation, speech
+  generation (TTS), voice design, voice replication, str
+category: Développement logiciel
+include_in_prompt: true

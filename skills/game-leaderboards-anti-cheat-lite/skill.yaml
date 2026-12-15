@@ -1,0 +1,5 @@
+name: game-leaderboards-anti-cheat-lite
+title: "Game Leaderboards Anti-Cheat Lite"
+description: "Use when adding leaderboards and scores to a web or promo game with basic anti-cheat: signed submissions, rate limits, seasons and privacy. Not for gambling or cash-prize contests requiring certified fairness."
+category: Développement logiciel
+include_in_prompt: true

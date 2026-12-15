@@ -1,0 +1,5 @@
+name: gd-display-graphics
+title: Display Graphics & Technical Illustration
+description: 'Technical and display illustration for interfaces that ARE the graphic: HUD / schematic / control-surface / playback / diegetic panels, not icons and not photographic art direction. Use when the conversation touches: display graphics, technical illustration, HUD illustration, schematic illustration, control surface graphic, film UI illustration, playback graphic, okudagram, diegetic interface graphic, instrument panel graphic, status rail illustration, vector UI illustration, family similarity across signs and panels, reads-at-distance graphic systems. Not for icon metaphor (lead-icon-artist), path interpolation for fonts (lead-vector-designer), photo/illustration style briefs (gd-image-composition), or how the graphic moves (motion-graphic-systems).'
+category: Design et image
+include_in_prompt: true

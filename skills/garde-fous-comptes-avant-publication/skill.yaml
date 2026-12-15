@@ -1,0 +1,5 @@
+name: garde-fous-comptes-avant-publication
+title: "Garde-fous comptes avant publication"
+description: "Vérifier avant chaque envoi que le compte, la délégation et l'accord couvrent exactement cette publication ([nom] délégué IG/FB, TikTok feu vert, [boulangerie] accord nommé, PlugKit en pause), et stopper proprement sinon. A"
+category: Réseaux sociaux
+include_in_prompt: true
