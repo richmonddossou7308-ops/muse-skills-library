@@ -1,0 +1,5 @@
+name: hunyuanvideo-avatar
+title: HunyuanVideo-Avatar — émotion et multi-personnages
+description: Use when emotion-controllable multi-character dialogue animation from avatar image and audio is needed on a large GPU. Not for EU/UK/South Korea use under its licence or small-GPU production.
+category: Vidéo et cinéma
+include_in_prompt: true

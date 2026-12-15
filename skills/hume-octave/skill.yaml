@@ -1,0 +1,5 @@
+name: hume-octave
+title: Hume Octave Expressive TTS
+description: 'Use Hume Octave for emotionally expressive speech and voice production: text-to-speech, voice design, voice cloning, voice conversion, streaming/realtime TTS, multilingual narration and dialogue continuity. Use when emotion direction and performance matter more than plain narration. Not for cloning without explicit consent, and not for neutral bulk narration where a local model suffices.'
+category: Musique et audio
+include_in_prompt: true

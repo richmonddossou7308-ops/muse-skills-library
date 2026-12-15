@@ -1,0 +1,10 @@
+name: human-geography
+title: Human Geography
+description: Study of human activities, spatial patterns, and social processes on Earth's surface. Covers
+  population and migration, cultural diffusion and landscapes, urbanization and city systems, economic
+  geography and development, political geography and borders, and social/identity geographies. Use when
+  reasoning about why people live where they do, how cultures spread, how cities grow, how economies are
+  spatially organized, or how power operates through space. Not for physical landforms/climate systems
+  (use physical-geography), GIS/cartography production (use cartography-geoviz), or travel itineraries.
+category: Réseaux sociaux
+include_in_prompt: true

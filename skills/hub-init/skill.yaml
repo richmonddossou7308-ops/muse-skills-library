@@ -1,0 +1,6 @@
+name: hub-init
+title: Hub Init
+description: 'Use for /hub-init, or to start an AgentHub competition: task, agent
+  count and evaluation criteria.'
+category: IA et agents
+include_in_prompt: true

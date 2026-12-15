@@ -1,0 +1,8 @@
+name: hydrological-modeling
+title: Hydrological Modeling
+description: 'Catchment hydrology modelling: water balance, rainfall-runoff models, calibration/validation
+  and flood estimation. Use when building a rainfall-runoff model, forecasting floods, assessing water
+  availability under climate/land-use change or calibrating without overfitting. Not for farm irrigation
+  scheduling (use s4ag-water).'
+category: Données et analyse
+include_in_prompt: true

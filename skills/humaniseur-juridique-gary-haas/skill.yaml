@@ -1,0 +1,7 @@
+name: lawyerscrib
+title: Humaniseur Juridique Gary Haas
+description: 'Les LLM écrivent du juridique qui ressemble à du juridique sans en être.
+  Formules creuses, attributions vagues, hedging systématique, latin décoratif : un
+  praticien repère ces tics en trois lignes. Un juge aussi. LawyerS'
+category: Business et productivité
+include_in_prompt: true

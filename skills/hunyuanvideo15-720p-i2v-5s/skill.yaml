@@ -1,0 +1,5 @@
+name: hunyuanvideo15-720p-i2v-5s
+title: "HunyuanVideo-1.5 : clip I2V 720p de 5 s"
+description: "Use when generating a 5-second 720p image-to-video clip with HunyuanVideo-1.5 for a chained montage, 121 frames default, CFG and shift settings per official table. Not for text-to-video-only work or 1080p super-resolution delivery."
+category: Vidéo et cinéma
+include_in_prompt: true

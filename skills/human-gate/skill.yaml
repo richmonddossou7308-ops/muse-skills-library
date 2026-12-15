@@ -1,0 +1,8 @@
+name: human-gate
+title: Human Gate
+description: Use before shipping anything that needs human sign-off (a plan, spec,
+  report, page, migration or irreversible action). Builds a review page with review_page_builder.py
+  and runs human_gate.py, which refuses to close with an open blocker or no named
+  reviewer.
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: hunyuan-cogvideox-choix-pc-gpu
+title: "HunyuanVideo-1.5 vs CogVideoX : choix PC GPU"
+description: "Use when choosing between HunyuanVideo-1.5 and CogVideoX variants for a future GPU PC by VRAM tier, native resolution, licence and clip time. Not for hosted free tools or CPU-only installation."
+category: Vidéo et cinéma
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: huggingface-vision-trainer
+title: Huggingface Vision Trainer
+description: Trains and fine-tunes vision models for object detection (D-FINE, RT-DETR
+  v2, DETR, YOLOS), image classification (timm models — MobileNetV3, MobileViT, ResNet,
+  ViT/DINOv3 — plus any Transformers classifier), and SAM/SAM2
+category: IA et agents
+include_in_prompt: true

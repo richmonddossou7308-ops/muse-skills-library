@@ -1,0 +1,5 @@
+name: humanizer
+title: Humanizer
+description: Rewrite AI-sounding text so it reads like the writer without changing what it says — remove AI tells, triads, staged openers and inflated claims.
+category: Marketing et vente
+include_in_prompt: true

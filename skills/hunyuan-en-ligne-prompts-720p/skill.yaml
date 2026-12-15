@@ -1,0 +1,5 @@
+name: hunyuan-en-ligne-prompts-720p
+title: "Hunyuan en ligne : prompts I2V/T2V 720p vertical"
+description: "Use when writing English or Chinese prompts for hy-video-v1.5 5-second vertical clips, one camera move per clip, product and presenter shots for Benin ads. Not for long multi-scene prompts or dialogue lip-sync generation."
+category: Vidéo et cinéma
+include_in_prompt: true

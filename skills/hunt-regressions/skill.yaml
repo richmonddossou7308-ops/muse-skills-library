@@ -1,0 +1,5 @@
+name: hunt-regressions
+title: Hunt Regressions
+description: Use when discovering possible regressions from a pinned change and its callers before reproduction.
+category: Divers
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: huggingface-hub
+title: Huggingface Hub
+description: Download, inspect, version, or publish model/dataset/Space repositories
+  using huggingface_hub or the hf CLI. Use for Hub repository operations, access,
+  cache handling, and model-card metadata.
+category: IA et agents
+include_in_prompt: true

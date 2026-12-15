@@ -1,0 +1,6 @@
+name: hub-run
+title: Hub Run
+description: 'Use for /hub-run, or to run a whole AgentHub competition end to end:
+  init, baseline, spawn, eval and merge.'
+category: IA et agents
+include_in_prompt: true

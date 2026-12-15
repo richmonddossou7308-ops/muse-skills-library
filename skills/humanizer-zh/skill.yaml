@@ -1,0 +1,5 @@
+name: humanizer-zh
+title: Humanizer Zh
+description: 在用户要求中文去AI味、自然化改写，或原文明显套话堆叠时，调整表达和节奏，保留事实、语体与作者声音。不用于默认改写所有中文，也不以添加经历、功能或证据来制造真实感。
+category: Développement logiciel
+include_in_prompt: true

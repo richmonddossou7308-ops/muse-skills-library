@@ -1,0 +1,5 @@
+name: hunyuanvideo15-local-gpu
+title: "HunyuanVideo-1.5 en local : installation GPU honnête"
+description: "Use when installing Tencent HunyuanVideo-1.5 (8.3B, T2V/I2V 480p/720p) on a local NVIDIA GPU PC, checking 14 GB VRAM minimum with offloading and download size. Not for CPU-only machines, HunyuanVideo-Avatar, or the original 13B model."
+category: Vidéo et cinéma
+include_in_prompt: true

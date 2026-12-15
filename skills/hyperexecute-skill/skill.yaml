@@ -1,0 +1,6 @@
+name: hyperexecute-skill
+title: Hyperexecute Skill
+description: 1. Locate the HyperExecute CLI. If missing, ask before downloading it
+  unless the user explicitly approved an autonomous HyperExecute session.
+category: Développement logiciel
+include_in_prompt: true

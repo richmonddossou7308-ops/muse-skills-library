@@ -1,0 +1,5 @@
+name: hunyuan-en-ligne-tokenhub-api-i2v
+title: "Hunyuan TokenHub API : clip I2V 720p de 5 s"
+description: "Use when generating a 5-second 720p image-to-video or text-to-video clip with hy-video-v1.5 on Tencent Cloud International TokenHub, async submit and poll workflow. Not for Yuanbao web UI, China-site credits, or local inference."
+category: Vidéo et cinéma
+include_in_prompt: true

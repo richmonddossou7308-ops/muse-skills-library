@@ -1,0 +1,6 @@
+name: hub-status
+title: Hub Status
+description: Use for /hub-status, or to check AgentHub agent progress, branches and
+  DAG state.
+category: IA et agents
+include_in_prompt: true

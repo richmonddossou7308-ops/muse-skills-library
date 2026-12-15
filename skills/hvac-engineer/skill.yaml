@@ -1,0 +1,8 @@
+name: hvac-engineer
+title: HVAC Engineer
+description: 'HVAC and refrigeration engineering from psychrometrics, parallel heating/cooling load paths
+  and vapour-compression thermodynamics: load models, ASHRAE 62.1/55/90.1, Guideline 36 sequences, TAB/commissioning,
+  refrigerant safety. Use for cooling/heating loads, COP, superheat/subcooling, duct/fan or chilled-water
+  problems. Not for plumbing design or rule-of-thumb equipment sizing without loads.'
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: hunyuanvideo15-super-resolution-720p
+title: "HunyuanVideo-1.5 : super-résolution et règle 720p"
+description: "Use when deciding whether to enable HunyuanVideo-1.5 super-resolution to 1080p or keep native 720p delivery under the user 720p rule. Not for generic video upscaling tools."
+category: Vidéo et cinéma
+include_in_prompt: true

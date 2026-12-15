@@ -1,0 +1,5 @@
+name: hunyuanvideo15-quantification-fp8-gguf
+title: "HunyuanVideo-1.5 : FP8, distillé, GGUF — limites"
+description: "Use when judging FP8, CFG/step-distilled or community GGUF variants of HunyuanVideo-1.5 for 12-16 GB VRAM cards and why quantization does not enable CPU-only use. Not for Wan/LTX GGUF sizing."
+category: Vidéo et cinéma
+include_in_prompt: true
