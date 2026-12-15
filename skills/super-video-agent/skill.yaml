@@ -1,0 +1,5 @@
+name: super-video-agent
+title: Super Video Agent
+description: Make a narrated video drawn in code from any source — card news, images, footage, article, blog, YouTube or topic — with a voice-first timeline, code-drawn scenes, self-review of rendered frames, and render reuse, without AI video models.
+category: Vidéo et cinéma
+include_in_prompt: true
