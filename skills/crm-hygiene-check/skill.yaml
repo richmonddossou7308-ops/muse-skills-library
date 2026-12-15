@@ -1,0 +1,5 @@
+name: crm-hygiene-check
+title: Crm Hygiene Check
+description: Read-only audit of your CRM opportunities for missing fields, stale dates, and stage mismatches - outputs a fix checklist to apply by hand or through update-opportunity.
+category: Marketing et vente
+include_in_prompt: true

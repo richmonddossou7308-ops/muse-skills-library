@@ -1,0 +1,5 @@
+name: crm-social-bridge
+title: Crm Social Bridge
+description: Map a CRM prospect list into a social engagement priority queue — scores each prospect for social fit, identifies which platforms to target, and generates a ranked outreach-ready worklist with draft engagement angles. Use when turning a CRM prospect list into a ranked social engagement queue. Not for generic influencer outreach.
+category: Réseaux sociaux
+include_in_prompt: true

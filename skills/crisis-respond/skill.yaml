@@ -1,0 +1,5 @@
+name: crisis-respond
+title: Crisis Respond
+description: Detects negative comments, trolls and PR flare-ups early and drafts calm responses with clear escalation lines between agent, creator and founder. Use when a complaint goes public, hate comments spike under a video, or a coordinated attack starts. Not for routine comment replies (use reply-and-comment-writer) or long-term moderation policy (use community-moderation-policy).
+category: Vidéo et cinéma
+include_in_prompt: true

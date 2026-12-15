@@ -1,0 +1,5 @@
+name: cro-optimization
+title: Cro Optimization
+description: Run conversion rate optimization through hypothesis-driven testing including audit, hypothesis generation, test design, statistical analysis, and rollout decisions.
+category: Marketing et vente
+include_in_prompt: true

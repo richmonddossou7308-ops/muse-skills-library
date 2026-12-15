@@ -1,0 +1,7 @@
+name: cro-advisor
+title: Cro Advisor
+description: 'Use for B2B revenue leadership: forecasting, quotas, sales model, NRR
+  and churn, pricing or sales capacity. Forecasts with revenue_forecast_model.py and
+  analyzes churn with churn_analyzer.py.'
+category: Marketing et vente
+include_in_prompt: true

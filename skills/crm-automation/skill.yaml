@@ -1,0 +1,5 @@
+name: crm-automation
+title: CRM Automation
+description: CRM workflow automation for HubSpot, Salesforce, Pipedrive - lead management, deal tracking, and multi-CRM synchronization.
+category: Marketing et vente
+include_in_prompt: true

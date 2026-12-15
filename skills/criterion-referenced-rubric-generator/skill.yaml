@@ -1,0 +1,7 @@
+name: criterion-referenced-rubric-generator
+title: Criterion Referenced Rubric Generator
+description: Generate a criterion-referenced rubric with descriptive performance levels for a task or
+  objective. Use for marking guides and general curriculum contexts. For Manning programmes where Competent
+  = success, use coherent-rubric-logic-builder instead.
+category: Éducation et formation
+include_in_prompt: true

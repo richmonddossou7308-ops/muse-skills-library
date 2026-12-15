@@ -1,0 +1,5 @@
+name: crm-integration
+title: Crm Integration
+description: Configure CRM systems for GTM — lifecycle stages, deal stages, field ownership, enrichment sync, dedupe, required fields, and reporting. Use when setting up HubSpot, Salesforce, Attio, or any CRM integration for sales and marketing teams. Not for day-to-day CRM data entry or support tickets.
+category: Marketing et vente
+include_in_prompt: true

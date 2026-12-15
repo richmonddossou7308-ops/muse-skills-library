@@ -1,0 +1,7 @@
+name: creator-toy-intro
+title: Creator Toy Intro
+description: Make a self-introduction film for a creator on X (30 s by default, as
+  long as what it says), starring the creator as a smooth 3D vinyl toy that pops out
+  of their profile page, rendered in Blender Cycles.
+category: Motion design et animation
+include_in_prompt: true

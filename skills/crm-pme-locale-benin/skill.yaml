@@ -1,0 +1,5 @@
+name: crm-pme-locale-benin
+title: "CRM PME locale Bénin"
+description: "Use when: construire un CRM simple pour une PME béninoise : clients, prospects WhatsApp, relances, devis et historique d'achats en FCFA. Not for: un CRM d'entreprise type Salesforce, du marketing automation de masse, ou un simple carnet d'adresses sans pipeline."
+category: Marketing et vente
+include_in_prompt: true
