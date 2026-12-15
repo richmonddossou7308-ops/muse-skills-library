@@ -1,0 +1,6 @@
+name: implementation-approach
+title: Implementation Approach
+description: Implementation strategy selection framework. Use when planning implementation
+  strategy, selecting development approach, or defining verification criteria.
+category: Développement logiciel
+include_in_prompt: true

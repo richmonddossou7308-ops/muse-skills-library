@@ -1,0 +1,7 @@
+name: infra-clickhouse
+title: Infra Clickhouse
+description: Sets up and manages ClickHouse using the clickhousectl CLI — installs
+  and runs a local ClickHouse server for development, and creates managed ClickHouse
+  Cloud services for production (authentication, service creation, sc
+category: Développement logiciel
+include_in_prompt: true

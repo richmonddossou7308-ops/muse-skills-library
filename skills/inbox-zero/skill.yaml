@@ -1,0 +1,5 @@
+name: inbox-zero
+title: Inbox Zero
+description: Email triage that summarizes unread email, categorizes by action needed, drafts replies, and flags action items. Use when user says 'inbox zero', 'triage my email', 'check my email', 'unread emails', 'email summary', or 'draft replies'.
+category: Business et productivité
+include_in_prompt: true

@@ -1,0 +1,6 @@
+name: import-track
+title: Import Track
+description: Import a track markdown file (.md) to the correct album location based
+  on config.
+category: Musique et audio
+include_in_prompt: true

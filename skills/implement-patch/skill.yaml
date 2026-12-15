@@ -1,0 +1,5 @@
+name: implement-patch
+title: Implement Patch
+description: Use when a confirmed local bug needs an invariant-level fix, variant search, tests, and one local commit.
+category: Développement logiciel
+include_in_prompt: true

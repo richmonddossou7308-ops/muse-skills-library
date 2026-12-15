@@ -1,0 +1,5 @@
+name: inference-optimization
+title: "LLM Inference Optimization (Production)"
+description: "LLM inference optimization: TTFT/TPOT/goodput, prefill-decode split, continuous batching, PagedAttention, prefix caching, speculative decoding, compression, engine choice among vLLM/SGLang/TensorRT-LLM/TGI. Use when latency or cost SLOs breach, sizing GPUs, or evaluating managed providers. Not for single-machine local hill-climbing."
+category: IA et agents
+include_in_prompt: true

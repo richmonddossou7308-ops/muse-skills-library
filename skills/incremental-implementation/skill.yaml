@@ -1,0 +1,7 @@
+name: incremental-implementation
+title: Incremental Implementation
+description: Delivers changes incrementally in thin, verifiable slices. Use when implementing
+  any feature or change that touches more than one file, or when picking up the next
+  task from a plan. Use when rolling a change out behind a
+category: Développement logiciel
+include_in_prompt: true

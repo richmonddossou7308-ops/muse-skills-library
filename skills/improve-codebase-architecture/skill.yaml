@@ -1,0 +1,5 @@
+name: improve-codebase-architecture
+title: Improve Codebase Architecture
+description: Scan a codebase for deepening opportunities, present them as a visual HTML report, then grill the chosen one.
+category: Développement logiciel
+include_in_prompt: true

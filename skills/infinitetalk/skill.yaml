@@ -1,0 +1,5 @@
+name: infinitetalk
+title: InfiniteTalk — doublage longue durée image ou vidéo
+description: Use when unlimited-length audio-driven talking video from an image or sparse-frame dubbing of an existing video is needed. Not for lightweight CPU use or instant generation.
+category: Vidéo et cinéma
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: inbox-placement-monitor
+title: Inbox Placement Monitor
+description: 'Post-send placement telemetry: where mail actually landed per mailbox
+  provider (inbox vs spam vs promotions from a seed-list test), the domain/IP reputation
+  trend from Gmail Postmaster Tools and Microsoft SNDS, and the s'
+category: Marketing et vente
+include_in_prompt: true

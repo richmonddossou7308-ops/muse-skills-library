@@ -1,0 +1,9 @@
+name: instagram-videos
+title: Instagram Videos
+description: Download all public videos/reels from an Instagram profile to a local
+  folder, named with upload date-time (YYYY-MM-DD_HH-MM-SS.mp4). Uses Picnob via browser
+  automation plus a Python download script. Use when the user asks to download Instagram
+  videos, reels, or video content from a public profile, save IG videos locally, or
+  batch-download profile reels with datetime filenames.
+category: Vidéo et cinéma
+include_in_prompt: true

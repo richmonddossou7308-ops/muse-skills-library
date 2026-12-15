@@ -1,0 +1,5 @@
+name: "infsh-cli"
+title: "Infsh Cli"
+description: "Run AI apps via inference.sh CLI - image generation, video creation, LLMs, search, 3D, Twitter automation."
+category: Développement logiciel
+include_in_prompt: true

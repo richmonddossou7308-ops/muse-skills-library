@@ -1,0 +1,7 @@
+name: improve-code-quality
+title: Improve Code Quality
+description: Guided journey from a working-but-untested vibe-coded prototype to a
+  production-ready product with tests, clean structure, a business-rules boundary,
+  and resilience at scale. Orchestrates nine skills phase by phase - wor
+category: Développement logiciel
+include_in_prompt: true

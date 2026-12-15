@@ -1,0 +1,5 @@
+name: impersonator-monitor
+title: Impersonator Monitor
+description: Monitor for brand impersonators, fake accounts, and phishing attempts — draft platform report copy and escalation guidance for takedown requests. Use when a fake account copies a brand, customers ask 'is this you?', or phishing DMs appear. Not for general crisis replies (use crisis-and-moderation).
+category: Marketing et vente
+include_in_prompt: true

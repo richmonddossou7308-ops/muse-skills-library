@@ -1,0 +1,5 @@
+name: insomnia-mac-keep-awake
+title: Insomnia — garder un Mac éveillé capot fermé
+description: "Garder un Mac Apple Silicon éveillé capot fermé pour qu'un agent (Claude Code, Codex, Cursor) finisse une longue tâche : installer Insomnia (gratuit, open source, MIT, version 0.2.0 relue), lancer et arrêter des sessions, réglages recommandés et précautions. Mac Apple Silicon, macOS 26 ou plus. Ne jamais taper le mot de passe de l'utilisateur à sa place, ne jamais lancer sudo soi-même. Quand l'utilisateur veut laisser un agent travailler Mac fermé, ou demande comment empêcher son Mac de se mettre en veille pendant une longue tâche. Ne pas utiliser : sur Mac Intel, sur Windows ou Linux, ou pour empêcher la veille d'un simple téléchargement (utiliser caffeinate)."
+category: IA et agents
+include_in_prompt: true

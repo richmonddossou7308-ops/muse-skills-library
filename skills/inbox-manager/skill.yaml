@@ -1,0 +1,5 @@
+name: inbox-manager
+title: Inbox Manager
+description: "Turns a full inbox into a short, ranked list of what actually needs the owner. Reads the mail, sorts it into needs-you, drafted-and-waiting, and handled, writes replies in the owner's own voice, pulls out the action item"
+category: Musique et audio
+include_in_prompt: true

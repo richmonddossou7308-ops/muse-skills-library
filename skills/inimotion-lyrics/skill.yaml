@@ -1,0 +1,5 @@
+name: inimotion-lyrics
+title: Inimotion Lyrics
+description: "Studio-grade Remotion skill for creating 1080x1920 @ 60fps multi-world kinetic lyric videos synced to any song."
+category: Musique et audio
+include_in_prompt: true

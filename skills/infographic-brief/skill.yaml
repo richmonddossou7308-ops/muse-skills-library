@@ -1,0 +1,7 @@
+name: infographic-brief
+title: Infographic Brief
+description: Writes a detailed, production-ready brief for an infographic designer
+  from raw data or findings — specifying the story, the key figures, the recommended
+  visual approach, the hierarchy of information, and the format requirements.
+category: Design et image
+include_in_prompt: true

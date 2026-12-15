@@ -1,0 +1,11 @@
+name: informal-fallacies
+title: Informal Fallacies
+description: Catalog of informal fallacies with definitions, canonical examples, and detection heuristics.
+  Covers relevance fallacies (ad hominem, straw man, red herring, appeal to authority, appeal to emotion),
+  presumption fallacies (false dichotomy, complex question, begging the question), ambiguity fallacies
+  (equivocation, amphiboly, accent), causal fallacies (post hoc, slippery slope, correlation-causation),
+  and statistical fallacies (hasty generalization, cherry-picking). Use when evaluating arguments for
+  rhetorical or informal reasoning errors. Not for formal symbolic logic proofs or labelling opponents
+  without reconstructing their argument charitably first.
+category: Marketing et vente
+include_in_prompt: true

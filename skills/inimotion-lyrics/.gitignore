@@ -1,0 +1,8 @@
+node_modules/
+out/
+build/
+.DS_Store
+*.log
+public/lyric/**/*.mp3
+public/lyric/**/*.mp4
+public/lyric/**/*.wav

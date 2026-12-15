@@ -1,0 +1,7 @@
+name: infra-postgres
+title: Infra Postgres
+description: 'Sets up and manages Postgres using the clickhousectl CLI — runs a local
+  Docker-backed Postgres for development, and creates and operates managed ClickHouse
+  Cloud Postgres services (connections, TLS, runtime config, read '
+category: Développement logiciel
+include_in_prompt: true

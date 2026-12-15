@@ -1,0 +1,5 @@
+name: incident-response
+title: Incident Response
+description: Run an incident response workflow — triage, communicate, and write postmortem.
+category: Business et productivité
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: import-art
+title: Import Art
+description: Import album art to both the audio folder and album content folder.
+category: Musique et audio
+include_in_prompt: true

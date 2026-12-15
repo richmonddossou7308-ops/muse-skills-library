@@ -1,0 +1,6 @@
+name: instructree
+title: Instructree
+description: Use Instructree to establish which instruction files exist, which may
+  apply to a target, and whether their metadata or links are malformed.
+category: Développement logiciel
+include_in_prompt: true

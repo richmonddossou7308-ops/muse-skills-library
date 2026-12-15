@@ -1,0 +1,5 @@
+name: inbox-sweep
+title: Inbox Sweep
+description: Batch-process unread customer emails - classify, prioritize, and draft replies.
+category: Marketing et vente
+include_in_prompt: true

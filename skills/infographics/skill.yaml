@@ -1,0 +1,6 @@
+name: infographics
+title: Infographics
+description: 'Creates and reviews infographics with Nano Banana 2 via OpenRouter:
+  statistical summaries, timelines, and more.'
+category: Design et image
+include_in_prompt: true

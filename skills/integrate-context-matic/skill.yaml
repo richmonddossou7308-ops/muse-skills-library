@@ -1,0 +1,5 @@
+name: integrate-context-matic
+title: Integrate Context Matic
+description: Discover and integrate third-party APIs using the context-matic MCP server (fetch_api, ask, model_search, endpoint_search). Use when the user asks to integrate a third-party API or add an SDK/client. Not for APIs already covered by a dedicated skill or for writing code without an external API.
+category: IA et agents
+include_in_prompt: true

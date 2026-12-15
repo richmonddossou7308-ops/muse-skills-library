@@ -1,0 +1,5 @@
+name: insomnia
+title: Insomnia
+description: "Expert Insomnia REST/GraphQL/gRPC client assistance covering environment variables, request chaining, plugins, and test automation. Use when designing, testing, and debugging APIs."
+category: Design et image
+include_in_prompt: true

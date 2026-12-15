@@ -1,0 +1,5 @@
+name: influencer-fraud-detection-hypeauditor
+title: Influencer Fraud Detection Hypeauditor
+description: Detect fake followers, inflated engagement and influencer fraud before paying a creator, with vetting checks and red-flag scoring. Use when auditing a creator's audience authenticity. Not for finding creators (use influencer-discovery).
+category: Réseaux sociaux
+include_in_prompt: true

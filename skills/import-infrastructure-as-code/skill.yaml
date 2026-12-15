@@ -1,0 +1,5 @@
+name: import-infrastructure-as-code
+title: Import Infrastructure As Code
+description: 'name: import-infrastructure-as-code'
+category: Développement logiciel
+include_in_prompt: true

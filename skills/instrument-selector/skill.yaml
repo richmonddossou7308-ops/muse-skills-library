@@ -1,0 +1,5 @@
+name: instrument-selector
+title: Instrument Selector
+description: 'Chooses the instrumentation for a track: which instruments, which role each plays (rhythm, bass, harmony, lead, texture), registers and articulations, without frequency clashes, plus a prompt-ready instrument line. Use when the user asks what instruments to use, how to make a genre authentic, or why a mix or arrangement feels crowded. Not for instrument range/technique facts (instrument-expert).'
+category: Musique et audio
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: inference-optimisation
+title: "Inference Optimisation (Local Hill-Climb)"
+description: "Hill-climb serving speed of a local LLM on any hardware and quantization: decode/prefill tok/s, speculative decoding, KV cache, TTFT and startup under a memory cap with full-context stability. Computes the ceiling first, runs noise-controlled A/B experiments, keeps a ledger. Use when asked to tune or benchmark a local model server. Not for production fleet serving design."
+category: IA et agents
+include_in_prompt: true

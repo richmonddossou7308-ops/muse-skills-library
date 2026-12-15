@@ -1,0 +1,5 @@
+name: inpainting-mask-painting-workflow
+title: "Inpainting — peindre le masque et régénérer une zone"
+description: "Use when repairing or replacing a local zone of an image (object removal, hand fix, background patch) with a painted mask and inpainting. Not for full img2img restyle, outpainting canvas extension, or removing someone else's watermark."
+category: Design et image
+include_in_prompt: true

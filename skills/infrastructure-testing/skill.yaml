@@ -1,0 +1,7 @@
+name: infrastructure-testing
+title: Infrastructure Testing
+description: Covers testing infrastructure and config before it ships — validate-and-plan
+  checks, policy enforcement, unit and integration tests for IaC modules, ephemeral
+  test environments, and a testing pyramid sized for infrastruc
+category: Développement logiciel
+include_in_prompt: true

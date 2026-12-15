@@ -1,0 +1,6 @@
+name: import-audio
+title: Import Audio
+description: Import audio to the correct album location based on config — from a local
+  file, or with --from-suno straight from Suno through its MCP server.
+category: Musique et audio
+include_in_prompt: true

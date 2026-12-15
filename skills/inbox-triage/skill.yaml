@@ -1,0 +1,7 @@
+name: inbox-triage
+title: Inbox Triage
+description: Use when the user wants their inbox processed ('triage my inbox', 'check
+  my email'). Classifies recent mail with the inbox-setup knowledge base, drafts replies
+  it never sends (checked by draft_safety_validator.py) and reports.
+category: Business et productivité
+include_in_prompt: true

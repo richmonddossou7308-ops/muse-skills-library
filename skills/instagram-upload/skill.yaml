@@ -1,0 +1,5 @@
+name: "instagram-upload"
+title: "Instagram Upload"
+description: "使用 sau CLI 在 Instagram 独立网页登录、立即发布 Reels/单图/轮播、核验原作品并移至最近删除。"
+category: Réseaux sociaux
+include_in_prompt: true

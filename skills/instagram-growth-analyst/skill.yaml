@@ -1,0 +1,7 @@
+name: instagram-growth-analyst
+title: Instagram Growth Analyst
+description: Builds a monthly Instagram report from account insights or a Meta Business Suite export,
+  scoring Reels, carousels, images and Stories per 1,000 reached against its own median, with next month's
+  moves. Use when asked for an Instagram analytics report, how to grow followers or which posts work.
+category: Réseaux sociaux
+include_in_prompt: true

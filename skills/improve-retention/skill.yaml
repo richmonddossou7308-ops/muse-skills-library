@@ -1,0 +1,7 @@
+name: improve-retention
+title: Improve Retention
+description: Diagnose and fix retention problems using behavior design (B=MAP). Use
+  when the user mentions "users sign up but dont stick around", "activation rate",
+  "onboarding friction", "retention metrics", "why users dont complete
+category: Business et productivité
+include_in_prompt: true

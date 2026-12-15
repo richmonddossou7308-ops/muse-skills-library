@@ -1,0 +1,6 @@
+name: incident-management
+title: Incident Management
+description: Implement incident management processes and escalation procedures. Configure
+  on-call schedules and post-incident reviews. Use when managing production incidents.
+category: Business et productivité
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: insights-agents-tokens-flux
+title: Insights agents tokens et flux
+description: Mesurer activité et tokens des agents par activité/modèle, dérives et seuils.
+category: IA et agents
+include_in_prompt: true

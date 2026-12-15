@@ -1,0 +1,5 @@
+name: index-tts2-clonage-consenti
+title: "IndexTTS2 — clonage consenti"
+description: "Use when cloning your own/consented voice with IndexTTS2 emotion/timbre disentanglement and duration control, English/Chinese first. Not for unconsented voices, not a French-first choice. Clonage uniquement de la voix propre de l'utilisateur ou avec consentement documenté de la personne — jamais d'usurpation ni de deepfake vocal de tiers."
+category: Musique et audio
+include_in_prompt: true

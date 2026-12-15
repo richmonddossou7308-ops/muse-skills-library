@@ -1,0 +1,5 @@
+name: instrument-expert
+title: Instrument Expert
+description: 'Answers questions about instruments: range, tuning, techniques, sound and how to write for it, buying advice for beginners, practice routines and maintenance. Use when the user asks about a specific instrument, wants to write a part for an instrument they do not play, or is choosing or learning one. Not for choosing a whole instrumentation (instrument-selector).'
+category: Éducation et formation
+include_in_prompt: true

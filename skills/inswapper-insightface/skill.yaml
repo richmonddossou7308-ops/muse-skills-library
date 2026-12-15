@@ -1,0 +1,6 @@
+name: inswapper-insightface
+title: InSwapper InsightFace (inswapper_128)
+description: >-
+  Use when: comprendre et utiliser le modèle one-shot 128x128 à la base de Roop/FaceFusion/ReActor, en recherche non commerciale. Not for: tout usage commercial, client payant ou publicité sans licence InsightFace séparée. Consentement obligatoire: uniquement soi-même, personnages fictifs/IA, ou personnes avec consentement documenté; rejeter usurpation, contournement de détection et suppression de filigrane d'autrui.
+category: Vidéo et cinéma
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: insightface-face-analysis
+title: InsightFace FaceAnalysis — détection, landmarks, embedding
+description: "Use when: utiliser InsightFace FaceAnalysis (buffalo_l etc.) pour détection, landmarks 2d106/3d68 et embedding ArcFace en recherche, pour soi-même, un personnage fictif ou une personne avec consentement documenté. Not for: usage commercial des modèles sans licence, identification de tiers, face-swap inswapper sans licence."
+category: Divers
+include_in_prompt: true

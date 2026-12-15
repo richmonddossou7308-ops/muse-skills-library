@@ -1,0 +1,5 @@
+name: information-architecture
+title: Information Architecture
+description: Design the structure of a website or product including sitemap, navigation, URL structure, content types, taxonomy, and labeling.
+category: Développement logiciel
+include_in_prompt: true

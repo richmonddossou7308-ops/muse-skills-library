@@ -1,0 +1,7 @@
+name: infrastructure-as-code
+title: Infrastructure As Code
+description: 'Treats infrastructure changes as version-controlled, reviewable configuration
+  instead of manual clicks or SSH sessions — Terraform state, plan review, environment
+  parity, and guardrails against irreversible changes. Use '
+category: Développement logiciel
+include_in_prompt: true

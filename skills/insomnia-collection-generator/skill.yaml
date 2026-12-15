@@ -1,0 +1,5 @@
+name: insomnia-collection-generator
+title: Insomnia Collection Generator
+description: "Generates Insomnia collection export files from Express, Next.js, Fastify, or other API routes. Creates organized workspaces with request groups, environments, and authentication."
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: incoming-request-advisor
+title: Incoming Request Advisor
+description: Decode an incoming message into a structured breakdown separating the
+  literal ask from the job-to-be-done. Use when a loaded Slack ping, email, mandate,
+  or escalation needs a reply.
+category: Business et productivité
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: instruction-surface-security
+title: Instruction Surface Security
+description: Hardens agent runtimes against persistent prompt injection or unauthorized
+  changes to instructions and permissions. Use to audit what agents auto-load, design
+  reviewed activation for project rules, skills, memory, or…
+category: Développement logiciel
+include_in_prompt: true

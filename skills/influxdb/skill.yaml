@@ -1,0 +1,5 @@
+name: influxdb
+title: InfluxDB
+description: InfluxDB is an open-source time-series database for metrics, events and sensor data. Use when a user needs to run InfluxDB 2 or InfluxDB 3 Core, create buckets, databases and API tokens, write line protocol, query with Flux, SQL or InfluxQL, set retention periods, downsample data with tasks, or alert on thresholds.
+category: Développement logiciel
+include_in_prompt: true

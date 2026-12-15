@@ -1,0 +1,9 @@
+name: increase-repeat-purchases
+title: Increase Repeat Purchases
+description: 'Develops a ranked backlog to improve customer retention and repeat purchase
+  rates through post-purchase levers: loyalty, feedback and review timing, thank-you
+  notes, refund speed, returns and reminder timing, with measured effects. Use when
+  the user names repeat rate, retention, lifetime value or second order, or reviews
+  what happens after checkout. Not for first purchase or order size (use increase-aov).'
+category: Marketing et vente
+include_in_prompt: true

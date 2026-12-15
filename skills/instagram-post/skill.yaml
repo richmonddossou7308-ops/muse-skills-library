@@ -1,0 +1,5 @@
+name: instagram-post
+title: "Instagram Post"
+description: "Use when the user wants to post or schedule to Instagram through Publora: a single image, a 2-10 image carousel, a Reel or a Story. Requires a Business account and an image or video; text-only posts are rejected by the API. Not for Threads (use threads-post)."
+category: Réseaux sociaux
+include_in_prompt: true

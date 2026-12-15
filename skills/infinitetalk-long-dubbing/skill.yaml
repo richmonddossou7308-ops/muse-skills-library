@@ -1,0 +1,5 @@
+name: "infinitetalk-long-dubbing"
+title: "InfiniteTalk Long-Form Dubbing and Avatar (720p)"
+description: "InfiniteTalk sparse-frame audio-driven dubbing and image-to-video, Apache-2.0, 480p/720p, unlimited-length design on Wan2.1-14B. Use when dubbing or animating long presenter segments with head, body and expression sync. Not for small GPUs or quick drafts."
+category: Motion design et animation
+include_in_prompt: true
