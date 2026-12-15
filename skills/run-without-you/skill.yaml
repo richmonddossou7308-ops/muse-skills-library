@@ -1,0 +1,7 @@
+name: run-without-you
+title: run-without-you
+description: Use when a graded managed agent should run on a schedule, on an event
+  trigger or on demand ('run it every morning'). Validates cron with cron_validator.py
+  and builds the deployment with deployment_builder.py.
+category: IA et agents
+include_in_prompt: true

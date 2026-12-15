@@ -1,0 +1,5 @@
+name: retail-replenishment
+title: Retail Replenishment
+description: When the user wants to optimize retail store replenishment, calculate reorder points for stores, or manage continuous replenishment. Also use when the user mentions "store replenishment," "auto-replenishment," "min-max inventory," "store orders," "DC to store," "continuous replenishment," or "vendor-managed inventory (VMI)." For initial allocation, see retail-allocation. For DC operations, see warehouse-design. Not for initial store allocation or warehouse design.
+category: Marketing et vente
+include_in_prompt: true

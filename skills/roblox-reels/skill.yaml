@@ -1,0 +1,9 @@
+name: roblox-reels
+title: Roblox Reels
+description: Make a 30-60 s vertical (9:16) narrated "In this town, ..." story reel with original blocky
+  characters, rendered in code with three.js inside Remotion - no Roblox Studio, no AI video generator.
+  Covers the rule-story script, local AI voice, word-synced timing, toon 3D world, drawn faces, comic
+  stickers, music and SFX mix, Shorts-safe captions (burned in plus a separate green-screen and alpha
+  clip),
+category: Vidéo et cinéma
+include_in_prompt: true

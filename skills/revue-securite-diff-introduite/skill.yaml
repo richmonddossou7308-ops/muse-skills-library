@@ -1,0 +1,5 @@
+name: revue-securite-diff-introduite
+title: Revue sécurité du delta introduit
+description: Vérifier qu'un diff n'introduit aucune vulnérabilité nouvelle, seuils et preuves.
+category: Développement logiciel
+include_in_prompt: true

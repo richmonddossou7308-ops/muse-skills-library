@@ -1,0 +1,7 @@
+name: reverse-engineer
+title: reverse-engineer — video breakdown
+description: 'Reverse engineer a video or image frame by frame: the hook and the style
+  (colours, type, captions, layouts, graphics, transitions, sound, pace) as a reusable
+  breakdown.'
+category: Vidéo et cinéma
+include_in_prompt: true

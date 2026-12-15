@@ -1,0 +1,5 @@
+name: retention-audit
+title: Retention Audit
+description: "Diagnose a published video zone by zone from its retention graph against a same-channel winner baseline, mapping drop-offs and rewatch spikes to script beats. Use when a video flopped, clicks died early, or distribution stopped. Not for writing the next script from scratch."
+category: Vidéo et cinéma
+include_in_prompt: true

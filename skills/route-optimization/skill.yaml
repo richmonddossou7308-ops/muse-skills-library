@@ -1,0 +1,5 @@
+name: route-optimization
+title: Route Optimization
+description: When the user wants to optimize delivery routes, solve vehicle routing problems, or minimize transportation costs. Also use when the user mentions "route planning," "delivery optimization," "VRP," "TSP," "multi-stop routing," "route sequencing," or "dispatch optimization." For fleet sizing and management, see fleet-management. For last-mile specific challenges, see last-mile-delivery. Not for last-mile customer-experience policy (see last-mile-delivery); stop sequencing and vehicle routing.
+category: Marketing et vente
+include_in_prompt: true

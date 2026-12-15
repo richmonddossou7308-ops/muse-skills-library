@@ -1,0 +1,7 @@
+name: risk-management-specialist
+title: risk-management-specialist
+description: 'Use for ISO 14971 medical device risk management: hazard analysis, FMEA,
+  fault trees, risk controls, benefit-risk or residual risk. Runs fmea_analyzer.py
+  and risk_matrix_calculator.py.'
+category: Business et productivité
+include_in_prompt: true

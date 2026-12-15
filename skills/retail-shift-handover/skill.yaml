@@ -1,0 +1,9 @@
+name: retail-shift-handover
+title: Retail Shift Handover
+description: 'Write a shop-floor shift handover between duty managers or team leaders:
+  trading against plan, cash and till position, deliveries and stock issues, staffing,
+  open customer issues, safety matters, and tasks the next shift must finish. Use
+  when asked for late-shift handover, close-down notes, opening manager notes, or
+  what the next shift needs to know. Not for staff rotas or nursing/spreadsheet handovers.'
+category: Marketing et vente
+include_in_prompt: true

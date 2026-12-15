@@ -1,0 +1,5 @@
+name: rife-ncnn-cpu-interpolation-locale
+title: RIFE ncnn CPU — interpolation locale sans GPU
+description: "Use when: fluidifier ou doubler le fps d'un clip (24→48, ralenti propre) LOCALEMENT sur cette machine sans GPU avec RIFE ncnn en CPU pur ou RIFE ONNX, mesures et limites connues. Not for: génération vidéo IA, upscale, ou interpolation à travers un changement de plan."
+category: Vidéo et cinéma
+include_in_prompt: true

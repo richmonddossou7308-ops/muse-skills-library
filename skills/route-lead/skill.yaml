@@ -1,0 +1,5 @@
+name: route-lead
+title: Route Lead
+description: Decide who owns an unrouted lead or opportunity and manage the handoff - deterministic routing by the org's own rules, a routing card the human router accepts or overrides, and drafted handoff notes.
+category: Marketing et vente
+include_in_prompt: true

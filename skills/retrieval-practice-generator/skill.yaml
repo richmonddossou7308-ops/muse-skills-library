@@ -1,0 +1,6 @@
+name: retrieval-practice-generator
+title: Retrieval Practice Generator
+description: Generate retrieval practice questions at varied difficulty levels for a topic or concept.
+  Use when creating quiz starters, revision activities, or low-stakes testing materials.
+category: Éducation et formation
+include_in_prompt: true

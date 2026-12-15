@@ -1,0 +1,17 @@
+name: rule-of-six-edit
+title: Rule Of Six Edit
+description: 'Evaluate and plan the CUTS / editing of a short-form video / reel using
+  Walter Murch''s "Rule of Six" — the priority hierarchy that defines an ideal cut:
+  Emotion (51%) > Story (23%) > Rhythm (10%) > Eye-trace (7%) > 2D plane / photographic
+  grammar (5%) > 3D spatial continuity (4%), with one doctrine — when a cut can''t
+  satisfy all six, sacrifice from the BOTTOM up and never sacrifice emotion. Produces
+  a cut sheet (JSON), a human edit sheet (Markdown) and plain director notes (txt),
+  and can seed itself from an avatar-reel-composer storyboard.json so every scene
+  boundary is scored. This is the editing companion to viral-video-script (which writes
+  the words). Use when deciding where/when to cut, evaluating or critiquing an edit,
+  planning scene boundaries / pacing / transitions for a reel, building or reviewing
+  a storyboard''s cuts, or when the user mentions "edición", "montaje", "cortes",
+  "dónde cortar", "ritmo", "eye-trace", "rule of six", "Walter Murch", or editing
+  a virtual-avatar reel.'
+category: Vidéo et cinéma
+include_in_prompt: true

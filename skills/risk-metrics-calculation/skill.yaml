@@ -1,0 +1,7 @@
+name: risk-metrics-calculation
+title: Risk Metrics Calculation
+description: Calculate portfolio risk metrics including VaR, CVaR, Sharpe, Sortino,
+  and drawdown analysis. Use when measuring portfolio risk, implementing risk limits,
+  or building risk monitoring systems.
+category: Données et analyse
+include_in_prompt: true

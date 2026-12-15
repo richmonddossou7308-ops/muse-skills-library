@@ -1,0 +1,7 @@
+name: rotate-agent
+title: Rotate Agent
+description: 'Quota-triggered failover from Claude Code, Codex, Cursor, Gemini, Hermes
+  or OpenClaw. When armed, it reads the sender quota and tries other-vendor models
+  in place, then receiving agents in the configured order. Use when '
+category: IA et agents
+include_in_prompt: true

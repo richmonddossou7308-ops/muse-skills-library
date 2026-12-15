@@ -1,0 +1,6 @@
+name: reverse-proxy
+title: Reverse Proxy
+description: Configure nginx and Traefik as reverse proxies. Implement SSL termination
+  and routing. Use when setting up application gateways.
+category: Développement logiciel
+include_in_prompt: true

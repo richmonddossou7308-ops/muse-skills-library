@@ -1,0 +1,5 @@
+name: run-organic-social-platform-research
+title: platform-research
+description: Researches how one social platform works right now from dated sources (what gets reach, formats rising and fading, how small accounts get seen, recent changes) and finds what is getting watched in a given niche there, with linked examples and engagement read against each author's baseline. Use alone when you already have the platform and niche; otherwise run run-organic-social. Not for direct use; run run-organic-social, or trend-research for a standalone trend scan.
+category: Réseaux sociaux
+include_in_prompt: true

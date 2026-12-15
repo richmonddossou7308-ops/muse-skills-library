@@ -1,0 +1,9 @@
+name: road-trip-planning
+title: Road Trip Planning
+description: Create interactive HTML road-trip guides for multi-day driving itineraries. Use when an AI
+  agent is asked to plan a road trip, build a travel itinerary page, make a fullscreen route map, estimate
+  trip cost/time, compare restaurant or lodging alternatives, add POIs with photos and Google Maps links,
+  or produce a self-contained HTML guide for any road trip. Not for non-driving itineraries (use trip-planner)
+  or live bookings.
+category: Business et productivité
+include_in_prompt: true

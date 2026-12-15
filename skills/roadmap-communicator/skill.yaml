@@ -1,0 +1,6 @@
+name: roadmap-communicator
+title: Roadmap Communicator
+description: Write roadmap narratives, release notes, changelogs, stakeholder updates.
+  Use whenever the user explains plans to execs, engineers or customers.
+category: Business et productivité
+include_in_prompt: true

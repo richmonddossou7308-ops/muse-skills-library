@@ -1,0 +1,5 @@
+name: runbook
+title: Runbook
+description: Create or update an operational runbook for a recurring task or procedure.
+category: Recherche et écriture
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: role-permissions-matrix-generated-apps
+title: "Matrice rôles et permissions d'une app générée"
+description: "Use when: définir et vérifier les rôles (visiteur, membre, vendeur, admin, super-admin) et leurs permissions dans une app générée par IA, côté serveur comme côté interface. Not for: les permissions de fichiers Linux ni la gestion d'identité d'entreprise (SSO, annuaire)."
+category: Développement logiciel
+include_in_prompt: true

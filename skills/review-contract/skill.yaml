@@ -1,0 +1,5 @@
+name: review-contract
+title: Review Contract
+description: Review a contract against your organization's negotiation playbook — flag deviations, generate redlines, provide business impact analysis.
+category: Business et productivité
+include_in_prompt: true

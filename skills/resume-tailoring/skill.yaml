@@ -1,0 +1,8 @@
+name: resume-tailoring
+title: Resume Tailoring
+description: Use when creating tailored resumes for job applications - researches
+  company/role, creates optimized templates, conducts branching experience discovery
+  to surface undocumented skills, and generates professional multi-format resumes
+  from user's resume library while maintaining factual integrity
+category: Business et productivité
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: run-pre-purchase-inspection
+title: Run Pre-Purchase Inspection
+description: Use when evaluating a used vehicle before purchase to identify hidden defects, safety issues,
+  and negotiate from an informed position. Not for replacing a professional inspection on a lift for a
+  high-value purchase, or valuing a vehicle (use estimate/valuation skills).
+category: Divers
+include_in_prompt: true

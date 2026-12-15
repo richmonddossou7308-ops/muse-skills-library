@@ -1,0 +1,5 @@
+name: runcomfy-cli
+title: RunComfy CLI
+description: Run any model on RunComfy from the command line, from one binary with one auth.
+category: Développement logiciel
+include_in_prompt: true

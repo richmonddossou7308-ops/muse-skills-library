@@ -1,0 +1,7 @@
+name: route-contract-review
+title: Route Contract Review
+description: Pick the right LLM for CONTRACT REVIEW — reviewing an existing agreement
+  for risk, deviations from standard, missing protections, and internal contradictions,
+  and proposing redlines. Vendor-neutral routing grounded in mi
+category: IA et agents
+include_in_prompt: true

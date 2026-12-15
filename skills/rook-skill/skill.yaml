@@ -1,0 +1,6 @@
+name: rook-skill
+title: Rook Skill
+description: Use Rook to derive scenarios, invoke the target and grade the evidence.
+  Respect
+category: Design et image
+include_in_prompt: true

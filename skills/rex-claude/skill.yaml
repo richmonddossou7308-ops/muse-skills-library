@@ -1,0 +1,9 @@
+name: rex-claude
+title: Rex Claude
+description: 'Open other Claude Code sessions in Rex terminal panes or tabs and drive
+  them: launch claude in a directory, answer the workspace trust dialog, send prompts,
+  wait for each turn by its reported status (working, done, blocked on a permission
+  prompt), read the screen, press keys and close the pane. Use when running inside
+  the Rex terminal (REX_SESSION is set, TERM_PROGRAM=rex) and the user wants to st'
+category: Développement logiciel
+include_in_prompt: true

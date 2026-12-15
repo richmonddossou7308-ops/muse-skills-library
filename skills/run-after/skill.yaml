@@ -1,0 +1,7 @@
+name: run-after
+title: Run After
+description: 'Run this session''s waiting steps (a backfill after deploy, a command
+  after commit or merge) once their trigger lands. Start the deploy, then run this:
+  it confirms the steps, watches for the trigger, and runs them.'
+category: Développement logiciel
+include_in_prompt: true

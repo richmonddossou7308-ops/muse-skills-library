@@ -1,0 +1,5 @@
+name: run-organic-social-plan-calendar
+title: Plan the calendar
+description: 'Step of the run-organic-social playbook: turns the audit, research and dated moments into a two-week grid of empty post slots. Run run-organic-social instead; not for direct use.'
+category: Réseaux sociaux
+include_in_prompt: true

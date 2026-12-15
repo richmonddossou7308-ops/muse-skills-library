@@ -1,0 +1,5 @@
+name: run-organic-social-post-check
+title: Post check
+description: 'Checks a draft social post before it goes out: voice match against the account, would a person actually post it, AI-sounding phrases, claims against what the brand has signed off, banned words, disclosure and rights, trend timing, and whether a named person must approve it; rewrites weak drafts. Use alone when you already have the draft, the brand''s voice and approved claims; otherwise run run-organic-social. Not for direct use; run run-organic-social, or evaluate-content for UGC script scoring.'
+category: Réseaux sociaux
+include_in_prompt: true

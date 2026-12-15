@@ -1,0 +1,7 @@
+name: runbook-creation
+title: Runbook Creation
+description: Create operational runbooks and standard operating procedures. Document
+  troubleshooting guides and recovery procedures. Use when documenting operational
+  knowledge.
+category: Recherche et écriture
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: retracted-papers-checker
+title: Retracted Papers Checker
+description: Produces a structured verification checklist for any scientific paper
+  or research claim you plan to cite, covering every step a journalist should take
+  to confirm the paper is valid, current, and not disputed or retracted.
+category: Recherche et écriture
+include_in_prompt: true

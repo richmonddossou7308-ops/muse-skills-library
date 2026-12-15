@@ -1,0 +1,5 @@
+name: revenue-concentration
+title: Revenue Concentration
+description: Assess client concentration risk using revenue share and Herfindahl index.
+category: Business et productivité
+include_in_prompt: true

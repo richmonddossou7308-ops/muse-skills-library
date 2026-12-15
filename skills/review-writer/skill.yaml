@@ -1,0 +1,7 @@
+name: review-writer
+title: Review Writer
+description: Writes a critical review of a book, film, exhibition, album, restaurant,
+  or performance from the reviewer's notes and a stated critical perspective — delivering
+  a publishable draft that balances description, analysis, and judgment.
+category: Recherche et écriture
+include_in_prompt: true

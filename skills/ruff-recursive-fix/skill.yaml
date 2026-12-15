@@ -1,0 +1,5 @@
+name: ruff-recursive-fix
+title: Ruff Recursive Fix
+description: 'name: ruff-recursive-fix'
+category: Développement logiciel
+include_in_prompt: true

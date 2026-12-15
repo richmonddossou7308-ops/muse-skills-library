@@ -1,0 +1,5 @@
+name: retinaface-face-detection
+title: RetinaFace — détection visage + 5 landmarks
+description: "Use when: détecter des visages et leurs 5 points (yeux, nez, coins bouche) avec RetinaFace pour aligner/restaurer/tracker, pour soi-même, un personnage fictif ou une personne avec consentement documenté. Not for: identification de tiers sans consentement, surveillance, usurpation."
+category: Divers
+include_in_prompt: true

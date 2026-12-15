@@ -1,0 +1,10 @@
+name: roas-forecasting
+title: Roas Forecasting
+description: Forecasts ROAS and revenue for the next 30, 60 and 90 days as a conservative,
+  expected and best-case range, from daily spend and revenue history, seasonality
+  and the planned budget. Use when asked what ROAS to expect next month or quarter,
+  whether we will hit a ROAS target, or to set revenue expectations with a client.
+  Not for choosing a budget level (use budget-scenario-planner) or splitting budget
+  across channels (use channel-mix-optimizer).
+category: Données et analyse
+include_in_prompt: true

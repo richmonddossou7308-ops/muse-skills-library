@@ -1,0 +1,5 @@
+name: review-walkthrough
+title: Review Walkthrough
+description: Generates an interactive HTML walkthrough for reviewing code changes. Use only when explicitly called.
+category: Développement logiciel
+include_in_prompt: true

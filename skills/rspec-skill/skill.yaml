@@ -1,0 +1,5 @@
+name: rspec-skill
+title: Rspec Skill
+description: RSpec.describe Calculator do
+category: Développement logiciel
+include_in_prompt: true

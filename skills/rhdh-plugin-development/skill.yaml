@@ -1,0 +1,9 @@
+name: rhdh-plugin-development
+title: RHDH Plugin Development
+description: Build full-stack plugins for Red Hat Developer Hub (RHDH) and Backstage using the New Backend
+  System (v1.8-1.9+). Covers backend plugins (createBackendPlugin), frontend plugins (createPlugin), backend
+  modules (createBackendModule), extension points, dynamic plugin packaging with rhdh-cli, Knex/Postgres
+  database patterns, permissions, monorepo scaffolding, and Scalprum/Helm configuration. Use when creating,
+  scaffolding, or developing any Backstage or RHDH plugin, module, or extension point.
+category: Développement logiciel
+include_in_prompt: true

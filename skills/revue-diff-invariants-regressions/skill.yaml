@@ -1,0 +1,5 @@
+name: revue-diff-invariants-regressions
+title: Revue diff invariants et régressions
+description: Relire un diff pour bugs, régressions et invariants cassés, verdict et findings prouvés.
+category: IA et agents
+include_in_prompt: true

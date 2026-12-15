@@ -1,0 +1,5 @@
+name: roi-attribution
+title: Roi Attribution
+description: Tie Common Room rep activity to Salesforce outcomes (opportunities, pipeline, closed won).
+category: Marketing et vente
+include_in_prompt: true

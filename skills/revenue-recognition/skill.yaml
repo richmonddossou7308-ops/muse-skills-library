@@ -1,0 +1,5 @@
+name: revenue-recognition
+title: Revenue Recognition
+description: 'Determines when and how revenue is recognized under ASC 606 / IFRS 15 concepts: performance obligations, contract terms that change the answer, deferred revenue and advance payments. Use to structure the question before signing or booking a non-standard deal. Not for SYSCOHADA/OHADA statutory treatment or a material accounting conclusion, which needs a qualified accountant.'
+category: Business et productivité
+include_in_prompt: true

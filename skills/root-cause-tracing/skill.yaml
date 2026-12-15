@@ -1,0 +1,6 @@
+name: root-cause-tracing
+title: Root Cause Tracing
+description: Systematically trace bugs backward through call stack to find original
+  trigger
+category: Développement logiciel
+include_in_prompt: true

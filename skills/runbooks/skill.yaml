@@ -1,0 +1,7 @@
+name: runbooks
+title: Runbooks
+description: Writes and maintains the procedural documents that let a tired, half-awake
+  engineer resolve a known failure at 3am without needing the original author or deep
+  system knowledge. Use this whenever the user is documenting a
+category: Recherche et écriture
+include_in_prompt: true

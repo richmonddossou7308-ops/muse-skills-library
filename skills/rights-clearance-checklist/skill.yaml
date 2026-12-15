@@ -1,0 +1,7 @@
+name: rights-clearance-checklist
+title: Rights Clearance Checklist
+description: Generates a comprehensive rights clearance checklist for a media project,
+  covering music, archive footage, interview releases, third-party IP, and location
+  permissions — tailored to the project's format and content.
+category: Vidéo et cinéma
+include_in_prompt: true

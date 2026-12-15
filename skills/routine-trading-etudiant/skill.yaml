@@ -1,0 +1,5 @@
+name: routine-trading-etudiant
+title: "Routine trading d'étudiant au temps limité"
+description: "Routine de trading compatible avec des études : créneaux courts, préparation hebdomadaire, session limitée, aucune surveillance pendant les cours, bilan, protection du sommeil et des examens. Use when the user veut organiser son trading autour des cours, trade trop souvent ou surveille les écrans en permanence. Not for scalping toute la journée ou trader en cours."
+category: Divers
+include_in_prompt: true

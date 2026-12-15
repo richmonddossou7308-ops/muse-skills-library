@@ -1,0 +1,9 @@
+name: review-ux-ui
+title: Review Ux Ui
+description: Review user experience and interface design using Nielsen's heuristics, WCAG 2.1 accessibility
+  guidelines, keyboard and screen reader audit, user flow analysis, cognitive load assessment, and form
+  usability evaluation. Use when conducting a usability review before release, assessing WCAG 2.1 accessibility
+  compliance, evaluating user flows for efficiency, reviewing form design, or performing a heuristic evaluation
+  of an existing interface.
+category: Design et image
+include_in_prompt: true

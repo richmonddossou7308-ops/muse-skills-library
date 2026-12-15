@@ -1,0 +1,5 @@
+name: rnb-genre
+title: R&B / Soul Genre Guide
+description: 'R&B and soul: vocal runs, chord colour, groove, love-song hooks and Suno style tags. Use when writing an R&B love song or soul topline. Not for trap-soul production alone or chanson (chanson-genre).'
+category: Musique et audio
+include_in_prompt: true

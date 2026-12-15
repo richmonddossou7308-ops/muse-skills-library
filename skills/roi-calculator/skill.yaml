@@ -1,0 +1,7 @@
+name: roi-calculator
+title: Roi Calculator
+description: This skill helps you calculate and communicate the return on investment
+  for influencer marketing campaigns using various methodologies appropriate for your
+  goals and available data.
+category: Réseaux sociaux
+include_in_prompt: true

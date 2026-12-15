@@ -1,0 +1,7 @@
+name: rfp-responder
+title: Rfp Responder
+description: Use when an RFP, RFI, RFQ or security or vendor questionnaire arrives.
+  Parses mandatory vs weighted requirements with rfp_parser.py, drafts proof-point
+  answers with response_drafter.py and estimates win chance with winrate_predictor.py.
+category: Développement logiciel
+include_in_prompt: true

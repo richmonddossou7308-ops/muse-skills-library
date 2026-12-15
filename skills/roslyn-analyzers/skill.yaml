@@ -1,0 +1,5 @@
+name: roslyn-analyzers
+title: Roslyn Analyzers
+description: 'name: roslyn-analyzers'
+category: Développement logiciel
+include_in_prompt: true

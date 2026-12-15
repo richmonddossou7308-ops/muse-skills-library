@@ -1,0 +1,6 @@
+name: rope-gui-face-swap
+title: Rope GUI face swap
+description: >-
+  Use when: un éditeur vidéo GUI local rapide (lecteur temps réel, mapping multi-visages, occlusion CLIP) sous CUDA. Not for: macOS/AMD ou un débutant sans GPU NVIDIA: configuré CUDA uniquement selon README. Consentement obligatoire: uniquement soi-même, personnages fictifs/IA, ou personnes avec consentement documenté; rejeter usurpation, contournement de détection et suppression de filigrane d'autrui.
+category: Vidéo et cinéma
+include_in_prompt: true

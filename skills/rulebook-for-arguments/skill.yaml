@@ -1,0 +1,9 @@
+name: rulebook-for-arguments
+title: Rulebook For Arguments
+description: Construct, critique, and audit arguments using the complete methodology from Weston's "A
+  Rulebook for Arguments". Use when building a position, stress-testing logic, identifying fallacies,
+  writing argumentative essays, or preparing for debate. Covers all 45 rules, 19 fallacies, 3 definition
+  rules, deductive forms, causal reasoning, and analogy evaluation. Not for debate role-play (use debate-simulator)
+  or formal logic proofs.
+category: Recherche et écriture
+include_in_prompt: true

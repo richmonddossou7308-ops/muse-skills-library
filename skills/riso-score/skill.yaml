@@ -1,0 +1,5 @@
+name: riso-score
+title: Riso Score
+description: Scores a riso film or reworks its score.
+category: Musique et audio
+include_in_prompt: true

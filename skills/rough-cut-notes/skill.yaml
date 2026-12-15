@@ -1,0 +1,6 @@
+name: rough-cut-notes
+title: Rough Cut Notes
+description: Produces structured editorial notes from a rough cut description, identifying
+  structural, pacing, and narrative issues and recommending specific solutions.
+category: Vidéo et cinéma
+include_in_prompt: true

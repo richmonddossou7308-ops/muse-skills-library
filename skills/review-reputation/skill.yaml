@@ -1,0 +1,5 @@
+name: review-reputation
+title: Review and Reputation
+description: Aggregate reviews, draft replies in the owner's voice, spot quiet customers and draft win-back offers.
+category: Marketing et vente
+include_in_prompt: true

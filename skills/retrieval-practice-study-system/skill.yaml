@@ -1,0 +1,8 @@
+name: retrieval-practice-study-system
+title: Retrieval Practice Study System
+description: Designs a complete self-quizzing study system with spacing for any subject, course or exam,
+  turning documents into retrieval-based plans instead of rereading. Use when a student wants to study
+  effectively, prepare exams or build a practice-quiz regimen. Not for building quiz software or judging
+  a textbook's quality.
+category: Développement logiciel
+include_in_prompt: true
