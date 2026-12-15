@@ -1,0 +1,14 @@
+name: broll-finder
+title: Broll Finder
+description: Find real public YouTube footage about a topic or person (e.g. Anthony
+  Bourdain) and turn the relevant moments into clean 9:16, silent B-roll clips for
+  an avatar reel. The found-footage counterpart of broll-generator — instead of synthesizing
+  B-roll with AI, it searches YouTube, fetches timecoded transcripts so the agent
+  can pick the relevant windows WITHOUT downloading whole videos, downloads only those
+  segments, and normalizes them into a broll/-compatible manifest (with source + license
+  metadata) that avatar-reel-composer can drop in via a broll scene. Use when the
+  user wants real/archival B-roll, complementary footage about a subject or person,
+  "find clips of X on YouTube to use in the reel", or footage inserts to lay under
+  an avatar voice-over.
+category: Vidéo et cinéma
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: brand-messaging
+title: Brand Messaging Hierarchy
+description: 'Build a brand messaging hierarchy: taglines, value propositions, key messages and proof points per audience. Use for ''brand messaging'', messaging framework, value proposition, key messages or ''what should we say''. Not for slogan options alone (use brand-tagline) or verbal tone rules (use brand-voice).'
+category: Marketing et vente
+include_in_prompt: true

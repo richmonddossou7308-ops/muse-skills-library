@@ -1,0 +1,7 @@
+name: brand-setup
+title: Brand Setup
+description: Makes this repo's videos look like YOUR channel instead of the house
+  default — interviews you for palette, fonts, wordmark, motion energy, delivery specs
+  and SFX taste, then rewrites brand.md + remotion/src/brand.ts + remotion/src/fonts....
+category: Marketing et vente
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: brand-voice-enforcement
+title: Brand Voice Enforcement
+description: This skill applies brand guidelines to content creation.
+category: Marketing et vente
+include_in_prompt: true

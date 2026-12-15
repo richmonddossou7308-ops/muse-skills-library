@@ -1,0 +1,5 @@
+name: browser-use-to-stagehand
+title: Browser-use to Stagehand Migration
+description: Migrate browser-use (Python) browser-automation scripts to Stagehand v3 (TypeScript) on Browserbase. Use when converting, porting or rewriting a browser-use Agent script to Stagehand act/extract/observe/agent primitives, or moving agentic browsing to Browserbase with more determinism. Not for writing a fresh Stagehand app from scratch or for browser-use MCP servers (no Stagehand equivalent).
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: build-design-system
+title: Build Design System
+description: Vocabulary is in references/glossary.md, defaults for bans and widths
+  in references/taste.md. The app's own look is the source. Invent no colour, font,
+  shadow, gradient or motion value it does not already have, unless th
+category: Design et image
+include_in_prompt: true

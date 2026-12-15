@@ -1,0 +1,8 @@
+name: brand-monitoring
+title: Brand Monitoring
+description: Brand monitoring tool for tracking mentions across social media platforms.
+  Monitor Reddit, Google News, YouTube, and DuckDuckGo for brand mentions. Includes
+  sentiment analysis, trend tracking, crisis detection, and competitor comparison.
+  No API key required for basic monitoring.
+category: Marketing et vente
+include_in_prompt: true

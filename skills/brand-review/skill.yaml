@@ -1,0 +1,5 @@
+name: brand-review
+title: Brand Review
+description: Review content against your brand voice, style guide, and messaging pillars, flagging deviations by severity with specific before/after fixes.
+category: Marketing et vente
+include_in_prompt: true

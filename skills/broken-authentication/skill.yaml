@@ -1,0 +1,9 @@
+name: broken-authentication
+title: Broken Authentication
+description: This skill should be used when the user asks to "test for broken authentication
+  vulnerabilities", "assess session management security", "perform credential stuffing
+  tests", "evaluate password policies", "test for session fixation", or "identify
+  authentication bypass flaws". It provides comprehensive techniques for identifying
+  authentication and session management weaknesses in web applications.
+category: Développement logiciel
+include_in_prompt: true

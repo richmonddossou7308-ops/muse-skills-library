@@ -1,0 +1,11 @@
+name: broll-core
+title: Broll Core
+description: Internal shared library for the broll-* B-roll skills (broll-web-capture,
+  broll-browser-recorder, broll-terminal, broll-demo-avatar). Provides the canonical
+  reel geometry/fps that match avatar-reel-composer, thin ffmpeg/ffprobe wrappers,
+  the numbered-clip + manifest.json conventions, and the avatar picture-in-picture
+  (PiP) compositor (pip_overlay, avatar- or base-driven). NOT invoked directly — it
+  is imported by the other broll-* skills. Do not run this skill to make content;
+  use broll-web-capture or broll-terminal.
+category: Vidéo et cinéma
+include_in_prompt: true

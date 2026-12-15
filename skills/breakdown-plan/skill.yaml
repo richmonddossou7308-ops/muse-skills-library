@@ -1,0 +1,7 @@
+name: breakdown-plan
+title: Breakdown Plan
+description: 'description: ''Issue Planning and Automation prompt that generates comprehensive
+  project plans with Epic Feature Story/Enabler Test hierarchy, dependencies, priorities,
+  and automated tracking.'''
+category: Business et productivité
+include_in_prompt: true

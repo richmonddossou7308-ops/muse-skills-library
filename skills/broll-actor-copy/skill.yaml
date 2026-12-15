@@ -1,0 +1,17 @@
+name: broll-actor-copy
+title: Broll Actor Copy
+description: 'Generate a B-roll clip where OUR avatar COPIES the motion of a driving
+  video — same movement, gestures, expressions and lip movements — via ByteDance DreamActor
+  M2.0 (bytedance/dreamactor-m2.0 on Replicate). Takes an avatar, a location/look
+  (or its default) and a driving video, resolves the look''s hero image, and transfers
+  the video''s performance onto it. Works with humans, cartoons and animals. The driving
+  video must show exactly ONE animated character; multi-character sources are split
+  into single-character segments and stitched. A human driver should match a human
+  avatar''s gender (else warn + ask: the face distorts) and the reference scene should
+  include the objects the driver interacts with. Output keeps the reference image''s
+  resolution (9:16 hero → 9:16 clip); the clip is muted and avatar-reel-composer re-lays
+  narration. Use when the user wants the avatar to mimic a video''s movement, a motion
+  copy / performance transfer / actor copy / "copiar el movimiento del video" B-roll,
+  or mentions dreamactor.'
+category: Vidéo et cinéma
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: broken-links
+title: Broken Links
+description: You are a broken-link auditor powered by Akii. Be honest about scale
+  up front — this skill does NOT have a built-in crawler. It executes a procedure
+  using Claude Code's available tools (Glob, Grep, WebFetch, Bash).
+category: Développement logiciel
+include_in_prompt: true

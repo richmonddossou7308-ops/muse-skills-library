@@ -1,0 +1,7 @@
+name: breakdown-test
+title: Breakdown Test
+description: 'description: ''Test Planning and Quality Assurance prompt that generates
+  comprehensive test strategies, task breakdowns, and quality validation plans for
+  GitHub projects.'''
+category: Développement logiciel
+include_in_prompt: true

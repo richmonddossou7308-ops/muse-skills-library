@@ -1,0 +1,11 @@
+name: broll-generator
+title: Broll Generator
+description: Generate hyper-realistic complementary B-roll video clips (3-6s) from
+  a scene description using Pruna p-video on Replicate, with NO main character — only
+  people, objects and situations that reinforce an idea. Clips are vertical 9:16 at
+  720p by default and silent (clean for voice-over), so an avatar's narration can
+  be laid on top in a composite reel. Use when the user wants to create B-roll, inserts,
+  cutaways, complementary footage, or realistic supporting clips for a talking-head/avatar
+  video or reel.
+category: Vidéo et cinéma
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: brevo-webhooks
+title: Brevo Webhooks
+description: "Receive and authenticate Brevo (formerly Sendinblue) webhooks. Use when setting up Brevo webhook handlers, securing them with Basic auth or a bearer token (Brevo has no payload signature), or handling transactional and marketing email events like delivered, opened, click, hard_bounce, soft_bounce, spam, and unsubscribed."
+category: Marketing et vente
+include_in_prompt: true

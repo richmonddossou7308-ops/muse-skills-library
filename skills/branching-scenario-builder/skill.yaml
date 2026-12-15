@@ -1,0 +1,5 @@
+name: branching-scenario-builder
+title: Branching Scenario Builder
+description: 'Decision-based branching scenario for soft-skills/safety/compliance/management training: believable wrong choices, story consequences, recovery route, best/mixed/poor endings with debriefs, Twine Twee output. Use for scenario-based learning or difficult-conversation practice. Not for recall quizzes (use lesson-assessment-designer).'
+category: Business et productivité
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: brand-deal-filter
+title: Brand Deal Filter
+description: 'Sorts a creator''s sponsorship inbox: labels every pitch (real brand,
+  agency, mass pitch, scam, not a deal), checks the sender against the brand''s real
+  website, pulls out usage rights, exclusivity...'
+category: Marketing et vente
+include_in_prompt: true

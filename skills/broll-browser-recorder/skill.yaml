@@ -1,0 +1,14 @@
+name: broll-browser-recorder
+title: Broll Browser Recorder
+description: Record a real browser product demo as smooth continuous video (Playwright
+  HTTP server, adaptive agent-driven interaction), post-process it for a reel in 9:16
+  vertical or 16:9 landscape/YouTube (auto-camera reframe that follows the interactions,
+  trim/speed/preset), and optionally composite a talking avatar in a picture-in-picture
+  corner that NARRATES what the demo shows. Unlike broll-web-capture (a Ken Burns
+  still), this is a live click-through demo — the recorded demo is the hero and drives
+  the clip length (base-driven PiP); the avatar is authored afterwards to talk about
+  it. Use when you want a real product/app walkthrough as the base layer of a reel,
+  a browser demo with a presenter narrating in the corner, or a screen-recorded click-through
+  reframed to 9:16 or 16:9.
+category: Vidéo et cinéma
+include_in_prompt: true

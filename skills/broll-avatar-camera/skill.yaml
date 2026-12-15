@@ -1,0 +1,17 @@
+name: broll-avatar-camera
+title: Broll Avatar Camera
+description: 'Generate a short B-roll clip of OUR OWN avatar DOING something on camera
+  — an ACTION shot that COMPLEMENTS the narration (movement matters more than words),
+  not a centered talking head. Built on the SAME model as our talking-heads (prunaai/p-video-avatar)
+  so the avatar''s face/wardrobe/room stay consistent. Pipeline: build ONE action
+  start frame with the gpt-image-2 skill (locking wardrobe/room/light from the scene
+  profile), then animate it with p-video-avatar driven by the beat''s narration audio,
+  with the action in video_prompt and exclusions in negative_prompt; the clip is muted
+  and the master narration is re-laid by avatar-reel-composer. For a face-free beat
+  or a precise object move with exact start+end poses, use seedance-2 instead. Use
+  when the user wants the avatar SEEN doing an activity in-scene (reaching, tending,
+  building, holding an object) under a narration line, or mentions broll-avatar-camera,
+  p-video-avatar action shots, video_prompt/negative_prompt, or an action insert of
+  the real avatar.'
+category: Vidéo et cinéma
+include_in_prompt: true

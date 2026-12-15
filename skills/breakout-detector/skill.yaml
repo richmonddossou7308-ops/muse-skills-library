@@ -1,0 +1,5 @@
+name: breakout-detector
+title: Breakout Detector
+description: Find outlier breakout content in a niche before it saturates by normalizing engagement against each account's own baseline (view multiple, reach ratio), clustering 3+ accounts sharing the same format/angle/sound driver, and scoring novelty x proven demand x execution fit. Use when asked 'what is working in my niche', 'spot trends early', 'what should I make' from supplied recent posts. Not for live trend discovery without supplied data (it never claims live knowledge), raw-view rankings, or copying a topic verbatim.
+category: Développement logiciel
+include_in_prompt: true

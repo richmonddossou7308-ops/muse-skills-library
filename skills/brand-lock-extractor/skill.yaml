@@ -1,0 +1,8 @@
+name: brand-lock-extractor
+title: Brand Lock Extractor
+description: Extract a production-ready brand-lock.md from a brand's existing assets.
+  Point it at a website URL, a brand book PDF, screenshots, or a written description
+  and it produces the nine-section brand-lock the rest of shotkit consumes, with a
+  ...
+category: Marketing et vente
+include_in_prompt: true

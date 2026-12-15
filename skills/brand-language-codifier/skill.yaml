@@ -1,0 +1,7 @@
+name: brand-language-codifier
+title: Brand Language Codifier
+description: Codifies the brand-level language canon — voice (register, tone spectrum,
+  banned phrases, few-shot examples drawn only from the brand's own published material)
+  and the naming tax (product / feature / tier naming rules, a
+category: Marketing et vente
+include_in_prompt: true

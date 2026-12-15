@@ -1,0 +1,8 @@
+name: brand-kit-single-source-of-truth
+title: Brand Kit — Source unique de vérité
+description: Use when building or auditing a complete usable brand kit (logo variants, palette, typography,
+  tone, spacing, do/don't) that must feed a website, app, ads and social posts from one token file. Not
+  for generating a decorative brand-board image only (use brandkit), not for inventing a logo from scratch
+  without brief (use logo-design), not for brand strategy/positioning.
+category: Marketing et vente
+include_in_prompt: true

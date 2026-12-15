@@ -1,0 +1,5 @@
+name: brief
+title: Brief
+description: Generate contextual briefings for legal work — daily summary, topic research, or incident response.
+category: Business et productivité
+include_in_prompt: true

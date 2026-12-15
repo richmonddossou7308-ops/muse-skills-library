@@ -1,0 +1,6 @@
+name: browser-test
+title: Browser Test
+description: Test a web app from a start URL and a plain-language prompt, and get
+  one verdict table. Read-only unless you confirm a write.
+category: Développement logiciel
+include_in_prompt: true

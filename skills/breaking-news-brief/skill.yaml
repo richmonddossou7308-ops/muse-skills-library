@@ -1,0 +1,7 @@
+name: breaking-news-brief
+title: Breaking News Brief
+description: 'Generate a breaking news action plan: initial report structure, verification
+  checklist, source priority list, update cadence, and editorial guardrails — for
+  newsrooms responding to developing stories.'
+category: Business et productivité
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: bruno
+title: Bruno — client API open source (alternative Postman)
+description: Tests and debugs APIs with Bruno, the open-source API client that keeps collections as plain files in a Git repository. Use when a user asks to create API requests, organize collections, write test scripts, use environments and variables, run a collection from the terminal or CI with the bru CLI, or collaborate on API workflows stored in Git.
+category: Développement logiciel
+include_in_prompt: true

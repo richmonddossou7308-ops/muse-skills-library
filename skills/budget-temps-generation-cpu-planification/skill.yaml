@@ -1,0 +1,5 @@
+name: budget-temps-generation-cpu-planification
+title: "Budget temps génération CPU : planifier une série sans mentir"
+description: "Use when planning how many local CPU generations fit a deadline, extrapolating from a measured per-image time with failure margin. Not for hosted queue estimation."
+category: Business et productivité
+include_in_prompt: true

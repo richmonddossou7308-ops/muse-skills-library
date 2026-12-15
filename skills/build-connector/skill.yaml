@@ -1,0 +1,5 @@
+name: build-connector
+title: Build Connector
+description: "Gets Claude talking to a tool nobody built an official connector for. Works out what the system is, checks the Claude connector directory for an existing connector first, and when there isn't one connects the tool throug"
+category: Développement logiciel
+include_in_prompt: true

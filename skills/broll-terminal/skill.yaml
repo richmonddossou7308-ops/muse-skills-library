@@ -1,0 +1,13 @@
+name: broll-terminal
+title: Broll Terminal
+description: Turn a declarative session JSON into a short, realistic animated-terminal
+  B-roll clip for technical reels — commands typed with human jitter (variable per-key
+  delay, the odd typo+backspace), output that streams in with spinners and ANSI colors,
+  a macOS/Warp-style window, themed and high-DPI. Renders deterministically with HTML/CSS
+  + Playwright (frame-exact, reproducible) and NEVER executes a real shell. Optionally
+  composites the talking avatar in a PiP corner (the "base + avatar overlay" architecture).
+  Use when you want B-roll of terminal commands, a CLI demo, code/agent commands shown
+  on screen, or animated proof footage of a tool/pipeline running, to overlay under
+  narration in a short video.
+category: Vidéo et cinéma
+include_in_prompt: true

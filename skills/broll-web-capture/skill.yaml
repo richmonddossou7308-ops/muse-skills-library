@@ -1,0 +1,13 @@
+name: broll-web-capture
+title: Broll Web Capture
+description: Turn a website or a GitHub repo into a short, polished B-roll clip for
+  technical reels — a high-DPI Playwright capture animated with Ken Burns zoom/pan,
+  a vertical scroll-reveal, or a spotlight push-in, framed on the target aspect (9:16
+  etc.) with a blurred-fill background. A github preset captures repo money-shots
+  (landing/README/contribution graph) with a live animated star counter pulled from
+  the GitHub API. Optionally composites the talking avatar in a PiP corner (the "base
+  + avatar overlay" architecture). Use when you want B-roll showing a website, landing
+  page, product page, or GitHub repository, a screen capture with zoom-in of a repo/site,
+  or animated proof footage to overlay under narration in a short video.
+category: Vidéo et cinéma
+include_in_prompt: true

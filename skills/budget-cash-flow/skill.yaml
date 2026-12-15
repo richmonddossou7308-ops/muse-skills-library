@@ -1,0 +1,5 @@
+name: budget-cash-flow
+title: Budget Cash Flow
+description: SME budget versus actual by category and period with variance, percentage used, linked expenses and a monthly cash in/out view. Use when a small business asks whether it is on budget, where cash went, or wants a simple monthly budget tracker. Not for household budgets (use personal-budget-planner), payroll calculation or tax filing.
+category: Business et productivité
+include_in_prompt: true

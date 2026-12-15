@@ -1,0 +1,5 @@
+name: build-dashboard
+title: Build Dashboard
+description: Build an interactive self-contained HTML dashboard with charts, filters and tables.
+category: Données et analyse
+include_in_prompt: true

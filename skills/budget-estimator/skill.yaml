@@ -1,0 +1,7 @@
+name: budget-estimator
+title: Budget Estimator
+description: Generates a structured production budget estimate for a specific project
+  element or an entire short-form production, broken down by standard industry cost
+  categories.
+category: Business et productivité
+include_in_prompt: true

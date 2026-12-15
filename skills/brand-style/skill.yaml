@@ -1,0 +1,5 @@
+name: brand-style
+title: Brand Style
+description: "Sets and updates the owner's brand look and output preferences, which every page and document the plugin produces then follows automatically. Captures the brand from a pasted website link or a plain-words description — n"
+category: Marketing et vente
+include_in_prompt: true

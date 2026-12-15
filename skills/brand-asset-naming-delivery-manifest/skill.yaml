@@ -1,0 +1,8 @@
+name: brand-asset-naming-delivery-manifest
+title: Assets marque — nommage, livraison, manifeste
+description: 'Use when packaging and delivering a brand asset set: naming convention, folder structure
+  by usage, formats/sizes matrix, manifest with checksums and usage notes so anyone can find the right
+  file. Not for creating the assets themselves, not for cloud storage/account setup, not for licensing
+  contracts.'
+category: Marketing et vente
+include_in_prompt: true

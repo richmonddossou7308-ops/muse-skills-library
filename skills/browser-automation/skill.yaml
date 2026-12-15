@@ -1,0 +1,5 @@
+name: browser-automation
+title: "Browser Automation"
+description: "Automate web browser interactions, scraping, testing, and workflow automation with Puppeteer/Playwright"
+category: Développement logiciel
+include_in_prompt: true

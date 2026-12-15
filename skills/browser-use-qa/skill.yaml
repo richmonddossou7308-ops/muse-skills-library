@@ -1,0 +1,7 @@
+name: browser-use-qa
+title: Browser Use Qa
+description: QA-test a website or web app and return a 1-5 quality score (5 = flawless,
+  1 = broken) with evidence. Use when the user wants to test, QA, evaluate, score,
+  or "check how good" a site, page, flow, or app — including a loc
+category: Développement logiciel
+include_in_prompt: true

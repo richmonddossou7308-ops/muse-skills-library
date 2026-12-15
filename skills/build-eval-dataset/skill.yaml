@@ -1,0 +1,8 @@
+name: build-eval-dataset
+title: Build Eval Dataset
+description: Build a good evaluation dataset for an LLM/agent app — representative, layered (smoke/core/regression),
+  with clear success definitions. Use when the user says "make an eval set", "what should I test my LLM
+  on", "I don't have test data for my prompt", "build a golden dataset", or before setting up evals. Not
+  for scoring outputs with a judge (use llm-as-judge) or measuring end-to-end agent completion (use measure-agent-task-success).
+category: Données et analyse
+include_in_prompt: true

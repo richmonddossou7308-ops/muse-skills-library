@@ -1,0 +1,5 @@
+name: budget-planner
+title: Budget Planner
+description: Use this skill when you need to build, review, or refine personal or business budgets — triggered by phrases like 'help me budget', 'create a spending plan', 'where is my money going', or 'plan my finances'. Not for tax filing, investment portfolio management, or legal financial advice.
+category: Business et productivité
+include_in_prompt: true

@@ -1,0 +1,8 @@
+name: browser-use-cloud
+title: Browser Use Cloud Reference
+description: Documentation reference for using Browser Use Cloud — the hosted API
+  and SDK for browser automation. Use this skill whenever the user needs help with
+  the Cloud REST API (v2, v3, or v4), browser-use-sdk (Python or TypeScript), X-Browser-Use-API-Key
+  authentication, cloud sessions, browser profiles, pr
+category: Développement logiciel
+include_in_prompt: true

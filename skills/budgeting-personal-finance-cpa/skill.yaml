@@ -1,0 +1,5 @@
+name: budgeting-personal-finance-cpa
+title: Budgeting and Personal Finance (CPA-style)
+description: 'Analyze, clean, classify and forecast personal or household finances from CSV/Excel/statement exports: budgets, cash flow, debt snowball/avalanche, sinking funds, emergency fund, net worth, duplicate review, workbook dashboards. Use when asked to categorize transactions, compare budget vs actual, or model irregular income. Not for business accounting, tax return preparation, or personalized investment advice.'
+category: Business et productivité
+include_in_prompt: true

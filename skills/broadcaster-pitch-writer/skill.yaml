@@ -1,0 +1,7 @@
+name: broadcaster-pitch-writer
+title: Broadcaster Pitch Writer
+description: Writes a structured broadcaster pitch document for a documentary or series,
+  covering logline, target audience, editorial angle, comparable titles, production
+  approach, and financing status.
+category: Business et productivité
+include_in_prompt: true

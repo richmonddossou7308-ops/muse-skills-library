@@ -1,0 +1,7 @@
+name: budget-pacing-monitor
+title: Budget Pacing Monitor
+description: Reads an in-flight campaign's spend against its intended target curve
+  and returns a pacing verdict (On-track / Ahead / Behind / Stalled), the learning-phase
+  status, an over/under-delivery call, and a reallocation trigger
+category: Business et productivité
+include_in_prompt: true

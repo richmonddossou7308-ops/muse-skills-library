@@ -1,0 +1,5 @@
+name: browserless-automation
+title: Browserless Automation
+description: "Automate Browserless tasks via Rube MCP (Composio). Always search tools first for current schemas."
+category: Développement logiciel
+include_in_prompt: true

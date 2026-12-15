@@ -1,0 +1,5 @@
+name: brand-animation
+title: Brand Animation
+description: Logo and brand identity animation patterns. Use when creating logo reveals, brand transitions, animated lockups, or defining motion style guides for brand consistency. Part of soilmass motion-design-agent token system; tokens/ files not bundled. Adapt to 720p video, no watermark.
+category: Motion design et animation
+include_in_prompt: true

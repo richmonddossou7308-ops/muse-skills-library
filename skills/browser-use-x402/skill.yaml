@@ -1,0 +1,7 @@
+name: browser-use-x402
+title: Browser Use X402
+description: Set up Browser Use Cloud payments with x402 — pay per request from a
+  crypto wallet (USDC on Base mainnet), no signup or API key. Two setups it works
+  out up front — "just use it" (set up a wallet so you or Claude Code can
+category: Développement logiciel
+include_in_prompt: true

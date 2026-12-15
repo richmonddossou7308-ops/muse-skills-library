@@ -1,0 +1,5 @@
+name: brainstorming
+title: Brainstorming — Skill
+description: This skill is for finding out what they actually want, and why, before anything gets built.
+category: Développement logiciel
+include_in_prompt: true

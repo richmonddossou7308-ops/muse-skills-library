@@ -1,0 +1,5 @@
+name: brand-answer-monitoring
+title: Brand Answer Monitoring
+description: Tracks on a fixed schedule what ChatGPT, Perplexity, Gemini, Claude
+category: Marketing et vente
+include_in_prompt: true

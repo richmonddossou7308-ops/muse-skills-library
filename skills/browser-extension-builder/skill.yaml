@@ -1,0 +1,9 @@
+name: browser-extension-builder
+title: Browser Extension Builder
+description: 'Expert in building browser extensions that solve real problems - Chrome,
+  Firefox, and cross-browser extensions. Covers extension architecture, manifest v3,
+  content scripts, popup UIs, monetization strategies, and Chrome Web Store publishing.
+  Use when: browser extension, chrome extension, firefox addon, extension, manifest
+  v3.'
+category: Développement logiciel
+include_in_prompt: true

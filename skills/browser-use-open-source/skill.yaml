@@ -1,0 +1,8 @@
+name: browser-use-open-source
+title: Browser Use 1.0 library
+description: Reference for writing Python code against the browser-use 1.0 open-source
+  library (Agent, Browser, Tools, models, sensitive data, results). Use it whenever
+  the user writes code that imports from browser_use, asks about Agent or Browser
+  options, supported models, custom tools, or migrating from brows
+category: Développement logiciel
+include_in_prompt: true

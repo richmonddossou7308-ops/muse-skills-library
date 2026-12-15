@@ -1,0 +1,15 @@
+name: broll-cursor
+title: Broll Cursor
+description: Turn a declarative session JSON into a short, realistic animated IDE
+  agent-chat B-roll clip (a Cursor-style "Agent" panel) for technical reels — a user
+  prompt typed with human jitter into the composer, then a streaming assistant turn
+  with tool-call rows (skills) that spin then resolve with a check, in a themed high-DPI
+  window. Renders deterministically with HTML/CSS + Playwright (frame-exact, reproducible)
+  and NEVER runs a real agent or shell. Optionally composites the talking avatar in
+  a PiP corner (the "base + avatar overlay" architecture). Use when you want B-roll
+  of an AI coding agent / Cursor chat, an agent prompt + streamed skill/tool calls
+  shown on screen, or "the request that built this" proof footage, to overlay under
+  narration in a short video. Sibling of broll-terminal (shell) — use this one for
+  IDE/agent-chat, that one for a command line.
+category: Vidéo et cinéma
+include_in_prompt: true

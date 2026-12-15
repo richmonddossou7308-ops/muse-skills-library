@@ -1,0 +1,5 @@
+name: browserstack-migration-skill
+title: Browserstack Migration Skill
+description: BrowserStack to TestMu AI migration
+category: Développement logiciel
+include_in_prompt: true
