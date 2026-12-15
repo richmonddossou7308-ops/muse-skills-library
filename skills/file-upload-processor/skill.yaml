@@ -1,0 +1,9 @@
+name: file-upload-processor
+title: File Upload Processor
+description: 'Build secure file upload functionality for a web application: upload endpoints, multipart
+  and presigned uploads, magic-byte file validation, size limits, cloud storage integration (S3, GCS,
+  R2) and upload status tracking. Use when the user mentions file upload, image upload, upload endpoint,
+  multipart upload, presigned URL, S3 upload, file validation, or accepting user files. For bucket setup
+  in depth see s3-storage.'
+category: Design et image
+include_in_prompt: true

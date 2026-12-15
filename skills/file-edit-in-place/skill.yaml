@@ -1,0 +1,7 @@
+name: file-edit-in-place
+title: file-edit-in-place
+description: Use when the user names a local file and explicitly asks to clean, rewrite,
+  humanize, or remove AI-writing patterns in that file itself, with minimal targeted
+  edits and post-edit verification.
+category: Recherche et écriture
+include_in_prompt: true

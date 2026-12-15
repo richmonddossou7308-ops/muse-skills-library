@@ -1,0 +1,5 @@
+name: find-movie-clips
+title: find-movie-clips
+description: Finds the video clip of a movie or TV scene and turns it into one clean reference take for an AI remake, a parody, an edit or a motion-control run.
+category: Vidéo et cinéma
+include_in_prompt: true

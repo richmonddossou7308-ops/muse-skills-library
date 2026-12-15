@@ -1,0 +1,5 @@
+name: film-director
+title: "Film Director"
+description: "AI film director for scene blocking, shot composition, coverage patterns and visual storytelling, with shot-type and image-prompt references and scene/shot-list templates. Use when directing, blocking or designing coverage for a scene. Not for lighting execution (use creator-cinematographer) or screenwriting."
+category: Vidéo et cinéma
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: film-breakdown
+title: Film Breakdown
+description: Measure a film someone hands you (cuts, contact sheets, motion energy, beat grid, colours) and compare a recreation against it frame by frame. Use for 'recreate this', 'make one like this', 'what makes this work', 'match this pacing' or 'time it to this track'. Not for shipping the reference's frames or copy, or directing an original film (use motion-direction).
+category: Vidéo et cinéma
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: figma-fix-variable-bindings
+title: Figma Fix Variable Bindings
+description: "Fix detached or missing variable bindings in Figma for typography, padding and spacing, corner radii, and solid fill and stroke colors. Trigger on detached styles, deleted variables, broken bindings, wrong fonts, or hardcoded padding, spacing, radius, or colors. Scan, report, and rebind only after approval."
+category: Design et image
+include_in_prompt: true

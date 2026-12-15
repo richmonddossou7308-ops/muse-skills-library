@@ -1,0 +1,5 @@
+name: figma-plugin-api-rules
+title: Figma Plugin API Rules
+description: "Mandatory prerequisite before any programmatic Figma write. Field-tested pitfalls and patterns for the Figma Plugin API covering nodes, auto-layout, components, instances, text, variables, modes, connectors, annotations, FigJam, and the MCP tool layer, with verification recipes for silent failures. Do not load for tasks that do not touch Figma."
+category: Design et image
+include_in_prompt: true

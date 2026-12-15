@@ -1,0 +1,10 @@
+name: firebase-firestore
+title: Firebase Firestore
+description: Sets up, manages, queries, and configures Cloud Firestore databases (Standard/Enterprise
+  edition), including data modeling, security rules, indexes, and SDK integrations
+  (Web, Admin, Python, iOS, Android, Flutter). Use when adding or migrating app databases,
+  creating/listing Firestore databases, defining data models/indexes, writing SDK
+  queries, or integrating Firestore SDKs. For authoring or modifying Firestore Security
+  Rules (firestore.rules), delegate to the firestore-rules-author…
+category: Développement logiciel
+include_in_prompt: true

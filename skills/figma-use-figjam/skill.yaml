@@ -1,0 +1,5 @@
+name: figma-use-figjam
+title: Figma Use Figjam
+description: Use this skill to create, edit, or inspect a FigJam board. It covers working with board content, managing pages, and adding, replacing, or generating images and vectors. Load it alongside `figma-use` when calling `use_figma` in FigJam.
+category: Design et image
+include_in_prompt: true

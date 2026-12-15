@@ -1,0 +1,7 @@
+name: financial-router
+title: Financial Router
+description: 'Routes finance: Bigdata/RavenPack, US fundamentals/yfinance, A-share
+  news/policy, sector Top N/公告, Gangtise/岗底斯 setup. Reads one bundled specialist.
+  Pharma reporting and general argument review keep their own direct entr'
+category: Business et productivité
+include_in_prompt: true

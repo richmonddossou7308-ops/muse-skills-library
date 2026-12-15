@@ -1,0 +1,5 @@
+name: figma-use-slides
+title: Figma Use Slides
+description: Use this skill to create, edit, or inspect a Figma Slides deck. It covers building decks from scratch or from existing Design frames, adding and organizing slides, writing speaker notes, generating artwork, and fixing slide layouts. Load it alongside `figma-use` when calling `use_figma` in Slides.
+category: Design et image
+include_in_prompt: true

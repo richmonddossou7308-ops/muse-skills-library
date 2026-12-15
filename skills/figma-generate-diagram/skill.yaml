@@ -1,0 +1,5 @@
+name: figma-generate-diagram
+title: Figma Generate Diagram
+description: MANDATORY prerequisite — load this skill BEFORE every `generate_diagram` tool call. NEVER call `generate_diagram` directly without loading this skill first. Trigger whenever the user asks to create, generate, draw, render, sketch, or build a diagram — flowchart, architecture diagram, sequence dia...
+category: Design et image
+include_in_prompt: true

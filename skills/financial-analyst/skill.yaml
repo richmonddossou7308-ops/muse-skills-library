@@ -1,0 +1,5 @@
+name: financial-analyst
+title: financial-analyst
+description: Analyze financial statements, value a company with a DCF, explain budget variance, build rolling forecasts. Use whenever the user asks what a business is worth or why spend missed budget. Not for bookkeeping, tax filing, or personal finance.
+category: Business et productivité
+include_in_prompt: true

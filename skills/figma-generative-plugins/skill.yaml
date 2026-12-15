@@ -1,0 +1,7 @@
+name: figma-generative-plugins
+title: Figma Generative Plugins
+description: '**MANDATORY prerequisite** — load this skill before calling `create_generative_plugin`
+  or `update_generative_plugin`. Use when the user asks to create, author, change,
+  fix, or extend a reusable generative Figma plugin.'
+category: Design et image
+include_in_prompt: true

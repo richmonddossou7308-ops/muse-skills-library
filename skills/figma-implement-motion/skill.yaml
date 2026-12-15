@@ -1,0 +1,5 @@
+name: figma-implement-motion
+title: Figma Implement Motion
+description: Translates Figma motion and animations into production-ready application code. Use when implementing animation/motion from a Figma design — user mentions "implement this motion", "add animation from Figma", "animate this component", provides a Figma URL whose node is animated, or when `get_design...
+category: Motion design et animation
+include_in_prompt: true

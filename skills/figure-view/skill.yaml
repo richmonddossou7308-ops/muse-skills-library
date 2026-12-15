@@ -1,0 +1,8 @@
+name: figure-view
+title: Figure View
+description: 'Use when an agent produces or hands over a diagram, chart, screenshot
+  or other image file: render HTML, SVG, PNG, JPG, GIF or WebP figures to a PNG the
+  agent can look at before claiming the figure is right, deliver figures as file://
+  links with browser zoom controls instead of inline previews that c'
+category: Motion design et animation
+include_in_prompt: true

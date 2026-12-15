@@ -1,0 +1,7 @@
+name: firebase-app-platform
+title: Firebase App Platform
+description: Build and operate apps on Firebase using Auth, Firestore, Cloud Functions,
+  and Hosting. Use when building mobile/web backends with managed services, real-time
+  data sync, or serverless APIs.
+category: Développement logiciel
+include_in_prompt: true

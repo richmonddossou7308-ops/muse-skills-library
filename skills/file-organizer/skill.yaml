@@ -1,0 +1,5 @@
+name: file-organizer
+title: File Organizer
+description: Intelligently organizes your files and folders across your computer by understanding context, finding duplicates, suggesting better structures, and automating cleanup tasks.
+category: Divers
+include_in_prompt: true

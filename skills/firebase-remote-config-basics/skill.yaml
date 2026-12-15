@@ -1,0 +1,9 @@
+name: firebase-remote-config-basics
+title: Firebase Remote Config Basics
+description: Manages Firebase Remote Config templates, feature flags, loading strategies,
+  and SDKs (Android, iOS). Use when downloading/deploying remoteconfig JSON templates,
+  managing version history/feature flags, setting in-app defaults, fetchAndActivate(),
+  real-time listeners, or SDK setup. Don't use for Firebase Hosting, Auth, Firestore,
+  Data Connect, Crashlytics, or App Hosting.
+category: Développement logiciel
+include_in_prompt: true

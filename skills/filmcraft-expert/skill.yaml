@@ -1,0 +1,5 @@
+name: filmcraft-expert
+title: Filmcraft Expert
+description: 'Premiere Pro-grade video editing in FilmCraft, the ArtCraft editor driven over MCP (mcp__filmcraft__* tools: command_list, command_run, command_batch, doc_inspect, sequence_inspect, render_frame, media_import). Use whenever working with FilmCraft or editing any video: rough and fine cuts, ripple/roll/slip/slide trims, 9:16 reels/TikTok/Shorts from 16:9, captions and titles, transitions, keyframes, speed and time remapping, Lumetri color, LUTs and scopes, chroma key, audio mixing, LUFS loudness and ducking, multicam, proxies, export for social, web or a ProRes/DNxHR master, and project archiving. Includes a verified Premiere-to-FilmCraft command map, QC checklists, and hand-offs to SoundCraft and EffectCraft." version: 1.0.0 source: "Workflow informed by Adobe Premiere Classroom in a Book 2026 Release (Adobe Press); mappings verified against FilmCraft''s live command catalogue on 2026-11-03. Written independently; no text from the book is reproduced.'
+category: Vidéo et cinéma
+include_in_prompt: true

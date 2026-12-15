@@ -1,0 +1,10 @@
+name: film-lab
+title: Film Lab
+description: Emulate real motion-picture and still film on photos and video (negative stock + print stock
+  + format), with physically motivated tone curves, layer crosstalk, halation, bloom and density-domain
+  grain, and export the colour as a .cube LUT. Use when the user wants a film-stock look (Vision3, Portra,
+  CineStill, Eterna), halation/grain, or a .cube LUT exported from a negative+print emulation. Not for
+  general grading direction (color-grading-finishing) or checking a grade (grade-critic). Needs numpy,
+  Pillow, opencv-python-headless, ffmpeg; no account.
+category: Vidéo et cinéma
+include_in_prompt: true

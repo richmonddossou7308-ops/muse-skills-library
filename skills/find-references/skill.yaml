@@ -1,0 +1,5 @@
+name: find-references
+title: find-references
+description: Find real, human-made references before anything is made, for AI image, video and music and for video made with code.
+category: Vidéo et cinéma
+include_in_prompt: true

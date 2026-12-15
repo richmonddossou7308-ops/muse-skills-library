@@ -1,0 +1,5 @@
+name: financial-statements
+title: Financial Statements
+description: "Generate financial statements (income statement, balance sheet, cash flow) with period-over-period comparison and variance analysis. Use when preparing a monthly or quarterly P&L, closing the books and need to flag mater"
+category: Business et productivité
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: finance-report
+title: Finance Report
+description: Quarterly / monthly financial report — masthead with KPIs, revenue and
+  burn charts, P&L summary table, top-line highlights, and an outlook paragraph. Use
+  when the brief mentions "financial report", "Q3 report", "MRR revi
+category: Business et productivité
+include_in_prompt: true

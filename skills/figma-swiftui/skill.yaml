@@ -1,0 +1,5 @@
+name: figma-swiftui
+title: Figma Swiftui
+description: SwiftUI ↔ Figma translation. Use whenever the user mentions Swift, SwiftUI, iOS, iPhone, or iPad — in EITHER direction — translating a Figma design into SwiftUI (design → code), or pushing SwiftUI views / screens / tokens back into a Figma file (code → design). Triggers on phrases like 'implement...
+category: Design et image
+include_in_prompt: true

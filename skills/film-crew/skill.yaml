@@ -1,0 +1,7 @@
+name: film-crew
+title: Film Crew
+description: Turn a one-line AI video idea into a shot list and per-shot, model-ready prompts via a film
+  crew (director, DP, gaffer, editor, script supervisor). Also fixes failing video prompts and diagnoses
+  bad clips before a reroll. Works with Wan, LTX, Kling, Veo, Seedance, Hailuo, Runway.
+category: Vidéo et cinéma
+include_in_prompt: true

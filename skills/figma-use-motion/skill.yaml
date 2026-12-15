@@ -1,0 +1,5 @@
+name: figma-use-motion
+title: Figma Use Motion
+description: Motion / animation context for the `use_figma` MCP tool — animating Figma nodes via manual keyframes, animation styles, easing, and timeline duration. Load alongside figma-use whenever a task involves adding, editing, or inspecting animation on a node. Also covers working with custom animation st...
+category: Motion design et animation
+include_in_prompt: true

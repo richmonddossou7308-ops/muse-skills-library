@@ -1,0 +1,7 @@
+name: financial-data-collector
+title: Financial Data Collector
+description: 'Collects real financial data for any US publicly traded company from
+  free public sources (yfinance) and outputs structured JSON for downstream skills
+  (DCF modeling, comps analysis, earnings review): market data, historic'
+category: Business et productivité
+include_in_prompt: true

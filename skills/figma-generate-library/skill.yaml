@@ -1,0 +1,5 @@
+name: figma-generate-library
+title: Figma Generate Library
+description: Build or update a professional-grade design system in Figma from a codebase. Use when the user wants to create variables/tokens, build component libraries, create individual components with proper variant sets and variable bindings, set up theming (light/dark modes), document foundations, or reco...
+category: Design et image
+include_in_prompt: true

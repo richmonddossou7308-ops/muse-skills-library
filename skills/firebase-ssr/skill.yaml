@@ -1,0 +1,10 @@
+name: firebase-ssr
+title: Firebase Ssr
+description: Guides using the Firebase JS SDK in Server-Side Rendering (SSR) environments
+  with per-request isolation, server-to-client serialization, and client state resumption.
+  Use when building SSR routes, loaders, actions, or server components in Next.js,
+  React Router (Framework Mode), Angular SSR, Nuxt, SvelteKit, or other JS server
+  frameworks using initializeServerApp, authIdToken, appCheckToken, onSnapshotResume,
+  or Firebase SQL Connect (formerly known as Firebase Data Connect) subscribe. Don't…
+category: Développement logiciel
+include_in_prompt: true

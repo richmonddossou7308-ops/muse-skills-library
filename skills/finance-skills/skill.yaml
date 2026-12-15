@@ -1,0 +1,7 @@
+name: finance-skills
+title: Finance Skills
+description: 'Pick the right finance skill: ratios, DCF, forecasts (financial-analyst),
+  ARR, churn, CAC, LTV (saas-metrics-coach), month-end-close. Use whenever a finance
+  ask is vague.'
+category: Business et productivité
+include_in_prompt: true

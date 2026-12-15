@@ -1,0 +1,5 @@
+name: finance-ops
+title: Finance Ops
+description: 'Use when you need financial analysis, cost estimation, or scenario modeling from QuickBooks data. CFO briefing generator and cost estimator.'
+category: Business et productivité
+include_in_prompt: true

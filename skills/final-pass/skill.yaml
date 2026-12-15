@@ -1,0 +1,5 @@
+name: final-pass
+title: Final pass
+description: "Check a rendered video before anyone else sees it: format, black or frozen frames, loudness, true peak, and a frame sheet to look at."
+category: Vidéo et cinéma
+include_in_prompt: true

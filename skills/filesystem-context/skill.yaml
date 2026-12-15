@@ -1,0 +1,7 @@
+name: filesystem-context
+title: Filesystem Context
+description: 'This skill should be used when agent work needs file-backed context:
+  durable scratchpads, tool-output offloading, just-in-time discovery, cross-agent
+  handoff files, filesystem memory, or cleanup policies for context…'
+category: IA et agents
+include_in_prompt: true
