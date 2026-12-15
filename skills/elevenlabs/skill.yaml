@@ -1,0 +1,5 @@
+name: elevenlabs
+title: ElevenLabs audio
+description: Generate AI voiceovers, sound effects, and music using ElevenLabs APIs. Use when creating audio content for videos, podcasts, or games (voiceover, narration, dialogue, SFX, background music, voice cloning). Not for editing audio files or for music composition without ElevenLabs.
+category: Musique et audio
+include_in_prompt: true

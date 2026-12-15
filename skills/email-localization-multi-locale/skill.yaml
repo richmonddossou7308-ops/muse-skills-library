@@ -1,0 +1,5 @@
+name: email-localization-multi-locale
+title: Email Localization Multi-Locale
+description: "Multi-locale email templates — MJML + react-email + ICU. Per-locale subject + preheader + body + CTA, locale-aware date/currency, and RTL HTML support. Use when the user asks to localize email templates, translate email, build RTL email, or do transactional email i18n. Not for in-app UI localization or for sending infrastructure itself; sending needs an ESP account/API key."
+category: Business et productivité
+include_in_prompt: true

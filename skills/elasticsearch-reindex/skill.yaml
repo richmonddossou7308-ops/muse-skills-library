@@ -1,0 +1,7 @@
+name: elasticsearch-reindex
+title: Elasticsearch Reindex
+description: 'Guide Elasticsearch reindex for performance: local and remote, slicing,
+  throttling, task API. Use when copying or migrating indices, changing mappings,
+  or transforming during reindex.'
+category: Développement logiciel
+include_in_prompt: true

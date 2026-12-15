@@ -1,0 +1,5 @@
+name: elevenlabs-music-generation
+title: Elevenlabs Music Generation
+description: Generate full songs and instrumental tracks with ElevenLabs Music on 
+category: Musique et audio
+include_in_prompt: true

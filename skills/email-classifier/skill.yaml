@@ -1,0 +1,5 @@
+name: email-classifier
+title: "CLAUDE OFFICE SKILL - Enhanced Metadata v2.0"
+description: "Automatically categorize emails by type, priority, and required action"
+category: Business et productivité
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: email-sending
+title: Email Sending
+description: "Email sending integration. Covers Nodemailer (Node.js), Spring Mail (Java), smtplib (Python). Transactional email services: SendGrid, Amazon SES, Resend. Template engines: MJML, React Email."
+category: Business et productivité
+include_in_prompt: true

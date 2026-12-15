@@ -1,0 +1,5 @@
+name: "elevenlabs-dialogue"
+title: "Elevenlabs Dialogue"
+description: "ElevenLabs multi-speaker dialogue generation - create conversations with different voices in a single audio file via inference.sh CLI."
+category: Musique et audio
+include_in_prompt: true

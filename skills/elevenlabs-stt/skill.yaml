@@ -1,0 +1,5 @@
+name: "elevenlabs-stt"
+title: "Elevenlabs Stt"
+description: "ElevenLabs speech-to-text with Scribe models and forced alignment via inference.sh CLI."
+category: Musique et audio
+include_in_prompt: true

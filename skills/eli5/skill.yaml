@@ -1,0 +1,5 @@
+name: eli5
+title: Explain Like I'm Five
+description: Explain a topic like I'm a 5 year old — a dead-simple picture explainer of how something works, as an HTML artifact with big pictures and few words.
+category: Développement logiciel
+include_in_prompt: true

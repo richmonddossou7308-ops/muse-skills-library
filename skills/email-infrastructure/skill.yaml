@@ -1,0 +1,5 @@
+name: email-infrastructure
+title: Email Infrastructure
+description: "Email deliverability and DNS-based email authentication covering SPF, DKIM, DMARC, MX, PTR, and BIMI records, SMTP relay service configuration (SendGrid, SES, Postmark, Mailgun), self-hosted Postfix relay basics, and deliverability testing."
+category: Business et productivité
+include_in_prompt: true

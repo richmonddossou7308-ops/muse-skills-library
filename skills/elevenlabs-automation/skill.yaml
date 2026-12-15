@@ -1,0 +1,5 @@
+name: elevenlabs-automation
+title: Elevenlabs Automation
+description: "Automate ElevenLabs text-to-speech workflows -- generate speech from text, browse and inspect voices, check subscription limits, list models, stream audio, and retrieve history via the Composio MCP integration."
+category: Musique et audio
+include_in_prompt: true

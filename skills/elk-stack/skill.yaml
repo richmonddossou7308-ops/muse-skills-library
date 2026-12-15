@@ -1,0 +1,7 @@
+name: elk-stack
+title: Elk Stack
+description: Deploy and manage the ELK Stack (Elasticsearch, Logstash, Kibana) for
+  log aggregation and analysis. Configure log pipelines, create visualizations, and
+  implement log-based monitoring. Use when centralizing logs, implemen
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: email-deliverability
+title: Email Deliverability
+description: Make sure email actually reaches inboxes.
+category: Business et productivité
+include_in_prompt: true

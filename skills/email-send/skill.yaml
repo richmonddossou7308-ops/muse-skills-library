@@ -1,0 +1,5 @@
+name: email-send
+title: "Email Send"
+description: "Send email programmatically via SMTP or API — agent + this skill = user gets a working email sender for their app or scripts."
+category: Business et productivité
+include_in_prompt: true

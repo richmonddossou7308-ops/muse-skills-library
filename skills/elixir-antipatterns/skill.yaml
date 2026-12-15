@@ -1,0 +1,7 @@
+name: elixir-antipatterns
+title: elixir-antipatterns
+description: 'Core catalog of 8 critical Elixir/Phoenix anti-patterns covering error
+  handling, separation of concerns, Ecto queries, and testing. Trigger: During Elixir
+  code review, refactoring sessions, or when writing Phoenix/Ecto code.'
+category: Développement logiciel
+include_in_prompt: true

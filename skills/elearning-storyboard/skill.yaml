@@ -1,0 +1,5 @@
+name: elearning-storyboard
+title: eLearning Storyboard
+description: 'Convert SOP/policy/deck/SME notes into a screen-by-screen e-learning storyboard: OST, narration, visuals, interactions, knowledge checks with feedback, developer/accessibility notes, seat-time and tracking spec for Storyline/Rise/Captivate. Use for SOP-to-module storyboards. Not for deciding if e-learning is right (use training-needs-analysis).'
+category: Vidéo et cinéma
+include_in_prompt: true

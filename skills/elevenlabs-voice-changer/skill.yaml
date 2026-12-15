@@ -1,0 +1,5 @@
+name: "elevenlabs-voice-changer"
+title: "Elevenlabs Voice Changer"
+description: "ElevenLabs voice changer - transform any voice to a different voice while preserving speech content and emotion via inference.sh CLI."
+category: Musique et audio
+include_in_prompt: true

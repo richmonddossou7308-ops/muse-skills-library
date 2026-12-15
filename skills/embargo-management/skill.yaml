@@ -1,0 +1,7 @@
+name: embargo-management
+title: Embargo Management
+description: Produces a complete embargo management brief for a specific embargoed
+  announcement, covering embargo terms, distribution protocol, communication templates,
+  breach response protocol, and a pre-lift checklist.
+category: Business et productivité
+include_in_prompt: true

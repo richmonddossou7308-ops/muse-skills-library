@@ -1,0 +1,7 @@
+name: email-sequence
+title: Email Sequence Design
+description: Use for any drip, nurture, onboarding, welcome or re-engagement email
+  sequence to opted-in users, before writing emails. Plans timing, triggers and exits
+  and scores the sequence with sequence_analyzer.py.
+category: Business et productivité
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: "elevenlabs-music"
+title: "Elevenlabs Music"
+description: "ElevenLabs AI music generation - create original music from text prompts via inference.sh CLI."
+category: Musique et audio
+include_in_prompt: true

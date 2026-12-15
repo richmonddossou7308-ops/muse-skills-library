@@ -1,0 +1,5 @@
+name: email-verification
+title: Email Verification
+description: "Verify and clean email lists before campaigns, CRM imports, or platform uploads using syntax, DNS/MX, disposable-domain, role-based, free-provider, and typo-domain checks, with a Python implementation and no API key. Use when cleaning lead/contact lists or checking domain-level deliverability. Not for mailbox-level SMTP existence checks, catch-all detection, or sending email."
+category: Business et productivité
+include_in_prompt: true

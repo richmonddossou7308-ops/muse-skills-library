@@ -1,0 +1,5 @@
+name: elevenlabs-sound-effects
+title: ElevenLabs Sound Effects
+description: Generate AI sound effects from text descriptions with ElevenLabs via the inference.sh belt CLI.
+category: Musique et audio
+include_in_prompt: true

@@ -1,0 +1,8 @@
+name: electrical-engineer
+title: Electrical Engineer Industrial
+description: 'Industrial electrical engineering: power distribution, motor control (DOL, star-delta, soft-start,
+  VFD), PLC/SCADA architecture, protection coordination, IEC/NEC standards, machine safety and EMC. Use
+  for panel/feeder sizing, motor starter specification, short-circuit or coordination questions. Not for
+  PCB-level electronics or PLC code writing (use plc-programming).'
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: email-creative-builder
+title: Email Creative Builder
+description: Writes and iterates a single email creative — subject-line variants +
+  preheader, body copy, one clear CTA, and a plain-text alternate — each message-matched
+  to the destination landing page and traced to approved claim wo
+category: Business et productivité
+include_in_prompt: true

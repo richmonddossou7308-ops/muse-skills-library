@@ -1,0 +1,7 @@
+name: email-template-builder
+title: Email Template Builder
+description: Use when adding or reworking transactional email (React Email templates,
+  Resend, Postmark, SendGrid or SES, preview, i18n, dark mode, deliverability). Builds
+  the template system and provider integration end to end.
+category: Business et productivité
+include_in_prompt: true

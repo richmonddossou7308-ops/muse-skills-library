@@ -1,0 +1,7 @@
+name: email-sequence-designer
+title: Email Sequence Designer
+description: Designs email lifecycle and automation flows plus the program's frequency
+  governance, and scores the SEND N (Nurture / Lifecycle) dimension. It maps each
+  flow's trigger, step timing, branch/exit conditions, and goal, lay
+category: Business et productivité
+include_in_prompt: true

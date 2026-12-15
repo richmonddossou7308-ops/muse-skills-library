@@ -1,0 +1,7 @@
+name: elasticsearch-esql
+title: Elasticsearch Esql
+description: Execute ES|QL (Elasticsearch Query Language) queries, use when the user
+  wants to query Elasticsearch data, analyze logs, aggregate metrics, explore data,
+  or create charts and dashboards from ES|QL results.
+category: Développement logiciel
+include_in_prompt: true

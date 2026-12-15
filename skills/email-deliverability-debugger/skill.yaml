@@ -1,0 +1,5 @@
+name: email-deliverability-debugger
+title: Email Deliverability Debugger
+description: "Diagnoses email deliverability problems for transactional and marketing emails. Checks SPF/DKIM/DMARC alignment, sending IP reputation, email content spam triggers, and bounce patterns. Use when emails land in spam, go missing, or bounce unexpectedly. Trigger words: email spam, deliverability, emails not arriving, bounce rate, spam folder, email reputation, SPF fail, DKIM fail, DMARC, transactional email, SendGrid, Postmark, SES."
+category: Business et productivité
+include_in_prompt: true

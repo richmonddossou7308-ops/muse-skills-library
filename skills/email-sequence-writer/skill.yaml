@@ -1,0 +1,10 @@
+name: email-sequence-writer
+title: Email Sequence Writer
+description: Writes a triggered email sequence (welcome, lead magnet, trial or demo
+  nurture) with subject lines, preview text and body, from a supplied ICP, offer,
+  objections and proof. Use when asked to write a nurture sequence, onboarding emails,
+  a drip campaign or a trial follow-up flow. Not for one-to-one replies or cold outreach
+  to a named person, ad copy (use ad-copy-variant-generator) or turning an article
+  into posts (use content-repurposer).
+category: Business et productivité
+include_in_prompt: true

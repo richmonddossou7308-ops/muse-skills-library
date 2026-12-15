@@ -1,0 +1,8 @@
+name: elixir-idioms
+title: Elixir Idioms
+description: Elixir and OTP idioms - pattern matching, with pipelines, GenServer and
+  supervision tree architecture, fault-tolerant concurrency, and ExUnit testing. Use
+  when developing, refactoring, or reviewing Elixir and Phoenix applications or OTP
+  systems.
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: emails
+title: Emails (séquences automatisées)
+description: "Créer ou améliorer des séquences d'e-mails automatisées : bienvenue, onboarding, nurture et win-back, sans traces d'IA."
+category: Business et productivité
+include_in_prompt: true

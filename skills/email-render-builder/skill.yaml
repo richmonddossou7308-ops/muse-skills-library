@@ -1,0 +1,7 @@
+name: email-render-builder
+title: Email Render Builder
+description: Builds and QAs the coded HTML for a single email — a responsive table-based
+  layout, a dark-mode + accessibility pass, a client-render matrix, image-block fallbacks
+  with bulletproof CTAs, and a plain-text-parity check. Th
+category: Business et productivité
+include_in_prompt: true

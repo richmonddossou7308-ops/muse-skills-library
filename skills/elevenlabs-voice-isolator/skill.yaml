@@ -1,0 +1,5 @@
+name: "elevenlabs-voice-isolator"
+title: "Elevenlabs Voice Isolator"
+description: "ElevenLabs voice isolator - remove background noise and isolate vocals from audio via inference.sh CLI."
+category: Musique et audio
+include_in_prompt: true

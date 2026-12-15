@@ -1,0 +1,7 @@
+name: em-dash
+title: Em Dash
+description: 'description: ''Expert on the history, origin, and correct use of the
+  em dash. Use when writing or reviewing code, comments, or data files to avoid em
+  and en dashes, defaulting to never using them and replacing any found w'
+category: Développement logiciel
+include_in_prompt: true
