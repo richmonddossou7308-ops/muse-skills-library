@@ -1,0 +1,43 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "KubegapReadOnly",
+      "Effect": "Allow",
+      "Action": [
+        "sts:GetCallerIdentity",
+        "eks:Describe*", "eks:List*",
+        "ec2:Describe*",
+        "elasticloadbalancing:Describe*",
+        "cloudwatch:GetMetricData",
+        "logs:DescribeLogGroups", "logs:StartQuery", "logs:GetQueryResults", "logs:StopQuery",
+        "ssm:DescribeInstanceInformation", "ssm:GetCommandInvocation", "ssm:DescribeDocument",
+        "acm:ListCertificates",
+        "servicequotas:ListServiceQuotas",
+        "dlm:GetLifecyclePolicies",
+        "backup:ListBackupPlans",
+        "ecr:DescribeRepositories", "ecr:DescribeImages", "ecr:DescribeRegistry", "ecr:DescribePullThroughCacheRules", "ecr:GetLifecyclePolicy", "ecr:GetRegistryScanningConfiguration",
+        "ce:GetCostAndUsage",
+        "pricing:GetProducts"
+      ],
+      "Resource": "*"
+    },
+    {
+      "Sid": "KubegapNodeReadDocumentOnly",
+      "Effect": "Allow",
+      "Action": ["ssm:SendCommand"],
+      "Resource": "arn:aws:ssm:*:<ACCOUNT_ID>:document/kubegap-node-read"
+    },
+    {
+      "Sid": "KubegapNodeReadThisClusterOnly",
+      "Effect": "Allow",
+      "Action": ["ssm:SendCommand"],
+      "Resource": "arn:aws:ec2:*:*:instance/*",
+      "Condition": {
+        "StringEquals": {
+          "ssm:resourceTag/kubernetes.io/cluster/<CLUSTER_NAME>": "owned"
+        }
+      }
+    }
+  ]
+}

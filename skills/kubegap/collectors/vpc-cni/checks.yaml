@@ -1,0 +1,1155 @@
+# VPC CNI (aws-node) checks. summary.vpccni — lib/summaries/vpccni.py. Network policy enforcement and add-on versions are covered by the core security and eks-platform checks.
+- id: vpccni.node-ip-exhaustion
+  name: Node pod IPs near the limit of its instance type
+  area: traffic
+  needs: [node-os]
+  type: summary
+  each: vpccni.nodes
+  rule:
+    needs: "item['ip_usage_ratio'] is not None"
+    needs_reason: "pod IP usage not read (no ipamd metrics and the instance type's limits not read: ec2:DescribeInstanceTypes)"
+    expr: "(item['ip_usage_ratio'] or 0) >= 0.9"
+    warn_expr: "(item['ip_usage_ratio'] or 0) >= 0.75 or (item['ip_headroom'] is not None and item['ip_headroom'] <= 4)"
+  target: "item['node']"
+  evidence: "f\"node {item['node']} ({item['instance_type']}, pool {item['pool']}): pod IPs {item['ip_used']}/{item['ip_max']} ({item['ip_usage_ratio']}), ENI {item['metrics'].get('eni_allocated')}/{item['metrics'].get('eni_max')} (at limit {item['eni_at_max']}), 'no available IP' events {item['no_available_ip_events']}, max-pods {item['max_pods']}, prod pods {item['prod_pods']}. prefix delegation {item['prefix_delegation']}\""
+  severity_default: high
+  symptom_linked: true
+  why: >
+    VPC CNI gives each pod a VPC IP as a secondary IP on an ENI. The instance type decides how many IPs a node can hold (ENIs x (IPv4 per ENI - 1)). Once they are used up, new pods stall in ContainerCreating with "failed to assign an IP address" — the most common EKS trap.
+    `no_available_ip_events` is how many times ipamd answered "no IP to give" since the process started, the start-up race of a new node included; whether a recent answer was a shortage is `vpccni.no-available-ip`, which places them with ipamd's log. ENIs attached up to the limit (eni_at_max) is normal with WARM_ENI_TARGET=1, so it is not a judgement axis — 4 or fewer remaining IPs (ip_headroom) or 75% usage is warn. max-pods exceeding the IP limit by 2 is normal: that is the hostNetwork pods' share.
+  measured: >
+    Measured on a 7-node EKS cluster: an r8gd.xlarge node at ENI 4/4 and IP 42/56 had 4 'no available IP' events. Its max-pods was 58 while IPs stop at 56, so kubelet sees room and the CNI refuses.
+  cases:
+    - { who: Neon 2025, url: https://neon.com/blog/aws-cni-lessons-from-a-production-outage }
+    - { who: Adevinta 2024, url: https://adevinta.com/techblog/how-we-avoided-an-outage-caused-by-running-out-of-ips-in-eks/ }
+    - { who: UK Ministry of Justice 2023, url: https://runbooks.cloud-platform.service.justice.gov.uk/incidents/2023-07-21-vpc-cni-not-allocating-ip-addresses.html }
+  suggest: "(1) prefix delegation (ENABLE_PREFIX_DELEGATION=true, /28 prefixes give 16x the IPs) — works immediately on nitro instances. (2) Or spread pods across nodes (topologySpread) and tune the Karpenter consolidation that packs them onto one large node. (3) Set max-pods below the IP limit."
+  verify:
+    - "on the node: curl -s localhost:61678/metrics | grep -E 'awscni_(assigned_ip_addresses|total_ip_addresses|eni_max|no_available_ip_addresses)'"
+    - "kubectl get events -A --field-selector reason=FailedCreatePodSandBox | grep -i 'assign'"
+  platforms: [eks]
+  test:
+    cases:
+      - expect: "skip"
+        item:
+          node: "ip-10-0-1-139.us-east-1.compute.internal"
+          ip_usage_ratio: null
+          ip_headroom: null
+      - expect: "warn"
+        item:
+          node: "ip-10-0-1-139.us-east-1.compute.internal"
+          instance_type: "r8gd.xlarge"
+          pool: "default"
+          max_eni: null
+          ipv4_per_eni: null
+          ip_capacity_calc: null
+          max_pods: 58
+          pods_with_ip: 42
+          prod_pods: 27
+          metrics:
+            available: true
+            assigned: 42
+            total: 56
+            eni_allocated: 4
+            eni_max: 4
+            ip_max: 56
+            prefixes: 0
+            no_available_ip_events: 4
+            force_removed_enis: 0
+            force_removed_ips: 0
+            ec2_api_errors: 0
+            ec2_api_errors_by_api: {}
+            per_eni:
+              eni-a: 14
+          ip_max: 56
+          ip_used: 42
+          ip_usage_ratio: 0.75
+          eni_at_max: true
+          max_pods_exceeds_ip_capacity: false
+          max_pods_over_ip: 2
+          ip_headroom: null
+          no_available_ip_events: 4
+          ec2_api_errors: 0
+          metrics_available: true
+          prefix_delegation: false
+          hypervisor: null
+      - expect: "fail"
+        item:
+          node: "ip-10-0-1-139.us-east-1.compute.internal"
+          instance_type: "r8gd.xlarge"
+          pool: "default"
+          max_eni: null
+          ipv4_per_eni: null
+          ip_capacity_calc: null
+          max_pods: 58
+          pods_with_ip: 42
+          prod_pods: 27
+          metrics:
+            available: true
+            assigned: 52
+            total: 56
+            eni_allocated: 4
+            eni_max: 4
+            ip_max: 56
+            prefixes: 0
+            no_available_ip_events: 0
+            force_removed_enis: 0
+            force_removed_ips: 0
+            ec2_api_errors: 0
+            ec2_api_errors_by_api: {}
+            per_eni:
+              eni-a: 14
+          ip_max: 56
+          ip_used: 52
+          ip_usage_ratio: 0.929
+          eni_at_max: true
+          max_pods_exceeds_ip_capacity: false
+          max_pods_over_ip: 2
+          ip_headroom: null
+          no_available_ip_events: 0
+          ec2_api_errors: 0
+          metrics_available: true
+          prefix_delegation: false
+          hypervisor: null
+      - expect: "warn"
+        item:
+          node: "ip-10-0-1-139.us-east-1.compute.internal"
+          instance_type: "r8gd.xlarge"
+          pool: "default"
+          max_eni: null
+          ipv4_per_eni: null
+          ip_capacity_calc: null
+          max_pods: 58
+          pods_with_ip: 42
+          prod_pods: 27
+          metrics:
+            available: true
+            assigned: 42
+            total: 56
+            eni_allocated: 4
+            eni_max: 4
+            ip_max: 56
+            prefixes: 0
+            no_available_ip_events: 0
+            force_removed_enis: 0
+            force_removed_ips: 0
+            ec2_api_errors: 0
+            ec2_api_errors_by_api: {}
+            per_eni:
+              eni-a: 14
+          ip_max: 56
+          ip_used: 43
+          ip_usage_ratio: 0.768
+          eni_at_max: true
+          max_pods_exceeds_ip_capacity: false
+          max_pods_over_ip: 2
+          ip_headroom: null
+          no_available_ip_events: 0
+          ec2_api_errors: 0
+          metrics_available: true
+          prefix_delegation: false
+          hypervisor: null
+      - expect: "warn"
+        item:
+          node: "ip-10-0-1-139.us-east-1.compute.internal"
+          instance_type: "r8gd.xlarge"
+          pool: "default"
+          max_eni: null
+          ipv4_per_eni: null
+          ip_capacity_calc: null
+          max_pods: 58
+          pods_with_ip: 42
+          prod_pods: 27
+          metrics:
+            available: false
+          ip_max: 27
+          ip_used: 22
+          ip_usage_ratio: 0.815
+          eni_at_max: false
+          max_pods_exceeds_ip_capacity: false
+          max_pods_over_ip: 2
+          ip_headroom: null
+          no_available_ip_events: null
+          ec2_api_errors: null
+          metrics_available: false
+          prefix_delegation: false
+          hypervisor: null
+      - expect: "pass"
+        item:
+          node: "ip-10-0-1-139.us-east-1.compute.internal"
+          instance_type: "r8gd.xlarge"
+          pool: "default"
+          max_eni: null
+          ipv4_per_eni: null
+          ip_capacity_calc: null
+          max_pods: 58
+          pods_with_ip: 42
+          prod_pods: 27
+          metrics:
+            available: true
+            assigned: 10
+            total: 56
+            eni_allocated: 2
+            eni_max: 4
+            ip_max: 56
+            prefixes: 0
+            no_available_ip_events: 0
+            force_removed_enis: 0
+            force_removed_ips: 0
+            ec2_api_errors: 0
+            ec2_api_errors_by_api: {}
+            per_eni:
+              eni-a: 14
+          ip_max: 56
+          ip_used: 10
+          ip_usage_ratio: 0.179
+          eni_at_max: false
+          max_pods_exceeds_ip_capacity: false
+          max_pods_over_ip: 2
+          ip_headroom: null
+          no_available_ip_events: 0
+          ec2_api_errors: 0
+          metrics_available: true
+          prefix_delegation: false
+          hypervisor: null
+- id: vpccni.no-available-ip
+  name: ipamd ran out of pod IPs on a node in the last 24 hours
+  area: traffic
+  needs: [node-os]
+  type: summary
+  each: vpccni.nodes
+  rule:
+    needs: "item['ipamd_log_read']"
+    needs_reason: "ipamd log not read (vpc-cni/ipamd-log, or AWS_VPC_K8S_CNI_LOG_FILE moved it)"
+    expr: "(item['no_available_ip_shortage_24h'] or 0) > 0"
+  target: "item['node']"
+  evidence: "f\"node {item['node']} ({item['instance_type']}, pool {item['pool']}): {item['no_available_ip_shortage_24h']} 'no available IP' answers in ipamd's 24 h log after its start-up window (started {item['ipamd_started_at']}), last at {item['no_available_ip_last_shortage']}; counter {item['no_available_ip_events']}; pod IPs {item['ip_used']}/{item['ip_max']} ({item['ip_usage_ratio']}), ENI {item['metrics'].get('eni_allocated')}/{item['metrics'].get('eni_max')}, max-pods {item['max_pods']}\""
+  severity_default: high
+  symptom_linked: true
+  why: >
+    When ipamd has no address left for a pod it logs "DataStore has no available IP/Prefix addresses" and counts it in `awscni_no_available_ip_addresses`; the kubelet retries the
+    pod's sandbox, and while the node stays short the pod sits in ContainerCreating with "failed to assign an IP address". The counter alone cannot say which answers those were:
+    it also counts the start-up race. A new node's pods all ask the moment ipamd is up, the first ENI's addresses run out, and the next ENI's addresses reach ipamd seconds later,
+    so one pod is refused once and gets an address on its retry. This check therefore reads ipamd's own log of the last 24 hours and fails on an answer that came more than 120 s
+    after ipamd started: a node out of addresses keeps answering after that, a start-up race does not. Counts the log does not hold are `vpccni.no-available-ip-unexplained`, low.
+    The companion check `vpccni.node-ip-exhaustion` judges the usage ratio from the API and runs without the node.
+  measured: >
+    Measured on a 7-node EKS cluster: an r8gd.xlarge node at ENI 4/4 and IP 42/56 had 4 'no available IP' events while its usage ratio read 0.75.
+    Measured on a 9-node EKS cluster (VPC CNI v1.19.0, WARM_ENI_TARGET=1): a t8i.small node (3 ENIs x 4 IPv4, 9 pod IPs, max-pods 11, 3 hostNetwork pods) kept the counter at 1
+    for eight days and the former rule failed it as high. Its rotated ipamd log showed the one answer 9.9 s after the aws-node container started, 10 ms before the second
+    ENI's addresses entered the datastore; the same pod got an address 0.5 s later and no FailedCreatePodSandBox event was recorded. The 24-hour log of the audit was empty. (#209)
+  cases:
+    - { who: Neon 2025, url: https://neon.com/blog/aws-cni-lessons-from-a-production-outage }
+    - { who: UK Ministry of Justice 2023, url: https://runbooks.cloud-platform.service.justice.gov.uk/incidents/2023-07-21-vpc-cni-not-allocating-ip-addresses.html }
+  suggest: "Find the pods that stalled (kubectl get events -A --field-selector reason=FailedCreatePodSandBox), then give the node room: prefix delegation (ENABLE_PREFIX_DELEGATION=true) or a max-pods that matches the IP capacity (vpccni.max-pods-exceeds-ip-capacity), and spread the pods that packed onto it."
+  verify:
+    - "on the node: grep 'no available IP' /var/log/aws-routed-eni/ipamd.log | tail"
+    - "kubectl get events -A --field-selector reason=FailedCreatePodSandBox | grep -i 'assign'"
+  platforms: [eks]
+  test:
+    cases:
+      - expect: "skip"
+        item:
+          node: "ip-10-0-1-139.us-east-1.compute.internal"
+          metrics_available: true
+          no_available_ip_events: 4
+          ipamd_log_read: false
+          no_available_ip_shortage_24h: null
+      - expect: "fail"
+        item:
+          node: "ip-10-0-1-139.us-east-1.compute.internal"
+          instance_type: "r8gd.xlarge"
+          pool: "default"
+          max_pods: 58
+          metrics:
+            eni_allocated: 4
+            eni_max: 4
+          ip_max: 56
+          ip_used: 56
+          ip_usage_ratio: 1.0
+          no_available_ip_events: 4
+          metrics_available: true
+          ipamd_started_at: "2026-11-01T03:00:05Z"
+          ipamd_log_read: true
+          no_available_ip_startup_24h: 0
+          no_available_ip_shortage_24h: 4
+          no_available_ip_last_shortage: "2026-11-07T01:12:44.310Z"
+          no_available_ip_unexplained: 0
+      - expect: "pass"
+        item:
+          node: "ip-10-0-1-140.us-east-1.compute.internal"
+          instance_type: "t3.small"
+          pool: "system"
+          max_pods: 11
+          metrics:
+            eni_allocated: 3
+            eni_max: 3
+          ip_max: 9
+          ip_used: 6
+          ip_usage_ratio: 0.667
+          no_available_ip_events: 1
+          metrics_available: true
+          ipamd_started_at: "2026-11-07T00:32:31Z"
+          ipamd_log_read: true
+          no_available_ip_startup_24h: 1
+          no_available_ip_shortage_24h: 0
+          no_available_ip_last_shortage: null
+          no_available_ip_unexplained: 0
+      - expect: "pass"
+        item:
+          node: "ip-10-0-1-140.us-east-1.compute.internal"
+          instance_type: "t3.small"
+          pool: "system"
+          max_pods: 11
+          metrics:
+            eni_allocated: 3
+            eni_max: 3
+          ip_max: 9
+          ip_used: 6
+          ip_usage_ratio: 0.667
+          no_available_ip_events: 1
+          metrics_available: true
+          ipamd_started_at: "2026-10-30T00:32:31Z"
+          ipamd_log_read: true
+          no_available_ip_startup_24h: 0
+          no_available_ip_shortage_24h: 0
+          no_available_ip_last_shortage: null
+          no_available_ip_unexplained: 1
+- id: vpccni.no-available-ip-unexplained
+  name: ipamd counted "no available IP" answers its last 24 hours of log do not hold
+  area: traffic
+  needs: [node-os]
+  type: summary
+  each: vpccni.nodes
+  rule:
+    needs: "item['metrics_available']"
+    needs_reason: "VPC CNI metrics not read (awscni_no_available_ip_addresses)"
+    warn_expr: "(item['no_available_ip_unexplained'] or 0) > 0 and not item['no_available_ip_shortage_24h']"
+  target: "item['node']"
+  evidence: "_no_ip_unexplained_text(item)"
+  severity_default: low
+  symptom_linked: false
+  why: >
+    `awscni_no_available_ip_addresses` counts every "no available IP" answer since ipamd started and carries no time. The answers of the last 24 hours are placed by
+    `vpccni.no-available-ip` from ipamd's log; this check is for the counts that log does not hold, because ipamd has run for longer than a day or its log was not read. They may be
+    the start-up race of the node's first seconds, which every node whose first pods outnumber the first ENI's addresses can hit and which the kubelet's retry resolves, or a shortage
+    that has passed. Nothing recurred in the last 24 hours when the log was read, so this is a note, not a shortage: the evidence says when ipamd started and whether max-pods
+    less the hostNetwork pods fits the node's pod IPs. In IPv6 mode ipamd counts without writing the line, so its counts stay here.
+  measured: >
+    Measured on a 9-node EKS cluster: the t8i.small node of #209, eight days old, counter 1, 24-hour log empty; the one answer was the start-up race (see vpccni.no-available-ip).
+    Pods that can need an IP: max-pods 11 - 3 hostNetwork = 8, against 9 pod IPs.
+  suggest: "Nothing to change while the evidence says the pods fit. To see what the count was: on the node, zgrep 'no available IP' /var/log/aws-routed-eni/ipamd*.log* and compare the times with the aws-node container's start; an answer in its first minute that is followed by an address for the same pod is the start-up race. When the pods do not fit, see vpccni.max-pods-exceeds-ip-capacity."
+  verify:
+    - "on the node: zgrep -h 'no available IP' /var/log/aws-routed-eni/ipamd*.log*"
+    - "kubectl -n kube-system get pod -l k8s-app=aws-node --field-selector spec.nodeName=<node> -o jsonpath='{.items[0].status.containerStatuses[?(@.name==\"aws-node\")].state.running.startedAt}'"
+  platforms: [eks]
+  test:
+    cases:
+      - expect: "skip"
+        item:
+          node: "ip-10-0-1-140.us-east-1.compute.internal"
+          metrics_available: false
+          no_available_ip_events: null
+          no_available_ip_unexplained: null
+      - expect: "warn"
+        item:
+          node: "ip-10-0-1-140.us-east-1.compute.internal"
+          instance_type: "t3.small"
+          pool: "system"
+          max_pods: 11
+          ip_max: 9
+          no_available_ip_events: 1
+          metrics_available: true
+          ipamd_started_at: "2026-10-30T00:32:31Z"
+          ipamd_uptime_hours: 192.3
+          ipamd_log_read: true
+          no_available_ip_startup_24h: 0
+          no_available_ip_shortage_24h: 0
+          no_available_ip_unexplained: 1
+          host_network_pods: 3
+          ip_pods_max: 8
+          ip_pods_max_fits: true
+      - expect: "warn"
+        item:
+          node: "ip-10-0-1-139.us-east-1.compute.internal"
+          instance_type: "r8gd.xlarge"
+          pool: "default"
+          max_pods: 64
+          ip_max: 56
+          no_available_ip_events: 2
+          metrics_available: true
+          ipamd_started_at: "2026-11-06T22:00:05Z"
+          ipamd_uptime_hours: 3.5
+          ipamd_log_read: false
+          no_available_ip_startup_24h: null
+          no_available_ip_shortage_24h: null
+          no_available_ip_unexplained: 2
+          host_network_pods: 4
+          ip_pods_max: 60
+          ip_pods_max_fits: false
+      - expect: "pass"
+        item:
+          node: "ip-10-0-1-140.us-east-1.compute.internal"
+          instance_type: "t3.small"
+          pool: "system"
+          max_pods: 11
+          ip_max: 9
+          no_available_ip_events: 1
+          metrics_available: true
+          ipamd_started_at: "2026-11-07T00:32:31Z"
+          ipamd_uptime_hours: 1.2
+          ipamd_log_read: true
+          no_available_ip_startup_24h: 1
+          no_available_ip_shortage_24h: 0
+          no_available_ip_unexplained: 0
+          host_network_pods: 3
+          ip_pods_max: 8
+          ip_pods_max_fits: true
+      - expect: "pass"
+        item:
+          node: "ip-10-0-1-139.us-east-1.compute.internal"
+          instance_type: "r8gd.xlarge"
+          pool: "default"
+          max_pods: 58
+          ip_max: 56
+          no_available_ip_events: 9
+          metrics_available: true
+          ipamd_started_at: "2026-11-01T03:00:05Z"
+          ipamd_uptime_hours: 142.6
+          ipamd_log_read: true
+          no_available_ip_startup_24h: 0
+          no_available_ip_shortage_24h: 4
+          no_available_ip_unexplained: 5
+          host_network_pods: 2
+          ip_pods_max: 56
+          ip_pods_max_fits: true
+
+- id: vpccni.max-pods-exceeds-ip-capacity
+  name: Node max-pods is larger than the number of IPs the CNI can hand out
+  area: traffic
+  needs: [node-os]
+  type: summary
+  each: vpccni.nodes
+  rule:
+    expr: "item['max_pods_exceeds_ip_capacity'] and item['pods_with_ip'] >= (item['ip_max'] or 0) * 0.5"
+    warn_expr: "item['max_pods_exceeds_ip_capacity']"
+  target: "item['node']"
+  evidence: "f\"node {item['node']} ({item['instance_type']}): max-pods {item['max_pods']} > IP limit {item['ip_max']}+2 (ENI {item['max_eni']} x ({item['ipv4_per_eni']} per ENI - 1), over by {item['max_pods_over_ip']}). pods using an IP now {item['pods_with_ip']}\""
+  severity_default: medium
+  symptom_linked: false
+  why: >
+    kubelet's max-pods is the number of slots the scheduler sees; the CNI's IP limit is what can actually be handed out. If the former is larger, the scheduler sends pods, the CNI refuses, and pods stall in ContainerCreating (a difference equal to the hostNetwork pods that use no IP is fine).
+    The EKS-optimized AMI formula for max-pods is ENI x (IP - 1) + 2. The +2 is for aws-node and kube-proxy, which are hostNetwork and use no IP, and is normal; anything larger means Karpenter set `maxPods` separately, or prefix delegation was turned on and then off.
+  measured: >
+    Measured on an EKS cluster: every node was exactly +2.
+  suggest: "Set kubelet.maxPods in the Karpenter EC2NodeClass to the IP limit (x16 with prefix delegation), or enable prefix delegation to raise the IP limit."
+  verify:
+    - "kubectl get node <node> -o jsonpath='{.status.allocatable.pods}' ; aws ec2 describe-instance-types --instance-types <type> --query 'InstanceTypes[].NetworkInfo.[MaximumNetworkInterfaces,Ipv4AddressesPerInterface]'"
+  platforms: [eks]
+  test:
+    cases:
+      - expect: "fail"
+        item:
+          node: "ip-10-0-1-139.us-east-1.compute.internal"
+          instance_type: "r8gd.xlarge"
+          pool: "default"
+          max_eni: 4
+          ipv4_per_eni: 15
+          ip_capacity_calc: null
+          max_pods: 58
+          pods_with_ip: 42
+          prod_pods: 27
+          metrics:
+            available: false
+          ip_max: 56
+          ip_used: 42
+          ip_usage_ratio: null
+          eni_at_max: false
+          max_pods_exceeds_ip_capacity: true
+          max_pods_over_ip: 6
+          ip_headroom: null
+          no_available_ip_events: null
+          ec2_api_errors: null
+          metrics_available: false
+          prefix_delegation: false
+          hypervisor: null
+      - expect: "warn"
+        item:
+          node: "ip-10-0-1-139.us-east-1.compute.internal"
+          instance_type: "r8gd.xlarge"
+          pool: "default"
+          max_eni: 4
+          ipv4_per_eni: 15
+          ip_capacity_calc: null
+          max_pods: 58
+          pods_with_ip: 10
+          prod_pods: 27
+          metrics:
+            available: false
+          ip_max: 56
+          ip_used: 42
+          ip_usage_ratio: null
+          eni_at_max: false
+          max_pods_exceeds_ip_capacity: true
+          max_pods_over_ip: 6
+          ip_headroom: null
+          no_available_ip_events: null
+          ec2_api_errors: null
+          metrics_available: false
+          prefix_delegation: false
+          hypervisor: null
+      - expect: "pass"
+        item:
+          node: "ip-10-0-1-139.us-east-1.compute.internal"
+          instance_type: "r8gd.xlarge"
+          pool: "default"
+          max_eni: 3
+          ipv4_per_eni: 10
+          ip_capacity_calc: null
+          max_pods: 29
+          pods_with_ip: 15
+          prod_pods: 27
+          metrics:
+            available: false
+          ip_max: 27
+          ip_used: 42
+          ip_usage_ratio: null
+          eni_at_max: false
+          max_pods_exceeds_ip_capacity: false
+          max_pods_over_ip: 2
+          ip_headroom: null
+          no_available_ip_events: null
+          ec2_api_errors: null
+          metrics_available: false
+          prefix_delegation: false
+          hypervisor: null
+- id: vpccni.prefix-delegation-off
+  name: nitro nodes but prefix delegation is off (IP limit is 16x smaller)
+  area: platform
+  needs: [node-os]
+  type: summary
+  each: vpccni.warm.summary
+  cluster_level: true
+  rule:
+    needs: "item.get('capacity_read')"
+    needs_reason: "pod IP usage of no node read (no ipamd metrics and the instance types' limits not read: ec2:DescribeInstanceTypes)"
+    expr: "not item['prefix_delegation'] and item['nitro_nodes'] > 0 and len(item['nodes_ip_shortage_24h']) > 0"
+    warn_expr: "not item['prefix_delegation'] and item['nitro_nodes'] > 0 and len(item['nodes_near_ip_limit']) > 0"
+  target: "'cluster'"
+  evidence: "f\"ENABLE_PREFIX_DELEGATION false, nitro nodes {item['nitro_nodes']}/{item['nodes']}. nodes above 50% IP usage {item['nodes_near_ip_limit']}, nodes that ran out of pod IPs in the last 24 h {item['nodes_ip_shortage_24h']}. warm policy {item['policy']}\""
+  severity_default: medium
+  symptom_linked: false
+  why: >
+    Prefix delegation attaches a /28 prefix (16 IPs) to one ENI secondary IP slot, raising pod IPs per node 16x. On nitro instances (all recent generations) it is a single setting, and the subnet needs contiguous /28 space.
+    If node IPs are more than half used or a node ran out of them in the last 24 hours (`vpccni.no-available-ip`; the start-up race of a new node does not count), this setting is the cheapest fix. Note that it reserves the subnet in /28 units per node, so small subnets (/24) run out faster — read together with subnet free IPs (vpccni.subnet-ips-low).
+  cases:
+    - { who: UK Ministry of Justice 2023, url: https://runbooks.cloud-platform.service.justice.gov.uk/incidents/2023-07-21-vpc-cni-not-allocating-ip-addresses.html }
+  suggest: "Set ENABLE_PREFIX_DELEGATION=true and WARM_PREFIX_TARGET=1 on aws-node (via add-on configurationValues). It applies to new nodes only, so it takes effect as Karpenter replaces nodes. Raise max-pods as well."
+  verify:
+    - "kubectl get ds -n kube-system aws-node -o jsonpath='{.spec.template.spec.containers[0].env}' | tr ',' '\\n' | grep -A1 PREFIX"
+  platforms: [eks]
+  test:
+    cases:
+      - expect: "skip"
+        item:
+          capacity_read: false
+          prefix_delegation: false
+          nitro_nodes: 2
+          nodes_ip_shortage_24h: []
+          nodes_near_ip_limit: []
+      - expect: "fail"
+        item:
+          capacity_read: true
+          policy: "whole_eni"
+          warm_eni_target: 1
+          warm_ip_target: null
+          idle_ips_total: 0
+          subnets_low: []
+          min_subnet_available: 148
+          nodes: 7
+          prefix_delegation: false
+          nitro_nodes: 7
+          nodes_near_ip_limit:
+            - "n1"
+          nodes_ip_shortage_24h:
+            - "n1"
+          metrics_unavailable_nodes:
+            - "ip-10-0-1-117.us-east-1.compute.internal"
+            - "ip-10-0-1-139.us-east-1.compute.internal"
+            - "ip-10-0-1-241.us-east-1.compute.internal"
+            - "ip-10-0-2-135.us-east-1.compute.internal"
+            - "ip-10-0-2-218.us-east-1.compute.internal"
+            - "ip-10-0-2-60.us-east-1.compute.internal"
+            - "ip-10-0-2-83.us-east-1.compute.internal"
+      - expect: "warn"
+        item:
+          capacity_read: true
+          policy: "whole_eni"
+          warm_eni_target: 1
+          warm_ip_target: null
+          idle_ips_total: 0
+          subnets_low: []
+          min_subnet_available: 148
+          nodes: 7
+          prefix_delegation: false
+          nitro_nodes: 7
+          nodes_near_ip_limit:
+            - "n1"
+          nodes_ip_shortage_24h: []
+          metrics_unavailable_nodes:
+            - "ip-10-0-1-117.us-east-1.compute.internal"
+            - "ip-10-0-1-139.us-east-1.compute.internal"
+            - "ip-10-0-1-241.us-east-1.compute.internal"
+            - "ip-10-0-2-135.us-east-1.compute.internal"
+            - "ip-10-0-2-218.us-east-1.compute.internal"
+            - "ip-10-0-2-60.us-east-1.compute.internal"
+            - "ip-10-0-2-83.us-east-1.compute.internal"
+      - expect: "pass"
+        item:
+          capacity_read: true
+          policy: "whole_eni"
+          warm_eni_target: 1
+          warm_ip_target: null
+          idle_ips_total: 0
+          subnets_low: []
+          min_subnet_available: 148
+          nodes: 7
+          prefix_delegation: false
+          nitro_nodes: 7
+          nodes_near_ip_limit: []
+          nodes_ip_shortage_24h: []
+          metrics_unavailable_nodes:
+            - "ip-10-0-1-117.us-east-1.compute.internal"
+            - "ip-10-0-1-139.us-east-1.compute.internal"
+            - "ip-10-0-1-241.us-east-1.compute.internal"
+            - "ip-10-0-2-135.us-east-1.compute.internal"
+            - "ip-10-0-2-218.us-east-1.compute.internal"
+            - "ip-10-0-2-60.us-east-1.compute.internal"
+            - "ip-10-0-2-83.us-east-1.compute.internal"
+      - expect: "pass"
+        item:
+          capacity_read: true
+          policy: "whole_eni"
+          warm_eni_target: 1
+          warm_ip_target: null
+          idle_ips_total: 0
+          subnets_low: []
+          min_subnet_available: 148
+          nodes: 7
+          prefix_delegation: true
+          nitro_nodes: 7
+          nodes_near_ip_limit:
+            - "n1"
+          nodes_ip_shortage_24h:
+            - "n1"
+          metrics_unavailable_nodes:
+            - "ip-10-0-1-117.us-east-1.compute.internal"
+            - "ip-10-0-1-139.us-east-1.compute.internal"
+            - "ip-10-0-1-241.us-east-1.compute.internal"
+            - "ip-10-0-2-135.us-east-1.compute.internal"
+            - "ip-10-0-2-218.us-east-1.compute.internal"
+            - "ip-10-0-2-60.us-east-1.compute.internal"
+            - "ip-10-0-2-83.us-east-1.compute.internal"
+- id: vpccni.subnet-ips-low
+  needs: [cloud-account]
+  name: Node subnet has few free IPs
+  area: traffic
+  type: summary
+  each: vpccni.subnets
+  rule:
+    expr: "(item['available'] or 0) < 32 or (item['available_ratio'] or 1) < 0.1"
+    warn_expr: "(item['available_ratio'] or 1) < 0.25"
+  target: "item['subnet_id']"
+  evidence: "f\"subnet {item['subnet_id']} ({item['name']}, {item['az']}, {item['cidr']}): free IPs {item['available']}/{item['usable']} (used {item['used_ratio']}), {item['nodes']} nodes in this AZ\""
+  severity_default: high
+  symptom_linked: true
+  why: >
+    Nodes, pods, ENIs and LBs all draw from the same subnet IPs. When the subnet is empty, new nodes cannot start (Karpenter InsufficientFreeAddressesInSubnet) and existing nodes cannot refill their warm pool. A /24 has 251 usable addresses, which a few nodes exhaust.
+  measured: >
+    Measured on a 7-node EKS cluster: two /24 subnets with 148 and 151 free (40% used) — still fine.
+  cases:
+    - { who: loveholidays 2020, url: https://deploy.live/blog/when-gke-ran-out-of-ip-addresses/ }
+    - { who: Neon 2025, url: https://neon.com/blog/aws-cni-lessons-from-a-production-outage }
+    - { who: Adevinta 2024, url: https://adevinta.com/techblog/how-we-avoided-an-outage-caused-by-running-out-of-ips-in-eks/ }
+  suggest: "A subnet cannot be widened; instead attach a secondary CIDR to the VPC and use custom networking (ENIConfig) to place only pods there. Or tidy per-node reservations with prefix delegation."
+  verify:
+    - "aws ec2 describe-subnets --subnet-ids <id> --query 'Subnets[].AvailableIpAddressCount'"
+  platforms: [eks]
+  test:
+    cases:
+      - expect: "fail"
+        item:
+          subnet_id: "subnet-01e43688f4ab26b0e"
+          name: "acme-vpc-eks-private-us-east-1a"
+          az: "us-east-1a"
+          cidr: "10.0.1.0/24"
+          usable: 251
+          available: 20
+          used_ratio: 0.92
+          available_ratio: 0.08
+          nodes: 3
+      - expect: "warn"
+        item:
+          subnet_id: "subnet-01e43688f4ab26b0e"
+          name: "acme-vpc-eks-private-us-east-1a"
+          az: "us-east-1a"
+          cidr: "10.0.1.0/24"
+          usable: 251
+          available: 50
+          used_ratio: 0.8
+          available_ratio: 0.199
+          nodes: 3
+      - expect: "pass"
+        item:
+          subnet_id: "subnet-01e43688f4ab26b0e"
+          name: "acme-vpc-eks-private-us-east-1a"
+          az: "us-east-1a"
+          cidr: "10.0.1.0/24"
+          usable: 251
+          available: 148
+          used_ratio: 0.41
+          available_ratio: 0.59
+          nodes: 3
+- id: vpccni.warm-pool-whole-eni
+  name: ENI-sized warm pool without WARM_IP_TARGET (each node keeps one ENI's worth of IPs idle)
+  area: platform
+  type: summary
+  each: vpccni.warm.summary
+  cluster_level: true
+  rule:
+    warn_expr: "item['policy'] == 'whole_eni' and (len(item['subnets_low']) > 0 or (item['min_subnet_available'] or 10**9) < 64)"
+  target: "'cluster'"
+  evidence: "f\"warm policy {item['policy']} (WARM_ENI_TARGET {item['warm_eni_target']}, WARM_IP_TARGET {item['warm_ip_target']}), idle reserved IPs total {item['idle_ips_total']}, min subnet free {item['min_subnet_available']}, subnets below 25% free {item['subnets_low']}\""
+  severity_default: low
+  symptom_linked: false
+  why: >
+    The default (WARM_ENI_TARGET=1) pre-allocates one ENI's worth of IPs per node (e.g. 9 on m5.large, 14 on r8gd.xlarge). Pod startup is fast, but the subnet loses nodes x ENI-size IPs to reservations. Fine if the subnet is roomy; if not, reduce reservations with WARM_IP_TARGET and MINIMUM_IP_TARGET.
+  measured: >
+    Measured on a 7-node EKS cluster: 148 and 151 free in the subnets, so no warning.
+  cases:
+    - { who: Neon 2025, url: https://neon.com/blog/aws-cni-lessons-from-a-production-outage }
+  suggest: "Only when the subnet is tight: WARM_IP_TARGET=5, MINIMUM_IP_TARGET=10 or so. With prefix delegation, WARM_PREFIX_TARGET=1 is the default and these settings are ignored."
+  verify:
+    - "kubectl get ds -n kube-system aws-node -o jsonpath='{.spec.template.spec.containers[0].env}' | tr ',' '\\n' | grep -A1 -E 'WARM|MINIMUM'"
+  platforms: [eks]
+  test:
+    cases:
+      - expect: "warn"
+        item:
+          policy: "whole_eni"
+          warm_eni_target: 1
+          warm_ip_target: null
+          idle_ips_total: 0
+          subnets_low:
+            - "subnet-a"
+          min_subnet_available: 40
+          nodes: 7
+          prefix_delegation: false
+          nitro_nodes: 0
+          nodes_near_ip_limit: []
+          nodes_ip_shortage_24h: []
+          metrics_unavailable_nodes:
+            - "ip-10-0-1-117.us-east-1.compute.internal"
+            - "ip-10-0-1-139.us-east-1.compute.internal"
+            - "ip-10-0-1-241.us-east-1.compute.internal"
+            - "ip-10-0-2-135.us-east-1.compute.internal"
+            - "ip-10-0-2-218.us-east-1.compute.internal"
+            - "ip-10-0-2-60.us-east-1.compute.internal"
+            - "ip-10-0-2-83.us-east-1.compute.internal"
+      - expect: "pass"
+        item:
+          policy: "whole_eni"
+          warm_eni_target: 1
+          warm_ip_target: null
+          idle_ips_total: 0
+          subnets_low: []
+          min_subnet_available: 148
+          nodes: 7
+          prefix_delegation: false
+          nitro_nodes: 0
+          nodes_near_ip_limit: []
+          nodes_ip_shortage_24h: []
+          metrics_unavailable_nodes:
+            - "ip-10-0-1-117.us-east-1.compute.internal"
+            - "ip-10-0-1-139.us-east-1.compute.internal"
+            - "ip-10-0-1-241.us-east-1.compute.internal"
+            - "ip-10-0-2-135.us-east-1.compute.internal"
+            - "ip-10-0-2-218.us-east-1.compute.internal"
+            - "ip-10-0-2-60.us-east-1.compute.internal"
+            - "ip-10-0-2-83.us-east-1.compute.internal"
+      - expect: "pass"
+        item:
+          policy: "ip_target"
+          warm_eni_target: 1
+          warm_ip_target: 5
+          idle_ips_total: 0
+          subnets_low:
+            - "subnet-a"
+          min_subnet_available: 40
+          nodes: 7
+          prefix_delegation: false
+          nitro_nodes: 0
+          nodes_near_ip_limit: []
+          nodes_ip_shortage_24h: []
+          metrics_unavailable_nodes:
+            - "ip-10-0-1-117.us-east-1.compute.internal"
+            - "ip-10-0-1-139.us-east-1.compute.internal"
+            - "ip-10-0-1-241.us-east-1.compute.internal"
+            - "ip-10-0-2-135.us-east-1.compute.internal"
+            - "ip-10-0-2-218.us-east-1.compute.internal"
+            - "ip-10-0-2-60.us-east-1.compute.internal"
+            - "ip-10-0-2-83.us-east-1.compute.internal"
+- id: vpccni.ec2-api-errors
+  name: aws-node accumulating EC2 API call failures (IAM, throttling, subnet)
+  area: platform
+  needs: [node-os]
+  type: summary
+  each: vpccni.nodes
+  rule:
+    needs: "item['metrics_available']"
+    needs_reason: "metrics not read"
+    expr: "(item['ec2_api_errors'] or 0) >= 50"
+    warn_expr: "(item['ec2_api_errors'] or 0) > 0"
+  target: "item['node']"
+  evidence: "f\"node {item['node']}: EC2 API failures {item['ec2_api_errors']} (by API {item['metrics'].get('ec2_api_errors_by_api')}), force-removed ENIs {item['metrics'].get('force_removed_enis')} / IPs {item['metrics'].get('force_removed_ips')} (cumulative since ipamd start, IMDS 404 excluded)\""
+  severity_default: medium
+  nature: occurrence
+  symptom_linked: false
+  why: >
+    ipamd creates and attaches ENIs and allocates IPs through the EC2 API. As failures pile up, the warm pool cannot be refilled, so pods start slowly or get no IP. Causes are a missing AmazonEKS_CNI_Policy on the node role, API throttling (RequestLimitExceeded), and subnet or security group configuration. Read together with the log signatures vpc-cni.ec2-throttled and ipamd-error.
+  suggest: "Find the failing API name in the aws-node logs (logs/pods/vpc-cni/); for IAM fix the node role policy, for throttling reduce the concurrent scale-out burst."
+  verify:
+    - "kubectl logs -n kube-system -l k8s-app=aws-node --since=24h | grep -iE 'error|throttl' | head"
+  platforms: [eks]
+  test:
+    cases:
+      - expect: "fail"
+        item:
+          node: "ip-10-0-1-139.us-east-1.compute.internal"
+          instance_type: "r8gd.xlarge"
+          pool: "default"
+          max_eni: null
+          ipv4_per_eni: null
+          ip_capacity_calc: null
+          max_pods: 58
+          pods_with_ip: 42
+          prod_pods: 27
+          metrics:
+            available: true
+            assigned: 42
+            total: 56
+            eni_allocated: 4
+            eni_max: 4
+            ip_max: 56
+            prefixes: 0
+            no_available_ip_events: 4
+            force_removed_enis: 0
+            force_removed_ips: 0
+            ec2_api_errors: 120
+            ec2_api_errors_by_api:
+              CreateNetworkInterface: 120
+            per_eni:
+              eni-a: 14
+          ip_max: null
+          ip_used: 42
+          ip_usage_ratio: null
+          eni_at_max: false
+          max_pods_exceeds_ip_capacity: false
+          max_pods_over_ip: 2
+          ip_headroom: null
+          no_available_ip_events: null
+          ec2_api_errors: 120
+          metrics_available: true
+          prefix_delegation: false
+          hypervisor: null
+      - expect: "warn"
+        item:
+          node: "ip-10-0-1-139.us-east-1.compute.internal"
+          instance_type: "r8gd.xlarge"
+          pool: "default"
+          max_eni: null
+          ipv4_per_eni: null
+          ip_capacity_calc: null
+          max_pods: 58
+          pods_with_ip: 42
+          prod_pods: 27
+          metrics:
+            available: true
+            assigned: 42
+            total: 56
+            eni_allocated: 4
+            eni_max: 4
+            ip_max: 56
+            prefixes: 0
+            no_available_ip_events: 4
+            force_removed_enis: 0
+            force_removed_ips: 0
+            ec2_api_errors: 3
+            ec2_api_errors_by_api:
+              AttachNetworkInterface: 3
+            per_eni:
+              eni-a: 14
+          ip_max: null
+          ip_used: 42
+          ip_usage_ratio: null
+          eni_at_max: false
+          max_pods_exceeds_ip_capacity: false
+          max_pods_over_ip: 2
+          ip_headroom: null
+          no_available_ip_events: null
+          ec2_api_errors: 3
+          metrics_available: true
+          prefix_delegation: false
+          hypervisor: null
+      - expect: "pass"
+        item:
+          node: "ip-10-0-1-139.us-east-1.compute.internal"
+          instance_type: "r8gd.xlarge"
+          pool: "default"
+          max_eni: null
+          ipv4_per_eni: null
+          ip_capacity_calc: null
+          max_pods: 58
+          pods_with_ip: 42
+          prod_pods: 27
+          metrics:
+            available: true
+            assigned: 42
+            total: 56
+            eni_allocated: 4
+            eni_max: 4
+            ip_max: 56
+            prefixes: 0
+            no_available_ip_events: 4
+            force_removed_enis: 0
+            force_removed_ips: 0
+            ec2_api_errors: 0
+            ec2_api_errors_by_api: {}
+            per_eni:
+              eni-a: 14
+          ip_max: null
+          ip_used: 42
+          ip_usage_ratio: null
+          eni_at_max: false
+          max_pods_exceeds_ip_capacity: false
+          max_pods_over_ip: 2
+          ip_headroom: null
+          no_available_ip_events: null
+          ec2_api_errors: 0
+          metrics_available: true
+          prefix_delegation: false
+          hypervisor: null
+      - expect: "skip"
+        item:
+          node: "ip-10-0-1-139.us-east-1.compute.internal"
+          instance_type: "r8gd.xlarge"
+          pool: "default"
+          max_eni: null
+          ipv4_per_eni: null
+          ip_capacity_calc: null
+          max_pods: 58
+          pods_with_ip: 42
+          prod_pods: 27
+          metrics:
+            available: false
+          ip_max: null
+          ip_used: 42
+          ip_usage_ratio: null
+          eni_at_max: false
+          max_pods_exceeds_ip_capacity: false
+          max_pods_over_ip: 2
+          ip_headroom: null
+          no_available_ip_events: null
+          ec2_api_errors: null
+          metrics_available: false
+          prefix_delegation: false
+          hypervisor: null
+- id: vpccni.metrics-unreadable
+  name: Nodes whose ipamd metrics could not be read (IP usage is an estimate only)
+  area: platform
+  needs: [node-os]
+  type: summary
+  each: vpccni.warm.summary
+  cluster_level: true
+  rule:
+    warn_expr: "len(item['metrics_unavailable_nodes']) > 0"
+  target: "'cluster'"
+  evidence: "f\"{len(item['metrics_unavailable_nodes'])} of {item['nodes']} nodes without readable ipamd metrics (localhost:61678): {shown(item['metrics_unavailable_nodes'], 6)}\""
+  severity_default: low
+  symptom_linked: false
+  why: >
+    aws-node exposes metrics on 61678 via hostNetwork. When the node security group blocks the apiserver pod proxy, it is read with curl from inside the node — nodes not registered in SSM or without SSH cannot be read, and their IP usage is the estimate "pods using an IP / computed limit".
+  measured: >
+    Measured on an EKS cluster: the pod proxy timed out.
+  suggest: "Register with SSM (eks.ssm-unregistered) or install cni-metrics-helper (awscni_* to CloudWatch or Prometheus)."
+  verify:
+    - "kubectl get pods -n kube-system -l k8s-app=aws-node -o wide"
+  platforms: [eks]
+  test:
+    cases:
+      - expect: "warn"
+        item:
+          policy: "whole_eni"
+          warm_eni_target: 1
+          warm_ip_target: null
+          idle_ips_total: 0
+          subnets_low: []
+          min_subnet_available: 148
+          nodes: 7
+          prefix_delegation: false
+          nitro_nodes: 0
+          nodes_near_ip_limit: []
+          nodes_ip_shortage_24h: []
+          metrics_unavailable_nodes:
+            - "ip-10-0-1-117"
+            - "ip-10-0-2-60"
+      - expect: "pass"
+        item:
+          policy: "whole_eni"
+          warm_eni_target: 1
+          warm_ip_target: null
+          idle_ips_total: 0
+          subnets_low: []
+          min_subnet_available: 148
+          nodes: 7
+          prefix_delegation: false
+          nitro_nodes: 0
+          nodes_near_ip_limit: []
+          nodes_ip_shortage_24h: []
+          metrics_unavailable_nodes: []
+
+- id: vpccni.snat-port-randomization-off
+  name: Node SNAT does not use --random-fully for source ports: pods leaving the VPC race on conntrack inserts and connection setup shows 1 s and 3 s delays
+  area: traffic
+  type: summary
+  each: vpccni.summary
+  cluster_level: true
+  rule:
+    warn_expr: "'snat_port_mode' in item and item['snat_port_mode'] in ('sequential', 'random', 'unknown')"
+  target: "'cluster'"
+  evidence: "f\"VPC CNI {item.get('cni_version') or 'version unknown'}, AWS_VPC_K8S_CNI_RANDOMIZESNAT {item.get('randomize_snat') or 'unset'}, external SNAT {item.get('external_snat')}; SNAT source ports: {item.get('snat_port_mode')}\""
+  severity_default: medium
+  symptom_linked: false
+  why: >
+    With external SNAT off, every pod connection that leaves the VPC is rewritten by an iptables SNAT rule on the node to the node's IP and a source port. When several pods open connections at the same moment and the rule hands out ports in a predictable order, they race to insert the same conntrack entry and the loser's SYN is dropped. TCP retransmits it after 1 s, then 3 s, so connection setup to anything outside the VPC shows exact 1 s and 3 s steps in the latency distribution while the service itself answers fast. The race needs load, so it appears first in the busiest paths.
+    VPC CNI 1.4.0 added AWS_VPC_K8S_CNI_RANDOMIZESNAT with the default hashrandom, iptables --random, and 1.7.0 changed the default to prng, iptables --random-fully. The incident Prezi described in 2019 was this race on EKS; the fix they wanted, prng, was unavailable because their node image's iptables could not do --random-fully, so they turned external SNAT on instead and the delays stopped. The three states this check tells apart from the image version and the setting: sequential (none, or a CNI below 1.4.0), random (hashrandom, or the 1.4.0 to 1.6.x default) and random-fully (prng on 1.4.0 or newer, the default from 1.7.0). Only random-fully passes. The image version cannot show whether the node's iptables actually supports --random-fully; the CNI falls back to --random when it does not, so the node-side verify command is the final word. With external SNAT on there is no SNAT rule and this does not apply.
+  cases:
+    - { who: Prezi 2019, url: https://engineering.prezi.com/https-engineering-prezi-com-a-kubernetes-crime-story-2e8d75a77630 }
+  suggest: "Upgrade the VPC CNI add-on to a current version on a current node image and leave AWS_VPC_K8S_CNI_RANDOMIZESNAT at its default prng; then confirm --random-fully on a node with the verify command. If the value was set to none because a NACL filters on the ephemeral port range, widen the NACL: hashrandom has the same effect on ports as prng. Turning external SNAT on also removes the race, but that changes the egress path and needs a NAT gateway route in every node subnet; see vpccni.external-snat-off-with-private-routes."
+  verify:
+    - "kubectl get ds -n kube-system aws-node -o jsonpath='{.spec.template.spec.containers[0].image}{\"\\n\"}{range .spec.template.spec.containers[0].env[*]}{.name}={.value}{\"\\n\"}{end}' | grep -E 'amazon-k8s-cni|SNAT'"
+    - "on a node: sudo iptables -t nat -S | grep -- '-j SNAT'   # expect --random-fully on the SNAT rule"
+  platforms: [eks]
+  test:
+    cases:
+      - expect: "warn"
+        item:
+          present: true
+          nodes: 3
+          external_snat: false
+          randomize_snat: "none"
+          cni_version: "1.19.0-eksbuild.1"
+          snat_port_mode: "sequential"
+      - expect: "warn"
+        item:
+          present: true
+          nodes: 3
+          external_snat: false
+          randomize_snat: null
+          cni_version: "1.6.3"
+          snat_port_mode: "random"
+      - expect: "warn"
+        item:
+          present: true
+          nodes: 3
+          external_snat: false
+          randomize_snat: "hashrandom"
+          cni_version: "1.19.0-eksbuild.1"
+          snat_port_mode: "random"
+      - expect: "warn"
+        item:
+          present: true
+          nodes: 3
+          external_snat: false
+          randomize_snat: null
+          cni_version: null
+          snat_port_mode: "unknown"
+      - expect: "pass"
+        item:
+          present: true
+          nodes: 3
+          external_snat: false
+          randomize_snat: "prng"
+          cni_version: "1.19.0-eksbuild.1"
+          snat_port_mode: "random-fully"
+      - expect: "pass"
+        item:
+          present: true
+          nodes: 3
+          external_snat: true
+          randomize_snat: "prng"
+          cni_version: "1.6.3"
+          snat_port_mode: "not-applicable"
+      - expect: "pass"
+        item:
+          present: true
+          nodes: 3
+          external_snat: false
+
+- id: vpccni.external-snat-off-with-private-routes
+  name: Pod traffic to peered networks is SNATed to the node IP (external SNAT off while the VPC has peering, transit gateway or VPN routes)
+  area: traffic
+  needs: [cloud-account]
+  type: summary
+  each: vpccni.snat
+  cluster_level: true
+  rule:
+    warn_expr: "not item['external_snat'] and len(item['private_destinations']) > 0"
+  target: "'cluster'"
+  evidence: "_snat_private_routes_text(item)"
+  severity_default: medium
+  symptom_linked: false
+  why: >
+    By default the VPC CNI rewrites the source of pod traffic that leaves the VPC to the node's primary IP (SNAT). The default exists for internet traffic: a pod IP is a secondary IP with no public mapping, so packets through an internet gateway would be dropped without it. The same rule applies to every destination outside the VPC CIDR, so when the VPC has routes to a peered VPC, a transit gateway, a VPN or an Outposts local gateway, traffic to those private networks is SNATed too. The other side then sees the node IP, not the pod IP: security groups and allowlists keyed on pod IPs fail, NLB client IP preservation shows the node, and many pods share one source IP, which brings the SNAT conntrack insert race and its 1 s and 3 s connection delays under load.
+    This is not a misconfiguration by itself. It becomes one when pods must be seen by their own IP across those routes. The incident below is exactly that: a month of intermittently lost packets from pods to an NLB in a peered VPC, fixed by turning SNAT off.
+  cases:
+    - { who: MindTickle 2020, url: https://yashmehrotra.com/post/2020-03-16-case-of-missing-packet/ }
+  suggest: "If pods talk to the peered VPC, transit gateway or VPN networks, set AWS_VPC_K8S_CNI_EXTERNALSNAT=true on aws-node (add-on configurationValues env). Before that, confirm every node subnet's route table reaches the internet through a NAT gateway: with external SNAT on, pod traffic leaves with the pod IP and relies on that route, so a subnet without it loses internet access for pods. Alternatively list the private CIDRs in AWS_VPC_K8S_CNI_EXCLUDE_SNAT_CIDRS to exempt only them."
+  verify:
+    - "kubectl get ds -n kube-system aws-node -o jsonpath='{.spec.template.spec.containers[0].env}' | tr ',' '\\n' | grep -A1 SNAT"
+    - "aws ec2 describe-route-tables --filters Name=vpc-id,Values=<vpc id> --query 'RouteTables[].Routes[?VpcPeeringConnectionId != null || TransitGatewayId != null || CoreNetworkArn != null || LocalGatewayId != null || (GatewayId && starts_with(GatewayId, `vgw-`))]'"
+  platforms: [eks]
+  test:
+    cases:
+      - expect: "warn"
+        item:
+          external_snat: false
+          peering_routes: 1
+          transit_gateway_routes: 0
+          vpn_routes: 0
+          local_gateway_routes: 0
+          private_destinations: ["10.20.0.0/16"]
+      - expect: "warn"
+        item:
+          external_snat: false
+          peering_routes: 0
+          transit_gateway_routes: 2
+          vpn_routes: 1
+          local_gateway_routes: 0
+          private_destinations: ["10.30.0.0/16", "192.168.0.0/16"]
+      - expect: "pass"
+        item:
+          external_snat: false
+          peering_routes: 0
+          transit_gateway_routes: 0
+          vpn_routes: 0
+          local_gateway_routes: 0
+          private_destinations: []
+      - expect: "pass"
+        item:
+          external_snat: true
+          peering_routes: 1
+          transit_gateway_routes: 0
+          vpn_routes: 0
+          local_gateway_routes: 0
+          private_destinations: ["10.20.0.0/16"]

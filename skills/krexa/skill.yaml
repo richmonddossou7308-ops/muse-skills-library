@@ -1,0 +1,5 @@
+name: krexa
+title: Krexa
+description: 'Two jobs: research a trading idea, and deploy it as a live agent with'
+category: IA et agents
+include_in_prompt: true

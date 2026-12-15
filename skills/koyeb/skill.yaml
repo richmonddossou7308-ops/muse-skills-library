@@ -1,0 +1,8 @@
+name: koyeb
+title: Koyeb
+description: Koyeb is a serverless cloud platform that runs web services, workers and databases from a
+  Git repository or Docker image, with autoscaling, multi-region deployment and a managed Postgres. Use
+  when a user asks to deploy an app to Koyeb, use the koyeb CLI, set secrets and environment variables,
+  add health checks, a custom domain, or scale a service across regions.
+category: Développement logiciel
+include_in_prompt: true

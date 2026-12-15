@@ -1,0 +1,65 @@
+# kubegap configuration example. Everything in here is optional.
+# Copy this file to ~/.kubegap/config.yaml (a config.yaml inside the skill folder is also read, but personal settings end up next to the repository, so it is not recommended). kubegap works without it: the context is kubectl's current context, and Prometheus and Loki are discovered and port-forwarded by the skill.
+# The common keys can be written without opening the file: `scripts/kubegap config set <key> <value>` (docs/SETUP.md lists them). The first run asks about what is missing and writes the answers this way.
+# Three kinds of settings live here: (1) prompts and install policy, (2) connection overrides, (3) suppressions and threshold overrides.
+
+# ---- (1) Prompts and install policy ----
+confirm_context: true        # ask once at start whether this is the right context. false = do not ask
+install_tools: ask           # policy for missing tools. ask = show the list and reasons, ask once (default) / always = install without asking / never = skip without asking
+keep_component_logs: false   # component pod logs (24h) are collected to count log signatures. false (default) = summarize deletes the raw logs once summary.json has the counts and masked sample lines, so the agent never reads them. true = keep the raw logs in the snapshot; the agent may then open them and their content can reach the model API
+ssm_document: ask            # EKS only. The SSM document kubegap-node-read (deploy/permissions/ssm-document.yaml) must exist in the account for node OS checks. ask = setup reports it and the skill asks once before uploading (default) / always = upload or update without asking / never = report only
+# language: en               # language of the briefing and the report (en | ko). If unset, the skill asks once at the start of a run
+# mode: daily                # default collection mode. daily (default) skips node OS scripts, CloudWatch logs, cost and ECR data and the slow tools; full collects everything. /kubegap full overrides it
+
+# snapshots_root: ~/.kubegap/snapshots   # where snapshots (collected data and reports) are stored. Default is ~/.kubegap/snapshots. --snapshots-root and $KUBEGAP_SNAPSHOTS take precedence
+# retention:                # used by `scripts/kubegap prune` when --keep-daily / --keep-full are not given. A full snapshot is about 40 MB. The latest daily and the latest full always stay because they are the comparison baselines. prune deletes without asking; add --dry-run to see the list first
+#   keep_daily: 14
+#   keep_full: 4
+
+# ---- (2) Connection information (leave empty for auto-discovery) ----
+# context: my-cluster        # kube context to audit by default. /kubegap --context takes precedence
+# scale: small               # the scale every cluster of this config is run at (small | medium | large). Leave it out to be asked once per cluster; the answer is kept with that cluster's data
+# dev_namespaces: ["dev-*"]  # namespaces that are not production: availability, backup and cost checks say nothing about them (rubric/scales.yaml lists the checks)
+#   "staging": dev
+# aws_profile: my-aws        # AWS CLI profile for EKS. If empty, the AWS_PROFILE from the kubeconfig exec env is used, then the AWS CLI default
+# aws_region: us-east-1
+# prometheus_url: http://localhost:9090      # if set, this address is used instead of a port-forward. Same for Alertmanager, Loki and Grafana
+# alertmanager_url: http://localhost:9093
+# loki_url: http://localhost:3100
+# grafana_url: http://localhost:3000
+# apiserver_job: apiserver         # the job label Prometheus gives the kube-apiserver scrape. Unset, kubegap detects it from apiserver_request_total (apiserver under kube-prometheus-stack, kubernetes-apiservers in the common hand-written config)
+# components:                # where a component's own /metrics is read when kubegap's discovery does not find the workload, or finds the wrong one (collectors/*/collect.yaml, type: pod-metrics).
+#   argocd:                  # key = the step's `component`, else its collector folder: argocd, keda, cert-manager, external-secrets, karpenter, grafana, metallb, alb-controller
+#     namespace: gitops      # each of the three is optional and overrides what discovery found or the step's default
+#     selector: app.kubernetes.io/name=argocd-server
+#     metrics_port: 8083
+# grafana_api_token: glsa_...     # service-account token with the Viewer role, used to list Grafana datasources and dashboards (optional). Without it that part is skipped as "no credentials"
+# node_access: ssm           # override the node command backend (ssm | ssh | none). If empty: EKS = ssm, k3s = ssh, none elsewhere
+# ssh:                       # when node_access is ssh (small k3s cluster). If empty, nodes are reached at their InternalIP with the user and key from ~/.ssh/config
+#   user: ubuntu
+#   key: ~/.ssh/id_ed25519
+#   port: 22
+#   hosts:                   # node name -> address reachable from this machine. For when the node InternalIP (a private LAN address) is on another network and not reachable (Tailscale and similar)
+#     node-a: 100.64.0.11
+#     node-b: admin@100.64.0.12    # use user@address when the username differs per node
+#   prefer_hostname: false   # true = nodes not listed in hosts are reached by node name instead of InternalIP (when DNS resolves them)
+#   accept_new_hosts: false  # true = store the host key of a node seen for the first time without asking (ssh accept-new). Write true, not yes or 1. Default: only nodes already in ~/.ssh/known_hosts are reached, see deploy/node-access/README.md
+
+# ---- (3) Suppressions and threshold overrides ----
+# Suppressed findings appear in the report's suppression section as "N suppressed" with the reason and expiry. After the expiry date the suppression lifts automatically and is marked "suppression expired".
+suppress:
+  - id: security.no-certificate-manager
+    reason: The ALB uses ACM certificates; cert-manager is not needed. ACM expiry is covered by the eks-platform collector
+    until: 2027-01-01
+  - id: resilience.single-replica-in-prod
+    namespaces: [ci-runners]           # suppress only in these namespaces. Empty = everywhere
+    reason: CI runners are ephemeral pods; replicas do not apply
+    until: 2027-01-01
+
+# Per-check threshold overrides. Key = check id, value = threshold (fail) and warn_threshold (warn). Takes precedence over the value a check gives for the platform or the scale.
+overrides:
+  resources.cpu-throttling:
+    threshold: 0.35
+    warn_threshold: 0.15
+  node.disk-usage:
+    threshold: 0.90

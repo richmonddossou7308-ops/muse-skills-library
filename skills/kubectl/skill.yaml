@@ -1,0 +1,7 @@
+name: kubectl
+title: Kubectl
+description: Manage Kubernetes resources, contexts, and workloads with kubectl. Use when tasks mention
+  kubectl, Kubernetes resources, kubeconfig, kubectl apply, kubectl get pods, Kubernetes contexts, or
+  KUBECONFIG.
+category: Développement logiciel
+include_in_prompt: true

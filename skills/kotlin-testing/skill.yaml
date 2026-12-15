@@ -1,0 +1,7 @@
+name: kotlin-testing
+title: Kotlin Testing
+description: Kotlin testing patterns with Kotest, MockK, coroutine testing, property-based
+  testing, and Kover coverage. Follows TDD methodology with idiomatic Kotlin practices.
+  Use when writing Kotlin tests with Kotest or MockK, or t
+category: Développement logiciel
+include_in_prompt: true
