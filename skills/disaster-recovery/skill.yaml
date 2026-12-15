@@ -1,0 +1,7 @@
+name: disaster-recovery
+title: Disaster Recovery
+description: 'Prepares a system to survive a total, catastrophic failure — a lost
+  region, a corrupted database, a deleted cloud account — through defined RTO/RPO
+  targets, backups that have actually been restored, and tested failover, '
+category: Développement logiciel
+include_in_prompt: true

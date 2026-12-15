@@ -1,0 +1,7 @@
+name: django-access-review
+title: Django Access Review
+description: 'Django access control and IDOR security review. Use when reviewing Django
+  views, DRF viewsets, ORM queries, or any Python/Django code handling user authorization.
+  Trigger keywords: "IDOR", "access control", "authorizatio'
+category: Développement logiciel
+include_in_prompt: true

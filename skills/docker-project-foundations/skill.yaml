@@ -1,0 +1,7 @@
+name: docker-project-foundations
+title: Docker Project Foundations
+description: 'Use this skill when setting up, initializing, or Dockerizing a project,
+  even if the user doesn''t explicitly mention Docker but describes a need for containerized
+  local development, adding a database or cache dependency, '
+category: Développement logiciel
+include_in_prompt: true

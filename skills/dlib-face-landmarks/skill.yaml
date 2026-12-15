@@ -1,0 +1,5 @@
+name: dlib-face-landmarks
+title: dlib — landmarks 68 / 5 points (piège licence modèle)
+description: "Use when: obtenir des landmarks faciaux classiques avec dlib (shape_predictor 68 ou 5 points) pour alignement, pour soi-même, un personnage fictif ou une personne avec consentement documenté. Not for: usage commercial du modèle 68 points sans vérification, identification de tiers."
+category: Divers
+include_in_prompt: true

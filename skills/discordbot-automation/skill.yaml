@@ -1,0 +1,5 @@
+name: discordbot-automation
+title: Discordbot Automation
+description: "Automate Discordbot tasks via Rube MCP (Composio). Always search tools first for current schemas."
+category: Réseaux sociaux
+include_in_prompt: true

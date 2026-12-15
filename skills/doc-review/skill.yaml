@@ -1,0 +1,8 @@
+name: doc-review
+title: Doc Review
+description: Use before cutting any gflow-cli release or after a major documentation
+  change — systematic council-driven audit that combines a mechanical 7-section checklist
+  with a 3-agent parallel review (completeness / cross-reference / drift). Produces
+  a consensus verdict and a concrete fix list.
+category: IA et agents
+include_in_prompt: true

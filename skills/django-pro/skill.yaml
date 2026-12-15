@@ -1,0 +1,6 @@
+name: django-pro
+title: Django Pro
+description: Master Django 5.x with async views, DRF, Celery, and Django Channels.
+  Build scalable web applications with proper architecture, testing, and deployment.
+category: Développement logiciel
+include_in_prompt: true

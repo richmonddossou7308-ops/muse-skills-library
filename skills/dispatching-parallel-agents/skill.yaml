@@ -1,0 +1,5 @@
+name: dispatching-parallel-agents
+title: Dispatching Parallel Agents - Plusieurs tâches indépendantes en parallèle
+description: Confier 2 tâches indépendantes ou plus à des agents spécialisés en parallèle, avec un contexte construit sur mesure pour chacun.
+category: IA et agents
+include_in_prompt: true

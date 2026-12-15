@@ -1,0 +1,5 @@
+name: discover-brand
+title: Discover Brand
+description: This skill orchestrates autonomous discovery of brand materials across enterprise platforms (Notion, Confluence, Google Drive, Box, SharePoint, Figma, Gong, Granola, Slack).
+category: Marketing et vente
+include_in_prompt: true

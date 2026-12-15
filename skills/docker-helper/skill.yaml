@@ -1,0 +1,5 @@
+name: docker-helper
+title: Docker Helper
+description: "Build, debug, and optimize Docker configurations: create Dockerfiles, fix build errors, optimize image size, write docker-compose files, debug container issues, set up multi-stage builds, healthchecks, networks and volumes."
+category: Développement logiciel
+include_in_prompt: true

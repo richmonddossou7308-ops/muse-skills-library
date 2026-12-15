@@ -1,0 +1,7 @@
+name: django-verification
+title: Django Verification
+description: Run the full Django verification loop — environment check, mypy/ruff/black
+  linting, migration safety, pytest with coverage targets, pip-audit and bandit security
+  scans, settings and logging review, and diff review — prod
+category: Développement logiciel
+include_in_prompt: true

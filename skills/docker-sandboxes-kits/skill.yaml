@@ -1,0 +1,5 @@
+name: docker-sandboxes-kits
+title: Docker Sandboxes Kits
+description: '>-'
+category: Développement logiciel
+include_in_prompt: true

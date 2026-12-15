@@ -1,0 +1,8 @@
+name: distributed-training-pytorch-lightning
+title: Distributed Training Pytorch Lightning
+description: High-level PyTorch framework with Trainer class, automatic distributed
+  training (DDP/FSDP/DeepSpeed), callbacks system, and minimal boilerplate. Scales
+  from laptop to supercomputer with same code. Use when you want clean training loops
+  with built-in best practices.
+category: IA et agents
+include_in_prompt: true

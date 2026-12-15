@@ -1,0 +1,5 @@
+name: docker-hub-automation
+title: Docker Hub Automation
+description: "Automate Docker Hub operations -- manage organizations, repositories, teams, members, and webhooks via the Composio MCP integration."
+category: Développement logiciel
+include_in_prompt: true

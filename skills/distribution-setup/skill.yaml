@@ -1,0 +1,5 @@
+name: distribution-setup
+title: Music Distribution Setup
+description: "Set up music distribution for a release: choose between DistroKid, TuneCore, Amuse, RouteNote and similar distributors by volume/pricing/revenue split, verify audio/artwork/metadata before submission, plan lead times and editorial pitching windows, and fix common delivery errors. Use when releasing a single/EP/album to Spotify, Apple Music and other stores. Not for writing or mastering the track, playlist pitching itself, or legal advice. Distributor accounts are paid services — never submit or pay without the artist's explicit approval; prices in the text must be re-checked."
+category: Musique et audio
+include_in_prompt: true

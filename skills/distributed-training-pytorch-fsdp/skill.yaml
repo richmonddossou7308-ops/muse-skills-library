@@ -1,0 +1,6 @@
+name: distributed-training-pytorch-fsdp
+title: Distributed Training Pytorch Fsdp
+description: Expert guidance for Fully Sharded Data Parallel training with PyTorch
+  FSDP - parameter sharding, mixed precision, CPU offloading, FSDP2
+category: IA et agents
+include_in_prompt: true

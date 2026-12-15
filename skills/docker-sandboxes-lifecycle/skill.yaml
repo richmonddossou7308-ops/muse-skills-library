@@ -1,0 +1,7 @@
+name: docker-sandboxes-lifecycle
+title: Docker Sandboxes Lifecycle
+description: Use this skill when creating, running, reattaching to, listing, stopping,
+  or removing Docker Sandboxes (the standalone `sbx` CLI that runs AI coding agents
+  in isolated microVMs), even if the user just says they want to "
+category: Développement logiciel
+include_in_prompt: true

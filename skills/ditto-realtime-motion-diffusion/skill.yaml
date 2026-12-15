@@ -1,0 +1,5 @@
+name: ditto-realtime-motion-diffusion
+title: "Ditto — temps réel, diffusion d'espace de mouvement"
+description: "Use when building a controllable realtime talking head from one photo plus audio, streaming or offline, on NVIDIA Ampere or newer with TensorRT. Not for CPU or old GPUs without conversion work, and VRAM minimum is not stated in the official README. Personnes réelles : consentement documenté uniquement (photo, voix et vidéo de conduite), jamais d'usurpation."
+category: Motion design et animation
+include_in_prompt: true

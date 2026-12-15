@@ -1,0 +1,5 @@
+name: discord-bot
+title: "Discord Bot"
+description: "Discord bot development - community management, moderation, notifications, and AI integration"
+category: Réseaux sociaux
+include_in_prompt: true

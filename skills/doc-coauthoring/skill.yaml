@@ -1,0 +1,5 @@
+name: doc-coauthoring
+title: Doc Co-Authoring
+description: Guide users through a structured workflow for co-authoring documentation, proposals and specs, with reader testing.
+category: Recherche et écriture
+include_in_prompt: true

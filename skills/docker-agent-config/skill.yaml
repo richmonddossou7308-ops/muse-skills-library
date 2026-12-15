@@ -1,0 +1,7 @@
+name: docker-agent-config
+title: Docker Agent Config
+description: Use this skill when creating or editing an agent.yaml (or .yml/.hcl)
+  configuration file for Docker Agent (cagent), including defining agents, models/providers,
+  built-in or MCP toolsets, multi-agent teams with sub_agents.
+category: IA et agents
+include_in_prompt: true

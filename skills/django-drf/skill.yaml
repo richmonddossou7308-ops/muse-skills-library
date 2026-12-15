@@ -1,0 +1,6 @@
+name: django-drf
+title: django-drf
+description: 'Django REST Framework patterns. Trigger: When building REST APIs with
+  Django - ViewSets, Serializers, Filters.'
+category: Développement logiciel
+include_in_prompt: true

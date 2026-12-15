@@ -1,0 +1,7 @@
+name: discovery-process
+title: Discovery Process
+description: Run a full discovery cycle from problem hypothesis to validated solution.
+  Use when a team needs a structured path through framing, interviews, synthesis,
+  and experiments.
+category: Business et productivité
+include_in_prompt: true

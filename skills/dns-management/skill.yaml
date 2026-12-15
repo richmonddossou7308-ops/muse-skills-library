@@ -1,0 +1,7 @@
+name: dns-management
+title: Dns Management
+description: Covers DNS as production infrastructure that can take down everything
+  downstream — record types, TTL tradeoffs, propagation and caching, health-checked
+  failover, and split-horizon setups for internal versus external view
+category: Business et productivité
+include_in_prompt: true

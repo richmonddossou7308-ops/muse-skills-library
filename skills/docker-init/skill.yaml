@@ -1,0 +1,5 @@
+name: docker-init
+title: Docker Init
+description: "Generate production-ready docker-compose.yml and Dockerfile(s) by scanning project manifests and source for service dependencies (Postgres, MySQL, Redis, MongoDB, RabbitMQ, Kafka, Elasticsearch, MinIO, Mailhog), with healthchecks, security hardening and non-root Dockerfiles. Use when dockerizing or containerizing a project."
+category: Développement logiciel
+include_in_prompt: true

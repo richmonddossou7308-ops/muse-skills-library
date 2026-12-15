@@ -1,0 +1,8 @@
+name: disclosure-assessment
+title: Disclosure Assessment
+description: Produces a disclosure requirements brief for a specific piece of content,
+  identifying what must be disclosed, under which regulatory framework, and in what
+  format — covering FTC, ASA, UCPD, and platform-specific rules across all common
+  media formats.
+category: Développement logiciel
+include_in_prompt: true

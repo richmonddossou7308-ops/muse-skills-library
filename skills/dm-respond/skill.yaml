@@ -1,0 +1,5 @@
+name: dm-respond
+title: Dm Respond
+description: Draft DM responses to inbound messages with categorization and appropriate tone — sales, support, collaboration, spam — and escalation rules for the founder. Use when triaging inbound social DMs (sales, support, collab, spam). Not for cold outreach campaigns.
+category: Réseaux sociaux
+include_in_prompt: true

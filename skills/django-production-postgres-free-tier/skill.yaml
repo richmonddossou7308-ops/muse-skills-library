@@ -1,0 +1,5 @@
+name: django-production-postgres-free-tier
+title: "Django en production sur Postgres gratuit"
+description: "Use when: shipping a Django app (admin, inscriptions, gestion) on Postgres with honest free-tier limits and a path to paid hosting. Not for: simple static sites, or APIs where FastAPI/Flask fit better."
+category: Développement logiciel
+include_in_prompt: true

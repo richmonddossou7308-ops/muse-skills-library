@@ -1,0 +1,7 @@
+name: distributed-tracing
+title: Distributed Tracing
+description: Covers following a single request across service boundaries — context
+  propagation, span and attribute design, sampling that keeps the traces worth keeping,
+  and using traces to find where latency actually accumulates. Use
+category: Développement logiciel
+include_in_prompt: true

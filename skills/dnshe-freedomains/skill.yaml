@@ -1,0 +1,5 @@
+name: dnshe-freedomains
+title: DNSHE Free Domains
+description: 'Register and manage free DNSHE subdomains (such as de5.net, us.ci, cc.cd) with full DNS records and API renewal. Use when the user wants a free custom subdomain with A/CNAME/MX/TXT/NS control and no card. Not for an owned .com or a critical brand domain: DNSHE controls the parent domain, terms are personal-use/as-is, and free names need renewal.'
+category: Développement logiciel
+include_in_prompt: true

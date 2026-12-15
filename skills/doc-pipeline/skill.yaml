@@ -1,0 +1,5 @@
+name: doc-pipeline
+title: "CLAUDE OFFICE SKILL - Enhanced Metadata v2.0"
+description: "Chain document operations into reusable pipelines"
+category: Business et productivité
+include_in_prompt: true

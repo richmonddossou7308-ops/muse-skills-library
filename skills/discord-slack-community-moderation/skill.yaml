@@ -1,0 +1,5 @@
+name: discord-slack-community-moderation
+title: Discord Slack Community Moderation
+description: 'Set up Discord and Slack community moderation: AutoMod and bot rule packs, anti-raid lockdown, onboarding, toxicity triage, mod-log and escalation. Use when configuring server rules, roles or moderation workflows. Not for publishing brand posts in Discord.'
+category: Réseaux sociaux
+include_in_prompt: true

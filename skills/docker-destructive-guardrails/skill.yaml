@@ -1,0 +1,7 @@
+name: docker-destructive-guardrails
+title: Docker Destructive Guardrails
+description: 'Use this skill before running, or recommending, any Docker command that
+  deletes, wipes, resets, or otherwise irreversibly changes state — even if the user
+  just says to "clean up", "clear the cache", "start fresh", "wipe '
+category: Développement logiciel
+include_in_prompt: true

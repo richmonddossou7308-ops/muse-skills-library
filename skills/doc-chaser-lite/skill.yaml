@@ -1,0 +1,9 @@
+name: doc-chaser-lite
+title: Doc Chaser Lite
+description: Free lite skill — drafts one friendly (level-1) client document-request
+  email for a single tax client from a short brief plus the practice profile. A strict
+  subset of client-doc-chaser (no batch, no escalation levels 2/3), carrying the pack's
+  full guard. Use to try the kit before buying, or as the directory-published funnel
+  skill. Triggers - "client document request email", "chase a client's docum
+category: Marketing et vente
+include_in_prompt: true

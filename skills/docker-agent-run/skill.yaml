@@ -1,0 +1,7 @@
+name: docker-agent-run
+title: Docker Agent Run
+description: Use this skill when running a Docker Agent with `docker agent run`, choosing
+  a safety/approval mode, using the `--sandbox` isolation flag, setting up aliases,
+  or troubleshooting a run (missing credentials, worktrees). Ev
+category: IA et agents
+include_in_prompt: true

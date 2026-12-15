@@ -1,0 +1,7 @@
+name: docs-cleaner
+title: Docs Cleaner
+description: 'Consolidates redundant documentation while preserving all valuable content;
+  keeps a doc set truthful after things change. Modes: (1) POST-CHANGE GOVERNANCE
+  — when code, scripts, config, env vars, ports, paths, deployment'
+category: Développement logiciel
+include_in_prompt: true

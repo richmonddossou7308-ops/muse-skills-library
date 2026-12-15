@@ -1,0 +1,8 @@
+name: disney-animation-rule-skill
+title: Disney Animation Rule Skill
+description: Apply Disney's 12 principles as practical design and engineering rules
+  for procedural animation. Use when creating, improving, reviewing, or debugging
+  code-driven motion in web, SVG, canvas, React, Remotion, game, UI, character, camera,
+  ...
+category: Motion design et animation
+include_in_prompt: true

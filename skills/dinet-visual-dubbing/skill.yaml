@@ -1,0 +1,5 @@
+name: dinet-visual-dubbing
+title: DINet Visual Dubbing
+description: "Use when dubbing a high-resolution face video with DINet deformation-inpainting that preserves mouth texture from reference frames. Not for quick CPU jobs, not without OpenFace landmarks, not for commercial delivery without checking rights (no clear permissive license found)."
+category: Vidéo et cinéma
+include_in_prompt: true

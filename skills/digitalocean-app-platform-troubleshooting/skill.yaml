@@ -1,0 +1,7 @@
+name: digitalocean-app-platform-troubleshooting
+title: DigitalOcean App Platform Troubleshooting
+description: Debug running App Platform applications by accessing containers, analyzing logs, running
+  diagnostics, and applying fixes. Use when apps fail to deploy, crash at runtime, have connectivity issues,
+  or need performance diagnosis.
+category: Développement logiciel
+include_in_prompt: true

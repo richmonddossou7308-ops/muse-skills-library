@@ -1,0 +1,5 @@
+name: discord-webhooks
+title: Discord Webhooks
+description: Send messages through Discord incoming webhooks with curl and manage named webhook destinations. Use when the user asks to send or post a Discord webhook; send text, rich embeds, polls, TTS, files or attachments, forum or thread messages, username or avatar overrides, mention controls, or notification flags; or save, list, resolve, or remove aliases in ~/.discord-webhooks/config.yaml. Sending only; do not edit or delete webhook messages or create interactive components. Not for interactive Discord bots (use…
+category: Réseaux sociaux
+include_in_prompt: true

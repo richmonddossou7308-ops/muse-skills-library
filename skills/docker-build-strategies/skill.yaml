@@ -1,0 +1,7 @@
+name: docker-build-strategies
+title: Docker Build Strategies
+description: Use this skill when writing, reviewing, or optimizing Dockerfiles, even
+  if the user just says their image is too large, their build is slow, or they need
+  to harden a container for production. Covers multi-stage builds, l
+category: Développement logiciel
+include_in_prompt: true

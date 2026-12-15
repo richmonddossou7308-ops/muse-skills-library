@@ -1,0 +1,5 @@
+name: dimensional-analysis
+title: Dimensional Analysis
+description: Audits code for unit and decimal-scaling bugs and annotates it with dimensional comments recording the units of each value. Use when someone asks to audit or review code for unit confusion, decimals or scaling mismatches, WAD/RAY scale errors, or the wrong token's decimals; to annotate units in a...
+category: Développement logiciel
+include_in_prompt: true

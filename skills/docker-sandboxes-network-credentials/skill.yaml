@@ -1,0 +1,7 @@
+name: docker-sandboxes-network-credentials
+title: Docker Sandboxes Network Credentials
+description: Use this skill when configuring what a Docker Sandboxes (`sbx`) sandbox
+  can reach on the network or which credentials it authenticates with, even if the
+  user just says they want to "let the agent call an internal API", "
+category: Développement logiciel
+include_in_prompt: true

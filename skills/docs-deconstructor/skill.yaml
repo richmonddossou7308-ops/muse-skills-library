@@ -1,0 +1,8 @@
+name: docs-deconstructor
+title: Docs Deconstructor
+description: Activate when the user wants active reading and technical deconstruction of documentation,
+  RFCs, specifications, or technical articles through prediction and mechanism extraction BEFORE receiving
+  a summary. DO NOT activate for Feynman self-explanations from memory without a source text (use feynman-tutor),
+  Anki decks (use flashcards-srs), standalone quizzes (use quiz-master), or passive TL;DR summaries.
+category: Recherche et écriture
+include_in_prompt: true

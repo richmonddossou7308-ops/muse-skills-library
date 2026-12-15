@@ -1,0 +1,7 @@
+name: doc-to-markdown
+title: Doc To Markdown
+description: Converts DOCX/PDF/PPTX and saved HTML/HTM to high-quality Markdown with
+  automatic post-processing. Fixes pandoc grid tables, simple tables, image paths,
+  CJK bold spacing, attribute noise, and code blocks; for PDFs also s
+category: Design et image
+include_in_prompt: true

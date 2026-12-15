@@ -1,0 +1,7 @@
+name: digitalocean-app-platform-migration
+title: DigitalOcean App Platform Migration
+description: Migrate applications from Heroku, AWS, Render, Railway, Fly.io, or Docker Compose to DigitalOcean
+  App Platform. Use when converting existing apps, mapping services, refactoring platform-specific code,
+  or creating app specs from other platform configurations.
+category: Développement logiciel
+include_in_prompt: true

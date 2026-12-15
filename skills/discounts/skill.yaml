@@ -1,0 +1,9 @@
+name: discounts
+title: Discounts
+description: 'Optimize the wording, sizing and display of price discounts, sale prices
+  and coupons: percentage versus amount off, sale badge and strikethrough price, depth
+  check, coupon format and time limit. Use when choosing percentage-off versus amount-off,
+  writing a sale badge or banner, sizing a discount, or deciding a coupon format.
+  Not for setting the full price itself or non-price-cut promotions (use promotion-plan).'
+category: Design et image
+include_in_prompt: true

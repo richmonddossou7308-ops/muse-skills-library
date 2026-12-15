@@ -1,0 +1,8 @@
+name: dispatch-authoring
+title: Dispatch Authoring
+description: 'Write the structured handoff from a planning session to a coding agent:
+  a dispatch with a header, Gate 0 checks, scope, specification, verification, delivery
+  rules, and stop conditions, so the agent can execute unattended and return a reviewable
+  draft PR. Use this skill whenever the user wants to ha'
+category: Recherche et écriture
+include_in_prompt: true

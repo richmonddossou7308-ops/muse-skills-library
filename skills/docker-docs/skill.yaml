@@ -1,0 +1,7 @@
+name: docker-docs
+title: Docker Docs
+description: Use this skill to answer questions about any Docker product from current
+  official Docker documentation instead of memory, even if the user just asks "how
+  do I…", "does Docker support…", "what's the flag for…", or "is thi
+category: Développement logiciel
+include_in_prompt: true
