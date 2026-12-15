@@ -1,0 +1,9 @@
+name: health-nutrition-expert
+title: Health & Nutrition Expert
+description: Apply cutting-edge 2025 nutrition science on longevity, metabolic health, gut microbiome,
+  and evidence-based dietary patterns for optimal vitality and disease prevention. Use when planning a
+  diet, evaluating a nutrition claim, or applying evidence-based guidance on longevity, metabolic, and
+  gut health. Not for analysing logged nutrient data (use nutrition-analyzer) or clinical diet therapy.
+  Information only, never diagnosis or prescription; refer medical concerns to a qualified professional.
+category: Science et santé
+include_in_prompt: true

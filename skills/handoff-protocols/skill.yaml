@@ -1,0 +1,12 @@
+name: handoff-protocols
+title: Handoff Protocols
+description: Manages work transitions between team members or agents by creating structured
+  handoff documents, summarizing project status, documenting key decisions, blockers,
+  and open questions, and generating onboarding briefs. Use when someone needs to
+  hand off, hand over, or transition a project; pass work to another person or agent;
+  brief a colleague taking over; prepare a shift change summary; or onboard someone
+  mid-task. Produces ready-to-use handoff documents covering current status, next
+  steps, known issues, technical context, and communication templates for both planned
+  and unplanned transfers.
+category: IA et agents
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: hashicorp-vault
+title: Hashicorp Vault
+description: Manage secrets and PKI with HashiCorp Vault. Configure secret engines,
+  authentication methods, and policies. Use when implementing centralized secrets
+  management, dynamic credentials, or certificate management.
+category: Développement logiciel
+include_in_prompt: true

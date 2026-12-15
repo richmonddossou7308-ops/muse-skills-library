@@ -1,0 +1,8 @@
+name: harness-tools
+title: Harness Tools
+description: The tool each agent harness (Claude Code, Codex, Grok, agy) uses to start,
+  follow up with, or stop a sub-agent, to message another session, and to ask the
+  user a structured question. Use when a skill names one of these moves and points
+  here, or when you are not sure which tool your harness has for it.
+category: IA et agents
+include_in_prompt: true

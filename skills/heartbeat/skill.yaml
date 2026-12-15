@@ -1,0 +1,7 @@
+name: heartbeat
+title: Heartbeat
+description: Set recurring checks or completion watches with `sno heartbeat` and its
+  persistent log reader. Use for periodic reports or unattended long runs. Not for
+  calendar scheduling or commands watched directly.
+category: Business et productivité
+include_in_prompt: true

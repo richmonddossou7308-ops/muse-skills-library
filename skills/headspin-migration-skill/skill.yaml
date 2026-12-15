@@ -1,0 +1,5 @@
+name: headspin-migration-skill
+title: Headspin Migration Skill
+description: HeadSpin to TestMu AI migration
+category: Développement logiciel
+include_in_prompt: true

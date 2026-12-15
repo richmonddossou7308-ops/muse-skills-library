@@ -1,0 +1,7 @@
+name: hallo4-talking-portrait
+title: "Hallo4 — DPO haute fidélité sur Wan2.1-1.3B"
+description: >-
+  Use when evaluating Hallo4 preference-optimized dynamic portrait animation on a Wan2.1-1.3B backbone for consented photo plus audio. Not for assuming released weights, VRAM or licence terms that the official README has not confirmed in the copy you actually read. Personnes réelles : consentement documenté uniquement, jamais
+  d'imitation non consentie.
+category: Design et image
+include_in_prompt: true

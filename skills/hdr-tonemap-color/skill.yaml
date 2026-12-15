@@ -1,0 +1,11 @@
+name: hdr-tonemap-color
+title: Hdr Tonemap Color
+description: Fix washed-out, grey, milky, or over-bright HDR video by correctly tonemapping HDR (BT.2020
+  PQ/HLG) down to SDR (BT.709) with ffmpeg zscale+tonemap — the ONLY way that doesn't blow out highlights
+  or desaturate the picture. Also tags/converts colour spaces (BT.2020↔709, PQ/HLG→gamma), reads HDR metadata
+  with ffprobe, and applies .cube 3D LUT grades in the correct linear/log space. Reach for this whenever
+  iPhone/iOS or drone footage looks pale, dull, blown-out, or "wrong colour" in a browser/editor, when
+  you must "convert HDR to SDR for web", "tonemap HDR", "fix washed out video", or "the colours look faded
+  after export". NOT a general LUT-slapper — it gets the colour science right.
+category: Vidéo et cinéma
+include_in_prompt: true

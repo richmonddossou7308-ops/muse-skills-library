@@ -1,0 +1,5 @@
+name: hallo-audio-portrait
+title: Hallo Audio-Driven Portrait
+description: Generate a talking portrait from one source image and driving speech audio with Hallo hierarchical pose/face/lip control. Uniquement soi-même, personnages fictifs/IA, ou consentement documenté de la personne; jamais usurpation, contournement de détection, ni suppression de filigrane. Use when audio must drive lips, expression and pose without a driving video. Not for video reenactment or impersonation.
+category: Musique et audio
+include_in_prompt: true

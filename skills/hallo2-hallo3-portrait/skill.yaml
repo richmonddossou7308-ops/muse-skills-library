@@ -1,0 +1,5 @@
+name: "hallo2-hallo3-portrait"
+title: "Hallo2/Hallo3 Audio-Driven Portrait (Heavy GPU)"
+description: "Hallo2 long-duration and Hallo3 diffusion-transformer portrait animation from photo plus audio, MIT code with component license caveats and A100-class testing. Use when premium portrait realism justifies heavy GPU. Not for modest laptops, French-first lip accuracy guarantees, or commercial use without checking InsightFace/CodeFormer terms."
+category: Design et image
+include_in_prompt: true

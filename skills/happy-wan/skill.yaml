@@ -1,0 +1,8 @@
+name: happy-wan
+title: HappyWan on varg
+description: 'Guide to Alibaba''s HappyWan video model on varg (happy_wan and happy_wan_prime):
+  45-second videos with sound in one generation, standard or Prime, which mode runs
+  for which attachments (text, a first and last frame, up to 50 reference images and
+  10 audio clips, a video to edit), how to write the lon'
+category: Vidéo et cinéma
+include_in_prompt: true

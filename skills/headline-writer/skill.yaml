@@ -1,0 +1,7 @@
+name: headline-writer
+title: Headline Writer
+description: Write publication-ready headlines for news articles, features, opinion
+  pieces, and digital content — optimised for the target medium (print, web, or social),
+  generating multiple variants ranked by editorial strength.
+category: Recherche et écriture
+include_in_prompt: true

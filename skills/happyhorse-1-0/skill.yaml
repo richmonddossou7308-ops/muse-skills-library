@@ -1,0 +1,5 @@
+name: happyhorse-1-0
+title: HappyHorse 1.0 Text-to-Video
+description: Generate text-to-video with HappyHorse 1.0 on RunComfy via the runcomfy CLI.
+category: Vidéo et cinéma
+include_in_prompt: true

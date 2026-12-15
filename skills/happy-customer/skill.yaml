@@ -1,0 +1,7 @@
+name: happy-customer
+title: Happy Customer
+description: 'Works through a small business''s customer support inbox with five agents:
+  labels every email (question, order status, bug, complaint, refund, legal or risk,
+  feedback, spam), builds one answer...'
+category: Marketing et vente
+include_in_prompt: true

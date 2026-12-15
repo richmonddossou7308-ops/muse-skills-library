@@ -1,0 +1,7 @@
+name: harness-engineering
+title: Harness Engineering
+description: 'This skill should be used when designing autonomous agent harnesses:
+  research loops, evaluation scaffolds, locked and editable surfaces, durable logs,
+  novelty gates, pruning, rollback, PR preparation, and human approval…'
+category: Développement logiciel
+include_in_prompt: true

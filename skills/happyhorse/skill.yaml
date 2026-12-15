@@ -1,0 +1,5 @@
+name: "happyhorse"
+title: "Happyhorse"
+description: "Generate and edit videos with Alibaba HappyHorse 1.0 models via inference.sh CLI."
+category: Vidéo et cinéma
+include_in_prompt: true

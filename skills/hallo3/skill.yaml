@@ -1,0 +1,5 @@
+name: hallo3
+title: Hallo3 — portrait dynamique DiT (CVPR 2025)
+description: Use when highly dynamic realistic portrait animation from a 1:1 or 3:2 reference image and English WAV is wanted via Hallo3. Not for video dubbing, French-first delivery, or small GPUs.
+category: Motion design et animation
+include_in_prompt: true

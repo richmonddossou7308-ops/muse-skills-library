@@ -1,0 +1,5 @@
+name: harnais-claude-fiable
+title: Harnais Claude - 6 étapes pour un Claude plus fiable
+description: Rendre un assistant IA plus fiable en transformant les corrections en règles écrites, en triant les règles, en gardant un fichier d'instructions court, en réduisant les outils et en verrouillant les règles critiques.
+category: IA et agents
+include_in_prompt: true

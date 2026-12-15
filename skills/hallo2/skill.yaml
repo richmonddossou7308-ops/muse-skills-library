@@ -1,0 +1,5 @@
+name: hallo2
+title: Hallo2 — longue durée et haute résolution
+description: Use when a long talking-portrait video from one photo and WAV is needed with Hallo2 chunked inference. Not for re-dubbing existing footage or guaranteed French lip accuracy.
+category: Vidéo et cinéma
+include_in_prompt: true

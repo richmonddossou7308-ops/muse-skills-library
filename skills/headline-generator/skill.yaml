@@ -1,0 +1,6 @@
+name: headline-generator
+title: Headline Generator
+description: Generates a range of headline and subheadline options across different
+  registers, lengths, and publication styles for a given article or feature.
+category: Recherche et écriture
+include_in_prompt: true

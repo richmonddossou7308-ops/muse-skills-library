@@ -1,0 +1,5 @@
+name: hallo-hierarchical-portrait
+title: "Hallo — diffusion hiérarchique, poids pose/visage/lèvres"
+description: "Use when generating a talking portrait from a square frontal photo plus English WAV audio, tuning pose, face and lip weights separately. Not for French-first audio without a test: training data is English only per the official README. Personnes réelles : consentement documenté uniquement (photo, voix et vidéo de conduite), jamais d'usurpation."
+category: Design et image
+include_in_prompt: true

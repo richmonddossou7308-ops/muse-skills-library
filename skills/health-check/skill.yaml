@@ -1,0 +1,5 @@
+name: health-check
+title: Health Check
+description: Run the healthcheck MCP tool and report results to the user.
+category: IA et agents
+include_in_prompt: true
