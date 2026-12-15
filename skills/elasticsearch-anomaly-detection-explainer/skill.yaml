@@ -1,0 +1,7 @@
+name: elasticsearch-anomaly-detection-explainer
+title: Elasticsearch Anomaly Detection Explainer
+description: Explain Elasticsearch ML anomaly detection scores, model behavior, and
+  result interpretation. Use when the user asks why a score is high or low, how the
+  model learns, what the numbers mean, or how to troubleshoot unexpected anomaly scores.
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: effectcraft-expert
+title: Effectcraft Expert
+description: 'After Effects-grade motion graphics in EffectCraft, the ArtCraft compositor driven over MCP (mcp__effectcraft__* tools: command_list, command_run, command_batch, add_keyframe, add_effect, set_property, render_preview). Use whenever the work involves EffectCraft or any motion-graphics request: animated text, titles, logos and kinetic type, animated reels/stories/shorts, shape layers, keyframes and easing, expressions (wiggle), parenting/nulls, precomps, masks and track mattes, Roto Brush, puppet pins, motion tracking and stabilization, Lumetri color, 3D layers/cameras/lights, Essential Graphics templates, Lottie, and renders for social (9:16, 1:1, 4:5, 16:9) in H.264 or ProRes." version: 1.0.0 source: "Workflow informed by Adobe After Effects Classroom in a Book 2026 Release (Adobe Press); EffectCraft mappings verified against the live command catalogue on 2026-11-03.'
+category: Motion design et animation
+include_in_prompt: true

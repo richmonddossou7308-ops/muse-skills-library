@@ -1,0 +1,5 @@
+name: edit-with-claude
+title: "Edit With Claude"
+description: "Edit talking-head videos, YouTube essays, reels and sponsored content in DaVinci Resolve, CapCut, Premiere Pro or After Effects to strict editing minimums: invisible cuts on sentence boundaries, B-roll, continuous captions, color, music and three-layer sound design. Use before cutting, building, revising or reviewing any timeline. Not for code-built Remotion video (use remotion-best-practices)."
+category: Motion design et animation
+include_in_prompt: true

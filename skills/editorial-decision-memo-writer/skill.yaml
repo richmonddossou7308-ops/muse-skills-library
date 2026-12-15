@@ -1,0 +1,7 @@
+name: editorial-decision-memo-writer
+title: Editorial Decision Memo Writer
+description: Writes a clear internal memo that documents an editorial decision — why
+  a story was published, held, killed, or significantly changed — so that the reasoning
+  is on record for editors, legal teams, and senior leadership.
+category: Business et productivité
+include_in_prompt: true

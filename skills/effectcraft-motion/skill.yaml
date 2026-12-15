@@ -1,0 +1,6 @@
+name: effectcraft-motion
+title: EffectCraft Motion
+description: Use when making vertical 9:16 motion graphics or infographics (numbers,
+  charts, lists, kinetic text) with effectcraft-cli / EffectCraft.
+category: Motion design et animation
+include_in_prompt: true

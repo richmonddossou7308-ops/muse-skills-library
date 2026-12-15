@@ -1,0 +1,5 @@
+name: economie-tokens-contexte-muse
+title: "Économie de tokens dans Muse : garder le contexte léger"
+description: "Use during long Muse work to limit token spend: keep bulky results in files, read targeted excerpts, delegate bounded searches to subagents, avoid re-reading what is already in context, and compact around 70 percent. Not for API prompt-caching engineering or response-length menus."
+category: IA et agents
+include_in_prompt: true

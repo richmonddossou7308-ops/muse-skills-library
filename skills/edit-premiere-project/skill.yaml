@@ -1,0 +1,7 @@
+name: edit-premiere-project
+title: edit-premiere-project — Premiere via MCP
+description: 'Install, verify, inspect, edit, and export local Adobe Premiere Pro
+  projects through the Premiere MCP Bridge: project discovery, timeline edits, media
+  ingest, effects, captions, audio, and delivery exports.'
+category: Vidéo et cinéma
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: editorial-photo-prompt
+title: Editorial Photo Prompt
+description: Writes a Flux prompt for editorial-style photography suitable for journalism,
+  documentary, and factual media contexts — images that look authentic, specific,
+  and grounded in the real world rather than idealized or commercial.
+category: Design et image
+include_in_prompt: true

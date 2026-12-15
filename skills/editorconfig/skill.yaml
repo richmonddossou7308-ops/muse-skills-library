@@ -1,0 +1,6 @@
+name: editorconfig
+title: Editorconfig
+description: 'description: ''Generates a comprehensive and best-practice-oriented
+  .editorconfig file based on project analysis and user preferences.'''
+category: Développement logiciel
+include_in_prompt: true

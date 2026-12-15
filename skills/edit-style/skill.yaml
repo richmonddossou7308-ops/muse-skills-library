@@ -1,0 +1,5 @@
+name: edit-style
+title: "Edit Style"
+description: "Turn a raw talking-head take into a dynamically edited 1080x1920 reel: full-face, full-graphic and split layouts that switch every 2 to 5 seconds, real UI and official-logo panels, captions on every word timed by Whisper, voice plus synt..."
+category: Vidéo et cinéma
+include_in_prompt: true

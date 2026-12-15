@@ -1,0 +1,5 @@
+name: edit-footage
+title: Edit footage
+description: "Turn your own raw talking-head recording into a finished vertical reel for 0 dollars, locally: word-by-word transcription, keeping the best takes, cutting flubs and pauses."
+category: Vidéo et cinéma
+include_in_prompt: true

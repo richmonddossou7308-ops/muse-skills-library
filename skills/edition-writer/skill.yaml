@@ -1,0 +1,7 @@
+name: edition-writer
+title: Edition Writer
+description: Writes a complete, publication-ready newsletter edition — opening hook,
+  main feature, curated links section, and signed-off closing — from a brief and source
+  material provided by the editor.
+category: Recherche et écriture
+include_in_prompt: true

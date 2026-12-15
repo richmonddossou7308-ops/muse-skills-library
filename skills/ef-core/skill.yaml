@@ -1,0 +1,5 @@
+name: ef-core
+title: Ef Core
+description: 'description: ''Get best practices for Entity Framework Core'''
+category: Développement logiciel
+include_in_prompt: true

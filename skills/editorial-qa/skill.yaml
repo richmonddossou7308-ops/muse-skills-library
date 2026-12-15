@@ -1,0 +1,5 @@
+name: editorial-qa
+title: Editorial Qa
+description: Pre-publish QA framework for content.
+category: Développement logiciel
+include_in_prompt: true

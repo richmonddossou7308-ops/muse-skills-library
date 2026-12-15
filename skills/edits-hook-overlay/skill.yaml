@@ -1,0 +1,8 @@
+name: edits-hook-overlay
+title: Edits Hook Overlay
+description: Put Instagram's NATIVE text hook (the Edits app's own font, boxes and styling) on many videos
+  without opening each one in Edits. Type each hook once in Edits on a USB-connected iPhone over a black/white
+  plate, export it, lift the text out as an exact transparent PNG (difference matte), and burn it onto
+  any number of videos, keeping HDR (HLG) phone footage untouched. Use for "put my IG text hook on
+category: Vidéo et cinéma
+include_in_prompt: true

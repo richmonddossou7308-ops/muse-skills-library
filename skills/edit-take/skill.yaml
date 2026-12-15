@@ -1,0 +1,7 @@
+name: edit-take
+title: Edit Take
+description: 'Change part of one take through Suno''s MCP server and keep the rest
+  of it: build the edit, show what it costs, get a go-ahead, send it, log the two
+  edited takes, and hand off to listening.'
+category: Musique et audio
+include_in_prompt: true

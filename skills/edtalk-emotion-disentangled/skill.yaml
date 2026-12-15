@@ -1,0 +1,5 @@
+name: edtalk-emotion-disentangled
+title: "EDTalk — bouche, pose, émotion séparées"
+description: "Use when controlling mouth shape, head pose and emotional expression independently from audio or video, with eight preset sentiments or an expression reference. Not for turnkey production: research code, Python 3.8 era, checkpoints via external links. Personnes réelles : consentement documenté uniquement (photo, voix et vidéo de conduite), jamais d'usurpation."
+category: Vidéo et cinéma
+include_in_prompt: true

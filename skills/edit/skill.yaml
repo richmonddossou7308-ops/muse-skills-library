@@ -1,0 +1,18 @@
+name: edit
+title: edit
+description: Edits a talking-head video from the raw clips to the video you post,
+  in one command - joins the clips, cuts the silences, the false starts and the retakes
+  (the last take wins, never inside a word), transcribes word by word (whisper.cpp
+  on the computer, or ElevenLabs Scribe with the user's key), burns in subtitles word
+  by word, renders 9:16 for TikTok and Instagram Reels in two views that take turns
+  between sentences (full frame for the hook, then a split - a flat top zone over
+  the camera in a rounded card - with the title and the boards on top and the subtitles
+  on the seam), a title, boards on the words that say them (a figure, a list, a sentence),
+  an end card. macOS first, Windows, Linux. Use when the user says "edit my video",
+  "cut the silences", "remove my retakes", "add subtitles", "add captions", "make
+  it a TikTok / a Reel / a Short", "add boards", "split screen", "monte ma vidéo",
+  "coupe les blancs", "enlève mes reprises", "ajoute des sous-titres", "mets un titre
+  sur ma vidéo", "mets des cartons", "fais-en un TikTok / un Reel", or drops raw clips
+  to edit.
+category: Vidéo et cinéma
+include_in_prompt: true

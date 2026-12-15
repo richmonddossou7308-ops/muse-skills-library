@@ -1,0 +1,8 @@
+name: edit-video
+title: edit-video — edit in any editor
+description: 'Edit video in the tool the user has: DaVinci Resolve, CapCut, Premiere
+  Pro and After Effects, Kdenlive, Shotcut or FFmpeg — cutting Shorts and long videos,
+  pacing, beat sync, captions, transitions, speed ramps, titles, grade, loudness and
+  export per platform.'
+category: Vidéo et cinéma
+include_in_prompt: true

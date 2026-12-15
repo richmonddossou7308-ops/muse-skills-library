@@ -1,0 +1,5 @@
+name: edl-short-form-editor
+title: EDL Short-Form Editor (RTL captions)
+description: 'Edit raw vertical footage into a finished short (Reels/TikTok/Shorts) via an edit decision list (edl.json): take selection, tight pacing, frame-accurate cuts, animated word-by-word captions including Hebrew RTL, AI-clip cutaways, platform exports, self-QA and revision rounds. Use given a reel brief, script plus footage, talking-head/AI clips, or to fix/re-caption a draft. Not for writing scripts, generating footage, or RunComfy restyle edits (use video-edit).'
+category: Vidéo et cinéma
+include_in_prompt: true

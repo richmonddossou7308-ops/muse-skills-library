@@ -1,0 +1,5 @@
+name: edit-delivery-qa
+title: Edit Delivery Qa
+description: "Verify final video edits before delivery: duration, resolution, frame rate, audio, contact sheets, cut density and text-to-beat sync."
+category: Vidéo et cinéma
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: editing
+title: "Editing"
+description: "Entry point for every video job - routes to studio-setup, insta-audit, studio-script, outliers, short-editing, youtube-editing, broll, steal, clips, short-translate, codex-images, vox, publish or pourquoi-acheter-editing-ia-pro, and cont..."
+category: Vidéo et cinéma
+include_in_prompt: true

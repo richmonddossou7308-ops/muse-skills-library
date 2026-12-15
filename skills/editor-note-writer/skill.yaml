@@ -1,0 +1,7 @@
+name: editor-note-writer
+title: Editor Note Writer
+description: Drafts a publication-ready editor's note — correction, clarification,
+  update, or disclosure — from the facts you provide, following standard editorial
+  transparency conventions.
+category: Recherche et écriture
+include_in_prompt: true

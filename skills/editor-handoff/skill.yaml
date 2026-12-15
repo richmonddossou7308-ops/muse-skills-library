@@ -1,0 +1,5 @@
+name: editor-handoff
+title: "Editor Handoff"
+description: "Editor hand-off for Claude: packages a Video Studio edit so another editor can finish it in Premiere, DaVinci Resolve, Final Cut or Avid: CMX3600 EDL, FCPXML 1.10 and OpenTimelineIO timelines with markers, the graphics layer as ProRes 4444 with alpha, a ProRes or DNxHR picture reference, the mix as WAV, captions as SRT, and a README that explains it all. Use when the user says 'send this to my editor', 'export an EDL', 'XML for Premiere', 'FCPXML', 'OTIO', 'turnover to Resolve', 'give me the graphics with transparency', 'finish it in DaVinci', 'conform this'. Runs on video-studio-core (export_"
+category: Vidéo et cinéma
+include_in_prompt: true

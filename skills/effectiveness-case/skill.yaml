@@ -1,0 +1,7 @@
+name: effectiveness-case
+title: Effectiveness Case
+description: 'Writes award-grade effectiveness cases (IPA/Cannes Creative Effectiveness style): situation,
+  task, strategy, creative, results, payback, with counterfactual and ROMI logic. Use for awards entries
+  or ''prove the campaign worked''. Not for inventing results or general reporting.'
+category: Marketing et vente
+include_in_prompt: true

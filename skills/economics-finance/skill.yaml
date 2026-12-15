@@ -1,0 +1,5 @@
+name: economics-finance
+title: Economics Finance
+description: '"Macro, micro and finance reasoning for analysts, students and decision makers: how banks create money; money forms, payment networks and central bank digital currency; central banks, rates, QE and monetary finance; inflation measurement and schools; public debt; exchange rates, pegs and dollarization; banking, sovereign, property and currency crises; housing and rent control; market basics (supply and demand, externalities, commons, monopoly, information gaps, tax incidence); growth and development (institutions, resource curse, aid); inequality and wealth; pensions and demography; trade and sanctions; macro indicators, GDP, cycles and market transmission; dated country case sheets. Use when the user asks why prices, rents, rates, debt, a currency or a market move, or evaluates a policy or digital-money proposal, or wants the strongest case on each side. Separates mechanism from contested position. No investment advice or forecasts." allowed-tools: - Read - Grep argument-hint: [question, policy, mechanism, or chapter number]'
+category: Business et productivité
+include_in_prompt: true

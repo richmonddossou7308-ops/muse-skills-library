@@ -1,0 +1,7 @@
+name: elasticsearch-anomaly-detection
+title: Elasticsearch Anomaly Detection
+description: Create and manage Elastic ML anomaly detection jobs via the API. Use
+  when setting up jobs on an index or data stream, configuring jobs and datafeeds,
+  or opening, starting, or stopping them.
+category: Développement logiciel
+include_in_prompt: true

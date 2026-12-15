@@ -1,0 +1,5 @@
+name: ecommerce-video-edit
+title: ecommerce-video-edit
+description: Turn raw product footage into a TikTok ad with FFmpeg.
+category: Vidéo et cinéma
+include_in_prompt: true

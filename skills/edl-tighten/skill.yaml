@@ -1,0 +1,7 @@
+name: edl-tighten
+title: edl-tighten — surgical pause removal
+description: Surgically remove awkward pauses, dead air, and long silences from a
+  finished voiceover-driven cut while keeping video, VO audio, word-synced captions,
+  SFX hits, and the composition timeline in sync.
+category: Vidéo et cinéma
+include_in_prompt: true
