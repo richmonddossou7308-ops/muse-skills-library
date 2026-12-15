@@ -1,0 +1,5 @@
+name: freeclipix-ken-burns-brouillon
+title: "FreeClipix en brouillon décor/produit statique : workflow et QA avant tout usage"
+description: "Use when considering FreeClipix only as an emergency draft for a static decor or product shot with camera motion (zoom, pan, tilt, orbit) after the real image-to-video chain is exhausted, and running the measured QA gate on a test export. Not for talking or walking characters, lip-sync, presenter or singer clips, deliverable client video with a visible corner tag, or replacing local motion design that already produces exact 720x1280 without email or third-party dependency."
+category: Vidéo et cinéma
+include_in_prompt: true

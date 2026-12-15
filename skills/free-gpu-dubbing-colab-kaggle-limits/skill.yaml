@@ -1,0 +1,5 @@
+name: free-gpu-dubbing-colab-kaggle-limits
+title: "GPU gratuit pour doublage : Colab et Kaggle, limites honnêtes"
+description: "Use when planning dubbing compute on free Colab or Kaggle GPU without bypassing limits. Not for evading quotas, multi-account abuse or production guarantees."
+category: Business et productivité
+include_in_prompt: true

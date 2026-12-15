@@ -1,0 +1,5 @@
+name: freepik-model-picker-credits
+title: Freepik Model Picker Credits
+description: "Use when: choisir entre Veo, Kling, Seedance, Wan, Hailuo, Runway, Luma et autres modèles vidéo de Freepik/Magnific selon coût en crédits, durée, résolution et audio. Not for: les prix d'autres plateformes, l'API sans vérifier ses tarifs propres, ou un choix sans lire le coût affiché avant génération."
+category: Vidéo et cinéma
+include_in_prompt: true

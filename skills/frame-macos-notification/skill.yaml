@@ -1,0 +1,6 @@
+name: frame-macos-notification
+title: Frame Macos Notification
+description: Realistic macOS notification banner with app icon, title, and body, suited
+  to video overlays or product teasers.
+category: Vidéo et cinéma
+include_in_prompt: true

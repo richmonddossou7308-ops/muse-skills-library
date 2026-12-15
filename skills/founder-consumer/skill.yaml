@@ -1,0 +1,5 @@
+name: founder-consumer
+title: "Founder Consumer"
+description: "The consumer panel. Spins up a swarm of buyer sub-agents (default 100, --quick for 20) trained on the user's target customer, each with a different income, age, buying behaviour and objection, shows every one the same pitch, and runs the business through 100 buyer scenarios to see who buys, who does"
+category: Marketing et vente
+include_in_prompt: true

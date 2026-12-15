@@ -1,0 +1,7 @@
+name: frontend-a11y
+title: Frontend A11Y
+description: Accessibility patterns for React and Next.js — semantic HTML, ARIA attributes,
+  form labeling, keyboard navigation, focus management, and screen reader support.
+  Use when building or reviewing forms, modals, dropdowns, too
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: free-midi-chords
+title: Free Midi Chords
+description: Compose, search and verify chord progressions and MIDI from the free-midi-chords pack.
+category: Musique et audio
+include_in_prompt: true

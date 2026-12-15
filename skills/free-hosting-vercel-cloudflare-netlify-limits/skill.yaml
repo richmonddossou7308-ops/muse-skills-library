@@ -1,0 +1,5 @@
+name: free-hosting-vercel-cloudflare-netlify-limits
+title: "Hébergement gratuit : Vercel vs Cloudflare Pages vs Netlify vs GitHub Pages"
+description: "Use when: choosing free hosting for a real site and explaining quotas, commercial-use rules and what happens when limits are hit. Not for: promising unlimited free production or migrating a paid server blindly."
+category: Développement logiciel
+include_in_prompt: true

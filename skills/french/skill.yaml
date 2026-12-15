@@ -1,0 +1,8 @@
+name: french
+title: French Writing
+description: Write and correct French that sounds human and native, not formal, robotic
+  or AI-generated, with register and idiom calibration. Use when French text sounds
+  translated, stiff or unnatural. Not for translating from another language (translate,
+  translating-french) or grammar-only checks.
+category: Recherche et écriture
+include_in_prompt: true

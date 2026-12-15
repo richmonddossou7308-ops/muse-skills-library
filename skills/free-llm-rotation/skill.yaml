@@ -1,0 +1,5 @@
+name: free-llm-rotation
+title: Free Llm Rotation
+description: 'Configure and use free LLM providers with intelligent rotation and fallback. USE when: setting up ZeroClaw with free tiers, hitting rate limits, switching providers dynamically, comparing free model quality, configuring Ollama local fallback, or when the user says "use a free model", "I hit the rate limit", "switch to a cheaper model", "configure Ollama". Covers OpenRouter (26+ free), Groq (free tier), Ollama (local), Cerebras.'
+category: IA et agents
+include_in_prompt: true

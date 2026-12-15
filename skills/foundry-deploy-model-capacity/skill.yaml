@@ -1,0 +1,5 @@
+name: foundry-deploy-model-capacity
+title: Foundry Deploy Model Capacity
+description: Discovers available Azure OpenAI model capacity across regions and projects.
+category: Développement logiciel
+include_in_prompt: true

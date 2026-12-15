@@ -1,0 +1,6 @@
+name: freeze
+title: freeze
+description: Use for /c-level-agents:freeze, or to put a cooling-off lock on an irreversible
+  decision made under pressure.
+category: IA et agents
+include_in_prompt: true

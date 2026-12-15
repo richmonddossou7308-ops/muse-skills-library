@@ -1,0 +1,6 @@
+name: foundry-deploy-model-customize
+title: Foundry Deploy Model Customize
+description: Interactive guided deployment flow for Azure OpenAI models with full
+  customization control.
+category: Développement logiciel
+include_in_prompt: true

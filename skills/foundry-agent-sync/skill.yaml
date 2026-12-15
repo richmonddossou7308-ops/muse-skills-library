@@ -1,0 +1,5 @@
+name: foundry-agent-sync
+title: Foundry Agent Sync
+description: Create and synchronize prompt-based AI agents directly in Azure AI Foundry via REST API, from a local JSON manifest. Use when the user asks to create, sync, deploy, or register agents in Foundry, or scaffold the manifest. Not for local-only agent code or other agent platforms.
+category: IA et agents
+include_in_prompt: true

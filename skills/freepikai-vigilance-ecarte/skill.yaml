@@ -1,0 +1,5 @@
+name: freepikai-vigilance-ecarte
+title: "FreePikai freepikai.net — vigilance, écarté pour le client"
+description: "Use when evaluating freepikai.net or similar unofficial free-unlimited AI video sites claiming Hunyuan/Freepik models, checking publisher identity, privacy, model proof and commercial rights before any upload. Not for generating client or commercial content on such sites."
+category: Vidéo et cinéma
+include_in_prompt: true

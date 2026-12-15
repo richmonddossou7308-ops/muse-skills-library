@@ -1,0 +1,5 @@
+name: framepack-pyramid-allegro-opensora-ecartes-cpu
+title: "FramePack Pyramid Allegro Open-Sora : pourquoi écartés CPU"
+description: "Use when someone proposes FramePack, Pyramid Flow, Allegro or Open-Sora as low-VRAM therefore CPU-friendly video models, to refute with pack size, system RAM, CUDA requirement and license facts. Not for GPU purchase sizing alone."
+category: Vidéo et cinéma
+include_in_prompt: true

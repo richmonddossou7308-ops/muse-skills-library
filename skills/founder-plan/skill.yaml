@@ -1,0 +1,5 @@
+name: founder-plan
+title: "Founder Plan"
+description: "Your business planner. Compiles everything the other founder skills wrote (the board's verdict, the competitors, the buyer panel, pricing, the offer, the CFO's numbers, marketing, brand, operations and the launch plan) into one business plan with a verdict at the top that is computed from the number"
+category: Marketing et vente
+include_in_prompt: true

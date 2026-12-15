@@ -1,0 +1,5 @@
+name: freecad-scripts
+title: Freecad Scripts
+description: 'name: freecad-scripts'
+category: Recherche et écriture
+include_in_prompt: true

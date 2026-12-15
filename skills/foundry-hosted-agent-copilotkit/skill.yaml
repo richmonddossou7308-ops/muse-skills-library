@@ -1,0 +1,5 @@
+name: foundry-hosted-agent-copilotkit
+title: Foundry Hosted Agent Copilotkit
+description: 'name: foundry-hosted-agent-copilotkit'
+category: IA et agents
+include_in_prompt: true

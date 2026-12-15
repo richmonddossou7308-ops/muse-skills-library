@@ -1,0 +1,5 @@
+name: freeimagetovideo-480p-4s-vers-720p
+title: "FreeImageToVideo 480p 4s vers 720x1280 : upscale, son natif et montage honnête"
+description: "Use when converting a freeimagetovideo.ai 480p 4-second MiniMax H3 clip with native sound to 720x1280 vertical delivery spec, checking upscale quality, audio and licence limits. Not for commercial use of free clips or claiming native 720p/5s."
+category: Vidéo et cinéma
+include_in_prompt: true

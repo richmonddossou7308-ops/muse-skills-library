@@ -1,0 +1,7 @@
+name: free-tool-strategy
+title: Free Tool Strategy
+description: Use when considering a free calculator, grader, checker or generator
+  as a marketing asset, before building it. Estimates traffic, leads and ROI with
+  tool_roi_estimator.py and scores the idea for search demand and fit.
+category: Business et productivité
+include_in_prompt: true

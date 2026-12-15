@@ -1,0 +1,6 @@
+name: foundry-deploy-model
+title: Foundry Deploy Model
+description: Unified Azure OpenAI model deployment skill with intelligent intent-based
+  routing.
+category: Développement logiciel
+include_in_prompt: true

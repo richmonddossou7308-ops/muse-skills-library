@@ -1,0 +1,6 @@
+name: foundry-deploy-model-preset
+title: Foundry Deploy Model Preset
+description: Intelligently deploys Azure OpenAI models to optimal regions by analyzing
+  capacity across all available regions.
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: fraude-faux-justificatif-paiement-mobile-money
+title: "Fraude et faux justificatifs de paiement Mobile Money"
+description: "Détecter les faux justificatifs et captures de paiement Mobile Money avant expédition : vérification sur le compte, référence, montant et expéditeur. Utiliser quand un client envoie une capture en pressant d'expédier. Ne pas utiliser pour la sécurité technique des webhooks (voir payment-flow-security-saspay-flutterwave)."
+category: Développement logiciel
+include_in_prompt: true

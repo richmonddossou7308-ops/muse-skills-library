@@ -1,0 +1,6 @@
+name: framer-motion-variants
+title: Framer Motion Variants
+description: Official Framer Motion skill for animation variants - state machines, orchestrated animations,
+  stagger, repeat, sequencing. Use for choreographed or staggered animations.
+category: Motion design et animation
+include_in_prompt: true

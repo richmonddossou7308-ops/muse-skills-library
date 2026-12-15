@@ -1,0 +1,7 @@
+name: founder-agreement-drafting-stephane-boghossian
+title: Founder Agreement Drafting Stephane Boghossian
+description: A drafting-and-review copilot for a founders' / co-founders' agreement
+  — the terms fixing equity, vesting, IP, roles, control, deadlock, and departure
+  between cofounders. Jurisdiction-agnostic, anchored on the Delaware C
+category: Divers
+include_in_prompt: true

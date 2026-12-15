@@ -1,0 +1,6 @@
+name: foundry-finetuning
+title: Foundry Finetuning
+description: Fine-tune models on Microsoft Foundry using SFT (supervised), DPO (preference),
+  or RFT (reinforcement with graders).
+category: IA et agents
+include_in_prompt: true

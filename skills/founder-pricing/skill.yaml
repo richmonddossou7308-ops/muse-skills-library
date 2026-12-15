@@ -1,0 +1,5 @@
+name: founder-pricing
+title: "Founder Pricing"
+description: "Finds the price buyers will actually pay. Reads the consumer panel's four price answers per buyer into a Van Westendorp price-sensitivity range (too cheap, a bargain, getting expensive, too expensive), sets it against what competitors really charge and against the CFO's margin, and recommends a pric"
+category: Marketing et vente
+include_in_prompt: true

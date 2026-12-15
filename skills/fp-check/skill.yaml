@@ -1,0 +1,5 @@
+name: fp-check
+title: Fp Check
+description: Systematically verifies suspected security bugs to eliminate false positives, producing a TRUE POSITIVE or FALSE POSITIVE verdict with documented evidence for each. Use when asked whether a specific finding is real, exploitable, or a false positive, or to verify or validate a suspected vulnerabil...
+category: Développement logiciel
+include_in_prompt: true

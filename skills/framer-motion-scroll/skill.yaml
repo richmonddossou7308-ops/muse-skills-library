@@ -1,0 +1,6 @@
+name: framer-motion-scroll
+title: Framer Motion Scroll
+description: Official Framer Motion skill for scroll-linked animations - useScroll, useTransform, scroll-triggered
+  animations, parallax. Use for scroll-driven effects and progress indicators.
+category: Motion design et animation
+include_in_prompt: true

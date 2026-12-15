@@ -1,0 +1,6 @@
+name: framer-motion-gestures
+title: Framer Motion Gestures
+description: Official Framer Motion skill for gesture animations - drag, pan, tap, hover, focus, touch.
+  Use for interactive elements, drag constraints, and gesture handlers.
+category: Motion design et animation
+include_in_prompt: true
