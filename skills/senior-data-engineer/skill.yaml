@@ -1,0 +1,7 @@
+name: senior-data-engineer
+title: Senior Data Engineer
+description: 'Data pipelines: Airflow DAGs, Spark, dbt, Kafka, ETL/ELT, data quality
+  checks. Load whenever a DAG or batch job times out or fails, data arrives wrong,
+  or the user designs an ingestion pipeline.'
+category: Données et analyse
+include_in_prompt: true

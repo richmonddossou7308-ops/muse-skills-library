@@ -1,0 +1,5 @@
+name: semantic-layer-and-metric-governance
+title: Semantic Layer And Metric Governance
+description: "Guides agents through semantic layer and shared metric design. Use when defining business metrics, reusable dimensions, governed metric contracts, or shared semantic models consumed by dashboards, analytics tools, or other teams. Not for ad hoc BI formulas when a metric needs cross-team trust."
+category: IA et agents
+include_in_prompt: true

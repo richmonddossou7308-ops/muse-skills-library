@@ -1,0 +1,7 @@
+name: self-eval
+title: Self Eval
+description: Grade finished work honestly on two axes with a devil's-advocate pass
+  against inflation. Use whenever the user asks how well a task went, to rate the
+  work or for an honest self-review.
+category: Développement logiciel
+include_in_prompt: true

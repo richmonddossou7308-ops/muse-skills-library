@@ -1,0 +1,7 @@
+name: security-scanning
+title: Security Scanning
+description: Places SAST, DAST, and dependency scanning at the right stage of the
+  pipeline, tuned to gate or merely inform depending on confidence, without turning
+  every merge into a wall of unreviewed findings. Use this whenever the
+category: Développement logiciel
+include_in_prompt: true

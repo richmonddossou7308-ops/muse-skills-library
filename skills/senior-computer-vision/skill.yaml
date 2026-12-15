@@ -1,0 +1,7 @@
+name: senior-computer-vision
+title: Senior Computer Vision
+description: 'Computer vision models: object detection, segmentation, training a custom
+  model, and optimizing or deploying inference (YOLO, DETR, SAM, ONNX, TensorRT).
+  Use whenever the user wants to detect objects in images or video, '
+category: Vidéo et cinéma
+include_in_prompt: true

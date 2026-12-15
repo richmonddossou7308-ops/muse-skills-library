@@ -1,0 +1,5 @@
+name: sendgrid-webhooks
+title: Sendgrid Webhooks
+description: "Receive and verify SendGrid webhooks. Use when setting up SendGrid webhook handlers, debugging signature verification, or handling email delivery events."
+category: Business et productivité
+include_in_prompt: true

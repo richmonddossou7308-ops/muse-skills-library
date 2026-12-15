@@ -1,0 +1,5 @@
+name: seedance-v2
+title: Seedance 2.0 Pro Video
+description: Generate cinematic short-form video with Seedance 2.0 Pro on RunComfy via the runcomfy CLI.
+category: Vidéo et cinéma
+include_in_prompt: true

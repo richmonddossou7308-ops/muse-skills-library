@@ -1,0 +1,5 @@
+name: sendpulse-template-skill
+title: SendPulse Email Templates
+description: 'Generates production-ready, responsive HTML email templates for SendPulse campaigns, and guides uploading them and managing mailings via the SendPulse MCP server or API. Use this skill whenever the user wants to create, build, generate, design, code, or "верстать" an email template, HTML letter, email layout, newsletter, or campaign email — especially for SendPulse. Trigger on phrases like: "make an email", "create email template", "build a newsletter", "HTML email", "email layout", "зроби шаблон", "створи…'
+category: Marketing et vente
+include_in_prompt: true

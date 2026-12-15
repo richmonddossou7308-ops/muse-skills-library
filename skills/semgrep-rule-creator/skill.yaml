@@ -1,0 +1,5 @@
+name: semgrep-rule-creator
+title: Semgrep Rule Creator
+description: Creates custom Semgrep rules for detecting security vulnerabilities, bug patterns, and code patterns. Use when writing Semgrep rules or building custom static analysis detections.
+category: Développement logiciel
+include_in_prompt: true

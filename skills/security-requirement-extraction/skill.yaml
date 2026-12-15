@@ -1,0 +1,7 @@
+name: security-requirement-extraction
+title: Security Requirement Extraction
+description: Derive security requirements from threat models and business context.
+  Use when translating threats into actionable requirements, creating security user
+  stories, or building security test cases.
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: seed-reproducibility-image-generation
+title: "Seed et reproductibilité en génération image"
+description: "Use when reproducing, varying or archiving AI image generations with seeds, sampler, steps, CFG and model version records. Not for choosing the model itself or for video seeds."
+category: Design et image
+include_in_prompt: true

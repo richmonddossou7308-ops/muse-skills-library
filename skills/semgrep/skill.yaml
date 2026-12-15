@@ -1,0 +1,8 @@
+name: semgrep
+title: Semgrep
+description: 'Runs a Semgrep security scan over a codebase: detects languages, selects
+  rulesets, presents the plan for explicit approval, then runs every approved ruleset
+  through scripts/run-scans.sh, which batches the semgrep processes and writes scans.json,
+  and merges the output to SARIF. Supports two scan m...'
+category: Développement logiciel
+include_in_prompt: true

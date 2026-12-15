@@ -1,0 +1,5 @@
+name: selenide-skill
+title: Selenide Skill
+description: import com.codeborne.selenide.;
+category: Design et image
+include_in_prompt: true

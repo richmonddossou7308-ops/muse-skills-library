@@ -1,0 +1,5 @@
+name: seedance-audio
+title: Seedance Audio
+description: 'Design Seedance 2.0 audio, dialogue and lip-sync: speaker tags, dialogue timing, audio-reference mapping, multi-character workarounds, beat-sync and desync troubleshooting. Use when a Seedance drama/sketch clip must speak in sync or audio fails. Not for general music/sound design or other models'' dialogue (use dialogue-and-voice).'
+category: Musique et audio
+include_in_prompt: true

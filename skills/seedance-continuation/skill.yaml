@@ -1,0 +1,5 @@
+name: seedance-continuation
+title: Seedance Continuation
+description: 'Continue a Seedance 2.0 clip: extend, make the next part, repair the tail, bridge known frames, re-anchor drift, or build a successor prompt from accepted footage with continuity handoff. Use when episode/part 2 must match the previous clip''s end state. Not for planning a whole multi-clip sequence from scratch (use seedance-sequence).'
+category: Vidéo et cinéma
+include_in_prompt: true

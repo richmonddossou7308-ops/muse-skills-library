@@ -1,0 +1,9 @@
+name: seedance-product-video
+title: Seedance product video
+description: 'Requires OFOX_API_KEY (paid credits). Generate a clean catalog-style
+  e-commerce product video from a real product photo via Ofox Seedance 2.5: brief,
+  plain-background literal-accuracy prompt, camera orbit or turntable, cost estimate,
+  submit/poll/download. Use for white-background 360 showcase or listing rotation.
+  Not for cinematic brand ads (use seedance-ad-creative) or people/dialogue.'
+category: Vidéo et cinéma
+include_in_prompt: true

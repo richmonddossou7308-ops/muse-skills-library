@@ -1,0 +1,8 @@
+name: self-improving-agent
+title: self-improving-agent
+description: Curate what the agent has learned into durable project knowledge. Reviews
+  Claude Code auto-memory (MEMORY.md and its topic files) for learnings worth keeping,
+  promotes proven ones into CLAUDE.md or .claude/rules/, records a correction as a
+  lesson that persists across sessions, prunes stale or dup...
+category: IA et agents
+include_in_prompt: true

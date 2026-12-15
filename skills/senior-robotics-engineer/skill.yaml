@@ -1,0 +1,8 @@
+name: senior-robotics-engineer
+title: Senior Robotics Engineer ROS2
+description: 'ROS2 robotics engineering: nodes/topics/services/actions, Nav2 navigation, MoveIt2 manipulation,
+  SLAM/localisation, sensor integration, Gazebo simulation and TF. Use for ROS2 robot development, autonomous
+  navigation or arm motion planning. Not for Nav2 parameter tuning alone (use nav2) or embedded motor
+  firmware.'
+category: Motion design et animation
+include_in_prompt: true

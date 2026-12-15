@@ -1,0 +1,7 @@
+name: security-pen-testing
+title: Security Pen Testing
+description: 'Authorized penetration testing of an app or API: vulnerability scans,
+  OWASP Top 10 checks, dependency audits and a pentest report. Use whenever the user
+  asks if their app is secure or hackable, wants a security scan or a'
+category: Développement logiciel
+include_in_prompt: true

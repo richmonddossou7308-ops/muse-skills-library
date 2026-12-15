@@ -1,0 +1,7 @@
+name: self-managed-context
+title: Self Managed Context
+description: 'This skill should be used when a model gets read-write control over
+  its own live context window instead of a harness-scheduled compaction policy: the
+  context exposed as an editable file the model rewrites with code…'
+category: Développement logiciel
+include_in_prompt: true

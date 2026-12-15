@@ -1,0 +1,14 @@
+name: seedance-2
+title: Seedance 2
+description: Generate video with ByteDance Seedance 2.0 via the Higgsfield MCP (generate_video,
+  model seedance_2_0). A unified multimodal model that turns a text prompt plus reference
+  images, video clips, and audio into audio-synced video up to 15s, with strong physics,
+  multi-shot camera planning, and lip-sync. Use to generate video from text, animate
+  a still image (image-to-video), do motion transfer / character consistency / style
+  reference / audio-driven generation from references, or animate a storyboard sheet
+  into a movie. Reframes prompts with [Image1]/[Video1]/[Audio1] tokens for references.
+  Trigger when the user mentions seedance, seedance-2, seedance 2.0, generating a
+  video (of a given duration/resolution/ratio), animating a storyboard, or video with
+  image/video/audio references.
+category: Motion design et animation
+include_in_prompt: true

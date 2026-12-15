@@ -1,0 +1,5 @@
+name: sendgrid
+title: Sendgrid
+description: "SendGrid (by Twilio) sends transactional and marketing email through an HTTP API or SMTP. Use when a user asks to send emails programmatically, set up transactional email delivery, send bulk email with dynamic templates, verify Event Webhook signatures, track opens, clicks and bounces, handle unsubscribes, or set up SPF and DKIM domain authentication. Covers the @sendgrid/mail Node.js client, personalizations for bulk sends, sandbox mode and deliverability setup."
+category: Marketing et vente
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: senior-ml-engineer
+title: Senior Ml Engineer
+description: 'Use for putting ML models or LLM features into production: deployment,
+  MLOps, drift monitoring, RAG pipelines, LLM API cost and retries. Deploys with model_deployment_pipeline.py,
+  monitors with ml_monitoring_suite.py and'
+category: IA et agents
+include_in_prompt: true

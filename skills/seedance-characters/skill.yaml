@@ -1,0 +1,5 @@
+name: seedance-characters
+title: Seedance Characters
+description: 'Seedance 2.0 character consistency: identity lock, character tags, multi-character blocking, wardrobe continuity, hand safety and expression control. Use when the same drama/sketch character must stay identical across Seedance clips. Not for building the reference sheet itself (use plotloom-character-reference-sheet).'
+category: Vidéo et cinéma
+include_in_prompt: true

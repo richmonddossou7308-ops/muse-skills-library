@@ -1,0 +1,7 @@
+name: self-service-infrastructure
+title: Self Service Infrastructure
+description: Lets developers provision databases, queues, and environments themselves
+  through guardrailed templates instead of filing a ticket and waiting on a platform
+  team. Use this whenever the user designs a self-service provisio
+category: Développement logiciel
+include_in_prompt: true

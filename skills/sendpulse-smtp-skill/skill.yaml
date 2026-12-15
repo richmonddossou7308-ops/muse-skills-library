@@ -1,0 +1,5 @@
+name: sendpulse-smtp-skill
+title: SendPulse SMTP
+description: 'Send transactional and bulk emails through SendPulse SMTP — via REST API or classic SMTP relay. Use this skill whenever the user wants to send email programmatically with SendPulse: "send email via SendPulse", "SendPulse SMTP API", "transactional email", "connect PHPMailer / nodemailer / smtplib to SendPulse", "why is my SendPulse email not delivered", "handle bounces / unsubscribes", "set up SPF/DKIM for SendPulse", "SendPulse webhooks". Covers OAuth authorization, sending endpoints, sender/domain setup, error…'
+category: Développement logiciel
+include_in_prompt: true

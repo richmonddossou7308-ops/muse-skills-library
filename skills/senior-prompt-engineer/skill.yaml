@@ -1,0 +1,7 @@
+name: senior-prompt-engineer
+title: Senior Prompt Engineer
+description: 'Improve prompts and measure LLM quality: fix inconsistent prompts, build
+  eval sets, score RAG retrieval, check agent tool configs. Use whenever the user''s
+  prompt, chatbot or RAG answers are unreliable or they ask how to '
+category: IA et agents
+include_in_prompt: true

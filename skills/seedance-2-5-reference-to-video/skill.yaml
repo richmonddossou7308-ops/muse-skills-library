@@ -1,0 +1,5 @@
+name: seedance-2-5-reference-to-video
+title: Seedance 2.5 Reference to Video
+description: Generate reference-guided 1080p video with Seedance 2.5 on RunComfy via the runcomfy CLI.
+category: Vidéo et cinéma
+include_in_prompt: true

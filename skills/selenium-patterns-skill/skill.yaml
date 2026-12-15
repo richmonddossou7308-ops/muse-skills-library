@@ -1,0 +1,6 @@
+name: selenium-patterns-skill
+title: Selenium Patterns Skill
+description: Apply these when you write or review Selenium WebDriver code. Examples
+  are in Python and Java; the same rules hold in every binding.
+category: Développement logiciel
+include_in_prompt: true

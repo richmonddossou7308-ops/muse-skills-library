@@ -1,0 +1,5 @@
+name: selfhosted-grid-migration-skill
+title: Selfhosted Grid Migration Skill
+description: Self-hosted grids and local runners to TestMu AI migration
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,6 @@
+name: seedance-video
+title: seedance-video
+description: Stdout is JSON with `file.path`. Logs go to stderr. Run long jobs in
+  the background.
+category: Vidéo et cinéma
+include_in_prompt: true

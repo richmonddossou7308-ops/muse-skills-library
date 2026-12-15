@@ -1,0 +1,7 @@
+name: self-improvement-loops
+title: Self Improvement Loops
+description: 'This skill should be used when the harness, scaffold, workflow, or optimizer
+  itself is the optimization target: recursive self-improvement (RSI) loops, meta-harnesses,
+  self-improving harnesses that mine their own…'
+category: Développement logiciel
+include_in_prompt: true

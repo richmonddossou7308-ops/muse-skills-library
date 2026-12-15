@@ -1,0 +1,5 @@
+name: semgrep-rule-variant-creator
+title: Semgrep Rule Variant Creator
+description: Creates language variants of existing Semgrep rules. Use when porting a Semgrep rule to specified target languages. Takes an existing rule and target languages as input, produces independent rule+test directories for each language.
+category: Recherche et écriture
+include_in_prompt: true

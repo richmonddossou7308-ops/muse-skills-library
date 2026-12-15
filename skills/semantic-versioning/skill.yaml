@@ -1,0 +1,7 @@
+name: semantic-versioning
+title: Semantic Versioning
+description: Automate versioning and changelog generation using semantic versioning
+  principles. Configure release automation, version bumping, and changelog tools.
+  Use when implementing version management or automating release proces
+category: Développement logiciel
+include_in_prompt: true

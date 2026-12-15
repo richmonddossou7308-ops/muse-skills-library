@@ -1,0 +1,9 @@
+name: seedance-ad-creative
+title: Seedance ad creative
+description: 'Requires OFOX_API_KEY (paid credits). Generate a cinematic brand/product
+  ad clip from a product description or photo via Ofox Seedance 2.5: brief, timestamped
+  shot-craft prompt (hook, showcase, slow-motion climax, hero close), cost estimate,
+  submit/poll/download. Use for a commercial-style perfume/sneaker hero video. Not
+  for dialogue scenes or plain catalog turntables.'
+category: Marketing et vente
+include_in_prompt: true

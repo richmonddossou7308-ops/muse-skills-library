@@ -1,0 +1,7 @@
+name: senior-devops
+title: Senior Devops
+description: Set up CI/CD pipelines, infrastructure as code, containers and deployments
+  on AWS, GCP or Azure. Use whenever the user needs a build or deploy pipeline, Terraform,
+  a Dockerfile, or wants to manage a release to the cloud.
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: senior-qa
+title: Senior Qa
+description: 'Write and improve tests for React or Next.js apps: Jest, React Testing
+  Library, MSW mocks, Playwright E2E, coverage gaps. Use whenever the user asks to
+  add tests to a component or page, mock an API, set up end-to-end tes'
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: send-experiment-designer
+title: Send Experiment Designer
+description: 'Designs email experiments across four modes and reads them out: a falsifiable
+  hypothesis, a variant matrix that isolates one variable per cell, a sample-size
+  / minimum-detectable-effect / run-duration / power plan, and a'
+category: Données et analyse
+include_in_prompt: true

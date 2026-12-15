@@ -1,0 +1,5 @@
+name: sendgrid-automation
+title: Sendgrid Automation
+description: "Automate SendGrid email operations including sending emails, managing contacts/lists, sender identities, templates, and analytics via Rube MCP (Composio). Always search tools first for current schemas."
+category: IA et agents
+include_in_prompt: true

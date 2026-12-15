@@ -1,0 +1,5 @@
+name: seedance-prompts
+title: Seedance Prompts
+description: '"Write production-grade prompts for ByteDance Seedance 2.0/2.5 video generation. Use when the user wants to generate videos with Seedance, needs prompt templates for cinematic/anime/commercial/UGC/short-drama/VFX/POV-bodycam/found-footage/pets/stop-motion/game-UI/fashion/food-ASMR/horror styles, asks about multi-modal references (@图片/@视频/@audio), shot-by-shot timecoded storyboards, camera move vocabulary, character/scene consistency (identity locks), storyboard-grid-to-video, or video extension/continuity. Triggers on keywords: seedance, seedance 2.0, seedance 2.5, 即梦, bytedance video, text-to-video prompt." version: 1.1.1 source: local-git-analysis analyzed_repos: - github.com/ZeroLu/awesome-seedance - github.com/YouMind-OpenLab/awesome-seedance-2-prompts - github.com/weshopai/awesome-Seedance-2.0-prompt - github.com/LearnPrompt/awesome-seedance analyzed_prompts: ~1000+ (195 hand-mined + 800+ verified cases/retests from the LearnPrompt/goodcase.ai corpus)'
+category: Motion design et animation
+include_in_prompt: true

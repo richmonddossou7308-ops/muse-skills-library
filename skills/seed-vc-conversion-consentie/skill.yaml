@@ -1,0 +1,5 @@
+name: seed-vc-conversion-consentie
+title: "Seed-VC — conversion zéro-shot consentie"
+description: "Use when converting speech/singing into your own/consented voice zero-shot from a 1-30 s reference with Seed-VC. Not for unconsented voices; repo archived, GPL obligations apply. Clonage uniquement de la voix propre de l'utilisateur ou avec consentement documenté de la personne — jamais d'usurpation ni de deepfake vocal de tiers."
+category: Vidéo et cinéma
+include_in_prompt: true

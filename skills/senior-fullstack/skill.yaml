@@ -1,0 +1,7 @@
+name: senior-fullstack
+title: Senior Fullstack
+description: 'Start a fullstack project or audit a codebase: pick a stack (Next.js,
+  FastAPI, MERN, Django), scaffold it and score code quality. Use whenever the user
+  asks which stack to use, wants a new web app set up, or asks how goo'
+category: Développement logiciel
+include_in_prompt: true

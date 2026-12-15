@@ -1,0 +1,5 @@
+name: seedance-sequence
+title: Seedance Sequence
+description: 'Plan a Seedance 2.0 story as stateful connected clips: divide a long scene/series episode into generations with project state, continuity QC and handoffs. Use when one episode needs several consistent clips. Not for continuing one existing clip (use seedance-continuation).'
+category: Vidéo et cinéma
+include_in_prompt: true

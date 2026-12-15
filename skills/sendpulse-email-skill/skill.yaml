@@ -1,0 +1,5 @@
+name: sendpulse-email-skill
+title: SendPulse Email Campaigns
+description: 'Manage email marketing campaigns with SendPulse Email Service (bulk email): address books/mailing lists, subscriber import and variables, segmentation, campaign creation and scheduling, A/B tests, resend to unopened, and campaign analytics. Use this skill whenever the user wants to send a newsletter or campaign to a subscriber list, work with mailing lists ("создать рассылку", "адресная книга", "add subscribers", "import contacts", "segment my list", "schedule a campaign", "campaign statistics", "open rate",…'
+category: Business et productivité
+include_in_prompt: true
