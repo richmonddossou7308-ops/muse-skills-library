@@ -1,0 +1,5 @@
+name: motion-reveals
+title: Motion Reveals
+description: Reveal animations using wipes, masks, and progressive disclosure. Use when implementing directional reveals, iris effects, curtain transitions, or draw-on animations. Provides wipe directions, edge softness, and reveal patterns for cinematic and UI transitions. Part of soilmass motion-design-agent token system; tokens/ files not bundled. Adapt to 720p video, no watermark.
+category: Motion design et animation
+include_in_prompt: true

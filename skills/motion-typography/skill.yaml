@@ -1,0 +1,5 @@
+name: motion-typography
+title: Motion Typography
+description: Typography and kinetic text animations including character reveals, typewriter effects, scramble/decode, wave motion, and animated gradients. Use when creating text reveals, headline animations, number counters, or any text-based motion effects. Part of soilmass motion-design-agent token system; tokens/ files not bundled. Adapt to 720p video, no watermark.
+category: Motion design et animation
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: motion-masks
+title: Motion Masks
+description: Mask-based animations including reveals, wipes, iris transitions, gradient masks, and clipping effects. Use when creating cinematic reveals, creative transitions, text masking, or any clip-path based motion. Part of soilmass motion-design-agent token system; tokens/ files not bundled. Adapt to 720p video, no watermark.
+category: Motion design et animation
+include_in_prompt: true

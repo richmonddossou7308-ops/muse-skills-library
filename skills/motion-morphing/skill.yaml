@@ -1,0 +1,5 @@
+name: motion-morphing
+title: Motion Morphing
+description: Shape morphing and path interpolation animations for transforming between shapes, icons, blobs, and text. Use when creating icon transitions, liquid effects, organic shape animations, or any shape-to-shape transformations. Part of soilmass motion-design-agent token system; tokens/ files not bundled. Adapt to 720p video, no watermark.
+category: Motion design et animation
+include_in_prompt: true

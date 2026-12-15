@@ -1,0 +1,14 @@
+name: motion-stack
+title: Motion Stack
+description: Pick, wire and prove the right open-source library or tool for AI-made video that renders
+  frame-exact. Encodes a hands-on bake-off of 20 popular motion repos (GSAP, three.js, React Three Fiber,
+  Drei, Rapier, pmndrs postprocessing, Remotion, Motion Canvas, Motion, Anime.js, Rive, dotLottie and
+  lottie-web, SVGO, Satori, Howler, Mediabunny, FFmpeg, plus the GSAP, Remotion and Motion skill packs),
+  with the version to pin, the adapter code, the measured verdicts and the traps. Use it whenever the
+  user asks which animation, 3D, physics, post-effect, Lottie, Rive, icon, cover, encoding or audio library
+  to use for a video; wants a web animation, React scene or Lottie turned into a render; sees jitter,
+  drift, wrong frames or missing sound in rendered output; adds physics, bloom, LUTs, Lottie or emoji
+  to a render; or wants to test a new library before trusting it. Ships a seek-test harness that proves
+  a page is a pure function of time.
+category: Motion design et animation
+include_in_prompt: true

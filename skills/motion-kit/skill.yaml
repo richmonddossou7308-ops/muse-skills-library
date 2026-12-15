@@ -1,0 +1,5 @@
+name: motion-kit
+title: Motion Kit
+description: Code-drawn motion graphics, animated videos, explainers of 1-3 minutes with a story, kinetic typography, transitions, editing, Three.js scenes, pixel-art and retro films (fixed palettes, dithering, chiptune, demoscene effects) and browser games with strong game feel. Use when you need to make a good-looking animation, video, explainer, intro, interactive scene or game in HTML/JS and render it to MP4, or to break down a reference video. Use for code-drawn motion graphics, kinetic typography, particles and effects rendered frame-by-frame to MP4. Not for editing existing footage. Adapt to 720p, no watermark.
+category: Motion design et animation
+include_in_prompt: true

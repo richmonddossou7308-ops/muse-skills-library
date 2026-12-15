@@ -1,0 +1,7 @@
+name: motlab-assets
+title: motlab assets
+description: 'Make reusable assets as code for motlab videos, without any AI image,
+  video or 3D generator: icons, illustrations, vector logos, rigged 2D characters,
+  3D objects, transitions, textures and backgrounds, kept in one kit.'
+category: Vidéo et cinéma
+include_in_prompt: true

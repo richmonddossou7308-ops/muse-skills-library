@@ -1,0 +1,5 @@
+name: motion-review-loop
+title: Motion Review Loop
+description: Visual self-review loop for motion graphics — render a draft, build contact sheets at every timeline beat, look at them, critique against a checklist, fix, repeat. Use after any change to a video's visuals or timing, and before calling a video done. Use to QA any motion-design render frame by frame before delivery. Not for creating the animation itself.
+category: Motion design et animation
+include_in_prompt: true

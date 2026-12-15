@@ -1,0 +1,15 @@
+name: motion-loop-gif
+title: Motion Loop Gif
+description: Make a short, seamless looping motion-graphics GIF from scratch in code
+  (process flow, numbered steps, roadmap, ops cycle, agent loop such as ReAct, claim
+  sorter / triage, Gantt plan, card infographic with a moving spotlight, animated
+  chart, number reveal, kinetic headline) for LinkedIn, X, newsletters or slides.
+  One HTML file driven by window.seek(t), rendered frame-exact by a bundled script,
+  loop seam measured. Use when the user says "animated GIF of my numbers", "animate
+  this process / steps / plan / roadmap", "animated infographic", "motion graphic",
+  "looping GIF", "animate this headline", "make my chart move", "number reveal", "UI
+  animation GIF". Not for animating an existing image or figure (figure-animator,
+  visual-director), SVG mascots or sprite sheets (vector-motion), or long videos with
+  voice.
+category: Motion design et animation
+include_in_prompt: true

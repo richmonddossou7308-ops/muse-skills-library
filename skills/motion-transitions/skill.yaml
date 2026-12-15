@@ -1,0 +1,5 @@
+name: motion-transitions
+title: Motion Transitions
+description: Page and component transition patterns from Material Design 3. Use when implementing page transitions, navigation animations, or shared element transitions. References M3 container transform, shared axis, and fade through patterns. Part of soilmass motion-design-agent token system; tokens/ files not bundled. Adapt to 720p video, no watermark.
+category: Motion design et animation
+include_in_prompt: true

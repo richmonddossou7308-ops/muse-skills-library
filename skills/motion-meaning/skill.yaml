@@ -1,0 +1,6 @@
+name: motion-meaning
+title: Motion Meaning
+description: Classify UI motion as communicative or decorative, then apply prefers-reduced-motion so meaning
+  survives under reduce. Use when auditing animation or gating new motion; not for full WCAG audits.
+category: Motion design et animation
+include_in_prompt: true

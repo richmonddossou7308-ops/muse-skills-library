@@ -1,0 +1,5 @@
+name: motion-physics
+title: Motion Physics
+description: Physics-based animations including gravity, friction, bounce, velocity, and spring dynamics. Use when implementing realistic object motion, falling animations, bouncing effects, collision responses, or momentum-based interactions. Provides tokens for physically accurate motion simulation. Part of soilmass motion-design-agent token system; tokens/ files not bundled. Adapt to 720p video, no watermark.
+category: Motion design et animation
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: motion-patterns
+title: Motion Patterns
+description: Production-ready animation patterns for React / Next.js — button, modal,
+  toast, stagger, page transitions, exit animations, scroll, and layout — built on
+  motion-foundations tokens and springs. Use when animating a specif
+category: Motion design et animation
+include_in_prompt: true

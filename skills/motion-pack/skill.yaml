@@ -1,0 +1,14 @@
+name: motion-pack
+title: Motion Pack
+description: Make finished, platform-ready videos with an AI agent from motion-pack, an open-source kit
+  of deterministic, seek-safe parts rendered with HyperFrames - transitions, kinetic type and captions,
+  synthesised sound and music, overlays and film looks, camera moves, three.js objects, Blender plates
+  and genre templates - steered by a playbook of graded rules learned from studied films. Use this skill
+  whenever the user wants to make or edit a video of any kind - an ad, launch film, product promo, explainer,
+  reel, short or TikTok, short film, character spot, talking-head edit, beat-synced edit, kinetic title
+  or sonic logo - even if they never mention motion-pack. It picks a format from the brief, writes a plan
+  that already carries the learnings (mp brief, mp plan), renders, then lints the plan and the delivered
+  file against every enforceable rule (mp lint, mp study) until nothing fails. For outside libraries (GSAP,
+  three.js, Lottie, Rapier, Remotion), load motion-stack alongside.
+category: Motion design et animation
+include_in_prompt: true

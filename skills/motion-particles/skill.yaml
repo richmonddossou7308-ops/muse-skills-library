@@ -1,0 +1,5 @@
+name: motion-particles
+title: Motion Particles
+description: Particle system animations including emitters, physics, and visual effects like confetti, snow, sparks, and fire. Use when creating celebration effects, environmental particles, or physics-based motion. Provides emission rates, lifespans, velocities, and preset configurations. Part of soilmass motion-design-agent token system; tokens/ files not bundled. Adapt to 720p video, no watermark.
+category: Motion design et animation
+include_in_prompt: true

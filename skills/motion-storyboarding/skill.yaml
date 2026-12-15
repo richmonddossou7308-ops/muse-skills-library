@@ -1,0 +1,5 @@
+name: motion-storyboarding
+title: Motion Storyboarding
+description: Animation storyboarding and pre-visualization documentation. Use when planning complex animations, documenting motion sequences, or creating style frames for stakeholder review. Part of soilmass motion-design-agent token system; tokens/ files not bundled. Adapt to 720p video, no watermark.
+category: Motion design et animation
+include_in_prompt: true

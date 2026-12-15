@@ -1,0 +1,5 @@
+name: motion-texture
+title: Motion Texture
+description: Animated texture effects including film grain, procedural noise, scrolling patterns, and surface simulations. Use when adding organic feel to interfaces, vintage film effects, or dynamic background textures. Provides tokens for grain, noise, and pattern animation. Part of soilmass motion-design-agent token system; tokens/ files not bundled. Adapt to 720p video, no watermark.
+category: Motion design et animation
+include_in_prompt: true

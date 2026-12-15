@@ -1,0 +1,5 @@
+name: motion-sequencing
+title: Motion Sequencing
+description: Stagger, cascade, and orchestration patterns for coordinated animations. Use when animating multiple elements in sequence, creating list entrance animations, building timeline-based choreography, or implementing wave/ripple effects across element groups. Part of soilmass motion-design-agent token system; tokens/ files not bundled. Adapt to 720p video, no watermark.
+category: Motion design et animation
+include_in_prompt: true

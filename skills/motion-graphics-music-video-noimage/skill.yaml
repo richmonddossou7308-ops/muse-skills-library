@@ -1,0 +1,5 @@
+name: motion-graphics-music-video-noimage
+title: Motion Graphics Music Video Noimage
+description: Create and revise beat-synced motion-graphics music videos from a supplied song and creative prompt, drawn with the bundled Swift renderer (vector line art, Metal shaders, neon glow). Use for a full music video or revisions to its scenes, animation, sound, and effects. Not for editing existing footage or clip compilations.
+category: Motion design et animation
+include_in_prompt: true

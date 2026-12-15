@@ -1,0 +1,5 @@
+name: motion-principles
+title: Motion Principles
+description: "Motion design foundation: timing, easing, enter/exit patterns, accessibility and performance, with designer references and enter/exit recipes. Use when directing or critiquing any animation, choosing durations/easings/springs, choreographing entrances and exits, or making motion feel award-level instead of generic. Not for a specific library API (use framer-motion, gsap-core or css-native) or for rendering a video file (use motion-design)."
+category: Motion design et animation
+include_in_prompt: true

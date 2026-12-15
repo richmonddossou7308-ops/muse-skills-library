@@ -1,0 +1,5 @@
+name: motion-programmatique-vs-ia-pub
+title: Motion programmatique vs IA — arbitrage pub
+description: "Use when: arbitrer pour une pub 720×1280 entre motion design programmatique local (Remotion/HyperFrames/ffmpeg/Blender déjà installés) et génération vidéo IA hébergée, avec temps de rendu mesurés, licences et règles texte/prix exacts. Not for: personnage réaliste parlant, scène filmée, ou direction créative pure (ultramotion)."
+category: Motion design et animation
+include_in_prompt: true
