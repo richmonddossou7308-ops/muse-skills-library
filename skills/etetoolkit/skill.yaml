@@ -1,0 +1,7 @@
+name: etetoolkit
+title: Etetoolkit
+description: Phylogenetic tree toolkit (ETE). Tree manipulation (Newick/NHX), evolutionary
+  event detection, orthology/paralogy, NCBI taxonomy, visualization (PDF/SVG), for
+  phylogenomics.
+category: Données et analyse
+include_in_prompt: true

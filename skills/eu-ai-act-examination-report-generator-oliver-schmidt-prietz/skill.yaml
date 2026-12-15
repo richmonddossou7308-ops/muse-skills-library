@@ -1,0 +1,7 @@
+name: eu-ai-act-report-oliver-schmidt-prietz
+title: Eu Ai Act Examination Report Generator Oliver Schmidt Prietz
+description: 'Generates a formal, structured AI Act compliance assessment report suitable
+  for legal files, audit trails, and regulatory inquiries. This skill should be used
+  when the user asks to "generate an AI Act report", "create a '
+category: Business et productivité
+include_in_prompt: true

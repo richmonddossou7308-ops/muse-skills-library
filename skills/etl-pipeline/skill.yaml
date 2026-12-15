@@ -1,0 +1,5 @@
+name: etl-pipeline
+title: "ETL Pipeline"
+description: "Design and automate Extract, Transform, Load data pipelines for data integration and analytics"
+category: Données et analyse
+include_in_prompt: true

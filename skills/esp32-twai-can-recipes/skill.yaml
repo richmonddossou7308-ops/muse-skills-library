@@ -1,0 +1,8 @@
+name: esp32-twai-can-recipes
+title: ESP32 TWAI CAN Driver Recipes
+description: 'Build fault-tolerant CAN 2.0B/TWAI drivers on ESP32/ESP32-S3 with ESP-IDF: timing/filter
+  config, static TX descriptor pools, core-pinned RX tasks, thread-safe async transmit and bus-off recovery.
+  Use for ESP32 CAN/TWAI firmware, bus-off lockups or high-rate automotive bus logging. Not for CAN FD
+  (ESP32 TWAI is classic CAN) or vehicle network design.'
+category: Développement logiciel
+include_in_prompt: true

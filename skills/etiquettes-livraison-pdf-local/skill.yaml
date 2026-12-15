@@ -1,0 +1,5 @@
+name: etiquettes-livraison-pdf-local
+title: "Étiquettes de livraison PDF en local"
+description: "Use when: imprimer des étiquettes de livraison PDF depuis un CSV de commandes (référence, client, téléphone, ville, montant à encaisser, QR de suivi interne). Not for: l'achat d'étiquettes transporteur ni le suivi colis en ligne."
+category: Données et analyse
+include_in_prompt: true

@@ -1,0 +1,10 @@
+name: ethics
+title: Ethics
+description: Ethical theory and moral reasoning across the major philosophical traditions. Covers normative
+  ethics (consequentialism, deontology, virtue ethics, care ethics, existentialist ethics), metaethics
+  (moral realism, anti-realism, emotivism, error theory), and applied ethics (bioethics, environmental
+  ethics, AI ethics, just war theory). Includes a moral dilemma analysis framework with worked examples
+  applying multiple frameworks to the same case. Not for legal advice or a single moral verdict without
+  frameworks; compare consequentialist, deontological, virtue and care perspectives.
+category: Développement logiciel
+include_in_prompt: true

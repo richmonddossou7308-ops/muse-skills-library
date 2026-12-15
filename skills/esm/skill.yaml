@@ -1,0 +1,7 @@
+name: esm
+title: Esm
+description: 'Uses the Biohub esm Python SDK for ESM3 protein generation, ESMC embeddings,
+  and ESMFold2 all-atom folding. Applies to local model inference and Biohub hosted
+  clients, including former Forge workflows; distinguishes the '
+category: Développement logiciel
+include_in_prompt: true

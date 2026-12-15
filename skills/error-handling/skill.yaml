@@ -1,0 +1,7 @@
+name: error-handling
+title: Error Handling
+description: Patterns for robust error handling across TypeScript, Python, and Go.
+  Covers typed errors, error boundaries, retries, circuit breakers, and user-facing
+  error messages. Use when designing error types, retries, circuit bre
+category: Développement logiciel
+include_in_prompt: true

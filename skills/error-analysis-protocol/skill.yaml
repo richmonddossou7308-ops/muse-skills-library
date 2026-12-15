@@ -1,0 +1,6 @@
+name: error-analysis-protocol
+title: Error Analysis Protocol
+description: Design an error analysis protocol to diagnose the root cause of student mistakes and misconceptions.
+  Use when error patterns appear in student work and targeted feedback is needed.
+category: Éducation et formation
+include_in_prompt: true

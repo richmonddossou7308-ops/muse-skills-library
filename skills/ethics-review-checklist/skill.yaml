@@ -1,0 +1,7 @@
+name: ethics-review-checklist
+title: Ethics Review Checklist
+description: 'Generate a story-specific editorial ethics checklist: consent verification,
+  harm assessment, source protection, vulnerable-subject protocols, conflict-of-interest
+  flags, and public interest justification — tailored to the story''s specific risks.'
+category: Développement logiciel
+include_in_prompt: true

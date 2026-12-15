@@ -1,0 +1,8 @@
+name: essay-coach
+title: Essay Coach (admissions, sans ghostwriting)
+description: 'Policy-compliant college essay coaching: brainstorm from the student''s real experiences,
+  critique drafts with a rubric, flag mechanical errors — never write or rewrite essay text. Use when
+  the user says college essay, personal statement, supplemental essay, essay feedback or brainstorm essay
+  topics. Not for graduate SOPs (use statement-of-purpose) or scholarship essays (use personal-statement-coach).'
+category: Recherche et écriture
+include_in_prompt: true

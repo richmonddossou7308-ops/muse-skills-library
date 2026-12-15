@@ -1,0 +1,5 @@
+name: espeak-ng-phonemizer
+title: "eSpeak NG phonémiseur et TTS formant"
+description: "eSpeak NG compact formant synthesizer and grapheme-to-phoneme front-end for 100+ languages/accents, SSML partial. Use when needing phoneme/IPA output to feed Piper/Kokoro/StyleTTS2, debugging pronunciation, or ultra-light offline fallback. Not for natural presenter voiceover: formant speech is clear but robotic, and not for closed-source embedding without GPL compliance."
+category: Musique et audio
+include_in_prompt: true
