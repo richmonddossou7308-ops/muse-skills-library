@@ -1,0 +1,7 @@
+name: digitalocean-app-platform-deployment
+title: DigitalOcean App Platform Deployment
+description: Deploy applications to DigitalOcean App Platform via GitHub Actions with proper environment
+  management and secrets handling. Use when setting up CI/CD pipelines, configuring staging/production
+  environments, managing deployment secrets, or creating GitHub Actions workflows.
+category: Développement logiciel
+include_in_prompt: true

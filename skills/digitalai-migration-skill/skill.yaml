@@ -1,0 +1,5 @@
+name: digitalai-migration-skill
+title: Digitalai Migration Skill
+description: Digital.ai Continuous Testing to TestMu AI migration
+category: Développement logiciel
+include_in_prompt: true

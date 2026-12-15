@@ -1,0 +1,7 @@
+name: digitalocean-app-platform-designer
+title: DigitalOcean App Platform Designer
+description: Transform natural language application descriptions into production-ready DigitalOcean App
+  Platform specifications. Use when designing apps, creating app specs, generating deploy.template.yaml,
+  or architecting multi-component applications.
+category: Développement logiciel
+include_in_prompt: true
