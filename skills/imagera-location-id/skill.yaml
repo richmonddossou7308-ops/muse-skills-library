@@ -1,0 +1,6 @@
+name: imagera-location-id
+title: Imagera Location Id
+description: One 4K reference sheet of the location — a place that keeps its layout,
+  light and mood across shots. Reuse it as an input to any model; nothing is trained.
+category: Vidéo et cinéma
+include_in_prompt: true

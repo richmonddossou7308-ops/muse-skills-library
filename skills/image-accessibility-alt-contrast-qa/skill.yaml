@@ -1,0 +1,8 @@
+name: image-accessibility-alt-contrast-qa
+title: Accessibilité images — alt, contraste, QA
+description: 'Use when auditing images and visual assets for accessibility: meaningful alt text in French,
+  decorative vs informative decision, text-on-image contrast and touch-target checks before publishing.
+  Not for writing SEO keyword-stuffed alt, not for full WCAG site audit (use a11y skills), not for captioning
+  video.'
+category: Design et image
+include_in_prompt: true

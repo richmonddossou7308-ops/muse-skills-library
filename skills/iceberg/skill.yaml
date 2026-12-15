@@ -1,0 +1,5 @@
+name: iceberg
+title: Apache Iceberg Expert
+description: "Design, migrate, tune, and maintain Apache Iceberg tables across query engines. Use for Iceberg schema and partition evolution, v2 to v3 upgrades, catalog selection, time travel and rollback, row-level deletes, snapshot expiry, orphan file cleanup, small-file compaction, or slow queries and metadata bloat on a lakehouse table. Not for Flink job architecture (use flink) or Paimon streaming ingestion (use paimon)."
+category: Développement logiciel
+include_in_prompt: true

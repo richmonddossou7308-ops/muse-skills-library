@@ -1,0 +1,5 @@
+name: ig-caption
+title: "IG Caption"
+description: "Write and lint an Instagram caption: the line that survives the \"... more\" cut, the body with search terms, one ask, and at most five hashtags. Use when the user says \"write the caption\", \"caption this\", \"what do I put in the description\", has a Reel ready and needs the text, or asks about hashtags. Not for multi-platform metadata packs (shorts-metadata) or burned-in subtitles."
+category: Vidéo et cinéma
+include_in_prompt: true

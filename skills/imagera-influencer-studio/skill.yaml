@@ -1,0 +1,6 @@
+name: imagera-influencer-studio
+title: Imagera Influencer Studio
+description: Build an AI influencer from 31 kinds of choices, or start from a photo.
+  You get a Character ID sheet that keeps the same face in every image and video.
+category: Réseaux sociaux
+include_in_prompt: true

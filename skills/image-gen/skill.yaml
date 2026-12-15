@@ -1,0 +1,7 @@
+name: image-gen
+title: Image Gen
+description: AI image generation via Fal.ai, gpt-image-2, nano-banana, MiniMax image-01,
+  xAI Grok Imagine, and Agnes Image. Use when the user wants to generate or create
+  an image / picture / still.
+category: Design et image
+include_in_prompt: true

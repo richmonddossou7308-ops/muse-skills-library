@@ -1,0 +1,8 @@
+name: imagekit-upload
+title: ImageKit Upload
+description: Upload images and other media to the ImageKit.io Media Library via the server-side Upload
+  File V2 API, return CDN URLs, and compress/resize plus convert PNG/JPG to WebP via pre-transformation
+  on upload. Use when the user asks to upload to ImageKit, ImageKit CDN, ik.imagekit.io, or host/optimize
+  images with ImageKit. Not for Cloudinary (use cloudinary) or plain buckets (use s3-storage).
+category: Design et image
+include_in_prompt: true

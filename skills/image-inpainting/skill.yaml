@@ -1,0 +1,5 @@
+name: image-inpainting
+title: Image Inpainting
+description: Mask-driven image inpainting on RunComfy via the runcomfy CLI.
+category: Design et image
+include_in_prompt: true

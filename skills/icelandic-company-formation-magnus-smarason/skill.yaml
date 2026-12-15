@@ -1,0 +1,7 @@
+name: icelandic-company-formation-magnus-smarason
+title: Icelandic Company Formation Magnus Smarason
+description: Use this skill when asked about forming, registering, or structuring
+  a company in Iceland. Triggers on questions about Icelandic business entities (ehf,
+  hf, sf, svf, ses), capital requirements, registration with Fyrirtæk
+category: Business et productivité
+include_in_prompt: true

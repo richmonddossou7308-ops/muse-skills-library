@@ -1,0 +1,7 @@
+name: image-to-code-skill
+title: Image To Code Skill
+description: Elite website image-to-code skill for Codex. For visually important web
+  tasks, it must first generate the design image(s) itself, deeply analyze them, then
+  implement the website to match them as closely as possible. In C
+category: Design et image
+include_in_prompt: true

@@ -1,0 +1,6 @@
+name: imagera-ai-director
+title: Imagera Ai Director
+description: Writes a character and shot sheet from your story, renders it, then shoots
+  a multi-shot film from that sheet. Download both together.
+category: Vidéo et cinéma
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: "image-editing"
+title: "Image Editing"
+description: "Edit existing images with Bria, Reve and Phota via inference.sh CLI."
+category: Design et image
+include_in_prompt: true

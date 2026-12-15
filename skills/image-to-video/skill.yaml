@@ -1,0 +1,5 @@
+name: image-to-video
+title: Image to Video
+description: Animate any still image on RunComfy — HappyHorse, Wan 2.7 lip-sync, or Seedance multi-modal.
+category: Vidéo et cinéma
+include_in_prompt: true

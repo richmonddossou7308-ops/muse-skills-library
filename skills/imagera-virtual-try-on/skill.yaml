@@ -1,0 +1,7 @@
+name: imagera-virtual-try-on
+title: Imagera Virtual Try On
+description: 'Dresses the person in your photo in the garment from your product photo:
+  their face, hair, body and pose stay as they are, and the garment keeps its colour,
+  pattern and details. A picture of the look, not a fit or size p'
+category: Design et image
+include_in_prompt: true

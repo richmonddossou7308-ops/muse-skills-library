@@ -1,0 +1,7 @@
+name: icon-set-coherent-svg
+title: Icônes — set SVG cohérent
+description: 'Use when creating or completing a coherent SVG icon set for a site/app: one grid, one stroke
+  weight, rounded caps, optical sizing and currentColor theming from the brand kit. Not for logo design,
+  not for emoji/sticker illustration, not for copying a proprietary icon font''s glyphs.'
+category: Design et image
+include_in_prompt: true

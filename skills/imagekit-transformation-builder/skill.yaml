@@ -1,0 +1,9 @@
+name: imagekit-transformation-builder
+title: ImageKit Transformation Builder
+description: 'Guidance for building ImageKit image/video transformation URLs with the transformation_builder
+  DevTools MCP tool: how the tool works, how to write a good query, how to order multi-step chains, and
+  a reference of supported parameters. Use before calling transformation_builder for resize/crop/focus,
+  AI edits, background removal, generative fill, upscaling, effects, overlays or video transforms. Not
+  for uploading files (use imagekit-upload).'
+category: Vidéo et cinéma
+include_in_prompt: true

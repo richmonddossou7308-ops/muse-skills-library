@@ -1,0 +1,5 @@
+name: ig-plan
+title: "IG Plan"
+description: "Build the Instagram week: what to post, which format, when, and a short genuine engagement list, using the account's own audit/swipe evidence and best-time history when available. Use when the user says \"plan my week\", \"what should I post\", \"content calendar\" or \"I have nothing to post about\". Not for auditing past posts (ig-audit) or publishing (ig-publish)."
+category: Réseaux sociaux
+include_in_prompt: true

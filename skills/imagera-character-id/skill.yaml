@@ -1,0 +1,6 @@
+name: imagera-character-id
+title: Imagera Character Id
+description: One 4K reference sheet of the character — one face and body, held in
+  every image and video. Reuse it as an input to any model; nothing is trained.
+category: Vidéo et cinéma
+include_in_prompt: true

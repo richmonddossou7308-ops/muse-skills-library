@@ -1,0 +1,6 @@
+name: ig-profile
+title: Instagram Profile Optimizer
+description: >-
+  Score an Instagram profile out of 100 against a 12-part rubric and rewrite what loses points: searchable name field, bio, pinned three, highlights, link, grid legibility. Use when the user says optimize my profile, fix my bio, score my Instagram, or why don't people follow me. Not for captions (ig-caption) or post analytics (ig-audit).
+category: Vidéo et cinéma
+include_in_prompt: true

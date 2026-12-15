@@ -1,0 +1,7 @@
+name: identity-access-management
+title: Identity Access Management
+description: Set up and manage SSO, SCIM provisioning, and MFA for startup teams using
+  Google Workspace, Okta, or Azure AD. Use when centralizing authentication, onboarding
+  SSO, or meeting compliance requirements.
+category: Business et productivité
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: immutable-infrastructure
+title: Immutable Infrastructure
+description: Covers replacing servers wholesale instead of patching them in place
+  — baking golden images, treating instances as disposable cattle rather than nursed
+  pets, rebuilding to make any change, and the rollback simplicity tha
+category: Design et image
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: image-generation
+title: "CLAUDE OFFICE SKILL - Image Generation"
+description: "Create effective AI image generation prompts for DALL-E, Midjourney, and Stable Diffusion. Generate prompts for various styles and use cases."
+category: Design et image
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: immersive-3d-accessibility-reduced-motion
+title: Accessibilité 3D reduced motion
+description: 'Rendre une expérience 3D utilisable clavier, lecteur écran, reduced-motion et sans WebGL, sans perdre l''effet premium. Use when immersive pages must include everyone. Not for decorative canvas only.'
+category: Motion design et animation
+include_in_prompt: true

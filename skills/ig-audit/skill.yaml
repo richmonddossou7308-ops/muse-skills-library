@@ -1,0 +1,5 @@
+name: ig-audit
+title: "IG Audit"
+description: "Post-mortem on Instagram posts already published: which Reels worked, why, and what to stop making, from Insights screenshots, an export, or PostZen analytics if connected. Use when the user asks \"what's working\", \"why did this flop\", \"read my analytics\" or \"audit my content\". Not for finding other accounts' viral Reels (ig-viral) or planning next week (ig-plan)."
+category: Vidéo et cinéma
+include_in_prompt: true

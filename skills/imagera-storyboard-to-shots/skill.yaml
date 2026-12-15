@@ -1,0 +1,7 @@
+name: imagera-storyboard-to-shots
+title: Imagera Storyboard To Shots
+description: Breaks an idea into four shots, renders each as a frame, animates each
+  frame and joins the clips into one cut. The frames come first deliberately — it
+  is far cheaper to reject a composition as a still than as a clip.
+category: Vidéo et cinéma
+include_in_prompt: true

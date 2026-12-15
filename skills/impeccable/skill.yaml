@@ -1,0 +1,5 @@
+name: impeccable
+title: Impeccable - Le vocabulaire de design pour ton agent de code
+description: Concevoir, critiquer, auditer et polir des interfaces frontend avec le vocabulaire de design d'Impeccable, et attraper le look générique d'IA avant la mise en ligne.
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: image-prompt-anatomy-light-camera
+title: "Anatomie d'un prompt image — sujet, lumière, caméra"
+description: "Use when structuring a text-to-image prompt in layers (subject, action, environment, light, camera, style, quality) for SD 1.5/DreamShaper or hosted models. Not for negative prompts alone, video motion prompts, or Midjourney-only syntax."
+category: Design et image
+include_in_prompt: true

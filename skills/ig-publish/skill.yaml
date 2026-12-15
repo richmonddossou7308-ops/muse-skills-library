@@ -1,0 +1,5 @@
+name: ig-publish
+title: "IG Publish"
+description: "Publish, schedule or queue a finished Instagram Reel/post through PostZen MCP tools if connected, verify it actually went out, and log it; without PostZen, hand over a copy-ready manual posting block. Use when the user says \"post it\", \"publish this\", \"schedule it\", \"put it in the queue\" or \"connect my Instagram\". Not for writing captions (ig-caption) or multi-platform cross-posting (cross-post-video-skill)."
+category: Vidéo et cinéma
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: imagera-music-video
+title: Imagera Music Video
+description: Writes the song from your description, draws three matched vertical frames
+  — wide, medium, close — moves each into a clip, joins them and lays the song under
+  the cut.
+category: Vidéo et cinéma
+include_in_prompt: true

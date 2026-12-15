@@ -1,0 +1,9 @@
+name: icp-research-assistant
+title: Icp Research Assistant
+description: Builds an ideal customer profile and up to three buyer personas from
+  your own customer list, lost deals and call notes. Use when asked who to target,
+  to build an ICP or buyer personas, to define audiences before a campaign, or to
+  find which customers are worth more. Not for writing the copy afterwards (use email-sequence-writer
+  or ad-copy-variant-generator) or for overlap between ad audiences (use audience-overlap-analysis).
+category: Recherche et écriture
+include_in_prompt: true

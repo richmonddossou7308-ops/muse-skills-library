@@ -1,0 +1,5 @@
+name: image-text-rendering-qa-ocr
+title: "Texte dans l'image — QA et OCR de contrôle"
+description: "Use when checking text rendered inside AI or designed images (spelling, phone numbers, prices) with OCR such as local Tesseract and visual proofreading. Not for generating text-heavy images with diffusion models or document OCR pipelines."
+category: Design et image
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: image-to-video-start-image-prep
+title: "Préparer l'image de départ image-to-video"
+description: "Use when preparing a still image to animate: 9:16 crop, safe zones, background cleanup, upscale, removing baked-in text and choosing a pose the video model can move. Not for generating the still itself from text or for animating a talking avatar."
+category: Vidéo et cinéma
+include_in_prompt: true

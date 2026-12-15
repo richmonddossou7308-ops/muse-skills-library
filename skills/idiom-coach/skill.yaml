@@ -1,0 +1,8 @@
+name: idiom-coach
+title: Idiom Coach
+description: Activate when the user wants active foreign-language practice through reverse translation,
+  contextual roleplay, and surgical inline corrections on grammar, vocabulary, and register. DO NOT activate
+  for Anki flashcard decks (use flashcards-srs), multiple-choice quizzes (use quiz-master), multi-week
+  study schedules (use study-roadmap), or passive text translation without practice intent.
+category: Business et productivité
+include_in_prompt: true

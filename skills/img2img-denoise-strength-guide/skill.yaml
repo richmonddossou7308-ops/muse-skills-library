@@ -1,0 +1,5 @@
+name: img2img-denoise-strength-guide
+title: "Img2img — régler la force de dénoise"
+description: "Use when transforming an existing image with img2img and choosing denoising strength (0.2 retouch to 0.9 reinvention) in stable-diffusion.cpp or hosted tools. Not for inpainting a masked zone, upscaling, or text-to-image from scratch."
+category: Design et image
+include_in_prompt: true

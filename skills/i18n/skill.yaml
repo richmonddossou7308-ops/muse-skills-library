@@ -1,0 +1,5 @@
+name: i18n
+title: "I18N"
+description: "Use when internationalising or localising an app, preparing it for translation, extracting hardcoded strings, adding plurals, or fixing locale bugs — dates, times, time zones, DST, numbers, currency, units, first day of the week, RTL layout, or text that breaks with long translations, CJK, or emoji."
+category: Recherche et écriture
+include_in_prompt: true

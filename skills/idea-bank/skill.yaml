@@ -1,0 +1,7 @@
+name: idea-bank
+title: Idea Bank
+description: 'Replaces a creator''s ideas meeting: takes five creators in the user''s
+  niche, finds their videos that beat their own normal views by 3x or more, explains
+  the topic, hook or format behind each,...'
+category: Vidéo et cinéma
+include_in_prompt: true

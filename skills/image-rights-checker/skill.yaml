@@ -1,0 +1,7 @@
+name: image-rights-checker
+title: Image Rights Checker
+description: Reviews the details of a specific image and flags potential rights clearance
+  issues before publication, identifying which permissions you likely need and which
+  questions to bring to your legal or picture desk.
+category: Design et image
+include_in_prompt: true

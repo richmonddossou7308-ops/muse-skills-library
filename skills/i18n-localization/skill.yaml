@@ -1,0 +1,7 @@
+name: i18n-localization
+title: I18N Localization
+description: Use when adding UI text, adding or shipping a language, reviewing translation
+  files, or building i18n into an app. Checks missing keys, placeholders and CLDR
+  plural forms with locale_sync.py, finds hardcoded strings with
+category: Recherche et écriture
+include_in_prompt: true

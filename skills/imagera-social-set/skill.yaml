@@ -1,0 +1,7 @@
+name: imagera-social-set
+title: Imagera Social Set
+description: Generates up to five posts, one per topic, that share palette, lighting
+  and framing, so a profile grid reads as deliberate rather than as a pile of unrelated
+  images. A shorter list makes, and buys, fewer posts.
+category: Réseaux sociaux
+include_in_prompt: true

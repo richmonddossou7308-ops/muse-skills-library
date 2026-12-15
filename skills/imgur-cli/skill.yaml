@@ -1,0 +1,7 @@
+name: imgur-cli
+title: Imgur Cli
+description: Upload or delete images through the locally installed `imgur` command
+  from `@rasch/imgur-cli`. Use when the user wants to send a local image file or remote
+  image URL to Imgur, retrieve the public link plus `deletehash`,…
+category: Développement logiciel
+include_in_prompt: true

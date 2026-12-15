@@ -1,0 +1,7 @@
+name: imagera-photo-to-reel
+title: Imagera Photo To Reel
+description: 'Recomposes a photo as a vertical frame, moves it with the motion you
+  pick — the photo stays the picture that moves — and lays an instrumental bed under
+  it. The move is the whole point: a static image posted as video look'
+category: Vidéo et cinéma
+include_in_prompt: true

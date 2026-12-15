@@ -1,0 +1,7 @@
+name: imagera-cinematic-website
+title: Imagera Cinematic Website
+description: Writes the page copy and picks its type, renders the opening frame, films
+  one continuous shot that plays as the visitor scrolls, adds section pictures and
+  builds a ready-to-publish page.
+category: Développement logiciel
+include_in_prompt: true

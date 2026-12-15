@@ -1,0 +1,7 @@
+name: ima-copilot
+title: Ima Copilot
+description: Installs, diagnoses, repairs, and personalizes the official Tencent IMA
+  skill (a wrapper around upstream ima-skill, not a replacement), including fan-out
+  search across IMA knowledge bases with priority boosting. Use when
+category: Recherche et écriture
+include_in_prompt: true

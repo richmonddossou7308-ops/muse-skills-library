@@ -1,0 +1,5 @@
+name: image-prompt
+title: Image Prompt
+description: Use as the foundation and router for any image a post needs — turn a social need into a clear image brief, describe it with model-agnostic prompt craft, and route to the right tool. Run when the...
+category: Design et image
+include_in_prompt: true

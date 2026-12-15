@@ -1,0 +1,6 @@
+name: ideate-micro-interactions
+title: Ideate Micro-interactions
+description: Ideate micro-interactions and animation specifications for a feature, defining motion timing,
+  easing, and purpose for key transitions. Use when refining the feel of an experience beyond static screens.
+category: Motion design et animation
+include_in_prompt: true

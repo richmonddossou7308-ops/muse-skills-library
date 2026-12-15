@@ -1,0 +1,5 @@
+name: imagera-restore-and-upscale
+title: Imagera Restore And Upscale
+description: Rescue an old or low-quality photo
+category: Design et image
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: ig-repurpose
+title: "IG Repurpose"
+description: "Turn one long asset (YouTube video, podcast, livestream, newsletter, blog post, client call transcript) into a week of standalone Reels and carousels, extracting claims, numbers, stories and mechanisms instead of summarising. Use when the user says \"repurpose this\", \"turn this into reels\", \"cut this up\" or pastes something long for Instagram. Not for cross-posting one finished vertical video (cross-post-video-skill)."
+category: Vidéo et cinéma
+include_in_prompt: true

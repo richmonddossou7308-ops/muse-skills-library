@@ -1,0 +1,6 @@
+name: imagera-media
+title: Imagera Media
+description: Make the media this project needs through the Imagera MCP server (https://mcp.imagera.ai/mcp),
+  on the user's own Imagera account.
+category: IA et agents
+include_in_prompt: true

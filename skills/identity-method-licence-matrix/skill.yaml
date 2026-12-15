@@ -1,0 +1,5 @@
+name: identity-method-licence-matrix
+title: Identity Method Licence Matrix
+description: "Choose between reference-sheet prompting, IP-Adapter, PhotoMaker, InstantID and character LoRA for consistent identity, checking code, weights, face-encoder and base-model licences before commercial use. Use when planning a recurring character or consented presenter pipeline. Not for training on a real person without documented consent."
+category: Développement logiciel
+include_in_prompt: true

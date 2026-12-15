@@ -1,0 +1,5 @@
+name: idea-to-mvp
+title: Idea to MVP
+description: "Take a rough idea from the user, summarize it, then act as a domain-expert product manager to interactively refine it into a full requirement document and MVP plan, with competitor research, MoSCoW scope, mermaid diagrams, and a phased task breakdown. Not for formal requirements, implementation tasks from existing requirements, or writing code immediately."
+category: Design et image
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: "image-upscaling"
+title: "Image Upscaling"
+description: "Upscale and enhance images with Real-ESRGAN, Thera, Topaz, FLUX Upscaler via inference.sh CLI."
+category: Design et image
+include_in_prompt: true

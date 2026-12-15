@@ -1,0 +1,5 @@
+name: image-outpainting
+title: Image Outpainting
+description: Extend a still image beyond its original canvas on RunComfy via the runcomfy CLI.
+category: Design et image
+include_in_prompt: true

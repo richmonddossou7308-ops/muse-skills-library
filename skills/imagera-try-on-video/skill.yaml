@@ -1,0 +1,7 @@
+name: imagera-try-on-video
+title: Imagera Try On Video
+description: 'A model wears your garment in a bright fitting-room mirror shot built
+  from your product photo, then turns to show the back and the fabric moving: a vertical
+  clip for a product page or a reel. It shows the look, not a fit'
+category: Vidéo et cinéma
+include_in_prompt: true
