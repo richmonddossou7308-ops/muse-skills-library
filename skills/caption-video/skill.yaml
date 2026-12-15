@@ -1,0 +1,5 @@
+name: caption-video
+title: "Caption Video"
+description: "Add styled, word-synced captions (and an optional scroll-stopping hook) to a talking video. The user gives a video; you transcribe it, show every caption style rendered on their own footage, they pick a style and hook, and you render the captioned MP4. Use when the user uploads/gives a video and says \"caption this\", \"add captions/subtitles\", \"make captions\", \"caption styles\", \"add a hook\", or invokes /caption-video."
+category: Vidéo et cinéma
+include_in_prompt: true

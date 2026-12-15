@@ -1,0 +1,5 @@
+name: cartcut-editing
+title: Cartcut editing
+description: "Edit video in the running Cartcut app: cut editing driven by a transcript, subtitles, trimming and rearranging clips, animated titles and typography."
+category: Motion design et animation
+include_in_prompt: true

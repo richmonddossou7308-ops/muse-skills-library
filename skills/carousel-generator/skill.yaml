@@ -1,0 +1,13 @@
+name: carousel-generator
+title: Carousel Generator
+description: Research the winning carousel structure of Instagram competitors and
+  generate on-brand carousels (per-slide images + caption + hashtags) for any brand.
+  Scrapes the real carousels of a Top-10 competitor list via Apify, proves whether
+  carousels beat reels, derives a slide-by-slide blueprint with Gemini vision, fuses
+  it with reel-discovery narrative patterns, then produces 4:5 slides with Gemini
+  3 Pro Image (asset-generator), keeping brand palette/typography/identity consistent
+  across slides. Use when the user asks to create an Instagram carousel, study what
+  carousels a competitor/niche is winning with, replicate a winning carousel structure,
+  or produce branded carousel slides with copy and hashtags.
+category: Vidéo et cinéma
+include_in_prompt: true

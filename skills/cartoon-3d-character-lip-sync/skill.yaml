@@ -1,0 +1,5 @@
+name: cartoon-3d-character-lip-sync
+title: Cartoon and 3D Character Lip-Sync
+description: "Use when lip-syncing animated series characters, 2D cartoon or 3D/Pixar-style faces where human-trained models may fail. Not for photoreal human dubbing, not for applying face restoration that humanizes the character."
+category: Motion design et animation
+include_in_prompt: true

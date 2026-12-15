@@ -1,0 +1,10 @@
+name: caption-word-reveal
+title: Caption Word Reveal
+description: 'Word-by-word ("karaoke") burned-in captions for avatar reels: each word
+  appears at the instant it''s spoken, building up the SAME phrase unit in place (frozen
+  layout, no reflow), and the phrase clears when the next one begins. Use when the
+  user wants captions/subtitles where words form the sentence as the narration says
+  them (word-by-word reveal, karaoke captions, "las palabras van apareciendo") on
+  any reel produced by the avatar-reel-composer pipeline.'
+category: Vidéo et cinéma
+include_in_prompt: true

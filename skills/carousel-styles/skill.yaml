@@ -1,0 +1,5 @@
+name: "carousel-styles"
+title: "Carousel Styles"
+description: "Design photo-carousel slides by cloning proven Pinterest/TikTok visual languages instead of inventing layouts. Trigger when the user wants carousel/pin designs, says a carousel \"looks too plain/AI\", drops a design reference to adapt, or asks for design variations of an existing carousel. Ships 10 reusable visual systems (notebook, statement, moodboard, scan, journal, lookbook, recipe card, magazine cover, iMessage, tweet) as PIL recipes, plus the hard rules that keep generated slides believable."
+category: Vidéo et cinéma
+include_in_prompt: true

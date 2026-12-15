@@ -1,0 +1,8 @@
+name: capture
+title: Capture
+description: Use whenever the user unloads a messy brain dump of ideas, tasks and
+  plans ('capture this', 'brain dump', a long unstructured paste) and wants it organized.
+  Sorts it with dump_classifier.py into projects, tasks and connections with nothing
+  lost.
+category: Développement logiciel
+include_in_prompt: true

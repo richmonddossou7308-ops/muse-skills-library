@@ -1,0 +1,5 @@
+name: caption-engine
+title: "Caption Engine"
+description: "Writes captions for a finished video from its transcript: pulls the line worth repeating, writes first-line options, writes per-platform versions (Instagram, TikTok, YouTube title and description, others on request), keeps the creator's..."
+category: Vidéo et cinéma
+include_in_prompt: true

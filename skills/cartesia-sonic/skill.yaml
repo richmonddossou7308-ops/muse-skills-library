@@ -1,0 +1,5 @@
+name: cartesia-sonic
+title: Cartesia Sonic TTS
+description: Use Cartesia Sonic for low-latency streaming text-to-speech, typically inside realtime voice agents. Use when time-to-first-audio matters, when a Pipecat/LiveKit pipeline needs its TTS stage, or when Cartesia voices are specified. Not for offline bulk narration where local TTS is cheaper, and not for unconsented cloning.
+category: Musique et audio
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: capsule-cinema
+title: capsule-cinema — recipe-driven AI short video studio
+description: 'Plan, generate, revise, assemble, and quality-check local AI short videos
+  with reusable Capsule Cinema recipes: storyboards, scenes, voiceover, subtitles,
+  BGM, reference-video remakes and release QA.'
+category: Vidéo et cinéma
+include_in_prompt: true

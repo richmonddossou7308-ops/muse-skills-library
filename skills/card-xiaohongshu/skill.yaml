@@ -1,0 +1,6 @@
+name: card-xiaohongshu
+title: Card Xiaohongshu
+description: Xiaohongshu-style knowledge cards, arranged as a swipeable multi-card
+  carousel.
+category: Recherche et écriture
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: captions-subtitles
+title: Captions Subtitles
+description: Create, edit, translate and burn in captions and subtitles - transcribe speech with Whisper,
+  write SRT/VTT/ASS files, style them, and hard-burn word-highlight captions for Shorts, Reels and TikTok.
+  Use for any captioning, subtitle, transcript or accessibility request.
+category: Vidéo et cinéma
+include_in_prompt: true

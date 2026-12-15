@@ -1,0 +1,5 @@
+name: capybara-skill
+title: Capybara Skill
+description: 'RSpec.describe ''Login'', type: :feature do'
+category: Développement logiciel
+include_in_prompt: true

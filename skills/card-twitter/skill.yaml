@@ -1,0 +1,5 @@
+name: card-twitter
+title: Card Twitter
+description: Twitter quote or data card designed to pair with a post.
+category: Réseaux sociaux
+include_in_prompt: true
