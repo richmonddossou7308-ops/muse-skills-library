@@ -1,0 +1,5 @@
+name: paint-mv-render
+title: Paint Mv Render
+description: "Checks and renders a paint-mv music video with render.mjs (headless Chrome + ffmpeg), from contact sheets to the final MP4."
+category: Design et image
+include_in_prompt: true

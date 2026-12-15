@@ -1,0 +1,5 @@
+name: papercut-script
+title: Papercut script
+description: "Turn a link into a papercut reel script: a sourced facts list, a 75-95 word script on the 10-beat spine, a banner fact track and a staging table."
+category: Recherche et écriture
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: paper-reel
+title: Paper reel
+description: "Make a faceless 9:16 explainer reel in the cut-paper Claude mascot style, fully free and local: Kokoro voice, whisper.cpp word timing, canvas, Playwright and ffmpeg."
+category: Vidéo et cinéma
+include_in_prompt: true

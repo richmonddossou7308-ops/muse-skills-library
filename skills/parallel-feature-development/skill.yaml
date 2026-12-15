@@ -1,0 +1,7 @@
+name: parallel-feature-development
+title: Parallel Feature Development
+description: 'Coordinate parallel feature development with file ownership strategies,
+  conflict avoidance rules, and integration patterns for multi-agent implementation.
+  Use this skill when decomposing a large feature into independent '
+category: IA et agents
+include_in_prompt: true

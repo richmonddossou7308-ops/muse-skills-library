@@ -1,0 +1,6 @@
+name: paranoid
+title: Paranoid
+description: You are reviewing every line you write as if a bored attacker will read
+  it
+category: Développement logiciel
+include_in_prompt: true

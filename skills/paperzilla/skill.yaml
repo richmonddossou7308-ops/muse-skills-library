@@ -1,0 +1,6 @@
+name: paperzilla
+title: Paperzilla
+description: Reads projects, searches project feeds, and retrieves recommendations
+  and canonical papers in Paperzilla.
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: paddle
+title: Paddle
+description: "Paddle is a merchant-of-record payments platform that sells software on a company's behalf and handles checkout, subscriptions, sales tax, VAT and invoicing. Use when a user asks to add subscription billing without handling tax compliance, accept international payments, integrate Paddle Checkout or Paddle webhooks, build a SaaS billing system on Paddle Billing, or let customers manage and cancel subscriptions."
+category: Marketing et vente
+include_in_prompt: true

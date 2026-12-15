@@ -1,0 +1,10 @@
+name: pacing-monitor
+title: Pacing Monitor
+description: Projects month-end spend for each Google Ads and Meta campaign from month-to-date
+  daily spend and the monthly budget, flags campaigns pacing off target, and gives
+  the daily budget that lands each one on target. Use when asked if we are on pace,
+  where spend will land this month, or what daily budget hits the monthly number.
+  Not for performance changes (use anomaly-detection), why CPA moved (use cpa-diagnostics)
+  or planning next month's budget (use budget-scenario-planner).
+category: Marketing et vente
+include_in_prompt: true

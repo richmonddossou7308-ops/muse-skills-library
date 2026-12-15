@@ -1,0 +1,5 @@
+name: panneau-admin-securise-pme
+title: "Panneau admin sécurisé pour PME"
+description: "Panneau admin sécurisé pour PME. Use when une PME a besoin d'un back-office sûr : connexion, rôles, journal d'audit, sauvegarde, pour gérer contenus, commandes ou clients sans exposer les données. Not for un dashboard d'observabilité Grafana (dashboard-builder), l'administration système Linux, ou un admin sans authentification réelle."
+category: Développement logiciel
+include_in_prompt: true

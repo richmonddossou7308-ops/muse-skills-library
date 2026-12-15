@@ -1,0 +1,7 @@
+name: paid-measurement-loop
+title: Paid Measurement Loop
+description: Reads a paid-ads change back against a control over a fixed readback
+  window and returns Promote / Keep-testing / Rollback / Unproven. This is the paid
+  readback loop — distinct from roi-calculator (the ROI/CPA math, which
+category: Marketing et vente
+include_in_prompt: true

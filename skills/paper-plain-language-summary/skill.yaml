@@ -1,0 +1,7 @@
+name: paper-plain-language-summary
+title: Paper Plain Language Summary
+description: Translates the key findings of a scientific paper — abstract, methods,
+  and conclusions — into clear, accurate plain English that any reader can understand
+  without specialist knowledge.
+category: Recherche et écriture
+include_in_prompt: true

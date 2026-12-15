@@ -1,0 +1,5 @@
+name: paint-mv-storyboard
+title: Paint Mv Storyboard
+description: "Writes STORYBOARD.md for a paint-mv music video, with concept, cast and sets drawn from the song's own lyrics."
+category: Vidéo et cinéma
+include_in_prompt: true

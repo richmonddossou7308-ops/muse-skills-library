@@ -1,0 +1,6 @@
+name: package-script-writer
+title: Package Script Writer
+description: Writes a complete radio news package script — intro copy, reporter track,
+  clip cues, and back announcement — from notes and interview transcripts.
+category: Recherche et écriture
+include_in_prompt: true

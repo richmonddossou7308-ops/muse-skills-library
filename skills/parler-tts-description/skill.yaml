@@ -1,0 +1,5 @@
+name: parler-tts-description
+title: "Parler-TTS voix décrite en texte"
+description: "Parler-TTS (Hugging Face) description-controlled English TTS: prompt describes gender/pitch/pace/reverb/noise, Mini ~880M and Large ~2.2B. Use when casting a presenter by written brief without reference audio, English first. Not for French narration (released checkpoints English), not CPU-light, not consistent identity unless named trained speaker used."
+category: Musique et audio
+include_in_prompt: true

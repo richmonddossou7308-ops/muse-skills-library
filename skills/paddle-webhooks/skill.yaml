@@ -1,0 +1,5 @@
+name: paddle-webhooks
+title: Paddle Webhooks
+description: "Receive and verify Paddle webhooks. Use when setting up Paddle webhook handlers, debugging signature verification, or handling subscription events like subscription.created, subscription.canceled, or transaction.completed."
+category: Développement logiciel
+include_in_prompt: true

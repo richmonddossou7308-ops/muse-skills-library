@@ -1,0 +1,5 @@
+name: papercut-qa
+title: Papercut QA
+description: "Check a papercut reel's stills against the style DNA and the storyboard: contact sheets, the full checklist, then a delivery summary."
+category: Vidéo et cinéma
+include_in_prompt: true

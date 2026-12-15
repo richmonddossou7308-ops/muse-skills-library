@@ -1,0 +1,8 @@
+name: paper-shaders
+title: Paper Shaders for video
+description: 'Turns Paper Shaders (30 WebGL shaders: mesh and grain gradients, god
+  rays, liquid metal, smoke ring, dithering, halftone, paper texture and more) into
+  frame-exact backgrounds, textures and logo stings for HyperFrames or Remotion videos,
+  in brand colors, with nine tested presets and 11 researched loo'
+category: Recherche et écriture
+include_in_prompt: true

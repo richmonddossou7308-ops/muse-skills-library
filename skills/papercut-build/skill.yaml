@@ -1,0 +1,5 @@
+name: papercut-build
+title: Papercut build
+description: "Build and render a papercut episode from a storyboard with the library: scaffold, build scenes, assets and audio, render the mp4, then harvest reusable pieces."
+category: Vidéo et cinéma
+include_in_prompt: true

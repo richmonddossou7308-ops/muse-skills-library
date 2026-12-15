@@ -1,0 +1,5 @@
+name: paint-mv-animate
+title: Paint Mv Animate
+description: "Paints one chapter of a paint-mv music video in the PDoomVideo style: watercolour-and-ink frames drawn with p5.brush, on the beat."
+category: Motion design et animation
+include_in_prompt: true

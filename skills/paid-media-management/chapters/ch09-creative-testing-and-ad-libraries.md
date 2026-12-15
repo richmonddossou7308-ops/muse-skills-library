@@ -1,0 +1,95 @@
+# Chapter 9: Creative, Testing and Competitor Ad Libraries
+
+## Purpose
+How to produce and test paid creative so results are readable, how creator content fits, and what public ad libraries can and cannot tell you. Figures from platform guides are orientation only.
+
+## 9.1 Creative is the variable platforms cannot compensate for
+- **Principle:** With broad automated delivery, creative does much of the targeting, and in short-video ads it usually matters more than audience. Creative variety means different concepts, angles, formats and characters, not colour or wording variants of one idea. Platforms describe variety as a benefit, not the single decisive lever.
+- **How it works:** Delivery tends to concentrate on one creative; four or five truly different ones beat fifteen near-duplicates. Very high volume produces trivial retouches and ads that receive no spend; the goal is new winning concepts. Winning ads wear out: iterating only on the best exhausts the concept, and at high budgets freshness becomes the limit. Performance decays as the same audience sees the same creative, so renew on a schedule.
+- **Moves:** Reserve part of the budget for tests (platform guidance gives 20-30% of the monthly budget as orientation), vary formats, creators and angles, and add creatives when performance falls instead of rebuilding groups. Stop or refresh a scaling ad when frequency rises, click-through falls and cost per purchase rises together.
+- **Evidence:** platform-statement, practitioner, vendor-benchmark (volume view).
+- **Trade-off:** More concepts cost production time.
+- **Does not hold when:** Budget is so small that only one or two creatives can be funded.
+
+## 9.2 A valid test
+- **Principle:** A test is valid only if one variable changes at a time and the hypothesis is written before it starts. Set the evaluation threshold (cost per purchase or cart), the minimum budget and the duration first; evaluate only when complete; archive every test.
+- **How it works:** Creative elements have an order of impact; choose the angle (the problem or benefit) before iterating hooks, because a strong opening on the wrong angle attracts the wrong people. Test three genuinely different angles (problem, result, objection), then iterate hooks and formats within the winner. Change one lever at a time: audience, creative or offer. Compare creatives on the same event in the same window; mixing a lead from one ad with a registration from another gives a false ranking, and multi-step funnels need the full window. Do not judge a creative inside a traffic-objective campaign, which can pick the wrong winner. A creative test works in stages, with decision metrics kept apart from diagnostic ones.
+- **Moves:** Keep a sheet with one row per ad: angle, format, hook, call to action, hypothesis, success metric, result. Give the test two to three weeks (platform guide, orientation); read after five to seven days for dead angles. Test one variable among hook, image, call to action, music. Set audience and budget equal across variants.
+- **Evidence:** platform-statement (duration, budget share), practitioner (angle-first), general.
+- **Trade-off:** Strict tests are slow.
+- **Does not hold when:** The platform's test budgeting is unavailable and groups cannot be equalised.
+- **Sources disagree:** Commenters disagree on what to test first; angle-first is one view. Sceptics doubt that many creative tests are worth the effort.
+
+## 9.3 Anatomy of a paid ad
+- **Principle:** An ad is made of parts with separate jobs: the visual stops the scroll, the headline makes the promise, the primary text gives the argument, the button asks for the action. A clean test needs one message and one offer per ad. A paid ad usually follows hook, problem, solution, proof, call to action, with a single idea per variant.
+- **How it works:** People learn to skip anything that looks like advertising, by its position and visual treatment; a feed ad must resemble the content people came to see. Audiences react to whether an ad looks like a real post or a fake ad more than to whether AI made it. In video, the first seconds decide whether people keep watching. Paid short video works best as native vertical content with a hook, real people, a loose style, short text and a clear call to action. One idea can be adapted across media, but each format needs its own version.
+- **Moves:** Before launch, have someone who does not know the project read the ad: if they cannot say within three seconds who speaks and what is offered, it fails. Check each creative and renew it on a schedule.
+- **Evidence:** practitioner, general.
+- **Does not hold when:** The medium is audio or out-of-home (later chapters).
+
+## 9.4 Creator content in paid media
+- **Principle:** Before producing a creator video, fix the business goal, audience, one message per video and a success criterion written in advance. Start with a small test batch. Using a creator's content in advertising is a separate right, priced apart from organic posting; boosting an existing creator post keeps interactions on the original post and requires the creator's authorisation.
+- **How it works:** A short, precise brief prevents disputes: objective and placement, product and offer, audience (problem before brand), one approved message, an angle per creator, two or three hooks, required and forbidden phrases, visual guidelines, two or three reference videos (ideally your own winners), the exact call to action, delivery specs (raw files, hook clips), usage rights with duration and platforms, access for ad promotion, the disclosure, timing and number of revisions.
+- **Moves:** Describe the audience with the words customers use. Write the cost per result you consider good and the one you would reject, before filming. Put budget behind creator posts that already perform. Boosting extends content that works; it does not fix weak content. A modest portfolio does not predict worse results (single testimony).
+- **Evidence:** practitioner.
+- **Trade-off:** Rights and usage terms add negotiation.
+- **Does not hold when:** The creator relationship is purely organic. Disclosure and rights are partly regulated: verify the current text.
+
+## 9.5 Competitor ad libraries
+- **Principle:** Public ad libraries show which ads are active and how they are framed (text, format, destination), not budgets, audiences or results for ordinary commercial ads. Run length is not proof of performance.
+- **How it works:** A long-running ad shows that someone keeps it switched on; competitors may also perform badly. Look at an advertiser's pattern across many ads, and at its landing page and offer.
+- **Moves:** Choose about five competitors and record format, hook, offer, call to action, start date and number of variants. Collect ten to twenty examples, group by angle and format, then turn three different angles into hypotheses for your own product. Record screenshot, date, advertiser. Do not copy text or graphics. Case studies show a clear idea and promise, not that the ad works today or caused the result.
+- **Evidence:** platform-statement, practitioner.
+- **Sources disagree:** One view says a long-running ad is no proof of success; another says long-running ads probably work. Both are opinions; test.
+- **Risk:** Copying a competitor's creative or claims. Use the pattern as a starting question and build an original test. Check library terms for bulk collection.
+- **Also:** Spend, reach and targeting are hidden for ordinary ads and disclosure rules differ for political and EU-specific ads; third-party spend estimates are estimates, not platform data. Published case studies show a clear idea and promise, not that the ad works today at the same cost or caused the result: extract promise, proof, offer and format, and turn them into a test judged against your margin. Do not use a library as a benchmark for your spend.
+
+## 9.6 Boosting and paid amplification
+- **Principle:** Paid promotion extends content that already performs; it does not repair weak content. Boosting a post is a fast extension suited to upper-funnel goals; conversion needs a full campaign.
+- **Moves:** Review organic posts first and promote the best performers; declare the goal before spending (profile visits, messages, link clicks); afterwards compare views from followers and non-followers and check interactions, clicks and net followers. Produce several pieces and let the best scale; for sales link the promotion to a measurable goal and a specific page. Plan time for approval of the people whose posts are promoted, set authorisation duration to match the campaign, show the sponsorship label on the paid ad and update the brief for paid use. Check a creative before launch: understood in two seconds, readable on a phone (small text is the commonest defect), promise verifiable, call to action matching the page; plan a new variant every few weeks on the same message (practitioner judgement). Tune in a loop: observe, hypothesise, change one thing, measure; switch off the worst creatives once there is enough data, correct the audience if leads are unqualified, set the measurement window before the change.
+- **Evidence:** practitioner, platform-statement (approval, authorisation). Rules and eligibility change; consumer and disclosure rules in Italy/EU are regulated, snapshot 2026-12-04: verify the current text.
+- **Trade-off:** Safe and cheap, limited to what already works.
+- **Does not hold when:** No organic content has proven itself yet; test with a small batch (9.4).
+- **Risk:** Changing everything daily makes results unattributable.
+
+## 9.7 Attention and how an ad looks
+- **Principle:** People learn to skip what looks like advertising, by position and by a visual treatment that contrasts with the page. Usability research on web banners found that elements placed like banners (top bands, side columns) or styled in loud contrast get little attention even when well placed. Large images can be mistaken for ads and large inline ads are easy to scroll past on mobile. Extreme contrast can also make an element stand out, so balance is tested.
+- **How it works:** A feed ad should resemble the content people came to see: real people, product in use, a recognisable context; avoid bold formatting, coloured backgrounds, text inside images and animated elements as ad signals. Lead with the strongest point, one idea, show the brand early. An idea can be adapted across media but each format needs its own version: a short video, an audio spot, a static graphic and a search ad are four versions of one promise, not one resized file.
+- **Moves:** Compare a native-looking version with a louder one on real viewers. Pre-launch check of seven points: the headline states the benefit early; one focal point and little text on the image; the visual looks like content; the format fits the placement with the lower third clear in vertical formats; the primary text leads with the message (it is cut after a line or two); one message and one offer; the landing page keeps the promise with a consistent call to action. A practitioner rule rebuilds the visual when several checks fail rather than tweaking details.
+- **Evidence:** primary-source (banner research, applied to feeds with caution), practitioner (checklist).
+- **Trade-off:** Native look can be less distinctive.
+- **Does not hold when:** The medium is audio or out-of-home (12.10, 12.12).
+
+## 9.8 Staged creative tests and fatigue
+- **Principle:** A creative test runs in stages with decision metrics kept apart from diagnostic ones: explore a few concepts in a dedicated campaign, validate the best against the current winner, then test executions (hooks, thumbnails, calls to action) inside the winning concept. Cost per acquisition and return decide; click-through, click cost and share of viewers who stop scrolling or watch the first seconds only diagnose.
+- **How it works:** Competing creatives sit in separate ad sets so one does not take all delivery. One hypothesis per creative (value proposition, audience, use case). Write before launch the expected cost, the difference that would count, the significance threshold and the stop point; a practitioner rule also sets a tolerance around target, a minimum of days before reading and a confidence level, each fixed in advance (figures vary by budget; not a tested standard). Keep a log (hook, promise, price, proof) and a naming convention; before automating launches a person sets maximum acquisition cost and stop thresholds. Each losing test yields a pattern for the next brief.
+- **Moves:** Watch click-through, cost per thousand impressions and cost per result together; prepare a new version when two worsen at once, or when frequency rises while click-through falls and cost per purchase rises. Keep a continuous pipeline of new concepts. Give the platform real variants to combine rather than hunting for one winner; use generated creative only after human review. In small-sample or lead tests, fix the minimum leads per variant before launch and decide on cost per appointment or customer; if the sample is too small declare the result undecidable. Small budgets cannot give statistical answers but can reveal a clearly broken step such as the start rate of a form. Rank on one value, not clicks.
+- **Evidence:** practitioner (stages, thresholds), general.
+- **Trade-off:** Staging is slow; it keeps causes readable.
+- **Does not hold when:** Budget funds one or two creatives only.
+- **Sources disagree:** Order of impact: ch09.2 puts angle before hook; another practitioner order tests format first, then concept or opening hook, then angle, then visual style, with copy and headline last, three to five creatives per test. The order varies by product and audience; test it.
+
+## 9.9 Short vertical video ads
+- **Principle:** Paid short video works best as native vertical content: a hook in the first seconds, real people, a loosely finished style, short text and a clear call to action. Scaling means producing varied ideas, not colour variants; three to five creatives per ad group and several groups per campaign, replacing those that decline.
+- **How it works:** The full-screen 9:16 interface covers the lower part of the frame (platform guidance says about a third); keep text and logos out of it and put the hook and final call to action in the safe zone; confirm in the placement preview. A platform reports that most views happen with sound, so the hook must work with audio. Campaigns nest as campaign (objective, budget), ad group (audience, placement, schedule, bidding), ad (creative, destination). Formats play different roles: in-feed video for reach and conversion, boosted organic posts when social proof matters (comments are kept), effects only when the brand has a creative idea for them. Format availability and status change and are disputed.
+- **Moves:** Install the conversion pixel and define events before spending; allow time for ad review; start with a small test per ad group and scale winners. Test new creatives as standard ads to isolate performance, then boost winners. Compare hook rate (share of impressions that watch a few seconds) and cost per acquisition across variants over several days; audiences react to whether an ad looks like a real post or a fake ad more than to whether AI made it (practitioner opinion).
+- **Evidence:** platform-statement (safe zone, sound, levels), practitioner (native style, hook rate), vendor-benchmark (cost estimates conflict and are international: budget from your own tests).
+- **Risk:** Copyrighted music or third-party effects can get a sponsored video rejected. Safe alternative: audio and effects cleared for ads. Before-and-after claims can mislead and break policy: show a truthful demonstration.
+- **Sources disagree:** User testimonies conflict on whether paid promotion lowers organic reach; no public evidence confirms it.
+- **Does not hold when:** The product is not suited to short video or no one can produce native content.
+
+## 9.10 Video ads: hook window, retention, placement and orientation
+- **Principle:** A paid short-video ad is judged like organic content: if the opening does not hold the viewer, it is skipped. Compare video creatives on retention, not on total views, and check a video against a few simple questions before spending. 9.9 covers the native vertical style; this section adds the window, the metrics and the format fit.
+- **How it works:** Open with the product in use, a question, a strong claim or a visible transformation; skip long intros and logo animations; speak in a natural first-person voice with specific, true claims. Retention metrics for comparing variants of one campaign are view rate at about 2 and 6 seconds, completion rate, and average watch time with the share who pass a set point (practitioner; thresholds are not standard, compare only within a campaign). Total views only size reach. Native in-feed placements look like content and suit sustained reach; full-screen or top-of-feed placements buy attention at a fixed moment, usually cost more and fit a launch day (platform-statement; their prices and availability are not public, ask the platform). A four-question check: does it hook early, show the brand early and keep it visible, create a feeling or thought through people, humour or curiosity, and say what to do (platform-statement, from a guide built around longer video; its effectiveness percentages are not used here).
+- **Moves:** Write the hook for the first seconds before anything else. For a fifteen-second product video: the gesture or problem first, the brand in the first third, a person reacting to the product, then one clear instruction. Match the format to the job: peak attention, sustained reach or sales. For automatic video generation inside automated campaigns, supply your own video in each orientation (landscape, square, vertical) and set product filters so the products shown match the landing page; otherwise the algorithm chooses.
+- **Evidence:** platform-statement (hook window, placements, orientation), practitioner (retention metrics).
+- **Trade-off:** A tight hook window favours clarity over brand storytelling.
+- **Does not hold when:** The medium is audio or out-of-home (12.10, 12.12).
+- **Sources disagree:** Hook window: platform guidance gives about 3 seconds for the offer and 6 for the hook, an industry consultant cites 2 seconds; test more than one window. Video requirements by campaign type: one page lists videos as optional (at least 10 seconds each, about 15 seconds in total), another says at least one video of 10 to 60 seconds is needed and generates one if none is supplied; both are dated, verify the current text.
+
+## Checklist
+1. Hypothesis, metric, budget and duration written before launch.
+2. One variable per test; same event and window across variants.
+3. Different concepts, not retouches; renewal schedule set.
+4. Creator brief covers rights, disclosure, revisions.
+5. Libraries used for hypotheses, not for proof.

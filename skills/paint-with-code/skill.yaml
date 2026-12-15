@@ -1,0 +1,8 @@
+name: paint-with-code
+title: Paint With Code
+description: Repaint a picture, photo or render in watercolour with paintkit code brushes, where every
+  pixel is a simulated stroke on simulated paper, and film it being painted stroke by stroke. Use for
+  watercolour versions of artworks or photos, painterly stills, seamless carousel strips, 'process' proof
+  videos ('repaint in watercolour', 'watercolour from code', 'painting process video', 'paintkit').
+category: Design et image
+include_in_prompt: true

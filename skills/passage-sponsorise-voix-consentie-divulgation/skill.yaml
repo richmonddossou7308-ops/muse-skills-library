@@ -1,0 +1,5 @@
+name: passage-sponsorise-voix-consentie-divulgation
+title: "Passage sponsorisé à voix consentie avec divulgation"
+description: "Activer pour écrire, enregistrer et monter un passage sponsorisé lu par une voix propre ou consentie, avec divulgation claire du partenariat. Ne pas activer pour prospecter un sponsor, fixer un tarif, ni imiter la voix d'une marque ou d'une célébrité. Voisines : sponsorship-pitch-writer, sponsorship-rate-card, registre-consentement-voix-sponsor."
+category: Marketing et vente
+include_in_prompt: true

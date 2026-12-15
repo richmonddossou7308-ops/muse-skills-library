@@ -1,0 +1,7 @@
+name: painted-animation
+title: Painted Animation
+description: Make hand-painted watercolour-and-ink cartoon videos (MP4) with code
+  — p5.js + p5.brush rendered frame by frame in headless Chrome, encoded with ffmpeg
+  — starring Clawd or any character.
+category: Motion design et animation
+include_in_prompt: true

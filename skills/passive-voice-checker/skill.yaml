@@ -1,0 +1,7 @@
+name: passive-voice-checker
+title: Passive Voice Checker
+description: Identifies every passive-voice construction in a draft, assesses whether
+  each weakens or serves the prose, and offers active-voice alternatives for those
+  that should be changed — while leaving justified passives alone.
+category: Musique et audio
+include_in_prompt: true

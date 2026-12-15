@@ -1,0 +1,7 @@
+name: patent
+title: patent
+description: Use for prior-art search, freedom-to-operate, patent landscape, acquisition
+  diligence or litigation prior art. Picks the use case with sub_use_case_router.py,
+  searches Google Patents, Espacenet and USPTO and writes a .docx; not legal advice.
+category: Business et productivité
+include_in_prompt: true

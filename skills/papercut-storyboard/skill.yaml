@@ -1,0 +1,5 @@
+name: papercut-storyboard
+title: Papercut storyboard
+description: "Storyboard a papercut script before any code: the Camera and Cut table, one block per scene with frame-level events, the SFX plan and the proof beat."
+category: Vidéo et cinéma
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: packaging-brief
+title: Packaging Brief
+description: Writes product packaging design briefs with dimensions, material considerations, messaging hierarchy, compliance requirements, and vendor specs. Use when designing physical packaging. Not for print-ready artwork/dieline production or generating packaging mockup images; for press preparation use print-layout.
+category: Design et image
+include_in_prompt: true

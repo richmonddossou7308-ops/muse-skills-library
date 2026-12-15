@@ -1,0 +1,7 @@
+name: pathway-enrichment
+title: Pathway Enrichment
+description: Runs pathway and gene-set enrichment (ORA, GSEA/preranked, ssGSEA via gseapy and g:Profiler)
+  over GO, KEGG, Reactome, WikiPathways and MSigDB on gene lists or ranked genes. Use to interpret DE
+  results; not for computing DE itself (pydeseq2) or single-gene lookup.
+category: IA et agents
+include_in_prompt: true

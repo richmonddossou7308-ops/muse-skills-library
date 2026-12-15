@@ -1,0 +1,7 @@
+name: partnerships-architect
+title: Partnerships Architect
+description: Use when deciding whether to sign a partner, at which tier (referral,
+  reseller, OEM, SI, alliance), with what joint GTM and revshare. Runs partner_tier_classifier.py,
+  revshare_modeler.py and joint_gtm_planner.py.
+category: Développement logiciel
+include_in_prompt: true

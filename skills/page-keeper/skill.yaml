@@ -1,0 +1,7 @@
+name: page-keeper
+title: Page Keeper
+description: Create a reusable maintenance skill for a specific website repository
+  from its structure and established rules. Use when the user wants persistent site-maintenance
+  instructions; not for a one-off website content edit…
+category: Développement logiciel
+include_in_prompt: true

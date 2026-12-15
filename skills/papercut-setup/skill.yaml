@@ -1,0 +1,5 @@
+name: papercut-setup
+title: Papercut setup
+description: "Install, check or upgrade the papercut toolchain: run the doctor, choose the setup level, then install and fix dependency errors."
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: patching-bugs
+title: Patching Bugs
+description: Use when a known bug or falsifiable bug hypothesis in a local codebase needs a patch commit and reviewable proof report.
+category: Développement logiciel
+include_in_prompt: true

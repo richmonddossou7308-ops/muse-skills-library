@@ -1,0 +1,5 @@
+name: p5js
+title: p5.js Creative Coding
+description: p5.js production pipeline for generative art, shaders, interactive and 3D sketches, particles, flow fields and audio-reactive visuals exported as HTML/PNG/GIF/MP4/SVG. Use when asked for creative coding or a p5.js sketch/animation. Not for data-contract D3 charts (use d3-animated-data-visualization).
+category: Motion design et animation
+include_in_prompt: true

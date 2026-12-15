@@ -1,0 +1,5 @@
+name: panier-abandonne-relance-consentie-fcfa
+title: "Panier abandonné : relance consentie boutique FCFA"
+description: "Récupérer les paniers et demandes abandonnés d'une boutique FCFA par une relance courte, consentie et limitée, sans harcèlement. Utiliser quand on demande « le client n'a pas finalisé », « relancer un panier ». Ne pas utiliser pour relancer des inconnus ni multiplier les messages."
+category: Divers
+include_in_prompt: true

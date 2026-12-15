@@ -1,0 +1,5 @@
+name: page-transition-animation
+title: Page Transition Animation
+description: 'Use for animated page/route transitions and crossfades, Next.js App Router route changes, the View Transitions API, or fixing Framer Motion AnimatePresence exits that do not fire on navigation (template.tsx, FrozenRouter). Not for in-page micro-interactions.'
+category: Motion design et animation
+include_in_prompt: true

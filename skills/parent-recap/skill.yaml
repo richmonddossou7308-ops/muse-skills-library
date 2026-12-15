@@ -1,0 +1,7 @@
+name: parent-recap
+title: Parent Recap
+description: 'Parent Recap sends parents one short email every evening about their
+  kids'' school, daycare and clubs: what to know, what to do, and by when. It reads
+  the family''s sources on their own computer, has their own Claude or Ch'
+category: Business et productivité
+include_in_prompt: true

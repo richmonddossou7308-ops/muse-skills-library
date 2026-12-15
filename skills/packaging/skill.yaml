@@ -1,0 +1,7 @@
+name: packaging
+title: Packaging
+description: 'Build, inspect or repair an installable Python distribution: metadata,
+  wheels, source archives and package data. Use for packaging work; publication to
+  an index requires that requested scope, and an unrelated pyproject…'
+category: Développement logiciel
+include_in_prompt: true

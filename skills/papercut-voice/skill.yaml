@@ -1,0 +1,5 @@
+name: papercut-voice
+title: Papercut voice
+description: "Voice a papercut reel and time it to the picture: local Qwen3-TTS, your own recording or another TTS, with delivery rules, voice.json, captions and timing."
+category: Musique et audio
+include_in_prompt: true

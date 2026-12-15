@@ -1,0 +1,7 @@
+name: passive-deal-screener
+title: Passive Deal Screener
+description: Use when a passive investor shares a private deal (syndication, preferred
+  equity, bridge fund, private credit) to screen as an LP. Stress-tests it, computes
+  fee drag with fee_drag_calculator.py and compares terms with benchmark_comparator.py.
+category: Développement logiciel
+include_in_prompt: true

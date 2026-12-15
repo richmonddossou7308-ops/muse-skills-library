@@ -1,0 +1,5 @@
+name: paiement-livraison-retrait-acompte-benin
+title: "Paiement à la livraison ou au retrait, avec acompte (Bénin)"
+description: "Concevoir le paiement à la livraison ou au retrait pour une boutique béninoise en FCFA : acompte Mobile Money, confirmation avant départ, refus et no-show. Utiliser quand un client demande « je paie à la livraison » ou quand les refus coûtent cher. Ne pas utiliser pour un checkout en ligne SASPay (voir boutique-saspay-checkout-benin) ni une réservation de service (voir booking-acompte-mobile-money)."
+category: Divers
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: page-cro
+title: page-cro
+description: Auditer une page qui ne convertit pas, section par section, correctifs classés par impact.
+category: Marketing et vente
+include_in_prompt: true

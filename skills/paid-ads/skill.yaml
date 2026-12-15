@@ -1,0 +1,7 @@
+name: paid-ads
+title: Paid Ads
+description: 'Use for paid campaign strategy on Google, Meta, LinkedIn or X: structure,
+  targeting, bids, retargeting and budgets. Scores account health with ad_health_scorer.py
+  and models ROAS with roas_calculator.py. Ad copy only: ad-creative.'
+category: Marketing et vente
+include_in_prompt: true

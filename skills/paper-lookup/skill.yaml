@@ -1,0 +1,6 @@
+name: paper-lookup
+title: Paper Lookup
+description: Searches 18 scholarly APIs for papers, preprints, citations, open-access
+  full text, and repository records.
+category: Recherche et écriture
+include_in_prompt: true

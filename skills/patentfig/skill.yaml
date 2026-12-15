@@ -1,0 +1,9 @@
+name: patentfig
+title: Patentfig
+description: Generate patent-office-compliant figures via the PatentFig AI API — patent
+  line art from text (PNG or SVG), vectorize drawings to SVG/DXF/vector PDF, AI-upscale
+  images, and convert to filing-ready TIFF/PDF/PNG. Use when the user asks for patent
+  drawings, patent figures, invention diagrams, USPTO/EPO-compliant line art, vectorizing
+  a drawing for CAD, or preparing figures for a patent filing. Requir
+category: Design et image
+include_in_prompt: true

@@ -1,0 +1,12 @@
+name: parallel-investigation
+title: Parallel Investigation
+description: Coordinates parallel investigation threads to simultaneously explore
+  multiple hypotheses or root causes across different system areas. Use when debugging
+  production incidents, slow API performance, multi-system integration failures, or
+  complex bugs where the root cause is unclear and multiple plausible theories exist;
+  when serial troubleshooting is too slow; or when multiple investigators can divide
+  root-cause analysis work. Provides structured phases for problem decomposition,
+  thread assignment, sync points with Continue/Pivot/Converge decisions, and final
+  report synthesis.
+category: Réseaux sociaux
+include_in_prompt: true
