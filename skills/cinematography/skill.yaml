@@ -1,0 +1,7 @@
+name: cinematography
+title: Cinematography with genmedia
+description: Design cinematic image and video prompts for genmedia. Use this for shot
+  language, camera movement, lighting, lens choices, color grade, film texture, scene
+  blocking, and production-ready visual direction.
+category: Vidéo et cinéma
+include_in_prompt: true

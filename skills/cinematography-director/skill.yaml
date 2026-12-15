@@ -1,0 +1,5 @@
+name: cinematography-director
+title: "Cinematography Director"
+description: "Professional cinematography and directing knowledge base for AI video: shot language vocabulary, named lighting setups (three-point, Rembrandt, split, low/high-key), composition laws, performance direction and emotion-to-visual mapping. Use when making creative decisions about how to shoot/light a scene. Not for generating the final model prompt directly."
+category: Vidéo et cinéma
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: chembl-database
+title: Chembl Database
+description: Query ChEMBL's bioactive molecules and drug discovery data. Search compounds
+  by structure/properties, retrieve bioactivity data (IC50, Ki), find inhibitors,
+  perform SAR studies, for medicinal chemistry.
+category: Développement logiciel
+include_in_prompt: true

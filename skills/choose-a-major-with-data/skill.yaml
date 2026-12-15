@@ -1,0 +1,8 @@
+name: choose-a-major-with-data
+title: Choose a Major With Data — choix d'orientation
+description: Compares candidate majors/filières side by side with verified outcome data, real coursework
+  sequences and requirements weighed against the student's honest interests. Use when asked what should
+  I major in, quelle filière choisir, or torn between majors. Not for college admissions essays (use essay-coach)
+  or career change for professionals.
+category: Données et analyse
+include_in_prompt: true

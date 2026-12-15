@@ -1,0 +1,5 @@
+name: chord-lab-with-pytheory
+title: Chord Lab with PyTheory
+description: "Single-chord laboratory with PyTheory: notes, inversions and drop-2/drop-3/open voicings, tension and dissonance, Forte pitch-class sets, tritone substitution, figured bass and voice leading between chords. Use when voicing one chord well or moving smoothly between two chords. Not for full song composition, key/modulation planning, or guitar fingering charts. Requires Python and the pytheory package (not installed by this skill)."
+category: Science et santé
+include_in_prompt: true

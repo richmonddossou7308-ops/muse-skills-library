@@ -1,0 +1,6 @@
+name: cinematic-camera
+title: Cinematic Camera
+description: Continuous-scene Remotion camera system with mandatory intake, approved-reference
+  review, anti-neon rules, and first-pass QA.
+category: Motion design et animation
+include_in_prompt: true

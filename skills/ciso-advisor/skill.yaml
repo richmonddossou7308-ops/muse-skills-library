@@ -1,0 +1,7 @@
+name: ciso-advisor
+title: Ciso Advisor
+description: 'Use for security leadership decisions: a security program, budget justification
+  in dollars, SOC 2 vs ISO 27001 vs HIPAA roadmap, or board security reporting. Quantifies
+  risk with risk_quantifier.py and tracks compliance '
+category: Développement logiciel
+include_in_prompt: true

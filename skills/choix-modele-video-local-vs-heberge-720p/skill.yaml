@@ -1,0 +1,5 @@
+name: choix-modele-video-local-vs-heberge-720p
+title: "Choisir vidéo locale ou hébergée en 720p sans filigrane"
+description: "Use when deciding how to produce an AI video clip at 720p with no watermark: local CPU feasibility versus hosted generators, quotas and queue time. Not for editing/montage of existing footage or lip-sync model choice."
+category: Vidéo et cinéma
+include_in_prompt: true

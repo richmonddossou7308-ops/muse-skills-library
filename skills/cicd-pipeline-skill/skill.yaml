@@ -1,0 +1,5 @@
+name: cicd-pipeline-skill
+title: Cicd Pipeline Skill
+description: '- uses: actions/checkout@v4'
+category: Développement logiciel
+include_in_prompt: true

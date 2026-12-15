@@ -1,0 +1,6 @@
+name: check
+title: Check
+description: Auto-fix lint and formatting, then report types and tests. Run before
+  every commit.
+category: Vidéo et cinéma
+include_in_prompt: true

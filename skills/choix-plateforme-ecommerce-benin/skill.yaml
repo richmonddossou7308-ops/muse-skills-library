@@ -1,0 +1,5 @@
+name: choix-plateforme-ecommerce-benin
+title: "Choix plateforme e-commerce Bénin (Medusa/Saleor/WooCommerce/Shopify)"
+description: "Use when: choisir entre Medusa, Saleor, WooCommerce et Shopify pour un vendeur au Bénin, avec verdict RAM/coût/paiement Mobile Money chiffré. Not for: construire le prompt d'une boutique (builder-prompt-boutique-ecommerce-benin) ni développer une app Shopify (shopify)."
+category: Marketing et vente
+include_in_prompt: true

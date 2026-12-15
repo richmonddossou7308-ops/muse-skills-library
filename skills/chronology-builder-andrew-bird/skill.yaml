@@ -1,0 +1,7 @@
+name: chronology-builder-andrew-bird
+title: Chronology Builder Andrew Bird
+description: 'Builds a litigation chronology from the disclosure bundle itself — every
+  entry attributed to its source document, behind a CPR 31.22 implied-undertaking
+  check, because documents disclosed in English proceedings may only '
+category: Divers
+include_in_prompt: true

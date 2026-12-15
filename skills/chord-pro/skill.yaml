@@ -1,0 +1,5 @@
+name: chord-pro
+title: Chord Pro
+description: Use when the user wants to generate, voice, or modify chord progressions. Examples - "give me a sad chord progression in C minor", "voice these chords for piano", "what's a good progression for cinematic music?", "extend this progression with more color tones".
+category: Musique et audio
+include_in_prompt: true

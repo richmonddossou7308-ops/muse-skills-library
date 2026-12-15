@@ -1,0 +1,7 @@
+name: circleci
+title: Circleci
+description: Configure CircleCI workflows and orbs for continuous integration and
+  deployment. Create config.yml pipelines, use orbs for reusable configurations, and
+  optimize build performance. Use when working with CircleCI for CI/CD
+category: Développement logiciel
+include_in_prompt: true

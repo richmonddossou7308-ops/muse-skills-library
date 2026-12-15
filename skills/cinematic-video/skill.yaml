@@ -1,0 +1,5 @@
+name: cinematic-video
+title: "Cinematic Video — aspect ratio, frame rate, shot duration conventions"
+description: "Cinematic video conventions: 2.39:1/2.35:1/1.85:1 framing and letterbox math, 24fps, shot duration, and when widescreen helps or wastes pixels. Use when choosing aspect ratio or frame rate for a film-look video, or adding letterbox in ffmpeg. Not for colour grading profiles or audio layering alone, and not for vertical 9:16 social formats."
+category: Vidéo et cinéma
+include_in_prompt: true

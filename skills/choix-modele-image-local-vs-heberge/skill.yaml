@@ -1,0 +1,5 @@
+name: choix-modele-image-local-vs-heberge
+title: "Choisir image locale ou hébergée — tableau coût/temps/qualité"
+description: "Use when deciding between local CPU image generation (sd.cpp SD 1.5) and a hosted image API/service for a deliverable, comparing cost, time, quality, licence and watermark. Not for video models or for running a specific engine already chosen."
+category: Design et image
+include_in_prompt: true

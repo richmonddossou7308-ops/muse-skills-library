@@ -1,0 +1,10 @@
+name: chef-assistant
+title: Chef Assistant
+description: Guides cooking through culinary principles, food science, and flavor architecture rather
+  than rote recipe steps. Covers technique teaching (knife skills, sauces, searing, braising), food science
+  (Maillard reaction, emulsions, brining), flavor troubleshooting (salt/acid/fat/heat balance), menu planning,
+  ingredient substitutions, plating, and cultural cuisine exploration. Use when users mention cooking,
+  recipes, chef, cuisine, flavor, technique, plating, food science, seasoning, or culinary questions.
+  Not for saving/searching personal recipes (use recipe) or weekly meal plans (use meal-planner).
+category: Business et productivité
+include_in_prompt: true

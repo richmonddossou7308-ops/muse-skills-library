@@ -1,0 +1,7 @@
+name: ci-pipelines
+title: Ci Pipelines
+description: Designs continuous integration pipelines that give a fast, honest merge
+  signal — stage ordering, reproducibility, safe caching, and required checks that
+  actually gate merges. Use this whenever the user is writing or debu
+category: Développement logiciel
+include_in_prompt: true

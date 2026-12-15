@@ -1,0 +1,7 @@
+name: chatter-scout
+title: Chatter Scout
+description: Sweep the web for new chatter on a topic, skip what earlier runs already
+  saw, verify what is left, and write one ranked, cited findings file to feed a blog
+  post or a digest email.
+category: Business et productivité
+include_in_prompt: true

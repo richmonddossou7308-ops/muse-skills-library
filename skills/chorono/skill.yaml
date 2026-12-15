@@ -1,0 +1,6 @@
+name: chorono
+title: Chorono
+description: Create, edit and preview editable 2D/2.5D animations and boxed 3D model
+  layers in a connected Chorono editor through MCP.
+category: Motion design et animation
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: cinematic-shot-prompt
+title: Cinematic Shot Prompt
+description: Generates a film-grammar-aware Midjourney prompt from a scene description
+  — specifying shot type, lens, lighting, color grade, and mood — that produces an
+  image with the visual language of a cinematically composed film still.
+category: Vidéo et cinéma
+include_in_prompt: true

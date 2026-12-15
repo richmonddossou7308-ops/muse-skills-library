@@ -1,0 +1,5 @@
+name: chunking-retrieval-re-ranking-empirical-evaluation
+title: "Two-Stage RAG: Chunking, Retrieval, Re-ranking"
+description: "Build and optimize two-stage RAG pipelines with bi-encoder retrieval, cross-encoder re-ranking, and empirically validated chunking. Use when asked to 'build a RAG pipeline', 'add re-ranking to retrieval', 'optimize chunking', or 'improve RAG faithfulness'. Not for GraphRAG multi-hop synthesis or vector DB operations alone."
+category: IA et agents
+include_in_prompt: true

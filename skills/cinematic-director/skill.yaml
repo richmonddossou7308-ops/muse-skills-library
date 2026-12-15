@@ -1,0 +1,5 @@
+name: cinematic-director
+title: Cinematic Director — director styles and previs
+description: "Director and previs supervisor for film and AI filmmaking: subtext breakdown, beat sheet, director's book, blocking, shot list with coverage, keyframe prompts and QC repair, with 20 named director style lenses (Spielberg, Hitchcock, Kubrick, Kurosawa, Wong Kar-wai, Nolan, Villeneuve, Fincher...). Use when turning a script or idea into a shot plan or directing 'in the style of X'. Not for a single camera prompt (use cinematic-shot-prompt)."
+category: Vidéo et cinéma
+include_in_prompt: true

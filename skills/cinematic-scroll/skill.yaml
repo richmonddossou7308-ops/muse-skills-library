@@ -1,0 +1,5 @@
+name: cinematic-scroll
+title: Cinematic Scroll
+description: 'Use to design/build cinematic websites, interactive portfolios, product stories, and real-time 3D experiences with scroll choreography (pinned chapters, scrubbed video, kinetic text, splats) on the host stack, with mobile/reduced-motion/no-JS fallbacks. Not for dashboards, standalone scroll widgets, or video production.'
+category: Motion design et animation
+include_in_prompt: true

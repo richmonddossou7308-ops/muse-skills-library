@@ -1,0 +1,5 @@
+name: cinematic-shot-prompting
+title: Cinematic Shot Prompting
+description: Compile narrative prose into a strict 7-slot camera motion contract for AI video generators (Runway, Kling, Luma) to avoid warped backgrounds and morphing characters.
+category: Vidéo et cinéma
+include_in_prompt: true

@@ -1,0 +1,6 @@
+name: chorono-setup
+title: Chorono Setup
+description: 'Launch and troubleshoot the native Chorono Editor: use the web and MCP
+  setup workflow when the user requests a web editor or agent connection.'
+category: Motion design et animation
+include_in_prompt: true

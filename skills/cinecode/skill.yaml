@@ -1,0 +1,7 @@
+name: cinecode
+title: Cinecode
+description: Make a finished animated film with cinecode (painted, animated, voiced,
+  scored and mixed by code; only voices come from Gemini TTS), from a one-sentence
+  idea or a full screenplay to an MP4.
+category: Motion design et animation
+include_in_prompt: true

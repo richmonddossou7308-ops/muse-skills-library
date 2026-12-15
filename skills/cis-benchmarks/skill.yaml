@@ -1,0 +1,7 @@
+name: cis-benchmarks
+title: Cis Benchmarks
+description: Audit and remediate CIS benchmark violations. Use automated tools to
+  assess compliance and implement hardening recommendations. Use when meeting compliance
+  requirements or implementing security baselines.
+category: Développement logiciel
+include_in_prompt: true

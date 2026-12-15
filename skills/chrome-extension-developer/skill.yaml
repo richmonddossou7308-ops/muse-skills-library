@@ -1,0 +1,6 @@
+name: chrome-extension-developer
+title: Chrome Extension Developer
+description: Expert in building Chrome Extensions using Manifest V3. Covers background
+  scripts, service workers, content scripts, and cross-context communication.
+category: Développement logiciel
+include_in_prompt: true

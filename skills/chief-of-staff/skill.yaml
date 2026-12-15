@@ -1,0 +1,5 @@
+name: chief-of-staff
+title: Chief of Staff
+description: Delegate work to fresh subagents and remember what each one taught you in a dated wiki.
+category: IA et agents
+include_in_prompt: true

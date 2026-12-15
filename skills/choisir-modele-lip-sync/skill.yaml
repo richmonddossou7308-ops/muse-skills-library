@@ -1,0 +1,5 @@
+name: choisir-modele-lip-sync
+title: "Choisir un modèle lip-sync (comparatif vérifié)"
+description: "Use when: choisir entre LatentSync, MuseTalk, Hallo, EchoMimic, InfiniteTalk, MultiTalk, HunyuanVideo-Avatar, Sonic, FantasyTalking, OmniAvatar, Memo et Wav2Lip selon VRAM, licence, résolution et tâche. Not for: exécuter un modèle précis (voir skills dédiées) ni doublage payant Sync.so/Rask. GPU NVIDIA requis pour tous les modèles sérieux ; aucun ne tourne utilement sur CPU sans GPU."
+category: Vidéo et cinéma
+include_in_prompt: true

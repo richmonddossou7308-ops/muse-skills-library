@@ -1,0 +1,8 @@
+name: chisle
+title: Chisle
+description: 'Maximum-efficiency dev mode: terse zero-fluff prose + YAGNI/ladder-first
+  code. Use when user says "chisle mode", "activate chisle", "chislify", "be efficient",
+  "be minimal", "no fluff", "yagni", or invokes /chisle. Deactivate: "stop chisle"
+  / "normal mode".'
+category: Développement logiciel
+include_in_prompt: true

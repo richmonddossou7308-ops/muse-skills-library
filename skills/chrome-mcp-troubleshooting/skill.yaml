@@ -1,0 +1,5 @@
+name: chrome-mcp-troubleshooting
+title: Chrome Mcp Troubleshooting
+description: Diagnose and fix Claude in Chrome MCP extension connectivity issues. Use when mcp__claude-in-chrome__* tools fail, return "Browser extension is not connected", or behave erratically.
+category: IA et agents
+include_in_prompt: true

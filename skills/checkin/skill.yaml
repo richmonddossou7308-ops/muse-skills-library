@@ -1,0 +1,7 @@
+name: checkin
+title: Checkin
+description: Midday progress check comparing the morning plan to actual work, surfacing
+  pivots and refocusing the afternoon. Use around midday or when the day derails.
+  Do not use for morning planning or weekly review.
+category: Business et productivité
+include_in_prompt: true

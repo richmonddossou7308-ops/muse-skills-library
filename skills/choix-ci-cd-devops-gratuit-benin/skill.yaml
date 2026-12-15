@@ -1,0 +1,5 @@
+name: choix-ci-cd-devops-gratuit-benin
+title: "Choisir sa CI gratuite au Bénin : GitHub Actions vs Buildkite, Depot, RWX"
+description: "Use when: choosing a free CI platform from Benin with no card (GitHub Actions vs Buildkite vs Depot vs RWX), estimating minutes, or deciding if a paid runner is worth it. Not for: writing the workflow itself (github-actions, ci-pipelines) or securing it (gha-security-review)."
+category: Développement logiciel
+include_in_prompt: true

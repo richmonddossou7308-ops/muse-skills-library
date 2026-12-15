@@ -1,0 +1,5 @@
+name: choix-iac-devops-gratuit-pulumi-opentofu
+title: "Choisir son IaC gratuit : Pulumi vs OpenTofu, Terraform, rien du tout"
+description: "Use when: choosing free infrastructure-as-code (Pulumi vs OpenTofu vs Terraform/HCP) for a small project, or deciding whether IaC is needed at all versus a managed host. Not for: writing Pulumi code (pulumi) or Terraform modules (terraform-patterns, infrastructure-as-code)."
+category: Développement logiciel
+include_in_prompt: true

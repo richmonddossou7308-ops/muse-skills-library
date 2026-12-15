@@ -1,0 +1,5 @@
+name: cinematic-film
+title: Cinematic film
+description: "Make narrated cinematic films entirely from code on any subject: one continuous camera gliding over a designed world of photos, documents, cards and maps, timed to the narrator's words."
+category: Vidéo et cinéma
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: chen-academic-page-maintainer
+title: Chen Academic Page Maintainer
+description: Maintain the user-identified CHEN/Yiru Jekyll al-folio academic website
+  or a repository explicitly adopting this workflow. Use for its publications, CV,
+  Tech Blog, Life and Research Radar contracts; not arbitrary “this…
+category: Recherche et écriture
+include_in_prompt: true

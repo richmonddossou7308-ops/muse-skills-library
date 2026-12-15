@@ -1,0 +1,7 @@
+name: churn-prevention
+title: Churn Prevention
+description: 'Use when designing a cancel flow, save offers, exit surveys or dunning
+  emails, or cutting failed-payment churn. Sizes the revenue at stake with churn_impact_calculator.py
+  first. Health scores and expansion: customer-success-manager.'
+category: Marketing et vente
+include_in_prompt: true

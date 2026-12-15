@@ -1,0 +1,5 @@
+name: cinematic-shot-direction
+title: "Cinematic Shot Direction"
+description: "Direct cinematic shots and coverage: translate story intent into framing, shot size, lens and perspective, camera position, movement, blocking, screen direction, lighting-aware coverage, continuity and shot specifications, or diagnose why shots do not cut together. Use for shot/coverage design for AI-assisted or filmed production. Not for storyboard panel layout (use storyboard-previsualization)."
+category: Vidéo et cinéma
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: ci-cd-pipeline-builder
+title: Ci Cd Pipeline Builder
+description: 'Generate a CI/CD workflow for a repo from its detected stack: lint,
+  test, build, deploy. Load whenever the user says the repo has no CI, wants tests
+  run on push, or needs a pipeline YAML.'
+category: Développement logiciel
+include_in_prompt: true

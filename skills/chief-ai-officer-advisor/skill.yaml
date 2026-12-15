@@ -1,0 +1,7 @@
+name: chief-ai-officer-advisor
+title: Chief Ai Officer Advisor
+description: 'Use for AI strategy decisions: API vs fine-tune vs build, EU AI Act
+  or US state risk classification, when self-hosting pays off, or AI hiring order.
+  Runs model_buildvsbuy_calculator.py, ai_risk_classifier.py and ai_cost_'
+category: Business et productivité
+include_in_prompt: true

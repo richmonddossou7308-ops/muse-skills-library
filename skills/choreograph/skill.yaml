@@ -1,0 +1,7 @@
+name: choreograph
+title: Choreograph
+description: Coordinate several elements that animate together — decide what moves,
+  in what order, how much they overlap, and what stays still — so a group reads as
+  one intentional motion instead of a pile of separate animations. Use
+category: Motion design et animation
+include_in_prompt: true
