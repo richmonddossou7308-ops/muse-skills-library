@@ -1,0 +1,5 @@
+name: procedural-motion
+title: Procedural Motion
+description: Procedural motion patterns including noise, wiggle, shake, and generative animations. Use when adding organic imperfection, camera shake, hand-drawn feel, or random variation to motion. Provides noise parameters, wiggle frequencies, and turbulence settings. Part of soilmass motion-design-agent token system; tokens/ files not bundled. Adapt to 720p video, no watermark.
+category: Motion design et animation
+include_in_prompt: true

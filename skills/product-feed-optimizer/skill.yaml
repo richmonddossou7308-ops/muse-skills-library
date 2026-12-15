@@ -1,0 +1,7 @@
+name: product-feed-optimizer
+title: Product Feed Optimizer
+description: Audits and rewrites the Shopping / Performance Max product feed — title
+  and description patterns, required and recommended attributes, GTIN/availability/price
+  hygiene, disapproval triage, and feed-driven asset-group / li
+category: Divers
+include_in_prompt: true

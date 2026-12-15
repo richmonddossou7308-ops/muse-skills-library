@@ -1,0 +1,6 @@
+name: product-analytics
+title: Product Analytics
+description: Use when defining product KPIs, building metric dashboards, running cohort
+  or retention analysis, or interpreting feature adoption trends across product stages.
+category: Données et analyse
+include_in_prompt: true

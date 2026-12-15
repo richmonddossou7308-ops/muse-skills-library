@@ -1,0 +1,5 @@
+name: "product-brief"
+title: "Product Brief"
+description: "Turn a one-sentence startup idea into a structured product brief with problem, audience, value proposition, 5-7 MVP features, 90-day metrics, risks, and a go-to-market snapshot."
+category: Business et productivité
+include_in_prompt: true

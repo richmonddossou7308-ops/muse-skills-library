@@ -1,0 +1,8 @@
+name: product-review-analysis
+title: Product Review Analysis
+description: Product review analysis and customer feedback intelligence. Pain point
+  identification, praise pattern analysis, feature request extraction, sentiment analysis,
+  and product improvement insights. Use when the user asks about review analysis,
+  customer feedback, product reviews, or sentiment analysis.
+category: Marketing et vente
+include_in_prompt: true

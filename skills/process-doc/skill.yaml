@@ -1,0 +1,5 @@
+name: process-doc
+title: Process Doc
+description: Document a business process — flowcharts, RACI, and SOPs.
+category: Business et productivité
+include_in_prompt: true

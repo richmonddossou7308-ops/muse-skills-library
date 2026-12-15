@@ -1,0 +1,5 @@
+name: procedural-level-generation-3d-games
+title: "Procedural Level Generation 3D Games"
+description: "Use when generating 3D game levels procedurally: seeded randomness, rooms/corridors, placement rules, solvability checks and difficulty scaling. Not for hand-authored narrative levels."
+category: Recherche et écriture
+include_in_prompt: true

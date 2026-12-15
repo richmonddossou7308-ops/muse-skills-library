@@ -1,0 +1,5 @@
+name: processize
+title: Processize
+description: "Use when turning a product idea into a manual-first process that can be delivered today before writing code; do not use for automating or productizing a process already proven with paying customers."
+category: Marketing et vente
+include_in_prompt: true

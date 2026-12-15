@@ -1,0 +1,5 @@
+name: product-launch-motion
+title: Product Launch Motion
+description: Launch videos and motion design rendered to MP4 from HTML (Playwright + ffmpeg pipeline); guide only, nothing executed.
+category: Motion design et animation
+include_in_prompt: true

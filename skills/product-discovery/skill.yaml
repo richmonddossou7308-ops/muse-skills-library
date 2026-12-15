@@ -1,0 +1,6 @@
+name: product-discovery
+title: Product Discovery
+description: 'Validate product ideas: map assumptions, plan discovery sprints, test
+  problem-solution fit. Use whenever the user asks if an idea is worth building.'
+category: Business et productivité
+include_in_prompt: true

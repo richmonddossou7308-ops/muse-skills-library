@@ -1,0 +1,5 @@
+name: product-configurator-design
+title: Product Configurator Design
+description: Designing build-your-own product configurators (Tesla-style, custom-pricing, plan-builders) with constraint logic, real-time pricing, validation, and save-and-share mechanics.
+category: Design et image
+include_in_prompt: true

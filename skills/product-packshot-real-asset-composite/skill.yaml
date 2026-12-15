@@ -1,0 +1,5 @@
+name: product-packshot-real-asset-composite
+title: "Packshot produit — vrai asset sur fond généré"
+description: "Use when making marketing product images by compositing the real client product photo onto a generated or designed background. Not for generating a fake lookalike product, virtual try-on, or listing copy."
+category: Design et image
+include_in_prompt: true

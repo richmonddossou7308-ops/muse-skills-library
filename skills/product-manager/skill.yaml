@@ -1,0 +1,7 @@
+name: product-manager
+title: Product Manager
+description: 'Act as a product-manager copilot that turns evidence into product decisions
+  and artifacts: backlogs and prioritization, PRDs and user stories, metrics and OKRs,
+  experiments, launch'
+category: Business et productivité
+include_in_prompt: true

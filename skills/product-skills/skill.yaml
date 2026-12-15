@@ -1,0 +1,8 @@
+name: product-skills
+title: Product Skills
+description: Use when a product request needs routing across the product-team skills
+  (prioritization, OKRs, UX research, experiments, discovery, roadmaps), or to run
+  the continuous discovery loop. Routes with product_goal_router.py and gates with
+  discovery_cadence_tracker.py and ost_linter.py.
+category: Business et productivité
+include_in_prompt: true

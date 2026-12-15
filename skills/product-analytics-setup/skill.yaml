@@ -1,0 +1,5 @@
+name: product-analytics-setup
+title: Product Analytics Setup
+description: How to actually instrument product analytics correctly.
+category: Données et analyse
+include_in_prompt: true

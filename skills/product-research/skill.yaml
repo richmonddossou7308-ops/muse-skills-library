@@ -1,0 +1,7 @@
+name: product-research
+title: product-research
+description: 'Use when planning or synthesizing user research: choosing the method,
+  deciding how many participants, or turning coded notes into insights. Runs study_designer.py,
+  saturation_planner.py and insight_synthesizer.py, which refuses single-source insights.'
+category: Recherche et écriture
+include_in_prompt: true

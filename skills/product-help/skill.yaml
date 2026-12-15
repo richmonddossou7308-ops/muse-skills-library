@@ -1,0 +1,8 @@
+name: product-help
+title: Product Help
+description: OpenChatCut product knowledge — UI layout, editor features, and how generation
+  providers are configured. Use when the user asks about the product interface, how
+  to use a feature, where to find something, or needs GUI guidance for something the
+  agent cannot do directly. Also use as fallback when...
+category: IA et agents
+include_in_prompt: true

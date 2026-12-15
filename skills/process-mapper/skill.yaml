@@ -1,0 +1,7 @@
+name: process-mapper
+title: Process Mapper
+description: Use when documenting an end-to-end business process (procurement, onboarding,
+  handoffs) and finding where work waits. Maps it with process_documenter.py, measures
+  stages with cycle_time_analyzer.py and finds bottlenecks with bottleneck_detector.py.
+category: Business et productivité
+include_in_prompt: true

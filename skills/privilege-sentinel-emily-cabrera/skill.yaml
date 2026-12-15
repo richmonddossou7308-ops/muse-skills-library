@@ -1,0 +1,7 @@
+name: privilege-sentinel
+title: Privilege Sentinel Emily Cabrera
+description: Pre-flight privilege and work-product check for legal AI prompts. Use
+  when the user is about to send legal content to a third-party AI surface (ChatGPT,
+  Claude.ai, Copilot, Gemini, etc.) and wants to know whether the pro
+category: Business et productivité
+include_in_prompt: true

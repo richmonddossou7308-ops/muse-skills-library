@@ -1,0 +1,7 @@
+name: product-analysis
+title: Product Analysis
+description: 'Multi-path parallel product analysis with cross-model test-time compute
+  scaling. Spawns parallel agents (Claude Code agent teams + Codex CLI) to explore
+  product from multiple perspectives, then synthesizes findings into '
+category: IA et agents
+include_in_prompt: true

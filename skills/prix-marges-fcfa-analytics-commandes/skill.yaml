@@ -1,0 +1,5 @@
+name: prix-marges-fcfa-analytics-commandes
+title: "Prix, marges FCFA et analytics commandes en local"
+description: "Use when: calculer marge/coefficient/prix cible en FCFA et analyser un CSV de commandes (CA, panier moyen, taux de validation, top produits) hors ligne. Not for: tarification dynamique automatique (dynamic-pricing-ecommerce) ni publicité payante."
+category: Données et analyse
+include_in_prompt: true

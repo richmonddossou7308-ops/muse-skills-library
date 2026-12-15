@@ -1,0 +1,8 @@
+name: product-photo-ecommerce-cleanup
+title: Photo produit e-commerce — nettoyage fidèle
+description: 'Use when cleaning real product photos for a shop/catalogue: background removal or white
+  background, consistent framing, soft shadow, colour fidelity and batch export — without altering the
+  product itself. Not for generating a fake product render, not for lifestyle scene compositing that misrepresents
+  the item, not for video product shots.'
+category: Design et image
+include_in_prompt: true

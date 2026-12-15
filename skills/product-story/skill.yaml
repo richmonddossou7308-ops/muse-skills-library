@@ -1,0 +1,7 @@
+name: product-story
+title: Product Story
+description: Adapt the Product Story recipe to a supplied product or lesson brief
+  using its visual identity, three-scene rhythm and input limits. Use when the user
+  selects this package or asks to adapt its recipe.
+category: Recherche et écriture
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: prix-promos-packs-seuils-livraison-fcfa
+title: "Prix, promos, packs et seuils de livraison FCFA (ancrage honnête)"
+description: "Fixer prix, promos, packs et seuils de livraison FCFA rentables et honnêtes, sans faux prix barré. Use when: « quel prix / quelle promo / livraison offerte dès combien », pack [boulangerie], seuil livraison Calavi. Not for: pricing SaaS (12-pricing), tarification dynamique automatisée (dynamic-pricing-ecommerce), négociation B2B sur devis."
+category: Marketing et vente
+include_in_prompt: true
