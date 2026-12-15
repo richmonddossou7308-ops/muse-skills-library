@@ -1,0 +1,7 @@
+name: newman-report-analyzer
+title: Newman Report Analyzer
+description: Analyze Newman run output in any format — terminal logs, JSON exports,
+  JUnit XML — to give clear summaries, diagnose failures, spot slow requests, and
+  recommend fixes.
+category: Développement logiciel
+include_in_prompt: true

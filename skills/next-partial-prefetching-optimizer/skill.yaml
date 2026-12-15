@@ -1,0 +1,5 @@
+name: next-partial-prefetching-optimizer
+title: Next Partial Prefetching Optimizer
+description: Optimize what selected Next.js client navigations include before the click 
+category: Développement logiciel
+include_in_prompt: true

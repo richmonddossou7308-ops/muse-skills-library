@@ -1,0 +1,7 @@
+name: nextflow
+title: Nextflow Pipelines
+description: 'Builds, runs and debugs Nextflow DSL2 pipelines and nf-core workflows: processes, channels,
+  operators, samplesheets, nf-test, containers, executors, HPC/SLURM or cloud deployment and resumed failed
+  runs. Use for .nf pipeline work; not for single-script analysis.'
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: news-article-writer
+title: News Article Writer
+description: Write a hard news article from provided facts using the inverted pyramid
+  structure — most important information first, supporting detail in descending order
+  of importance, so the article can be cut from the bottom at any point.
+category: Recherche et écriture
+include_in_prompt: true

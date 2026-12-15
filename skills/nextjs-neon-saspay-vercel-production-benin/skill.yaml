@@ -1,0 +1,5 @@
+name: nextjs-neon-saspay-vercel-production-benin
+title: "Next.js + Neon + SASPay + Vercel en production (Bénin)"
+description: "Use when: shipping a real Benin product on Next.js App Router with Neon Postgres, SASPay checkout and Vercel hosting, like a bakery shop or a paid registration site. Not for: generic Next.js tutorials, Stripe-first shops, or static sites with no database and no payment."
+category: Développement logiciel
+include_in_prompt: true

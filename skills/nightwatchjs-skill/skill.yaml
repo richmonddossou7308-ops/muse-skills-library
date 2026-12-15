@@ -1,0 +1,5 @@
+name: nightwatchjs-skill
+title: Nightwatchjs Skill
+description: NightwatchJS Automation Skill
+category: Développement logiciel
+include_in_prompt: true

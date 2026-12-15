@@ -1,0 +1,7 @@
+name: nodejs-backend-patterns
+title: Nodejs Backend Patterns
+description: Comprehensive guidance for building scalable, maintainable, and production-ready
+  Node.js backend applications with modern frameworks, architectural patterns, and
+  best practices.
+category: Développement logiciel
+include_in_prompt: true

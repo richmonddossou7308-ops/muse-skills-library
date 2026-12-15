@@ -1,0 +1,6 @@
+name: nfs-storage
+title: Nfs Storage
+description: Configure NFS servers and clients. Implement network file sharing for
+  Linux systems. Use when setting up shared storage.
+category: Développement logiciel
+include_in_prompt: true

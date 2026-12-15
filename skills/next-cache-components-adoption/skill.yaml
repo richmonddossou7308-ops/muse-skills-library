@@ -1,0 +1,5 @@
+name: next-cache-components-adoption
+title: Next Cache Components Adoption
+description: Turn on Cache Components in a Next.js app and resolve the blocking routes it 
+category: Développement logiciel
+include_in_prompt: true

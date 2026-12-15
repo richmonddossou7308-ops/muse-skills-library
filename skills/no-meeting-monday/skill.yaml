@@ -1,0 +1,7 @@
+name: no-meeting-monday
+title: No Meeting Monday
+description: 'Replaces the weekly team status meeting: collects what each person got
+  done from team chat and the project board, surfaces blockers and stalled tasks,
+  keeps one decision log, pulls action items...'
+category: Business et productivité
+include_in_prompt: true

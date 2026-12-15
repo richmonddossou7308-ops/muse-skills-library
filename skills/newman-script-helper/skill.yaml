@@ -1,0 +1,6 @@
+name: newman-script-helper
+title: Newman Script Helper
+description: Generate complete, ready-to-run Newman CLI commands tailored to the user's
+  collection, environment, and reporting needs.
+category: Recherche et écriture
+include_in_prompt: true

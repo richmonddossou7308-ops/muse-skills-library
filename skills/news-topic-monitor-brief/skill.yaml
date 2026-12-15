@@ -1,0 +1,7 @@
+name: news-topic-monitor-brief
+title: News Topic Monitor Brief
+description: Produces a structured monitoring brief that tells a reporter or editor
+  exactly what to watch, where to watch it, and how often — so a developing story
+  never slips through unnoticed.
+category: Musique et audio
+include_in_prompt: true

@@ -1,0 +1,6 @@
+name: niche-video-idea-generator
+title: Niche Video Idea Generator
+description: Generates 10 video ideas for the channel's niche — each with a working
+  title, one-sentence hook, and content angle suited to the channel's voice.
+category: Vidéo et cinéma
+include_in_prompt: true

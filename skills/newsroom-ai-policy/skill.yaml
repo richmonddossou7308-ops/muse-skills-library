@@ -1,0 +1,7 @@
+name: newsroom-ai-policy
+title: Newsroom Ai Policy
+description: 'Generate a newsroom AI usage policy: where AI is allowed, where it is
+  banned, disclosure rules, quality gates, and accountability structures — tailored
+  to the publication''s editorial values.'
+category: Recherche et écriture
+include_in_prompt: true

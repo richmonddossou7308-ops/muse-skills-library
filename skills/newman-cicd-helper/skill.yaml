@@ -1,0 +1,5 @@
+name: newman-cicd-helper
+title: Newman Cicd Helper
+description: Newman CI/CD Integration Generator
+category: Développement logiciel
+include_in_prompt: true

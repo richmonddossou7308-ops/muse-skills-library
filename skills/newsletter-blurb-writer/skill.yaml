@@ -1,0 +1,7 @@
+name: newsletter-blurb-writer
+title: Newsletter Blurb Writer
+description: Writes a short, punchy newsletter blurb — the 60–120-word teaser entry
+  that introduces one story inside a curated email digest, giving subscribers just
+  enough to decide whether to click through.
+category: Recherche et écriture
+include_in_prompt: true

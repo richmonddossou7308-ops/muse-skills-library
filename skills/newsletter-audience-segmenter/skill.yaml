@@ -1,0 +1,7 @@
+name: newsletter-audience-segmenter
+title: Newsletter Audience Segmenter
+description: Produces a practical audience segmentation brief for a newsletter, identifying
+  3-5 distinct subscriber groups with tailored content recommendations and messaging
+  strategies for each segment.
+category: Marketing et vente
+include_in_prompt: true

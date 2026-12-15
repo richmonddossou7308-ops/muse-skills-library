@@ -1,0 +1,5 @@
+name: next-dev-loop
+title: Next Dev Loop
+description: Verify Next.js runtime behavior after editing app code. Use this 
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: no-ai-design-slop
+title: No Ai Design Slop
+description: Prevent and remove generic AI-generated design defaults, incoherent visual choices, and established UI defects while creating, revising, or reviewing websites, apps, screenshots, mockups, and design code. Use as a passive quality gate during UI work or for an explicit anti-slop cleanup; preserve the chosen art direction instead of forcing a neutral redesign.
+category: Design et image
+include_in_prompt: true

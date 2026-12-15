@@ -1,0 +1,8 @@
+name: nmrglue
+title: nmrglue NMR Processing
+description: Processes calibrated one-dimensional complex NMR free-induction decays with nmrglue into
+  phased spectra, peak candidates and signed integration regions, with ppm-axis verification, apodization,
+  Fourier transform, manual phasing and baseline correction. Use for raw 1D NMR; not for structure elucidation
+  alone.
+category: IA et agents
+include_in_prompt: true

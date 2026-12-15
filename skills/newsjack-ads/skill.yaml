@@ -1,0 +1,9 @@
+name: newsjack-ads
+title: Newsjack Ads
+description: 'Turn a news story the audience saw this week into short ad concepts for a product (a course,
+  a service, a tool) in the dry "Foldable since 1843" style: a headline that rides the story without naming
+  it, resting on something literally true about the product. Use when the user says "newsjack", "ньюсджек",
+  "ad on today''s news", "реклама на инфоповоде", "Economist-style ad", "what''s in the news we can use
+  for ads", or asks for a regular news-to-ad scan.'
+category: Marketing et vente
+include_in_prompt: true

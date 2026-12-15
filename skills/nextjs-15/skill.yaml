@@ -1,0 +1,6 @@
+name: nextjs-15
+title: nextjs-15
+description: 'Next.js 15 App Router patterns. Trigger: When working with Next.js -
+  routing, Server Actions, data fetching.'
+category: Développement logiciel
+include_in_prompt: true

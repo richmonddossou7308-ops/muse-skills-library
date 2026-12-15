@@ -1,0 +1,6 @@
+name: nextjs-best-practices
+title: Nextjs Best Practices
+description: Next.js App Router principles. Server Components, data fetching, routing
+  patterns.
+category: Développement logiciel
+include_in_prompt: true

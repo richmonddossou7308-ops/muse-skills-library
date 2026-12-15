@@ -1,0 +1,7 @@
+name: newsletter-teaser-writer
+title: Newsletter Teaser Writer
+description: Writes a short, high-click newsletter teaser for a published article
+  — including subject line options, preview text, and the teaser body — ready to paste
+  into an email newsletter platform.
+category: Recherche et écriture
+include_in_prompt: true

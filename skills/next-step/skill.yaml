@@ -1,0 +1,5 @@
+name: next-step
+title: Next Step
+description: 'Input: $ARGUMENTS (optional album name)'
+category: Musique et audio
+include_in_prompt: true

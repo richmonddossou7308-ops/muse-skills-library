@@ -1,0 +1,5 @@
+name: newsletter-builder
+title: "Newsletter Builder"
+description: "Build and send HTML email newsletters via Gmail SMTP using Nodemailer, for small lists (free Gmail, 500/day). Use when sending a newsletter from the user's own Gmail account with a Gmail App Password; not for large lists or platform-managed subscribers (use a newsletter platform or Listmonk instead), and not for writing newsletter content alone."
+category: Développement logiciel
+include_in_prompt: true

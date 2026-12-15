@@ -1,0 +1,5 @@
+name: nle-export
+title: "Nle Export"
+description: "Hand a PromptCut storyboard or a hand-written timeline to Adobe Premiere Pro, DaVinci Resolve or VEGAS Pro as an editable project - clips with Ken Burns keyframes, voiceover, ducked music, sfx, titles, markers and SRT subtitles. Also the knowledge base for advising the person about those editors - importing, relinking media, subtitles, sizing problems - even when no command is run. Use when the person names Premiere, Resolve, VEGAS, FCP7 XML, \"open it in my editor\", or asks how the export works."
+category: Développement logiciel
+include_in_prompt: true

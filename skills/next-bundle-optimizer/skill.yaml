@@ -1,0 +1,5 @@
+name: next-bundle-optimizer
+title: Next Bundle Optimizer
+description: Audit and reduce Next.js browser initial-load work. Use for slow route startup, 
+category: Développement logiciel
+include_in_prompt: true

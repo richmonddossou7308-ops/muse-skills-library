@@ -1,0 +1,53 @@
+{
+  "skill_name": "newsletter-audience-segmenter",
+  "status": "passed",
+  "overall_mean": 4.34,
+  "test_cases": [
+    {
+      "id": 1,
+      "input_summary": "European renewable energy newsletter with 8,500 subscribers, exploring paid tier and sponsored content",
+      "scores": {
+        "coherence": 5,
+        "consistency": 4,
+        "fluency": 5,
+        "relevance": 4,
+        "professionalism": 5,
+        "actionability": 4,
+        "editorial_naturalness": 4
+      },
+      "case_mean": 4.43,
+      "editorial_naturalness_note": "EN backfill: zero lexical/structural/tonal tells detected in automated scan. Scored 4 (not 5) because full tell-by-tell examination not performed \u2014 EN=5 requires demonstrating zero tells, not just not finding any."
+    },
+    {
+      "id": 2,
+      "input_summary": "Indie filmmaking newsletter with 2,000 subscribers, free model, wants to understand audience for potential course launch",
+      "scores": {
+        "coherence": 4,
+        "consistency": 5,
+        "fluency": 4,
+        "relevance": 4,
+        "professionalism": 4,
+        "actionability": 5,
+        "editorial_naturalness": 4
+      },
+      "case_mean": 4.29,
+      "editorial_naturalness_note": "EN backfill: zero lexical/structural/tonal tells detected in automated scan. Scored 4 (not 5) because full tell-by-tell examination not performed \u2014 EN=5 requires demonstrating zero tells, not just not finding any."
+    },
+    {
+      "id": 3,
+      "input_summary": "Local news newsletter with 12,000 subscribers, ad-supported, declining open rates, needs to identify at-risk segments",
+      "scores": {
+        "coherence": 4,
+        "consistency": 4,
+        "fluency": 5,
+        "relevance": 4,
+        "professionalism": 5,
+        "actionability": 4,
+        "editorial_naturalness": 4
+      },
+      "case_mean": 4.29,
+      "editorial_naturalness_note": "EN backfill: zero lexical/structural/tonal tells detected in automated scan. Scored 4 (not 5) because full tell-by-tell examination not performed \u2014 EN=5 requires demonstrating zero tells, not just not finding any."
+    }
+  ],
+  "editorial_naturalness_mean": 4.0
+}
