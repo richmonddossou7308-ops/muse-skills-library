@@ -1,0 +1,7 @@
+name: linux-server-hardening
+title: Linux Server Hardening
+description: Use when an authorised operator wants to remediate verified Linux security
+  findings interactively across SSH, firewall, MAC, services, permissions, and updates;
+  use linux-security-analysis first.
+category: Développement logiciel
+include_in_prompt: true

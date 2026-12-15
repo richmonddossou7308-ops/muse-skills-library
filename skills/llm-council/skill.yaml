@@ -1,0 +1,10 @@
+name: llm-council
+title: Llm Council
+description: Use when a pr-council-review (PR or branch mode) result needs independent
+  corroboration from a different model family before trusting a GREEN verdict — high-stakes,
+  security-sensitive, or architecturally significant reviews where same-model-family
+  Claude subagents might share a blind spot. Also use when the user asks for "external",
+  "second opinion", "cross-model", or names codex/antigravity (`agy`) or another external
+  CLI coding agent alongside a review.
+category: IA et agents
+include_in_prompt: true

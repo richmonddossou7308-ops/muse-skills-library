@@ -1,0 +1,7 @@
+name: llm-cost-optimizer
+title: Llm Cost Optimizer
+description: Use whenever an LLM feature is being built or its costs come up (model
+  choice, prompt caching, token limits, per-feature spend). Sets routing, caching,
+  max_tokens and cost logging before launch rather than after the bill
+category: IA et agents
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: linux-mail-server
+title: Linux Mail Server
+description: Use when operating or diagnosing Postfix, Exim, Dovecot, SMTP submission,
+  mail queues, TLS, or SPF/DKIM/DMARC on a Linux mail host. Use linux-network-admin
+  for general reachability and linux-dns-server when the task is a
+category: Développement logiciel
+include_in_prompt: true

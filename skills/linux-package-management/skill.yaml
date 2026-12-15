@@ -1,0 +1,7 @@
+name: linux-package-management
+title: Linux Package Management
+description: Use when installing, upgrading, pinning, removing, or diagnosing packages
+  and repositories with apt, dnf, snap, Flatpak, or automatic updates. Use linux-server-provisioning
+  for a complete new-server sequence and linux-co
+category: Développement logiciel
+include_in_prompt: true

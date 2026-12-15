@@ -1,0 +1,5 @@
+name: lip-sync-failure-diagnosis
+title: Lip-Sync Failure Diagnosis
+description: "Use when a lip-sync run crashes, produces no face, misaligns frames, runs out of memory or yields unusable output and the cause must be isolated. Not for quality tuning of a working pipeline, not for bypassing license or consent blocks."
+category: Divers
+include_in_prompt: true

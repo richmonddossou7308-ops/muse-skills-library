@@ -1,0 +1,7 @@
+name: linux-server-provisioning
+title: Linux Server Provisioning
+description: Use when interactively provisioning a fresh Debian/Ubuntu or RHEL-family
+  server after first boot, including identity, admin access, updates, firewall, services,
+  and verification. Use linux-cloud-init for unattended first
+category: Développement logiciel
+include_in_prompt: true

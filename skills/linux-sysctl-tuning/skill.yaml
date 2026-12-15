@@ -1,0 +1,7 @@
+name: linux-sysctl-tuning
+title: Linux Sysctl Tuning
+description: Use when measured Linux performance evidence justifies persistent network,
+  queue, writeback, swap, or congestion-control sysctl changes on Debian/Ubuntu or
+  RHEL-family hosts. Profile first; use linux-server-hardening for
+category: Développement logiciel
+include_in_prompt: true

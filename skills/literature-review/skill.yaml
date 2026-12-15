@@ -1,0 +1,7 @@
+name: literature-review
+title: Literature Review
+description: Conducts systematic, scoping, and narrative literature reviews using
+  PubMed, arXiv, bioRxiv, Semantic Scholar, and other appropriate sources. Use for
+  research synthesis, reproducible literature searches, screening, citat
+category: Recherche et écriture
+include_in_prompt: true

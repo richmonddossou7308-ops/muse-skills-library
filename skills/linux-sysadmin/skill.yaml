@@ -1,0 +1,7 @@
+name: linux-sysadmin
+title: Linux Sysadmin
+description: Use when a Debian/Ubuntu or RHEL-family server request needs routing
+  across provisioning, security, services, networking, recovery, databases, containers,
+  storage, performance, or compliance; use linux-troubleshooting wh
+category: Développement logiciel
+include_in_prompt: true

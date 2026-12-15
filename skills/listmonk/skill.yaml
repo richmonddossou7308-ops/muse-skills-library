@@ -1,0 +1,5 @@
+name: listmonk
+title: "Listmonk"
+description: "Managing email lists, subscribers, and newsletter campaigns (create draft, test send, schedule/run, view stats) via the self-hosted Listmonk REST API."
+category: Marketing et vente
+include_in_prompt: true

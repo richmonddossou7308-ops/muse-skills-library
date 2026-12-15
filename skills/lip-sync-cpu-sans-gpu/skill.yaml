@@ -1,0 +1,5 @@
+name: lip-sync-cpu-sans-gpu
+title: "Lip-sync sans GPU : ce qui est possible sur CPU (et ce qui ne l'est pas)"
+description: "Use when: évaluer honnêtement un lip-sync sur VM CPU sans GPU et préparer le travail en attendant un GPU. Not for: promettre LatentSync/MuseTalk/diffusion en production sur CPU, ni utiliser Wav2Lip en commercial. Aucun GPU requis pour la préparation ; GPU NVIDIA indispensable pour l'inférence sérieuse."
+category: Données et analyse
+include_in_prompt: true

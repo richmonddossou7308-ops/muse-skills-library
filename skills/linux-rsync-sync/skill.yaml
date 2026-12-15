@@ -1,0 +1,7 @@
+name: linux-rsync-sync
+title: Linux Rsync Sync
+description: Use when designing, previewing, running, or verifying rsync copies, mirrors,
+  offsite transfers, or hard-linked backups on Debian/Ubuntu or RHEL-family hosts.
+  Covers SSH, filters, deletion, checksums, and resume; use linu
+category: Développement logiciel
+include_in_prompt: true

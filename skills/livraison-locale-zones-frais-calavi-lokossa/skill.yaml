@@ -1,0 +1,5 @@
+name: livraison-locale-zones-frais-calavi-lokossa
+title: "Livraison locale : zones, frais transparents et délais honnêtes"
+description: "Définir des zones et frais de livraison transparents entre Calavi, Lokossa et Cotonou, avec des délais honnêtes annoncés avant commande. Utiliser quand un client demande « livraison combien ? » ou quand les frais improvisés créent des disputes. Ne pas utiliser pour construire le suivi coursier logiciel (voir livraison-coursier-suivi-commande)."
+category: Divers
+include_in_prompt: true

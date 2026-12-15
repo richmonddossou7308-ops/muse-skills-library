@@ -1,0 +1,10 @@
+name: llm-obs
+title: Llm Obs
+description: 'Answer questions about LLM and agentic-application behavior from data
+  already ingested into Elastic: latency and error rate, token and cost utilization,
+  response quality and guardrail events, and agentic call-chain orchestration. Use
+  when the user asks about LLM monitoring, GenAI observability, token spend or AI
+  cost, model latency, prompt or guardrail failures, or how an agent''s tool-call
+  chain executed.'
+category: IA et agents
+include_in_prompt: true

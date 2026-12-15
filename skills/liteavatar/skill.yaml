@@ -1,0 +1,5 @@
+name: liteavatar
+title: LiteAvatar — avatar 2D temps réel CPU 30 fps
+description: Use when a prebuilt 2D chat avatar must speak from audio at 30 fps on CPU only with LiteAvatar. Not for creating a photorealistic clone from one photo or dubbing video.
+category: Design et image
+include_in_prompt: true

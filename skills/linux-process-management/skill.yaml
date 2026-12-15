@@ -1,0 +1,5 @@
+name: linux-process-management
+title: Linux Process Management
+description: Linux process management and control
+category: Développement logiciel
+include_in_prompt: true

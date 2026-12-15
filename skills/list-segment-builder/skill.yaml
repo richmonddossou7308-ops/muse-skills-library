@@ -1,0 +1,7 @@
+name: list-segment-builder
+title: List Segment Builder
+description: Turns the user's own list/CRM/GA4/ecommerce export into behavioral segments
+  (engaged-90d, cart-abandoners), attribute and RFM tiers, lifecycle-stage segments
+  (new, active, lapsed, win-back), and a suppression list (unsub
+category: Marketing et vente
+include_in_prompt: true

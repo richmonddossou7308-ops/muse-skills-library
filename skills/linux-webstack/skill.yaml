@@ -1,0 +1,7 @@
+name: linux-webstack
+title: Linux Webstack
+description: Use when installing, configuring, tuning, or diagnosing the shared Nginx,
+  Apache/httpd, PHP-FPM, or Node.js service stack on Linux. Use linux-site-deployment
+  for one site's release and linux-service-management for generi
+category: Développement logiciel
+include_in_prompt: true

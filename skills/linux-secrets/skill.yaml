@@ -1,0 +1,7 @@
+name: linux-secrets
+title: Linux Secrets
+description: Use when scanning for leaked credentials, encrypting configuration with
+  age, sops, or GPG, rotating secrets, or checking credential-file handling. Use linux-access-control
+  for user and permission administration and linux
+category: Développement logiciel
+include_in_prompt: true

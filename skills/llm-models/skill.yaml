@@ -1,0 +1,5 @@
+name: "llm-models"
+title: "Llm Models"
+description: "Access Claude, Gemini, Kimi and GLM via inference.sh CLI."
+category: IA et agents
+include_in_prompt: true

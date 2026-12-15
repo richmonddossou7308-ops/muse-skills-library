@@ -1,0 +1,5 @@
+name: lip-sync-cpu-quantization
+title: Lip-Sync CPU Optimization and Quantization
+description: "Use when running classic lip-sync on a CPU-only VM and deciding batch sizes, resolution, ONNX export or INT8 quantization feasibility. Not for diffusion models expecting real-time CPU, not for quantization without parity and quality re-checks."
+category: Développement logiciel
+include_in_prompt: true

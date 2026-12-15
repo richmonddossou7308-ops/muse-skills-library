@@ -1,0 +1,5 @@
+name: "liveportrait-driving-video"
+title: "LivePortrait Driving-Video Animation"
+description: "LivePortrait transfers expression, head pose and eye motion from a driving video onto a portrait, MIT code with non-commercial InsightFace models. Use when a real performance should drive a fictional or consented presenter face. Not for audio-only lip-sync or commercial use without replacing InsightFace detection."
+category: Vidéo et cinéma
+include_in_prompt: true

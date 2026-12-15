@@ -1,0 +1,9 @@
+name: live-engagement
+title: TikTok Shop Live Selling
+description: Design high-converting TikTok Shop live selling sessions — show structure, opening hook,
+  product sequencing, engagement cadence, flash deals, giveaways, CTA frequency and post-show GMV analysis.
+  Use when planning a live shopping / livestream selling session, a live run sheet, or diagnosing low
+  live retention or conversion. Not for cutting a live replay into clips (use openmotion-livestream-clips)
+  or reading who is live now (use tiktok-live).
+category: Vidéo et cinéma
+include_in_prompt: true

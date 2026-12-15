@@ -1,0 +1,7 @@
+name: linux-postgresql
+title: Linux Postgresql
+description: Use when installing, authenticating, tuning, backing up, restoring, or
+  diagnosing PostgreSQL on Debian/Ubuntu or RHEL-family hosts. Covers pg_hba.conf,
+  logical backups, WAL, and PITR; use linux-mysql-mariadb for MySQL/Ma
+category: Développement logiciel
+include_in_prompt: true

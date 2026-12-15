@@ -1,0 +1,7 @@
+name: linux-system-monitoring
+title: Linux System Monitoring
+description: Use when taking a read-only host-health snapshot or investigating CPU,
+  memory, I/O, network, process, and backup pressure; use linux-observability for
+  persistent telemetry and linux-troubleshooting for incident branching
+category: Développement logiciel
+include_in_prompt: true

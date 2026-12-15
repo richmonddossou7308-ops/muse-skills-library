@@ -1,0 +1,5 @@
+name: lip-sync-quality-evaluation
+title: Lip-Sync Quality Evaluation Protocol
+description: "Use when deciding whether a lip-synced video is good enough to deliver, comparing models A/B, or writing an honest quality report. Not for generating the lip-sync itself, not for replacing user validation on taste choices."
+category: Vidéo et cinéma
+include_in_prompt: true

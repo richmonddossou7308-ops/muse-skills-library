@@ -1,0 +1,7 @@
+name: linux-intrusion-detection
+title: Linux Intrusion Detection
+description: Use when operating fail2ban, investigating its bans, or running qualified
+  rkhunter/chkrootkit checks; use linux-auditd-rules or linux-file-integrity for compliance-grade
+  auditing.
+category: Développement logiciel
+include_in_prompt: true

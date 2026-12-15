@@ -1,0 +1,7 @@
+name: linux-perf-tuning
+title: Linux Perf Tuning
+description: Guides systematic performance work — measuring before changing, finding
+  the actual bottleneck with the USE method (Utilization, Saturation, Errors), optimizing
+  the real hot path, and verifying the fix moved the number th
+category: Développement logiciel
+include_in_prompt: true

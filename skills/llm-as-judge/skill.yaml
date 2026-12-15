@@ -1,0 +1,10 @@
+name: llm-as-judge
+title: LLM-as-Judge
+description: Design and validate LLM-as-judge scoring — pairwise vs pointwise, bias correction, anchor
+  calibration, and the cases where a judge is the wrong tool. Use when building an eval, scoring open-ended
+  outputs, or comparing model versions and the user mentions LLM-as-judge, model grader, pairwise comparison,
+  position bias, length bias, judge calibration, meta-eval, or asks "how do I score open-ended responses?"
+  / "is my LLM-judge biased?". Not for deterministic scoring (use rules/exact match) or building the eval
+  dataset itself (use build-eval-dataset).
+category: IA et agents
+include_in_prompt: true

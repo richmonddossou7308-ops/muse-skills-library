@@ -1,0 +1,7 @@
+name: linux-log-management
+title: Linux Log Management
+description: Covers structured logging at scale — emitting JSON not prose, choosing
+  sensible levels, sampling high-volume paths, setting retention against real cost,
+  correlating log lines with trace IDs, and keeping secrets out of lo
+category: Développement logiciel
+include_in_prompt: true

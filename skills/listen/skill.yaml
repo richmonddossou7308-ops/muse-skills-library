@@ -1,0 +1,7 @@
+name: listen
+title: Listen
+description: 'Let the user hear a track: open its Suno takes in the browser or in
+  iTerm2 panes beside this session, or play takes and local audio through the computer''s
+  speakers. Then ask which take they want to keep.'
+category: Musique et audio
+include_in_prompt: true

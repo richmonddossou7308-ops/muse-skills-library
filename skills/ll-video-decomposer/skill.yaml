@@ -1,0 +1,5 @@
+name: ll-video-decomposer
+title: ll-video-decomposer
+description: 专业分析一个或多个视频，从本地视频或音频、视频链接、逐字稿生成有证据的五层拆解报告。完整视频同时检查内容、开头、结构、画面镜头、字幕包装、人声、BGM和创作策略；多视频执行横向对比。用户要求拆解视频、分析爆款视频、比较多个视频、还原钩子与结构、分析视听语言、提炼可复用方法与不可复制因素时使用。
+category: Vidéo et cinéma
+include_in_prompt: true

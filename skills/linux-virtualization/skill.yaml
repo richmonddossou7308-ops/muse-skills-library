@@ -1,0 +1,7 @@
+name: linux-virtualization
+title: Linux Virtualization
+description: Use when operating KVM/libvirt virtual machines or LXD system containers,
+  including lifecycle, snapshots, backups, storage, networking, and host inspection.
+  Use linux-container-engine and linux-container-deployment for D
+category: Développement logiciel
+include_in_prompt: true

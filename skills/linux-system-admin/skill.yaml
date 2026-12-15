@@ -1,0 +1,5 @@
+name: linux-system-admin
+title: Linux System Admin
+description: Linux system administration and monitoring
+category: Développement logiciel
+include_in_prompt: true

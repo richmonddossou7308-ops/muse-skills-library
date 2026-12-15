@@ -1,0 +1,5 @@
+name: livraison-coursier-suivi-commande
+title: "Livraison coursier suivi de commande"
+description: "Use when: construire le suivi de livraison d'une boutique/restaurant béninois : zones, frais, coursier assigné, statuts partagés au client. Not for: une plateforme de livraison multi-commerçants type marketplace ou de la géolocalisation temps réel GPS."
+category: Marketing et vente
+include_in_prompt: true

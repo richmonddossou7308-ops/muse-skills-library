@@ -1,0 +1,7 @@
+name: linux-service-management
+title: Linux Service Management
+description: Use when operating or diagnosing systemd units, timers, targets, journal
+  logs, restart policy, dependencies, or cgroup limits. Use a service-specific skill
+  for application configuration and linux-virtualization for VM or
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: listing-description
+title: Listing Description
+description: Generate MLS, social media, and marketing descriptions from property details
+category: Réseaux sociaux
+include_in_prompt: true

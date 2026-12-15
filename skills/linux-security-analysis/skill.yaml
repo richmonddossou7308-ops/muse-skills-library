@@ -1,0 +1,7 @@
+name: linux-security-analysis
+title: Linux Security Analysis
+description: Use when performing a read-only, evidence-backed Linux security assessment
+  across kernel, identity, network, services, storage, backups, and packages; use
+  linux-server-hardening to remediate.
+category: Développement logiciel
+include_in_prompt: true

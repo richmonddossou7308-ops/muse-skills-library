@@ -1,0 +1,7 @@
+name: linux-inmemory-stores
+title: Linux Inmemory Stores
+description: Use when installing, securing, sizing, or diagnosing Redis or Memcached
+  on Debian/Ubuntu or RHEL-family hosts; covers bind/auth, eviction, and Redis persistence.
+  Use linux-mysql-mariadb for relational databases and linux
+category: Développement logiciel
+include_in_prompt: true

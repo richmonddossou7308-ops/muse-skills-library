@@ -1,0 +1,7 @@
+name: linux-mysql-mariadb
+title: Linux Mysql Mariadb
+description: Use when installing, securing, tuning, backing up, restoring, or diagnosing
+  MySQL or MariaDB on Debian/Ubuntu or RHEL-family hosts. Covers InnoDB, logical dumps,
+  binlogs, and PITR; use linux-postgresql for PostgreSQL.
+category: Développement logiciel
+include_in_prompt: true

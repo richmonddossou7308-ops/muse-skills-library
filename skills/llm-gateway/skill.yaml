@@ -1,0 +1,7 @@
+name: llm-gateway
+title: Llm Gateway
+description: Deploy an API gateway for LLM traffic with load balancing, rate limiting,
+  key management, semantic caching, fallback routing, and cost tracking. Covers LiteLLM
+  Proxy, OpenRouter-compatible setup, and custom Nginx/Traefik
+category: IA et agents
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: linux-server-ops
+title: Linux Server Ops
+description: Audits and fixes Linux server resource pressure safely, with evidence.
+category: Développement logiciel
+include_in_prompt: true

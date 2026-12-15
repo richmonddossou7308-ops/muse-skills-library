@@ -1,0 +1,7 @@
+name: linux-observability
+title: Linux Observability
+description: Use when adding or diagnosing Prometheus/node_exporter metrics, central
+  log shipping, or lightweight health endpoints; use linux-system-monitoring for an
+  ad hoc host snapshot and linux-log-management for local log analys
+category: Développement logiciel
+include_in_prompt: true

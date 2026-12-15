@@ -1,0 +1,5 @@
+name: llm-deployment
+title: "LLM Deployment"
+description: "Deploy and serve LLMs efficiently: vLLM, TGI, Ollama, llama.cpp, TensorRT-LLM, quantization, KV-cache, continuous batching, speculative decoding, tensor parallelism, streaming, Docker/Kubernetes, cost-performance. Use when deploying LLMs or setting up self-hosted inference infrastructure. Not for inference math/SLO analysis alone."
+category: IA et agents
+include_in_prompt: true

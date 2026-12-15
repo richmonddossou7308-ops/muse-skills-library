@@ -1,0 +1,8 @@
+name: literature-verification
+title: Literature Verification — zéro citation inventée
+description: 'Zero-fabrication citation and literature workflow: verifies every reference against a live
+  bibliographic record, checks the paper supports the attached claim, builds reviews from an evidence
+  matrix. Use when finding papers, building a literature review, adding citations or checking references
+  are real. Not for formatting the final list (use references-and-bibliography).'
+category: Recherche et écriture
+include_in_prompt: true

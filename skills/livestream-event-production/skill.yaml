@@ -1,0 +1,5 @@
+name: livestream-event-production
+title: Livestream Event Production
+description: Use this skill to plan, direct, troubleshoot, and hand off provider-independent live or hybrid livestream event productions, including run of show, crew, capture, audio, graphics, switching, guests, encoding, ingest, transport choices, latency, redundancy, accessibility, moderation, monitoring, incidents, recording, and delivery. Not for a simple creator live run-of-show (use live-rundown) or live-shopping sales.
+category: Vidéo et cinéma
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: llm-eval-harness
+title: Llm Eval Harness
+description: 'Tests/benchmarks a third-party LLM endpoint (OpenAI- or Anthropic-compatible):
+  availability, fidelity, speed, concurrency, protocol compliance, quality regression.
+  Use before hand-rolling a curl loop, when onboarding a p'
+category: IA et agents
+include_in_prompt: true

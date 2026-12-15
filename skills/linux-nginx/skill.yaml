@@ -1,0 +1,5 @@
+name: linux-nginx
+title: Linux Nginx
+description: Nginx configuration and optimization
+category: Développement logiciel
+include_in_prompt: true

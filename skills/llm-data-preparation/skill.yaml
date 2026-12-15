@@ -1,0 +1,5 @@
+name: llm-data-preparation
+title: "LLM Data Preparation"
+description: "Prepare and curate training data for LLM fine-tuning and alignment: instruction datasets, quality assessment, synthetic generation, annotation workflows, DPO preference pairs, dedup/decontamination, Alpaca/ShareGPT/chat formatting, PII removal, licensing, versioning. Use when preparing fine-tuning or preference data. Not for synthetic-only generation strategy."
+category: IA et agents
+include_in_prompt: true

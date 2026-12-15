@@ -1,0 +1,6 @@
+name: llm-app-security
+title: Llm App Security
+description: Secure LLM-powered applications with input validation, output controls,
+  tenant isolation, and abuse prevention.
+category: IA et agents
+include_in_prompt: true

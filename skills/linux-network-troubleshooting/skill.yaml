@@ -1,0 +1,7 @@
+name: linux-network-troubleshooting
+title: Linux Network Troubleshooting
+description: Covers diagnosing connectivity failures methodically, layer by layer,
+  with the right tool per symptom — dig/nslookup for DNS, curl/openssl for TLS and
+  HTTP, traceroute/mtr for routing, tcpdump for packet capture, and ss/
+category: Développement logiciel
+include_in_prompt: true

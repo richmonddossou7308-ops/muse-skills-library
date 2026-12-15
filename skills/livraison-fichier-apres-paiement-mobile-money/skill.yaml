@@ -1,0 +1,5 @@
+name: livraison-fichier-apres-paiement-mobile-money
+title: "Livrer un fichier après paiement Mobile Money"
+description: "Livrer un produit digital après paiement Mobile Money au Bénin : confirmation du paiement, lien signé ou expirant, envoi WhatsApp/email, récupération en cas d'échec et registre des commandes. Use when « envoyer mon ebook après paiement », « lien de téléchargement après Mobile Money ». Not for encaisser sans agrégateur déclaré ni contourner les règles d'une plateforme."
+category: Réseaux sociaux
+include_in_prompt: true

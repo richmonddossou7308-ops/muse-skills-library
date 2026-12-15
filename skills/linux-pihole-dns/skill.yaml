@@ -1,0 +1,7 @@
+name: linux-pihole-dns
+title: Linux Pihole Dns
+description: Pi-hole installation, blocklist management, DNS-over-HTTPS setup, DHCP
+  integration, local DNS records, and troubleshooting broken DNS resolution on a home
+  network. Use when the task explicitly involves Pi-hole — installi
+category: Développement logiciel
+include_in_prompt: true

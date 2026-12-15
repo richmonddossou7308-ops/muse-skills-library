@@ -1,0 +1,5 @@
+name: linux-user-permissions
+title: Linux User Permissions
+description: Linux user and permission management
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: liveportrait-cpu-force-cpu
+title: LivePortrait CPU (flag_force_cpu) — prérequis et limites
+description: "LivePortrait en mode CPU officiel (flag_force_cpu) sur petite machine sans GPU, prérequis chiffrés, poids humains ~522 Mo, piège licence InsightFace non commerciale, état bloqué du clone sur cette machine. Use when animating a portrait from a driving video on CPU. Not for audio-driven speech or body animation. Personnes réelles : consentement documenté uniquement."
+category: Design et image
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: linux-troubleshooting
+title: Linux Troubleshooting
+description: Use when triaging a production Linux incident across CPU, memory, disk,
+  services, web, database, TLS, backups, or deployments; route resource findings to
+  linux-system-monitoring and recovery to linux-disaster-recovery.
+category: Développement logiciel
+include_in_prompt: true

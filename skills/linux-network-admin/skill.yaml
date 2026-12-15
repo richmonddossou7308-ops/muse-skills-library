@@ -1,0 +1,7 @@
+name: linux-network-admin
+title: Linux Network Admin
+description: Use when diagnosing or configuring Linux interfaces, addresses, routes,
+  client DNS, reachability, VLANs, or time synchronisation with Netplan or NetworkManager.
+  Use linux-dns-server for hosted DNS zones and linux-firewal
+category: Développement logiciel
+include_in_prompt: true

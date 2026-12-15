@@ -1,0 +1,5 @@
+name: lip-sync-input-preparation
+title: Lip-Sync Input Preparation
+description: "Use when preparing source video and audio before any lip-sync model: face detection, mouth crop, alignment, fps and 16kHz audio. Not for the generation step itself, not for fixing a fundamentally unusable source (profile, occluded mouth)."
+category: Vidéo et cinéma
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: lipsync
+title: Lipsync
+description: Lip-sync a face to a specific audio track on RunComfy — OmniHuman, Sync Labs, Kling, Creatify.
+category: Musique et audio
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: linux-site-deployment
+title: Linux Site Deployment
+description: Use when releasing one named website from a pinned repository revision
+  to an existing Linux host, including versioned candidate, vhost cutover, rollback,
+  external verification, and update registration. Use linux-webstack
+category: Développement logiciel
+include_in_prompt: true

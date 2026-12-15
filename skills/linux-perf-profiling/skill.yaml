@@ -1,0 +1,7 @@
+name: linux-perf-profiling
+title: Linux Perf Profiling
+description: Finds where time, memory, and IO actually go inside a running system,
+  using CPU and memory profilers, flame graphs, and the right choice between sampling
+  and instrumentation, so optimization targets the real hot path ins
+category: Développement logiciel
+include_in_prompt: true

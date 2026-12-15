@@ -1,0 +1,5 @@
+name: liveportrait-reenactment
+title: LivePortrait Reenactment
+description: Animate a still portrait or portrait video with LivePortrait driving video or motion template, stitching and eye/lip retargeting. Uniquement soi-même, personnages fictifs/IA, ou consentement documenté de la personne; jamais usurpation, contournement de détection, ni suppression de filigrane. Use when replacing Hedra/AKOOL face animation with local driving-video reenactment. Not for audio-only lip-sync, body animation, or impersonation.
+category: Design et image
+include_in_prompt: true

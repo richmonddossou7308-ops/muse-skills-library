@@ -1,0 +1,6 @@
+name: llm-evaluation
+title: Llm Evaluation
+description: Master comprehensive evaluation strategies for LLM applications, from
+  automated metrics to human evaluation and A/B testing.
+category: IA et agents
+include_in_prompt: true

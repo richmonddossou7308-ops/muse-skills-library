@@ -1,0 +1,7 @@
+name: llm-friendly-context
+title: Llm Friendly Context
+description: Clarifies inputs, outputs, success criteria, decisions, and unresolved
+  conditions so downstream consumers can execute without guessing. Use when writing
+  or revising LLM-facing prompts, handoffs, planning artifacts, revie
+category: IA et agents
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: linux-firewall-ssl
+title: Linux Firewall Ssl
+description: Use when inspecting or changing UFW/firewalld policy, issuing or renewing
+  Certbot certificates, or validating host TLS exposure; use linux-webstack for application-server
+  faults.
+category: Développement logiciel
+include_in_prompt: true

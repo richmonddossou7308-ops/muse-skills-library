@@ -1,0 +1,6 @@
+name: liteparse
+title: LiteParse
+description: Local document and PDF parsing that returns spatial text with bounding
+  boxes.
+category: Design et image
+include_in_prompt: true

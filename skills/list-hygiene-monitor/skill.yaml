@@ -1,0 +1,7 @@
+name: list-hygiene-monitor
+title: List Hygiene Monitor
+description: The ongoing hygiene watch, not the pre-flight — a scheduled read of list
+  decay and suppression drift that turns the ESP export into a segmented re-permission
+  / sunset / prune worklist. It cohorts the list by engagement r
+category: Développement logiciel
+include_in_prompt: true

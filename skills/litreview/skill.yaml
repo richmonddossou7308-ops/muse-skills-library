@@ -1,0 +1,8 @@
+name: litreview
+title: litreview
+description: 'Use when starting a literature review or a literature-based project.
+  Plans the search (PICO, SPIDER) with framework_recommender.py, searches PubMed and
+  OpenAlex with free_search.py and writes a .docx orientation guide. Single-paper
+  lookups: query directly.'
+category: Développement logiciel
+include_in_prompt: true

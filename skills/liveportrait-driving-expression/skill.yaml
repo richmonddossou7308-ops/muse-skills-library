@@ -1,0 +1,5 @@
+name: liveportrait-driving-expression
+title: "LivePortrait — expression pilotée par vidéo"
+description: "Use when animating one portrait photo or video with the expressions, blinking, gaze and head pose of a short driving video, with regional control (expression, pose, lips, eyes). Not for audio-only input: LivePortrait needs a driving video or image, pair it with JoyVASA or Ditto for photo plus audio. Personnes réelles : consentement documenté uniquement (photo, voix et vidéo de conduite), jamais d'usurpation."
+category: Design et image
+include_in_prompt: true

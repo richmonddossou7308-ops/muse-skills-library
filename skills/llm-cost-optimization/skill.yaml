@@ -1,0 +1,7 @@
+name: llm-cost-optimization
+title: Llm Cost Optimization
+description: Reduce LLM API and infrastructure costs through model selection, prompt
+  caching, batching, caching, quantization, and self-hosting strategies. Track spend
+  by team and model, set budgets, and implement cost-aware routing.
+category: IA et agents
+include_in_prompt: true

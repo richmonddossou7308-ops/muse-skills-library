@@ -1,0 +1,7 @@
+name: linux-scripting-automation
+title: Linux Scripting Automation
+description: Covers writing operational scripts that survive contact with production
+  — idempotency, real error handling and exit codes, structured logging, a dry-run
+  mode, and recognizing when a script has outgrown scripting. Use thi
+category: Développement logiciel
+include_in_prompt: true

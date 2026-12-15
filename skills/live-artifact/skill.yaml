@@ -1,0 +1,7 @@
+name: live-artifact
+title: Live Artifact
+description: Create refreshable, auditable OpenDesign artifacts backed by connector
+  or local data. Trigger when the user asks for live dashboards, refreshable reports,
+  synced views, or reusable data-backed artifacts.
+category: Données et analyse
+include_in_prompt: true
