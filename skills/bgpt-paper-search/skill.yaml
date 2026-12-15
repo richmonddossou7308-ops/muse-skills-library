@@ -1,0 +1,6 @@
+name: bgpt-paper-search
+title: BGPT Paper Search
+description: Searches BGPT scientific papers by topic or DOI and retrieves claim-level
+  evidence from full text.
+category: Recherche et écriture
+include_in_prompt: true

@@ -1,0 +1,14 @@
+name: bg-music-hq
+title: Bg Music Hq
+description: Generate high-quality background music and jingles using MiniMax Music
+  2.5 on Replicate. Supports structure tags, lyrics, 27 mood presets including pet-content
+  moods (pet-playful, pet-heartfelt, pet-adventure, pet-chill, pet-regal, pet-goofy,
+  pet-transformation, pet-daily, pet-epic, pet-lullaby, pet-trendy) plus presentation/podcast
+  moods. Configurable sample rate/bitrate, WAV output for production, and fade-in/fade-out.
+  Ideal for presentations, podcast jingles, keynote backing tracks, branded per-pet
+  social media music, reel background tracks, and professional audio content. Use
+  when the user asks to generate high-quality music, presentation music, podcast jingles,
+  keynote tracks, pet-branded background music, reel music for pets, or any professional-grade
+  musical audio content.
+category: Musique et audio
+include_in_prompt: true

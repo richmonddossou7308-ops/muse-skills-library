@@ -1,0 +1,5 @@
+name: bark-generative-tts
+title: "Bark TTS génératif expressif"
+description: "Suno Bark transformer text-to-audio: multilingual speech 13 languages incl. French/English, 100+ speaker presets, nonverbal [laughter]/[sighs], music/SFX. Use when expressive presenter/drama takes with laughter/hesitation are wanted and variation acceptable. Not for exact script fidelity, long consistent narration, or low-VRAM CPU production."
+category: Musique et audio
+include_in_prompt: true

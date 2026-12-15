@@ -1,0 +1,5 @@
+name: batch-dubbing-automation-queue
+title: "Automatisation batch du doublage : file, reprise, idempotence"
+description: "Use when dubbing many videos or languages in batch with resumable queues. Not for a single short video or bypassing platform quotas."
+category: Vidéo et cinéma
+include_in_prompt: true

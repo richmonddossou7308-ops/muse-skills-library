@@ -1,0 +1,7 @@
+name: beta-version-blox-studio
+title: Beta Version Blox Studio
+description: Make a short vertical (9:16, 30 fps) animated video with blocky Roblox-style
+  3D characters in Blender, from an idea or the user's own script, using the Beta
+  Version Blox Studio kit.
+category: Motion design et animation
+include_in_prompt: true

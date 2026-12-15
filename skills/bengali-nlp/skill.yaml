@@ -1,0 +1,7 @@
+name: bengali-nlp
+title: Bengali Nlp
+description: Bengali (Bangla) text processing patterns including Unicode normalization,
+  script detection, tokenization, conjunct handling, and Bangla-specific NLP best
+  practices for AI applications.
+category: Développement logiciel
+include_in_prompt: true

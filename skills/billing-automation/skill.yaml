@@ -1,0 +1,7 @@
+name: billing-automation
+title: Billing Automation
+description: Build automated billing systems for recurring payments, invoicing, subscription
+  lifecycle, and dunning management. Use when implementing subscription billing, automating
+  invoicing, or managing recurring payment systems.
+category: Business et productivité
+include_in_prompt: true

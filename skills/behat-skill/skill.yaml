@@ -1,0 +1,5 @@
+name: behat-skill
+title: Behat Skill
+description: Feature File (features/login.feature)
+category: Développement logiciel
+include_in_prompt: true

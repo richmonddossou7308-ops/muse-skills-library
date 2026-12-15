@@ -1,0 +1,7 @@
+name: benchling-integration
+title: Benchling Integration
+description: Benchling R&D platform integration. Access registry (DNA, proteins),
+  inventory, ELN entries, workflows via API, build Benchling Apps, query Data Warehouse,
+  for lab data management automation.
+category: Développement logiciel
+include_in_prompt: true

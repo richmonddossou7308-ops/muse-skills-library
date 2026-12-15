@@ -1,0 +1,6 @@
+name: bench-read
+title: Bench Read
+description: 'description: ''Read artifacts from the shared bench — the workspace
+  where desks leave findings, verdicts, and work products for each other and the operator.'''
+category: Divers
+include_in_prompt: true

@@ -1,0 +1,6 @@
+name: better-auth
+title: Better Auth
+description: Implement authentication and authorization with Better Auth - a framework-agnostic
+  TypeScript authentication framework.
+category: Développement logiciel
+include_in_prompt: true

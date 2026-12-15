@@ -1,0 +1,5 @@
+name: bigquery-pipeline-audit
+title: Bigquery Pipeline Audit
+description: 'name: bigquery-pipeline-audit'
+category: Développement logiciel
+include_in_prompt: true

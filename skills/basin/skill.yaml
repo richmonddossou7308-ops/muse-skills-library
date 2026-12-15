@@ -1,0 +1,7 @@
+name: basin
+title: Basin
+description: Build and troubleshoot Cloudflare Basin analytics workflows with Basin
+  Pipelines, Basin Catalog, and Basin SQL. Use for streaming data into R2 Iceberg
+  tables, managing catalogs, or querying those tables; also use for req
+category: Développement logiciel
+include_in_prompt: true

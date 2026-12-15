@@ -1,0 +1,7 @@
+name: beat-sync-edit
+title: Beat Sync Edit
+description: 'Turn a song plus raw footage into a beat-synced edit: beat analysis,
+  scene tagging, EDL planning, render, with beat-accurate ffmpeg effects and a white-flash
+  montage template.'
+category: Musique et audio
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: bilibili-source
+title: Bilibili Source
+description: Fetches real, citable Bilibili (B站) video data — stats, metadata, tags,
+  and full danmaku text — via login-free API calls, never hand-typed or estimated.
+  Use when citing view/like/favorite counts, analyzing why a video pe
+category: Vidéo et cinéma
+include_in_prompt: true

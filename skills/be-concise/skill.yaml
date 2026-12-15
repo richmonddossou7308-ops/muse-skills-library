@@ -1,0 +1,7 @@
+name: be-concise
+title: Be Concise
+description: 'Stops Claude writing essays: adds a short ''be concise'' instruction
+  to the right CLAUDE.md (project or user) in Claude Code, or gives the exact text
+  for Instructions for Claude / Project...'
+category: Développement logiciel
+include_in_prompt: true

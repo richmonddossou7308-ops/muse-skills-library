@@ -1,0 +1,9 @@
+name: bid-strategy-recommendations
+title: Bid Strategy Recommendations
+description: Recommends a Google Ads bid strategy and target for each campaign from
+  campaign history, conversion volume and tracking health. Use when asked which bid
+  strategy to use, whether to switch to target CPA or target ROAS, what target to
+  set, or why smart bidding is not hitting target. Not for budget splits across campaigns
+  (use ad-spend-allocator) or structure and consolidation (use account-structure-review).
+category: Business et productivité
+include_in_prompt: true

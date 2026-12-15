@@ -1,0 +1,7 @@
+name: biography-researcher
+title: Biography Researcher
+description: Generate a structured biographical research template for a named person
+  — listing the key facts to verify, the categories of information to gather, and
+  the questions to ask during or before an interview.
+category: Recherche et écriture
+include_in_prompt: true

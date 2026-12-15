@@ -1,0 +1,7 @@
+name: best-time
+title: Best Time
+description: Reads a creator's own Instagram, TikTok and YouTube analytics exports
+  and puts every post in one table, finds the posts that beat the creator's own normal
+  by 3x or more and what they share,...
+category: Vidéo et cinéma
+include_in_prompt: true

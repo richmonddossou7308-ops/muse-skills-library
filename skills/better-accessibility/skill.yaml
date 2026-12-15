@@ -1,0 +1,6 @@
+name: better-accessibility
+title: Better Accessibility
+description: Reviews and fixes keyboard and focus behavior, ARIA, accessible names, forms, screen-reader
+  announcements, motion and zoom against WCAG 2.2.
+category: Motion design et animation
+include_in_prompt: true

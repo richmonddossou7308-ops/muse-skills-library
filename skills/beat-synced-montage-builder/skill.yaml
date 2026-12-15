@@ -1,0 +1,5 @@
+name: beat-synced-montage-builder
+title: Beat Synced Montage Builder
+description: "Build beat-synced social video montages from song-analysis outputs and source footage, with timeline CSVs, contact sheets and edit briefs."
+category: Vidéo et cinéma
+include_in_prompt: true

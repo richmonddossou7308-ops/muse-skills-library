@@ -1,0 +1,5 @@
+name: bible-style-serie-animee-versionnee
+title: "Bible de style versionnée d'une série animée"
+description: "Activer pour créer et faire évoluer le document de référence d'une série animée : personnages, décors, voix, règles de récit, versions datées. Ne pas activer pour le contrôle d'un épisode isolé ni pour un univers de jeu vidéo. Voisines : gardien-style-shorts-charte-verifiable, qa-identite-visuelle-episode-createur, dialogue-and-voice."
+category: Design et image
+include_in_prompt: true

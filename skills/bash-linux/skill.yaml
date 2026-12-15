@@ -1,0 +1,6 @@
+name: bash-linux
+title: Bash Linux
+description: Bash/Linux terminal patterns. Critical commands, piping, error handling,
+  scripting. Use when working on macOS or Linux systems.
+category: Développement logiciel
+include_in_prompt: true

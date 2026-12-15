@@ -1,0 +1,7 @@
+name: beat-sheet-builder
+title: Beat Sheet Builder
+description: Generates a complete 15-beat story map for a feature film or TV pilot,
+  placing every major structural turn across a three-act framework from a premise
+  and character brief.
+category: Recherche et écriture
+include_in_prompt: true

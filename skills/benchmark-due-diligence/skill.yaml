@@ -1,0 +1,7 @@
+name: benchmark-due-diligence
+title: Benchmark Due Diligence
+description: Runs adversarial due-diligence on a benchmark the user envies — a founder,
+  KOL, company, or product whose success looks inflated — splitting marketing bubble
+  from real signal, then mapping the validated playbook onto the
+category: Marketing et vente
+include_in_prompt: true

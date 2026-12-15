@@ -1,0 +1,7 @@
+name: bid-strategy-planner
+title: Bid Strategy Planner
+description: Chooses the bid strategy for a paid campaign — tCPA, tROAS, max-conversions,
+  or manual CPC — sets the starting target from the account's own conversion history,
+  groups campaigns into a bid portfolio, and lays out a learn
+category: Business et productivité
+include_in_prompt: true

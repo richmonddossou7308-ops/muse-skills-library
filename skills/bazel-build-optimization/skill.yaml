@@ -1,0 +1,5 @@
+name: bazel-build-optimization
+title: Bazel Build Optimization
+description: Optimize Bazel builds for large-scale monorepos. Use when configuring Bazel, implementing remote execution, or optimizing build performance for enterprise codebases.
+category: Développement logiciel
+include_in_prompt: true

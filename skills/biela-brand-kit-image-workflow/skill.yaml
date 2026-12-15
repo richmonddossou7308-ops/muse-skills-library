@@ -1,0 +1,5 @@
+name: biela-brand-kit-image-workflow
+title: "Biela Brand Kit — workflow image de marque"
+description: "Use when applying a Biela.dev Brand Kit (logo, colors, fonts, tone) to AI image generation for a client, translating brand tokens into prompts, negative prompts and QA checks. Not for building the Biela app itself, video generation, or inventing brand assets the client did not supply."
+category: Design et image
+include_in_prompt: true

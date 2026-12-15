@@ -1,0 +1,5 @@
+name: batch-processor
+title: "CLAUDE OFFICE SKILL - Enhanced Metadata v2.0"
+description: "Process multiple documents in bulk with parallel execution"
+category: Développement logiciel
+include_in_prompt: true

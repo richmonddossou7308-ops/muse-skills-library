@@ -1,0 +1,5 @@
+name: biela-dev-app-builder
+title: Biela.dev — AI App Builder (SaaS)
+description: "Use when: building or prototyping a website, web/mobile app, store, CRM, SaaS dashboard or game with Biela.dev (biela.dev) from a plain-language prompt, importing a GitHub repo/branch into its cloud workspace, or deciding if its free/paid token plans fit a project. Not for: local/offline installation, CLI/API/MCP automation, or production migration without code export and security review — Biela is a proprietary hosted SaaS with no official local install found."
+category: Marketing et vente
+include_in_prompt: true

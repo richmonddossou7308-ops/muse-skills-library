@@ -1,0 +1,5 @@
+name: batch-convert
+title: "CLAUDE OFFICE SKILL - Enhanced Metadata v2.0"
+description: "Batch convert documents between multiple formats using a unified pipeline"
+category: Développement logiciel
+include_in_prompt: true

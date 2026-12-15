@@ -1,0 +1,7 @@
+name: bigquery-basics
+title: Bigquery Basics
+description: Manages datasets, tables, and jobs in BigQuery, and integrates with BigQuery
+  ML and Gemini for advanced data analytics and AI-driven insights. Use for SQL queries,
+  resource management, data ingestion, or AI applications on BigQuery.
+category: Développement logiciel
+include_in_prompt: true

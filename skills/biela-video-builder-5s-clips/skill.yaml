@@ -1,0 +1,5 @@
+name: biela-video-builder-5s-clips
+title: "Biela — builder vidéo en clips de 5 s"
+description: "Use when building a video inside the Biela builder (or any hosted AI video builder) as a chain of 5-second image-to-video clips for a long montage, sequencing scenes, start images and prompts. Not for lip-sync avatar work (wave 24 skills) or for code-rendered motion design in Remotion/HyperFrames."
+category: Vidéo et cinéma
+include_in_prompt: true

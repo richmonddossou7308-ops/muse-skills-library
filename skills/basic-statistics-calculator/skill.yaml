@@ -1,0 +1,7 @@
+name: basic-statistics-calculator
+title: Basic Statistics Calculator
+description: Performs and explains basic statistical calculations — percentages, percentage
+  changes, per-capita rates, averages, medians, and ratios — from data you provide,
+  showing the working so you can verify it and use the figures confidently in a story.
+category: Données et analyse
+include_in_prompt: true

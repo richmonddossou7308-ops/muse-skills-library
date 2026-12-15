@@ -1,0 +1,5 @@
+name: beta-version-toon-studio
+title: Beta Version Toon Studio
+description: "Make a short 9:16 toon-style animated video (flat drawn characters in a simple Blender 3D set, 30 fps) from an idea or the user's own script, through to final.mp4 and a posting caption."
+category: Motion design et animation
+include_in_prompt: true

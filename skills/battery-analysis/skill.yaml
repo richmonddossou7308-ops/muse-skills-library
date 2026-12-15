@@ -1,0 +1,10 @@
+name: battery-analysis
+title: Battery Analysis
+description: 'Use for battery materials research and electrochemistry: analyzing cycling
+  data from potentiostats (Biologic, Arbin, Maccor), predicting electrode voltages
+  and capacities, electrochemical stability windows, impedance spectroscopy (EIS)
+  fitting, battery modeling, cathode/anode screening, solid electrolyte analysis,
+  or any lithium/sodium-ion battery workflow. Always specify chemistry and normalization;
+  safety limits for damaged or swollen cells override analysis.'
+category: Business et productivité
+include_in_prompt: true

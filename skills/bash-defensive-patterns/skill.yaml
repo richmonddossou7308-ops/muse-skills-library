@@ -1,0 +1,7 @@
+name: bash-defensive-patterns
+title: Bash Defensive Patterns
+description: Master defensive Bash programming techniques for production-grade scripts.
+  Use when writing robust shell scripts, CI/CD pipelines, or system utilities requiring
+  fault tolerance and safety.
+category: Développement logiciel
+include_in_prompt: true
