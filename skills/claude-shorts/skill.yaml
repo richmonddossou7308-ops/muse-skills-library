@@ -1,0 +1,8 @@
+name: claude-shorts
+title: claude-shorts — longform to shortform
+description: 'Interactive longform-to-shortform video creator: extracts viral-ready
+  short clips from long videos, transcribes with faster-whisper, Claude scores candidate
+  segments, Remotion renders premium animated captions, FFmpeg exports platform-optimized
+  files.'
+category: Vidéo et cinéma
+include_in_prompt: true

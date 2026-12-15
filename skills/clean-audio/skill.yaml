@@ -1,0 +1,8 @@
+name: clean-audio
+title: Clean Audio
+description: Voice/audio cleanup step of the AI Video Editor pipeline — diagnose a
+  video's background noise, pick the right denoise method, and produce a cleaned master
+  (voice isolated, levels preserved, video stream copied). Use when the user wants
+  ...
+category: Musique et audio
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: claude-motion-design
+title: Claude Motion Design
+description: Taste rules for Remotion motion graphics — timing, easing, springs, typography, color, texture, and scene continuity, with concrete numbers. Use whenever you create, animate, retime, or polish a video, composition, scene, or transition in this repo. Not for generic UI animation principles (use motion-design); this is numeric Remotion taste. Adapt to 720p, no watermark.
+category: Motion design et animation
+include_in_prompt: true

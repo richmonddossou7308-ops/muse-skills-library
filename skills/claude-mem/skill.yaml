@@ -1,0 +1,5 @@
+name: claude-mem
+title: Claude Mem - Notes and Handoff Across Sessions
+description: Take notes during work, search past sessions, and write a handoff so the next session resumes exactly where this one stopped.
+category: Business et productivité
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: claude-music-analyze
+title: Claude Music Analyze
+description: Analyzes audio files for BPM, musical key, loudness (LUFS), duration, format, and quality metrics. Uses ffprobe for metadata and FFmpeg for loudness measurement.
+category: Musique et audio
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: claude-video-edit
+title: Claude Video Edit
+description: "Edit talking-head, tutorial, explainer and Short videos. Use for word-accurate cuts from raw takes, removing retakes and pauses, animated cards or chapters, sound effects, loudness correction, final renders, and cutting Reels/TikToks/Shorts from a long video. Do not use for generating footage from text alone or for a purely audio-only edit."
+category: Vidéo et cinéma
+include_in_prompt: true

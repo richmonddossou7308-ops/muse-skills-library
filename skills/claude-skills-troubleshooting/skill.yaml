@@ -1,0 +1,7 @@
+name: claude-skills-troubleshooting
+title: Claude Skills Troubleshooting
+description: Diagnose and resolve Claude Code plugin and skill issues. This skill
+  should be used when plugins are installed but not showing in available skills list,
+  skills are not activating as expected, or when troubleshooting enab
+category: Développement logiciel
+include_in_prompt: true

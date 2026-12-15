@@ -1,0 +1,7 @@
+name: clean-architecture
+title: Clean Architecture
+description: 'Structure software around the Dependency Rule: source code dependencies
+  point inward from frameworks to use cases to entities. Use when the user mentions
+  "architecture layers", "dependency rule", "ports and adapters (hex'
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: claude-usage-analyst
+title: Claude Usage Analyst
+description: 'Analyze Claude Code and Claude Desktop Code token usage, cost, quota
+  burn, model mix, cache read/write, and 5-hour block consumption using ccusage evidence.
+  Use when the user asks why Claude quota was exhausted, whether '
+category: Développement logiciel
+include_in_prompt: true

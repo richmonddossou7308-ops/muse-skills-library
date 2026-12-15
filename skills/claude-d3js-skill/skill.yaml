@@ -1,0 +1,9 @@
+name: claude-d3js-skill
+title: Claude D3Js Skill
+description: Creating interactive data visualisations using d3.js. This skill should
+  be used when creating custom charts, graphs, network diagrams, geographic visualisations,
+  or any complex SVG-based data visualisation that requires fine-grained control over
+  visual elements, transitions, or interactions. Use this for bespoke visualisations
+  beyond standard charting libraries, whether in React, Vue, Svelte, vani
+category: Design et image
+include_in_prompt: true

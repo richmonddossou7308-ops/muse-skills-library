@@ -1,0 +1,9 @@
+name: claude-gif-edit
+title: claude-gif-edit
+description: Edit and modify existing GIFs. Speed change, reverse, ping-pong, crop,
+  resize, text overlay, frame extraction, loop control, trim. Uses gifsicle for frame-level
+  operations and FFmpeg for filters. Use when user says "edit gif", "gif speed", "reverse
+  gif", "crop gif", "resize gif", "add text to gif", "gif text overlay", "extract
+  frames", "loop gif", "ping pong gif", or "trim gif".
+category: Motion design et animation
+include_in_prompt: true

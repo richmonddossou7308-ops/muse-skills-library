@@ -1,0 +1,5 @@
+name: claude-epub-skill
+title: Claude EPUB Skill
+description: "Convertir des documents Markdown et des résumés de conversation en fichiers EPUB formatés, lisibles sur tout appareil ou Kindle."
+category: Recherche et écriture
+include_in_prompt: true

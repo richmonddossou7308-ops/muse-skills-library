@@ -1,0 +1,5 @@
+name: "claude"
+title: "Claude"
+description: "Anthropic Claude models via inference.sh CLI."
+category: Développement logiciel
+include_in_prompt: true

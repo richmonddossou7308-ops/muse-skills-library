@@ -1,0 +1,5 @@
+name: claude-design-stack
+title: Claude Design Stack - Faire designer des sites pro par Claude avec 5 outils gratuits
+description: Brancher 5 outils gratuits sur Claude (thèmes, composants, animations, retouche anti-look IA) pour sortir des designs génériques et prototyper vite des sites/applis avec un vrai style.
+category: Design et image
+include_in_prompt: true

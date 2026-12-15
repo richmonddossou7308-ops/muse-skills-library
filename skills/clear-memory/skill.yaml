@@ -1,0 +1,6 @@
+name: clear-memory
+title: Clear Memory
+description: 'description: Reset your LinkedIn content memory back to defaults. Usage:
+  /clear-memory'
+category: Réseaux sociaux
+include_in_prompt: true

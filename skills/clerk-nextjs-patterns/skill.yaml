@@ -1,0 +1,5 @@
+name: clerk-nextjs-patterns
+title: Clerk Nextjs Patterns
+description: Advanced Next.js patterns - middleware, Server Actions, caching with Clerk. Use when working specifically on clerk nextjs patterns. Not for unrelated frameworks or generic development tasks.
+category: Développement logiciel
+include_in_prompt: true

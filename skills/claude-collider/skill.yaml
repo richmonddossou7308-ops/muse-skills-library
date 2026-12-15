@@ -1,0 +1,5 @@
+name: claude-collider
+title: Claude Collider (SuperCollider)
+description: "Live-code music in SuperCollider through the ClaudeCollider MCP server: built-in synths and effects, patterns, sidechain, sampler, breakbeat mangling, MIDI control, recording, and tape sessions (record/play/arrange a .scd session). Use when SuperCollider is available and music should be synthesized and performed in real time. Not for offline MIDI composition, sample-pack production, or mixing finished stems. Requires SuperCollider, Node.js 18+ and the claude-collider MCP server (none installed here)."
+category: Musique et audio
+include_in_prompt: true

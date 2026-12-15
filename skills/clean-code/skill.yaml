@@ -1,0 +1,5 @@
+name: clean-code
+title: Clean Code
+description: Pragmatic coding standards — concise, direct, no over-engineering, no unnecessary comments. Use when writing or reviewing code in any language. Not for architecture decisions, debugging, or framework-specific setup.
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,9 @@
+name: claude-gif-optimize
+title: claude-gif-optimize
+description: 'Optimize GIF file size and quality. Multi-strategy optimization: gifsicle
+  lossy compression, color reduction, dimension reduction, frame rate reduction, dithering
+  changes. Platform auto-fit for Discord (256KB), Slack (500KB), Twitter (15MB), web
+  (2MB). Use when user says "optimize gif", "reduce gif size", "compress gif", "gif
+  too large", "fit discord", "fit slack", "gif file size", or "shrink gif".'
+category: Motion design et animation
+include_in_prompt: true

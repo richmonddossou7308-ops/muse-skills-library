@@ -1,0 +1,5 @@
+name: claude-seo
+title: Claude SEO
+description: Free, open-source SEO audits inside Claude Code — rank higher in Google and get cited by AI search (technical SEO, Core Web Vitals, E-E-A-T, schema, GEO, local and e-commerce SEO).
+category: Marketing et vente
+include_in_prompt: true

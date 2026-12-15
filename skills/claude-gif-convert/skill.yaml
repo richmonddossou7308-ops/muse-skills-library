@@ -1,0 +1,11 @@
+name: claude-gif-convert
+title: claude-gif-convert
+description: 'Convert video files, image sequences, and animated SVGs to optimized
+  GIFs. Mode A: Video to GIF (FFmpeg two-pass palette). Mode B: Image sequence to
+  GIF. Mode C: AI image sequence to GIF (Gemini/FLUX.2 progressive prompts). Mode
+  D: Animated SVG to transparent GIF (Playwright + FFmpeg). Use when user says "video
+  to gif", "convert to gif", "screen recording gif", "images to gif", "photo sequence
+  gif", "stop motion", "frames to gif", "svg to gif", "transparent gif", "animated
+  svg to gif".'
+category: Motion design et animation
+include_in_prompt: true

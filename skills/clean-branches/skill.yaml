@@ -1,0 +1,5 @@
+name: clean-branches
+title: "Clean Branches"
+description: "Use when cleaning up local branches, deleting merged branches, pruning stale or gone branches, or tidying `git branch` output. Removes branches whose work has already landed, including squash-merged PRs."
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: claude-music-enhance
+title: Claude Music Enhance
+description: 'Post-processing for generated music. Default path is FFmpeg loudness normalization (fast, CPU-only). Escape hatches: AI vocal denoise for artifacts, stem separation for surgical edits. Both escape-hatch paths reuse tooling from the claude-video skill.'
+category: Musique et audio
+include_in_prompt: true

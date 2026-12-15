@@ -1,0 +1,9 @@
+name: claude-gif-generate
+title: claude-gif-generate
+description: AI video-to-GIF generation using Veo 3.1. Generates short AI video clips
+  and converts to optimized GIFs with palette optimization and perfect loops. Best
+  for cinematic loops, product demos, abstract art, realistic motion. Use when user
+  says "AI gif", "cinematic gif", "generate realistic gif", "product demo gif", "Veo
+  gif", "abstract art gif", or "movie quality gif".
+category: Motion design et animation
+include_in_prompt: true

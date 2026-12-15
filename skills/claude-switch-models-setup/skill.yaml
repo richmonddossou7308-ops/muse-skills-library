@@ -1,0 +1,7 @@
+name: claude-switch-models-setup
+title: Claude Switch Models Setup
+description: Isolates profiles for multi-provider setup and switching models in separate
+  terminal windows (Kimi, MiniMax, DeepSeek, GLM, StepFun, Anthropic). Use for provider
+  switching, csk/csd/csg aliases, CLAUDE_CONFIG_DIR, ~/.clau
+category: IA et agents
+include_in_prompt: true

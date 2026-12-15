@@ -1,0 +1,5 @@
+name: claude-music-export
+title: Claude Music Export
+description: Exports music for specific platforms with optimal format, loudness, and metadata. Supports Spotify, Apple Music, YouTube, TikTok, podcast, CD, streaming, and archive formats. Uses FFmpeg for loudness normalization, format conversion, and metadata tagging.
+category: Musique et audio
+include_in_prompt: true

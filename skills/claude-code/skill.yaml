@@ -1,0 +1,7 @@
+name: claude-code
+title: Claude Code
+description: Delegate an explicitly requested task to Claude Code CLI, monitor it
+  and review the result. Use for another Claude run or CLI automation; not for ordinary
+  coding within the current agent.
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: claude-migrate-memory-to-doc
+title: Claude Migrate Memory To Doc
+description: Migrates Claude Code personal memory (the per-project memory/ directory)
+  into tool-agnostic reference docs so other AI CLIs that auto-load AGENTS.md (Codex
+  primarily) can read the same user profile and preferences. Use w
+category: IA et agents
+include_in_prompt: true

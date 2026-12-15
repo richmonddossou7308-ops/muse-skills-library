@@ -1,0 +1,11 @@
+name: claude-gif-create
+title: claude-gif-create
+description: Programmatic GIF creation using Remotion (React-based). Generates text
+  animations, loading spinners, logo reveals, meme templates, data visualizations,
+  typewriter effects, and motion graphics as GIFs. Claude writes React components,
+  Remotion renders frames, FFmpeg assembles with palette optimization. Use when user
+  says "text animation gif", "loading spinner gif", "logo reveal gif", "meme template",
+  "counter gif", "progress bar gif", "remotion gif", "programmatic gif", or "motion
+  graphics gif".
+category: Motion design et animation
+include_in_prompt: true

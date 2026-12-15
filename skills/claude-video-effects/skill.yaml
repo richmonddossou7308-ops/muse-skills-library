@@ -1,0 +1,8 @@
+name: claude-video-effects
+title: claude-video-effects — 56 talking-head effects
+description: Add any of 56 video effects to a talking-head video (orbit, spotlight,
+  glass widgets, timeline, checklist, headline wall, comment box, liquid glass graph,
+  match-cut and more), with effects that track the speaker's face and can sit behind
+  their head.
+category: Vidéo et cinéma
+include_in_prompt: true
