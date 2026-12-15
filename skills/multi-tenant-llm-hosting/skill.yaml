@@ -1,0 +1,6 @@
+name: multi-tenant-llm-hosting
+title: Multi Tenant Llm Hosting
+description: Design secure, multi-tenant LLM hosting platforms with tenant isolation,
+  quotas, billing attribution, noisy-neighbor protection, and per-tenant policy controls.
+category: IA et agents
+include_in_prompt: true

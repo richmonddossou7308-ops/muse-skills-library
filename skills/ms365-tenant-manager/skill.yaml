@@ -1,0 +1,7 @@
+name: ms365-tenant-manager
+title: Ms365 Tenant Manager
+description: Use for Microsoft 365 tenant administration (Entra ID users, Exchange
+  Online, Teams, licenses, Conditional Access, compliance reports). Plans setup with
+  tenant_setup.py, bulk-manages users with user_management.py and gen
+category: Développement logiciel
+include_in_prompt: true

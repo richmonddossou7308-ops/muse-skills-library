@@ -1,0 +1,5 @@
+name: musetalk-reglages-masque
+title: "MuseTalk — réglages masque, marge et bbox"
+description: "Use when: corriger couture de mâchoire, menton coupé ou bouche décalée dans MuseTalk via extra_margin, parsing_mode, cheek widths et bbox_shift. Not for: installer MuseTalk ou compenser une source floue. GPU NVIDIA requis ; paramètres v1.5 et v1.0 non interchangeables."
+category: Divers
+include_in_prompt: true

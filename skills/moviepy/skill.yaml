@@ -1,0 +1,5 @@
+name: moviepy
+title: MoviePy video composition
+description: "Python video composition with MoviePy 2.x: overlaying deterministic text on AI-generated video, compositing clips and single-file build.py video projects."
+category: Vidéo et cinéma
+include_in_prompt: true

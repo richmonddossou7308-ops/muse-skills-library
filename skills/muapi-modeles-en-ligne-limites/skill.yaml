@@ -1,0 +1,5 @@
+name: muapi-modeles-en-ligne-limites
+title: "Muapi — modèles en ligne payants, limites"
+description: "Use when explaining Muapi cloud models inside Open Generative AI, why an API key is billed, or comparing paid Kling/Veo/Sora/Midjourney access versus free local engines. Not for creating accounts, entering keys, paying, or presenting Muapi as free."
+category: IA et agents
+include_in_prompt: true

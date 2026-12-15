@@ -1,0 +1,5 @@
+name: mstest-skill
+title: Mstest Skill
+description: using Microsoft.VisualStudio.TestTools.UnitTesting;
+category: Développement logiciel
+include_in_prompt: true

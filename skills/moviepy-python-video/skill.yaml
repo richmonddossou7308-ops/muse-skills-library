@@ -1,0 +1,7 @@
+name: moviepy-python-video
+title: Moviepy Python Video
+description: Compose and edit video in pure Python with moviepy 2.x - overlay text, lower thirds and captions
+  on footage, cut and join clips, add audio, build short single-file build.py videos without Node. Use
+  when the user wants Python-based video editing or deterministic text over AI-generated video.
+category: Vidéo et cinéma
+include_in_prompt: true

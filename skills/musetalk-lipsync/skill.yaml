@@ -1,0 +1,5 @@
+name: "musetalk-lipsync"
+title: "MuseTalk Lip-Sync (MIT, Low VRAM)"
+description: "MuseTalk real-time lip synchronization of an existing photo or video to new audio, MIT code, about 4 GB VRAM in fp16. Use when re-syncing a presenter's mouth to a French voiceover on modest GPU. Not for generating head/body motion from a still photo or commercial use without checking bundled dependency licenses."
+category: Motion design et animation
+include_in_prompt: true

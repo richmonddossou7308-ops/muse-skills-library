@@ -1,0 +1,5 @@
+name: musetalk-basse-vram-fp16
+title: "MuseTalk sur petit GPU : fp16, batch et attentes réalistes"
+description: "Use when: faire tourner MuseTalk 1.5 sur un GPU 4-8 Go en fp16 avec batch réduit et planning honnête. Not for: temps réel sur petit GPU, CPU sans GPU, ou gros plan net. GPU NVIDIA CUDA 4 Go minimum documenté."
+category: Business et productivité
+include_in_prompt: true

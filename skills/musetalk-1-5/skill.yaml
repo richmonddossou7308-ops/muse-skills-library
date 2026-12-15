@@ -1,0 +1,5 @@
+name: musetalk-1-5
+title: "MuseTalk 1.5 (Tencent Music Lyra Lab)"
+description: "Use when: lip-sync rapide et commercialement propre d'une vidéo existante avec MuseTalk 1.5, MIT, zone visage 256x256, dès 4 Go VRAM en fp16. Not for: très gros plan net, corps entier, CPU sans GPU, ou synchro parfaite sans test. GPU NVIDIA CUDA requis ; temps réel seulement sur gros GPU type V100."
+category: Vidéo et cinéma
+include_in_prompt: true

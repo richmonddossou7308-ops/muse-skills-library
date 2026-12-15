@@ -1,0 +1,5 @@
+name: multitalk-meigen
+title: MultiTalk (MeiGen) — conversation multi-personnes
+description: Use when multi-person conversational video from a reference image, prompt and multi-stream audio is needed. Not for single-speaker long dubbing where InfiniteTalk fits better.
+category: Vidéo et cinéma
+include_in_prompt: true

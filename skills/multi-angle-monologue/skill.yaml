@@ -1,0 +1,8 @@
+name: multi-angle-monologue
+title: 'A monologue in four angles: one still, one voice, a cut on every pause'
+description: 'Make a one-minute character monologue that plays like a filmed scene:
+  one base still, three more camera angles of the same moment, one voice track with
+  acting tags, the audio cut into parts under 15 seconds at the pauses, each part
+  lip-synced to its own angle with a performance prompt, then an edit '
+category: Musique et audio
+include_in_prompt: true

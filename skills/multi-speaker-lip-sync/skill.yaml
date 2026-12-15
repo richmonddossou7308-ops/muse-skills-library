@@ -1,0 +1,5 @@
+name: multi-speaker-lip-sync
+title: Multi-Speaker Lip-Sync Selection
+description: "Use when a video contains several faces and only the actual speaker must be lip-synced, with track selection and turn-taking. Not for crowd scenes where faces are tiny, not for syncing every face to the same voice."
+category: Vidéo et cinéma
+include_in_prompt: true

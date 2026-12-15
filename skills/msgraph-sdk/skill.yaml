@@ -1,0 +1,7 @@
+name: msgraph-sdk
+title: Msgraph Sdk
+description: 'description: ''Integrate Microsoft Graph SDK into any project — .NET,
+  TypeScript/JavaScript, or Python. Covers auth patterns (client credentials, OBO,
+  managed identity), SDK setup, calling Graph APIs, batching, delta quer'
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,8 @@
+name: multi-author-harmonizer
+title: Multi Author Harmonizer
+description: Reviews a text written or assembled by multiple authors and produces
+  a detailed inconsistency report — flagging voice shifts, terminology mismatches,
+  tonal clashes, and formatting discrepancies — with specific harmonisation recommendations
+  for each.
+category: Recherche et écriture
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: musetalk-realtime-presenter
+title: MuseTalk présentateur temps réel
+description: "Use when building a near-real-time French presenter by repainting only the mouth-jaw region of an existing consented presenter video or still with MuseTalk 1.5 audio. Not for generating a whole new body, face swap, or dubbing a third party without consent."
+category: Vidéo et cinéma
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: musetalk-temps-reel
+title: "MuseTalk temps réel (mode realtime, avatar en cache)"
+description: "Use when: utiliser le mode realtime de MuseTalk avec préparation d'avatar en cache pour enchaîner plusieurs audios sur le même visage. Not for: promettre du temps réel sur petit GPU, CPU sans GPU, ou changer de visage à chaque clip. GPU NVIDIA requis ; 30 fps+ documenté sur Tesla V100 seulement."
+category: Vidéo et cinéma
+include_in_prompt: true

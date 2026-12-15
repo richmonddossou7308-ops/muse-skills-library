@@ -1,0 +1,6 @@
+name: music-generation-studio
+title: Music Generation Studio
+description: Develop a theme, scene, lyric fragment, complete lyric, functional music
+  brief,
+category: Musique et audio
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: multi-cloud
+title: Multi Cloud
+description: Covers running across cloud providers on purpose — portability vs managed
+  services, the real operational cost of a second provider, avoiding accidental multi-cloud,
+  and where the abstraction is worth it. Use this wheneve
+category: Développement logiciel
+include_in_prompt: true

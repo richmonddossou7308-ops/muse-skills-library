@@ -1,0 +1,5 @@
+name: mtls-configuration
+title: Mtls Configuration
+description: Configure mutual TLS (mTLS) for zero-trust service-to-service communication. Use when implementing zero-trust networking, certificate management, or securing internal service communication.
+category: Développement logiciel
+include_in_prompt: true

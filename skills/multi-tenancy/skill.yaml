@@ -1,0 +1,7 @@
+name: multi-tenancy
+title: Multi Tenancy
+description: Covers safely sharing a Kubernetes cluster across teams or customers
+  — namespace isolation, ResourceQuota and LimitRange, NetworkPolicy tenant boundaries,
+  per-tenant RBAC, noisy-neighbor control, and soft versus hard mul
+category: Marketing et vente
+include_in_prompt: true

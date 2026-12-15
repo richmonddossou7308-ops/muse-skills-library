@@ -1,0 +1,5 @@
+name: music-metadata
+title: Music Metadata Assistant
+description: 'Prepares and checks release metadata for distribution: titles and versions, artist and featured artist formatting, genres, credits, ISRC and UPC, language, explicit flags and store style rules. Use when the user is filling in a distributor form, preparing a release sheet, or a release was rejected for metadata. Not for the dated release plan (release-checklist). Never invent codes or credits.'
+category: Musique et audio
+include_in_prompt: true

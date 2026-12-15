@@ -1,0 +1,5 @@
+name: mouth-teeth-artifact-correction
+title: Mouth and Teeth Artifact Correction
+description: "Use when a lip-synced video shows double mouth, fused teeth, cut chin, mask edges, flicker or mouth moving in silence and a diagnosis-to-fix path is needed. Not for regenerating with a different model class, not for hiding artifacts with heavy blur."
+category: Vidéo et cinéma
+include_in_prompt: true

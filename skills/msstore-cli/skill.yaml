@@ -1,0 +1,7 @@
+name: msstore-cli
+title: Msstore Cli
+description: 'description: ''Microsoft Store Developer CLI (msstore) for publishing
+  Windows applications to the Microsoft Store. Use when asked to configure Store credentials,
+  list Store apps, check submission status, publish submissio'
+category: Développement logiciel
+include_in_prompt: true

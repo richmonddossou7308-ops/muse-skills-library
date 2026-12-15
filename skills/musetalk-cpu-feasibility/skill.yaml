@@ -1,0 +1,5 @@
+name: musetalk-cpu-feasibility
+title: MuseTalk CPU Feasibility
+description: "Use when checking whether MuseTalk 1.5, superior to Wav2Lip and MIT-licensed, can run on the user's CPU-only VM or needs a GPU. Not for promising CPU production, not for training, not without measuring RAM on a short test."
+category: Éducation et formation
+include_in_prompt: true
