@@ -1,0 +1,5 @@
+name: youtube-title
+title: "Youtube Title"
+description: "Pick the best YouTube title for a recorded video. Reads the transcript, learns the creator's business and audience, finds outlier titles in the niche (videos with 3x or more their channel's usual views), pulls real YouTube and Google sea..."
+category: Vidéo et cinéma
+include_in_prompt: true

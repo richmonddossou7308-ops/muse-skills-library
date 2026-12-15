@@ -1,0 +1,5 @@
+name: zoominfo-automation
+title: Zoominfo Automation
+description: "Automate Zoominfo tasks via Rube MCP (Composio). Always search tools first for current schemas."
+category: IA et agents
+include_in_prompt: true

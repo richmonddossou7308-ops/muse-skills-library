@@ -1,0 +1,5 @@
+name: zouk-genre
+title: Zouk Genre Guide
+description: 'Zouk groove, synth bass, romantic hooks and dance structure for AI-music prompts. Use when making a zouk love/dance track. Not for kompa (kompa-genre) or kizomba (kizomba-genre).'
+category: Musique et audio
+include_in_prompt: true

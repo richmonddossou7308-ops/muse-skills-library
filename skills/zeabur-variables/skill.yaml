@@ -1,0 +1,5 @@
+name: zeabur-variables
+title: Zeabur Variables
+description: "Use for ALL Zeabur environment variable operations — create, list, update, delete, or troubleshoot. Use when user says \"set env var\", \"add variable\", \"create variable\", \"update variable\", \"delete variable\", \"change env var\", or \"why is my variable empty\". Also use when variables are empty or SERVICE_NOT_FOUND errors."
+category: Business et productivité
+include_in_prompt: true

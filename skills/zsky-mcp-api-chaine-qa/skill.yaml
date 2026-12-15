@@ -1,0 +1,5 @@
+name: zsky-mcp-api-chaine-qa
+title: "ZSky AI MCP officiel, API payante et place dans la chaîne vidéo gratuite"
+description: "Use when deciding whether to connect ZSky AI hosted MCP, buy API access, or place ZSky in the free video chain with Flow, Vids, LoreMotion, Flyne, Upsampler, HF Wan, Movoa, CogVideoX and PixVerse. Not for installing a local model, automating the free tier, or creating accounts/keys without approval."
+category: Vidéo et cinéma
+include_in_prompt: true

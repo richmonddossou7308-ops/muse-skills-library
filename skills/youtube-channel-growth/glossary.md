@@ -1,0 +1,42 @@
+# Glossary: YouTube Channel Growth
+
+- **Affiliate link**: a tracked link that pays the owner a commission on a sale; must be disclosed (ch07).
+- **Brief (per piece)**: a short note with audience, call to action, deadline and one indicator for one piece (ch05.8).
+- **Evergreen content**: a piece on a lasting question that keeps producing views or sales over years (ch12.6).
+- **Entry requirement (income)**: the audience or eligibility condition a source needs before it opens; changes by dated announcement (ch12.2).
+- **Public/member split**: what stays open for discovery versus what is given to paying members (ch12.7).
+- **Starting ceiling**: the limit that the size of a topic's audience puts on a new channel (ch01.6).
+- **Audience stage (awareness)**: how much a viewer knows of the problem and the solution; early-stage pieces attract, late-stage pieces convert (ch07).
+- **B-roll**: supporting footage laid over the spoken track (ch05).
+- **Batching**: doing one kind of task for several pieces in one session (ch05).
+- **Browse traffic**: views from home and suggested surfaces, driven by viewer history and curiosity (ch02).
+- **Buffer**: a stock of finished, unpublished pieces (ch05).
+- **Chapters**: timestamped sections of a piece that help viewers and search find a part (ch06).
+- **Click rate (CTR)**: clicks divided by impressions; compare like with like (ch03).
+- **Content gap**: a question with few good answers (ch02).
+- **Hook / opening**: the first seconds that confirm the promise and show the value (ch04).
+- **Intent (search)**: informational, navigational, commercial or transactional (ch02).
+- **Lead magnet**: a small free resource given in exchange for an email (ch07).
+- **Long-tail keyword**: a longer, more specific query with less competition and lower volume (ch02).
+- **Master piece**: a long piece from which short pieces and posts are derived (ch06).
+- **Niche**: a specific person with a specific problem and a checkable result (ch01).
+- **Open loop**: a question or promise raised early and resolved later (ch04).
+- **Packaging**: title, thumbnail and opening taken together (ch03).
+- **Pattern interrupt**: a change of image, sound or angle that renews attention (ch04).
+- **Promise**: what the title and thumbnail say the viewer will get (ch03).
+- **Retention curve**: the share of viewers still watching at each moment of a piece (ch04).
+- **Reps**: repetitions; the number of pieces made and reviewed, as the source of skill (ch05).
+- **Search traffic**: views from the platform's search results for a query (ch02).
+- **Session time**: how long a viewer keeps watching on the platform after starting your piece (ch04, ch06).
+- **Safe area**: the central region of a banner or thumbnail that stays visible on every device (ch01, ch03).
+- **Pinned comment**: a comment fixed at the top, carrying one action (ch06).
+- **Owned audience**: people you can reach without a platform's permission, such as an email list (ch07).
+- **Claim (copyright)**: a match between an upload and a rights holder's file; the holder may block, monetise or track the piece (ch11).
+- **Feed (podcast)**: the public address apps read to get episodes; never change it without a redirect (ch10).
+- **Format**: a repeatable structure with fixed elements and variable content (ch09).
+- **Loudness target**: a measured level (in LKFS or LUFS) and true-peak ceiling set before encoding audio (ch10).
+- **Peak-end weighting**: people judge an experience mostly by its most intense point and its end; used as an editing heuristic (ch09).
+- **Reverse engineering (content)**: tabulating the hook, structure, length and action of about ten top pieces to find what repeats (ch09).
+- **Trailer (podcast)**: a short episode zero stating promise, audience and how to follow (ch10).
+- **Whole-channel rule**: a monetisation policy applied to the channel as a whole, not to one piece (ch11).
+- **Watch time**: total time viewers spend watching, alongside average duration and retention (ch04).

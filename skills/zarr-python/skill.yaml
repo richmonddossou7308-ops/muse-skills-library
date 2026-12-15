@@ -1,0 +1,7 @@
+name: zarr-python
+title: Zarr Python
+description: Stores and queries chunked N-D scientific arrays with Zarr-Python 3,
+  including codecs, sharding, S3/GCS storage, and NumPy/Dask/Xarray integration. Use
+  for array layout, bounded I/O, format migration, or scientific metad
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: zero-based-budget
+title: Zero Based Budget
+description: Allocate every dollar of income to a category using zero-based budgeting. General financial education only.
+category: Business et productivité
+include_in_prompt: true

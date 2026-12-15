@@ -1,0 +1,8 @@
+name: youtube-marketing
+title: youtube
+description: YouTube Marketing MCP — 21-command suite for YouTube creators. Covers
+  SEO, scripts, hooks, thumbnails, analytics, content calendar, Shorts, batch updates,
+  WordPress publishing, and plugin demo workflows. Triggers on any /youtube command
+  or YouTube-related marketing request. Always pull live data before generating recommendations.
+category: Vidéo et cinéma
+include_in_prompt: true

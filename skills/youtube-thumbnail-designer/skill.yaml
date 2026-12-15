@@ -1,0 +1,7 @@
+name: youtube-thumbnail-designer
+title: YouTube Thumbnail Designer
+description: Use when designing YouTube thumbnails as 3 variants with distinct CTR hypotheses (curiosity,
+  authority, contrarian, transformation), headline/visual hierarchy/rationale each, plus a generation
+  prompt. Not for vertical covers or title-only work.
+category: Vidéo et cinéma
+include_in_prompt: true

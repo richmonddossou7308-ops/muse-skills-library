@@ -1,0 +1,8 @@
+name: youtube-seo-audit
+title: Youtube Seo Audit
+description: Advanced full YouTube channel audit with parallel sub-skill delegation. Analyzes topical
+  authority, channel-level retention patterns, traffic- source mix, upload velocity consistency, playlist
+  session chains, and sub-skill breakdowns. Generates health score and prioritized action plan. Use when
+  user says "YouTube audit", "audit my channel", "full YouTube check", or provides a channel URL.
+category: Vidéo et cinéma
+include_in_prompt: true

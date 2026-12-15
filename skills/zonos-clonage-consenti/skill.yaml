@@ -1,0 +1,5 @@
+name: zonos-clonage-consenti
+title: "Zonos — clonage consenti"
+description: "Use when cloning your own/consented voice locally with Zyphra Zonos expressive TTS under Apache-2.0. Not for unconsented voices; verify French quality on the chosen checkpoint. Clonage uniquement de la voix propre de l'utilisateur ou avec consentement documenté de la personne — jamais d'usurpation ni de deepfake vocal de tiers."
+category: Musique et audio
+include_in_prompt: true

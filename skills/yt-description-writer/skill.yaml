@@ -1,0 +1,6 @@
+name: yt-description-writer
+title: YouTube Description Writer
+description: >-
+  Write a full YouTube description under 5,000 characters with a first-150-character hook, timestamped chapters, naturally placed keywords, links and one clear call to action, for long-form and Shorts. Use to write or rework a description. Not for titles (yt-title-optimizer) or the full short-form metadata block (shorts-metadata).
+category: Recherche et écriture
+include_in_prompt: true

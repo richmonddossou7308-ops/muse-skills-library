@@ -1,0 +1,7 @@
+name: zotpilot
+title: Zotpilot
+description: Search or organize a Zotero library through existing ZotPilot/Zotero
+  tools, or configure ZotPilot when explicitly requested. Use for library-specific
+  access; not every paper, citation or literature-writing task, and not…
+category: Recherche et écriture
+include_in_prompt: true

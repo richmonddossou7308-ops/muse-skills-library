@@ -1,0 +1,5 @@
+name: zendesk-automation
+title: "Zendesk Automation"
+description: "Automate customer support workflows with Zendesk ticket management, routing, and analytics"
+category: Marketing et vente
+include_in_prompt: true

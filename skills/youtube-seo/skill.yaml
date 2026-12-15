@@ -1,0 +1,5 @@
+name: youtube-seo
+title: "Youtube Seo"
+description: "Runs five agents that keep a YouTube channel's titles and descriptions matched to what people search for now: a Channel Reader that pulls the user's own video list and stats with their YouTube Data API key, YouTube Analytics OAuth or a p..."
+category: Vidéo et cinéma
+include_in_prompt: true

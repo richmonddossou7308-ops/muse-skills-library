@@ -1,0 +1,5 @@
+name: z-image-turbo-local
+title: "Z-Image Turbo en local (sd.cpp)"
+description: "Use when running Z-Image Turbo locally via sd.cpp/Open Generative AI, sizing its diffusion model plus Qwen3-4B encoder and FLUX VAE, or deciding if RAM/VRAM suffices. Not for Z-Image Base long runs, cloud Z-Image, or SD 1.5 prompting."
+category: Design et image
+include_in_prompt: true

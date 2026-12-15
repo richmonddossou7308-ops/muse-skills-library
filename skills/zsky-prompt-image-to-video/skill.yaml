@@ -1,0 +1,5 @@
+name: zsky-prompt-image-to-video
+title: "ZSky AI prompts image-to-video, FFLF et lip-sync : méthode brouillon"
+description: "Use when writing ZSky AI prompts for text-to-video, image-to-video, first/last frame, keyframes or lip-sync draft tests with synced audio. Not for guaranteed character consistency, long presenter scripts, client-confidential uploads, or watermark-free final delivery."
+category: Vidéo et cinéma
+include_in_prompt: true

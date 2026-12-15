@@ -1,0 +1,5 @@
+name: yt-edit
+title: YT Edit (dead-air cut list)
+description: 'Turn a raw recording transcript into a cut list: silences, filler and false starts with timecodes. Use for edit this, cut the dead air, tighten this up, shorten footage from its transcript. Not for rendering the full edit with captions/motion design (use short-editing/youtube-editing).'
+category: Motion design et animation
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: youtube-transcript
+title: YouTube Transcript
+description: "Télécharger la transcription d'une vidéo YouTube quand l'utilisateur fournit une URL ou demande les sous-titres d'une vidéo."
+category: Vidéo et cinéma
+include_in_prompt: true

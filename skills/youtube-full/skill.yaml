@@ -1,0 +1,5 @@
+name: youtube-full
+title: youtube-full
+description: Transcriptions YouTube, recherche vidéo, chaîne, playlists, suivi des nouveautés (yt-dlp, sans clé API).
+category: Vidéo et cinéma
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: youtube-skill
+title: YouTube Upload Pack
+description: 'Get a finished video found on YouTube then upload it: transcribe, find real YouTube search phrases, write 10 titles, description, chapters, tags, check fields against YouTube limits, render thumbnail options from the video frames at feed size, clean captions, upload after approval. Use for upload to YouTube, YouTube SEO/title/description/tags/chapters/thumbnail pack. Not for title/thumbnail concepts only (use yt-package/youtube-thumbnails) or channel audits.'
+category: Vidéo et cinéma
+include_in_prompt: true

@@ -1,0 +1,6 @@
+name: yt-test
+title: YouTube A/B Test Reader
+description: >-
+  Design and read a YouTube title/thumbnail A/B test properly: what to vary, the stop rule, and whether the result is a real winner or noise, using a two-proportion significance test on impressions and clicks. Use for A/B test my thumbnail, test and compare, which thumbnail won, or a pasted test result. Not for writing titles or designing thumbnails.
+category: Vidéo et cinéma
+include_in_prompt: true

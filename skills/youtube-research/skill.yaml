@@ -1,0 +1,5 @@
+name: "youtube-research"
+title: "Youtube Research"
+description: "Research YouTube topics, analyze competitor videos, deconstruct viral content, and query the YouTube Data API. Use when researching a video topic before planning, analyzing video transcripts for viral patterns, searching competitor channels, or fetching video and channel stats via the YouTube Data API v3."
+category: Vidéo et cinéma
+include_in_prompt: true

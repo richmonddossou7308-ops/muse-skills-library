@@ -1,0 +1,5 @@
+name: youtube-editing
+title: "Youtube Editing"
+description: "Edits a full YouTube video from its two rushes (the screen recording and the camera recording, as separate files) into a simple, clean, efficient 1080p edit on a white background. Silences cut from the sound itself, filler words, retakes..."
+category: Vidéo et cinéma
+include_in_prompt: true

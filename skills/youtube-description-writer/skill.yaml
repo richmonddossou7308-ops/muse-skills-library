@@ -1,0 +1,7 @@
+name: youtube-description-writer
+title: Youtube Description Writer
+description: Writes a complete YouTube video description with the first two lines
+  optimized for the search preview, followed by a structured body that serves both
+  the algorithm and the viewer.
+category: Vidéo et cinéma
+include_in_prompt: true

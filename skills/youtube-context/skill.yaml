@@ -1,0 +1,5 @@
+name: youtube-context
+title: YouTube Context
+description: 'Create or update the durable YouTube channel context: niche, audience, pillars, competitors, goals, voice, and constraints that downstream channel skills should read. Use when channel identity is undefined or drifting. Not for publishing or editing a single video.'
+category: Vidéo et cinéma
+include_in_prompt: true

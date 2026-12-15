@@ -1,0 +1,5 @@
+name: yt-research
+title: YT Research (primary source)
+description: 'Research a video from its primary source before writing: a cited brief of what the source actually says, then an independent fact check of the finished script. Use for history, mythology, scripture, science or source-based videos. Not for writing the script itself (use yt-script) or general web research.'
+category: Recherche et écriture
+include_in_prompt: true

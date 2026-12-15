@@ -1,0 +1,5 @@
+name: youtube-live
+title: YouTube Live (VidNavigator)
+description: Find YouTube broadcasts live now via VidNavigator (API key required, not connected), read viewers/chat/scheduled status, and transcribe a live as it happens. Use when asked what is live on YouTube, whether a channel is live, or what a YouTube live chat/speaker is saying. Not for recorded YouTube search (use vidnavigator-search).
+category: Vidéo et cinéma
+include_in_prompt: true

@@ -1,0 +1,8 @@
+name: youtube-seo-video
+title: Youtube Seo Video
+description: Advanced single-video SEO analysis covering retention curve diagnosis, intro hook strength,
+  APV vs niche benchmark, entity/semantic coverage, title/description/tags, chapters with Key Moments
+  schema, thumbnail, captions, audio loudness, end-screens, and engagement signals. Use when user says
+  "analyze this video", "why isn't my video ranking", or provides a single video URL.
+category: Vidéo et cinéma
+include_in_prompt: true

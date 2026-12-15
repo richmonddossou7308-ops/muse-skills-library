@@ -1,0 +1,5 @@
+name: yt-structure
+title: YT Structure (transcript to citable doc)
+description: 'Turn a YouTube video, talk, podcast or web article into a clean citable Markdown document for an LLM knowledge library/RAG: pull captions, faithful structuring, editor notes and uncertainty flags. Use for transcribe and structure this video, add this talk to the library. Not for cleaning garbled transcripts (use transcript-cleanup) or summaries.'
+category: Vidéo et cinéma
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: yt-package
+title: YT Package (title + thumbnail)
+description: Write and test a YouTube title and thumbnail text together, linted for truncation, repetition and vague words before upload. Use for title ideas, thumbnail text, low click-through, packaging. Not for generating the thumbnail image itself (use youtube-thumbnails/thumbnail-generator) or channel SEO audits (use youtube-seo).
+category: Vidéo et cinéma
+include_in_prompt: true

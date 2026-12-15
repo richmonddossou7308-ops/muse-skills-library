@@ -1,0 +1,7 @@
+name: youtube-seo-thumbnail
+title: Youtube Seo Thumbnail
+description: Advanced thumbnail CTR analysis using computer vision, face/emotion detection, CLIP-embedding
+  SERP similarity, Gestalt composition rules, and YouTube native Test & Compare planning. Use when user
+  says "thumbnail review", "improve CTR", "thumbnail design", or provides a thumbnail image/URL.
+category: Vidéo et cinéma
+include_in_prompt: true

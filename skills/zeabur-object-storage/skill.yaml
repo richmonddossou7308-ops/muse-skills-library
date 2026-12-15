@@ -1,0 +1,5 @@
+name: zeabur-object-storage
+title: Zeabur Object Storage
+description: "Use when deploying object storage (S3-compatible) to Zeabur. Use when user needs MinIO, RustFS, or S3-compatible storage. Use when user says \"object storage\", \"file storage\", \"S3\", \"MinIO\", \"RustFS\", \"upload files\", \"store files\", \"blob storage\", or \"OSS\". Also use when integrating object storage with an existing service."
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: zero-trust-security
+title: Zero Trust Security
+description: Replaces network location with verified identity as the basis for access,
+  removing implicit trust inside the perimeter via microsegmentation and continuous
+  verification. Use this whenever the user assumes "inside the VPC
+category: Développement logiciel
+include_in_prompt: true

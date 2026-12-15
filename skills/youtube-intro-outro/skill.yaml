@@ -1,0 +1,7 @@
+name: youtube-intro-outro
+title: YouTube Intro & Outro
+description: Build a 3-5s branded YouTube intro (logo sting) and an outro whose last
+  ~20s host YouTube's clickable end-screen elements, as one reusable template where
+  only the brand changes.
+category: Vidéo et cinéma
+include_in_prompt: true

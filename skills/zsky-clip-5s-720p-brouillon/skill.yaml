@@ -1,0 +1,5 @@
+name: zsky-clip-5s-720p-brouillon
+title: "ZSky AI clip 5 s 720p : cadrage vertical et QA brouillon"
+description: "Use when preparing a ZSky AI 5-second 720p draft clip, vertical framing, first/last frame or keyframes, and checking the file before regenerating clean elsewhere. Not for final watermark-free delivery, client-confidential assets, or removing the ZSky watermark."
+category: Vidéo et cinéma
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: zeabur-dockerfile
+title: Zeabur Dockerfile
+description: "Use when generating a Dockerfile for deploying a project to Zeabur. Use when the user needs help writing a Dockerfile for Node.js, Python, Go, Rust, PHP, Ruby, Java, .NET, or Elixir projects. Use when troubleshooting Dockerfile build failures on Zeabur."
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: youtube-thumbnails
+title: YouTube Thumbnails (title+thumb package)
+description: 'Build a complete YouTube title + thumbnail package from a video transcript: extract hooks, write title/thumbnail-text combos, gate for click-through, generate photorealistic thumbnails from real headshots and past thumbnails as style refs. Use for make a thumbnail, YouTube packaging, title and thumbnail ideas. Not for channel strategy audits, general image generation, or title-only linting (use yt-package).'
+category: Vidéo et cinéma
+include_in_prompt: true

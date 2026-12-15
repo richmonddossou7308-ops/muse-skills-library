@@ -1,0 +1,9 @@
+name: zapier-make-patterns
+title: Zapier Make Patterns
+description: No-code automation democratizes workflow building. Zapier and Make (formerly
+  Integromat) let non-developers automate business processes without writing code.
+  But no-code doesn't mean no-complexity - these platforms have their own patterns,
+  pitfalls, and breaking points. This skill covers when to use which platform, how
+  to build reliable automations, and when to graduate to code-based solutions. Ke
+category: Développement logiciel
+include_in_prompt: true

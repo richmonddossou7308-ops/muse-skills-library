@@ -1,0 +1,5 @@
+name: youtube-stats
+title: YouTube stats
+description: "How published videos are doing on YouTube: views, likes, comments, subscribers, watch time, retention and traffic sources, and what to learn from it."
+category: Vidéo et cinéma
+include_in_prompt: true

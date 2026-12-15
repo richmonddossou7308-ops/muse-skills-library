@@ -1,0 +1,7 @@
+name: zero-hallucination-coder
+title: Zero Hallucination Coder
+description: 'Use before high-stakes or multi-file coding (auth, databases, migrations),
+  or when asked to plan carefully and avoid invented APIs. Runs discuss, map, decompose,
+  execute and verify, checking every import and API exists. '
+category: Développement logiciel
+include_in_prompt: true

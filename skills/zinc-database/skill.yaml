@@ -1,0 +1,7 @@
+name: zinc-database
+title: Zinc Database
+description: Access ZINC (230M+ purchasable compounds). Search by ZINC ID/SMILES,
+  similarity searches, 3D-ready structures for docking, analog discovery, for virtual
+  screening and drug discovery.
+category: Développement logiciel
+include_in_prompt: true

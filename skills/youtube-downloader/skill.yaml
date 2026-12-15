@@ -1,0 +1,7 @@
+name: youtube-downloader
+title: Youtube Downloader
+description: Fetch existing YouTube transcripts/subtitles or archive spoken video
+  content as text, and download YouTube videos/audio or HLS streams (m3u8) with yt-dlp
+  and ffmpeg. Use for transcript/subtitle retrieval, text-first vide
+category: Vidéo et cinéma
+include_in_prompt: true

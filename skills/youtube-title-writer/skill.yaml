@@ -1,0 +1,7 @@
+name: youtube-title-writer
+title: Youtube Title Writer
+description: Generates 5 YouTube title options for a single video, each 60–70 characters
+  long, front-loading the hook word or primary keyword so it is visible before the
+  title is cut off in search results.
+category: Vidéo et cinéma
+include_in_prompt: true

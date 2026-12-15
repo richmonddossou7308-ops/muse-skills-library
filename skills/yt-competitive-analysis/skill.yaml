@@ -1,0 +1,5 @@
+name: yt-competitive-analysis
+title: Yt Competitive Analysis
+description: 'Find outlier videos and packaging patterns across any YouTube channels. Outlier detector, title pattern extractor.'
+category: Vidéo et cinéma
+include_in_prompt: true

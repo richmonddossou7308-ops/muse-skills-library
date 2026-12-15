@@ -1,0 +1,9 @@
+name: youtube-search
+title: Youtube Search
+description: 'Use when the user wants to find YouTube content on any topic: searching
+  for videos or channels, finding creators who cover a subject, discovering tutorials,
+  talks, or expert discussions, or looking up a channel by name or handle. Also use
+  proactively when the user wants to research a topic and YouTube is a good source.
+  Not for account management or written-source-only research.'
+category: Vidéo et cinéma
+include_in_prompt: true

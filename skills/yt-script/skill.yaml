@@ -1,0 +1,5 @@
+name: yt-script
+title: YT Script (hooks scored)
+description: 'Turn a YouTube video idea into a spoken script: five hooks scored against 21 formulas, best opening kept, narration paragraph by paragraph with on-screen visuals, checked before recording. Use for write my script, I need a hook, how should I open. Not for short-form reel scripts (use reel-script/studio-script) or researching sources first (use yt-research).'
+category: Recherche et écriture
+include_in_prompt: true

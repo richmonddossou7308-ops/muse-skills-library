@@ -1,0 +1,7 @@
+name: zero-trust
+title: Zero Trust
+description: Implement zero-trust network architecture. Configure identity-based access,
+  micro-segmentation, and continuous verification. Use when implementing modern security
+  architectures.
+category: Développement logiciel
+include_in_prompt: true

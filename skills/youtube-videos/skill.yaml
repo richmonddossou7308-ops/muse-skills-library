@@ -1,0 +1,9 @@
+name: youtube-videos
+title: Youtube Videos
+description: Download all public videos from a YouTube channel (or a playlist, single
+  video, or Short) to a local folder, named with upload date-time (YYYY-MM-DD_HH-MM-SS.mp4),
+  capped at 720p mp4. Uses yt-dlp + ffmpeg. Use when the user asks to download YouTube
+  videos, a channel's videos, a playlist, Shorts, or batch-download videos with datetime
+  filenames.
+category: Vidéo et cinéma
+include_in_prompt: true
