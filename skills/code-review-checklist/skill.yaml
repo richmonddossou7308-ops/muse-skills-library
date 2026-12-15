@@ -1,0 +1,6 @@
+name: code-review-checklist
+title: Code Review Checklist
+description: Comprehensive checklist for conducting thorough code reviews covering
+  functionality, security, performance, and maintainability
+category: Développement logiciel
+include_in_prompt: true

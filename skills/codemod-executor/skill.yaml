@@ -1,0 +1,5 @@
+name: codemod-executor
+title: "Codemod Executor - transformations AST à grande échelle"
+description: "Execute automated AST-based code transformations for large-scale refactoring and migration: framework migrations, language upgrades, API deprecations, pattern standardisation. Dry-run preview, style preservation and rollback support included."
+category: Développement logiciel
+include_in_prompt: true

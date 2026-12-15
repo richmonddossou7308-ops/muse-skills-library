@@ -1,0 +1,8 @@
+name: code-path-traced-film
+title: A film where the renderer is code too
+description: 'Make a short animated film in which everything is code the agent writes,
+  including the renderer: a path tracer in one WebGL2 shader (no Blender, no three.js,
+  no meshes, no textures), characters and props as signed distance fields, a meadow
+  of analytic curved grass blades, moon, firefly and window li'
+category: Vidéo et cinéma
+include_in_prompt: true

@@ -1,0 +1,8 @@
+name: code-improver
+title: Code Improver
+description: 'Runs an autonomous review-and-fix improvement loop over any code target
+  — a skill, plugin, module, or directory — using a reviewer the user names: any installed
+  skill or agent. Keeps a cross-round findings ledger, escalates when fixes stop converging,
+  and guards scope mechanically. Use when asked...'
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: codebase-design
+title: Codebase Design - Concevoir des modules profonds
+description: Shared vocabulary for designing deep modules, with a lot of behaviour behind a small interface, placed at a clean seam.
+category: Design et image
+include_in_prompt: true

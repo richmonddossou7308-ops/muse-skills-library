@@ -1,0 +1,5 @@
+name: code-loop
+title: Code Loop
+description: Make a seamless, perfectly looping generative video in code, from a three.js scene or a raw GLSL fragment shader, rendered frame-perfect with jittered anti-aliasing and motion blur, then checked for a visible seam, freezing and blinking. Use when asked for a "seamless loop", a "perfect loop", "generative art video", a "shader loop", "three.js animation to video", to "render a looping animation", a looping GIF from code, or any code-driven animation that has to loop without a visible cut. Use for seamless looping motion (shader/Three.js) with motion blur and numeric loop checks. Adapt to 720p, no watermark.
+category: Développement logiciel
+include_in_prompt: true

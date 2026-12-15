@@ -1,0 +1,5 @@
+name: code-review-gate
+title: Code Review Gate
+description: Resources and Execution Location
+category: Développement logiciel
+include_in_prompt: true

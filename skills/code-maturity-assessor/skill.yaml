@@ -1,0 +1,5 @@
+name: code-maturity-assessor
+title: Code Maturity Assessor
+description: Systematic code maturity assessment using Trail of Bits' 9-category framework. Analyzes codebase for arithmetic safety, auditing practices, access controls, complexity, decentralization, documentation, MEV risks, low-level code, and testing, then produces a scorecard with evidence-based ratings a...
+category: Développement logiciel
+include_in_prompt: true

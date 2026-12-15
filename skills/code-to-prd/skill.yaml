@@ -1,0 +1,7 @@
+name: code-to-prd
+title: Code To Prd
+description: Use when asked to write a PRD or product spec from an existing codebase
+  (reverse-engineer requirements, document pages, fields, routes and endpoints). Maps
+  the code with codebase_analyzer.py and scaffolds the PRD with prd_scaffolder.py.
+category: Développement logiciel
+include_in_prompt: true

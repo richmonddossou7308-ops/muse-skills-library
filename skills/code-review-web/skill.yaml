@@ -1,0 +1,5 @@
+name: code-review-web
+title: Code Review Web
+description: Review web application code for bugs, security issues, performance problems, and stack-specific anti-patterns.
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: codeception-skill
+title: Codeception Skill
+description: // tests/Acceptance/LoginCest.php
+category: Développement logiciel
+include_in_prompt: true

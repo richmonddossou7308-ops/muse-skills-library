@@ -1,0 +1,8 @@
+name: code-reviewer
+title: code-reviewer
+description: 'Use for any code review: a pull request, a diff, a commit, or a pasted
+  function, handler or file in TypeScript, JavaScript, Python, Go, Swift, Kotlin,
+  C#/.NET, Java, C, C++, Rust, Ruby, PHP or Dart/Flutter. Applies per-language rule
+  packs (security such as SQL injection and missing auth, async an...'
+category: Développement logiciel
+include_in_prompt: true

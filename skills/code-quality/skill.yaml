@@ -1,0 +1,7 @@
+name: code-quality
+title: Code Quality
+description: Fix Python lint/type-checking problems or perform a requested focused
+  maintainability refactor. Use the project’s configured tools and supported Python
+  versions; not a mandatory reconfiguration for every Python edit.
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: codebase-inspection
+title: Codebase Inspection
+description: Measure repository file/line/language composition with a defined scope,
+  using pygount when available. Use for requested codebase statistics; not executing
+  reviewed code or altering system Python to install a metric tool.
+category: Développement logiciel
+include_in_prompt: true

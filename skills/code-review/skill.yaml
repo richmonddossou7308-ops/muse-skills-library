@@ -1,0 +1,5 @@
+name: code-review
+title: Code Review - Relecture en deux axes, standards et spec
+description: Review the changes since a fixed point along two axes, Standards and Spec, in parallel sub-agents reported side by side.
+category: Développement logiciel
+include_in_prompt: true

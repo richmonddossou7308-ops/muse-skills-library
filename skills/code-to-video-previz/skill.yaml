@@ -1,0 +1,5 @@
+name: code-to-video-previz
+title: code-to-video-previz
+description: Prototype a video in code with an agent.
+category: Vidéo et cinéma
+include_in_prompt: true

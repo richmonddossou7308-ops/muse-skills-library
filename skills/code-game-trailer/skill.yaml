@@ -1,0 +1,8 @@
+name: code-game-trailer
+title: 'Code game trailer: record the game, cut it like a trailer'
+description: 'Turn a browser game or three.js / WebGL scene an agent built into a
+  cinematic trailer MP4: a virtual clock injected before the page''s scripts makes
+  every frame exact at 30 or 60 fps, a director JSON scripts each shot (key and mouse
+  inputs, game setup, trailer camera paths, slow motion, HTML titles a'
+category: Vidéo et cinéma
+include_in_prompt: true

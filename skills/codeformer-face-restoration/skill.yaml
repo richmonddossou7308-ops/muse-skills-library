@@ -1,0 +1,5 @@
+name: codeformer-face-restoration
+title: CodeFormer — restauration visage à fidélité réglable
+description: "Use when: S-Lab NTU codebook lookup transformer, poids de fidélité w entre 0 et 1, --has_aligned, colorisation/inpainting de crop, pour soi-même/fictif/consentement documenté. Not for: commercial sans autorisation, swap."
+category: Design et image
+include_in_prompt: true
