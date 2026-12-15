@@ -1,0 +1,8 @@
+name: ugc-authenticity-signals
+title: UGC Authenticity Signals
+description: The specific visual and audio cues that make generated content read as real rather than produced,
+  and how to prompt for them. Use whenever generated content looks too polished, reads as an ad, or the
+  user asks how to make AI video or images look authentic and native. Not for lo-fi degrade recipes (use
+  ad-lofi-ugc).
+category: Vidéo et cinéma
+include_in_prompt: true

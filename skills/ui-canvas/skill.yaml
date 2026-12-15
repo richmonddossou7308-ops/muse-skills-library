@@ -1,0 +1,7 @@
+name: ui-canvas
+title: Ui Canvas
+description: Preview a UI component mockup in a local browser canvas where the human
+  directly edits it (move, resize, edit text, delete, restyle), switches mobile/desktop/custom
+  viewports, tests it, chats with you, and clicks Save an
+category: Design et image
+include_in_prompt: true

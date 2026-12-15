@@ -1,0 +1,7 @@
+name: ui-designer
+title: Ui Designer
+description: 'Extract design systems from reference UI images and generate implementation-ready
+  UI design prompts. Use when users provide UI screenshots/mockups and want to create
+  consistent designs, generate design systems, or build '
+category: Design et image
+include_in_prompt: true

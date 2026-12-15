@@ -1,0 +1,7 @@
+name: trip
+title: Trip
+description: Plan a trip with day-by-day itineraries and local recommendations. Use
+  when the user plans travel, a holiday or a city visit and wants an itinerary. Do
+  not use for booking flights or hotels or for live prices.
+category: Business et productivité
+include_in_prompt: true

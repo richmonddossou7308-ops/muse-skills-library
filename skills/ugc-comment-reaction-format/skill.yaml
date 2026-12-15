@@ -1,0 +1,8 @@
+name: ugc-comment-reaction-format
+title: UGC Comment Reaction Format
+description: Turn real comments and customer questions into reply-format short-form video, the cheapest
+  reliable content engine a brand has. Use whenever the user needs a repeatable content format, wants
+  to answer objections on video, or has comments and questions they aren't using. Not for duets/stitches
+  of other videos (use ugc-duet-response-format).
+category: Vidéo et cinéma
+include_in_prompt: true

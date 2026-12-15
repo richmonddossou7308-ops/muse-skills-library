@@ -1,0 +1,5 @@
+name: tts-longform-chunking-consistency
+title: "TTS long format découpage et constance voix"
+description: "Long-form presenter TTS chunking and voice consistency: sentence segmentation, seed/voice lock, loudness-matched joins, manifest and re-render of bad chunks only. Use when script exceeds model context or 60s+ ad/course narration. Not for word-by-word slicing a finished voiceover (stutter), not changing voice/speed mid-document."
+category: Musique et audio
+include_in_prompt: true

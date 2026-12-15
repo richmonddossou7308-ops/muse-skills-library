@@ -1,0 +1,6 @@
+name: typescript-pro
+title: Typescript Pro
+description: Master TypeScript with advanced types, generics, and strict type safety.
+  Handles complex type systems, decorators, and enterprise-grade patterns.
+category: Développement logiciel
+include_in_prompt: true

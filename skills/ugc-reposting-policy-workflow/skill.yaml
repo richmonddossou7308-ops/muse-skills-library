@@ -1,0 +1,5 @@
+name: ugc-reposting-policy-workflow
+title: Ugc Reposting Policy Workflow
+description: 'Build a UGC reposting workflow: permission requests, rights and consent tracking, crediting, and takedown handling. Use when reposting customer photos or videos on brand accounts. Not for creating UGC ads.'
+category: Business et productivité
+include_in_prompt: true

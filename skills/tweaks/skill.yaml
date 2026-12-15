@@ -1,0 +1,7 @@
+name: tweaks
+title: Tweaks
+description: Wrap any HTML artifact with a side panel of live, parameterized controls
+  — accent color, type scale, density, motion, theme — that rewrite CSS custom properties
+  in real time and persist to localStorage. Lets the user exp
+category: Motion design et animation
+include_in_prompt: true

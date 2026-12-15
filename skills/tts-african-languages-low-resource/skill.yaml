@@ -1,0 +1,5 @@
+name: tts-african-languages-low-resource
+title: "TTS langues africaines faibles ressources"
+description: "African low-resource TTS routing for Fon/Yoruba/Hausa/Ewe etc. via MMS-TTS codes fon/yor/hau and documented alternatives, with native-speaker validation. Use when Benin/West-Africa language voice is requested and no commercial voice exists. Not for paid client ads using CC-BY-NC MMS output, not assuming quality from language count, not French presenter replacement."
+category: Musique et audio
+include_in_prompt: true

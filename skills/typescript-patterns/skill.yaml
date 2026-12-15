@@ -1,0 +1,7 @@
+name: typescript-patterns
+title: Typescript Patterns
+description: TypeScript patterns for strict, type-safe, maintainable code in modern
+  TypeScript and JavaScript applications. Covers strict compiler configuration, type
+  design, narrowing, discriminated unions, generics, async and error
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: tuist-analyses-build-test-bundle
+title: Tuist — analyses build/test/bundle
+description: Analyser build/test/bundle Apple/Gradle/Bazel avec Tuist, limites Linux prouvées.
+category: Développement logiciel
+include_in_prompt: true

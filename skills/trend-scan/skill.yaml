@@ -1,0 +1,5 @@
+name: trend-scan
+title: Trend Scan
+description: 'Scan a keyword or hashtag across platforms with ScrapeAtlas search and hashtag tools: retrieve one page of matching posts per platform, then summarize top posts, recurring angles and formats, and the accounts posting most. Use when the user asks what people are posting about a topic, how a hashtag is performing, trend research, social listening or topic discovery on TikTok, YouTube, Reddit, Threads, LinkedIn, Pinterest, Facebook, Tumblr or Mastodon. Not for video editing/rendering or publishing posts directly.'
+category: Vidéo et cinéma
+include_in_prompt: true

@@ -1,0 +1,6 @@
+name: typescript
+title: typescript
+description: 'TypeScript strict patterns and best practices. Trigger: When writing
+  TypeScript code - types, interfaces, generics.'
+category: Développement logiciel
+include_in_prompt: true

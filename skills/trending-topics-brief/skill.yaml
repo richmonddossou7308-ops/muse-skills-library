@@ -1,0 +1,7 @@
+name: trending-topics-brief
+title: Trending Topics Brief
+description: Produces a short editorial brief that maps the trending conversations
+  on a beat — identifying which topics are gaining public attention, why, and whether
+  any of them represent a genuine news opportunity for your outlet.
+category: Business et productivité
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: typespec-create-api-plugin
+title: Typespec Create Api Plugin
+description: 'name: typespec-create-api-plugin'
+category: Développement logiciel
+include_in_prompt: true

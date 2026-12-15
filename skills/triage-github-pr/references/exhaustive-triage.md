@@ -1,0 +1,41 @@
+# Exhaustive triage
+
+Read this only when the user explicitly asks to keep iterating until reviews are
+clean. A bare PR number, an entire queue, or a resumed bounded run does not enable it.
+The main skill still owns classification, thread dispositions, local validation,
+exact-head review, merge gates and cleanup.
+
+## Wait for reviews
+
+Each round's checkpoint watches the reviewers by **Taking the wait** in
+[In-flight signals](gh-mechanics.md#in-flight-signals), the final round included:
+until nothing is in flight on the head, at most 20 minutes per checkpoint (a cap per
+checkpoint here, not bounded mode's budget per PR); record the time used across
+rounds and resumes. A reviewer still running at the cap is a merge question (wait another
+20 minutes, merge and carry its review to the follow-up, or hold). A later user instruction to merge now and move new findings to another PR
+immediately returns to bounded delivery. Hard merge
+gates still apply.
+
+## Round budget
+
+A round is a push after the PR opened. Count it from
+[GitHub activity](gh-mechanics.md#count-rounds), including pushes before this run;
+resuming or restarting cannot reset the count.
+
+| Latest round | Fix in this PR | Merge when |
+|---|---|---|
+| 0–3 | Every LEGIT finding, MINOR included | No LEGIT finding remains |
+| 4 | BLOCKING and MAJOR with the smallest fix that adds no new mechanism; carry MINOR | No open BLOCKING or MAJOR |
+| 5 (maximum) | No further fix push | No open BLOCKING or MAJOR; carry MINOR |
+
+At round 5 or beyond, stop with open BLOCKING and MAJOR findings named as blockers;
+never make a sixth fix push. If a round-4 defect cannot be fixed without a new
+mechanism, name it as a blocker rather than carrying it or expanding the final batch.
+If no BLOCKING or MAJOR findings remain, carry the rest and merge. A carried finding
+preserves its severity and is
+replied to, resolved and listed for the follow-up owned by the main skill.
+
+Before each push, update dispositions and independently review the unpushed fixes.
+After it, watch the reviewers as above, gather changed comment surfaces
+and classify only new claims. Repeat only when this table requires another fix. When clean, return
+to step 6's exact-head merge checkpoint.

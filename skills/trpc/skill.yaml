@@ -1,0 +1,9 @@
+name: trpc
+title: Trpc
+description: tRPC v11 end-to-end type-safe APIs for TypeScript. Covers router and
+  procedure definitions, input validation with Zod, middleware and context, subscriptions,
+  error handling with TRPCError, React client hooks via @trpc/react-query, server-side
+  callers with createCallerFactory, adapter setup (standalone, Express, Fastify, Hono),
+  and testing patterns. Use when building tRPC routers or defining procedures.
+category: Développement logiciel
+include_in_prompt: true

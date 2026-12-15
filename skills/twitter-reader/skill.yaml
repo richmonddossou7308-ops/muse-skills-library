@@ -1,0 +1,7 @@
+name: twitter-reader
+title: Twitter Reader
+description: 'Fetches Twitter/X post and Article content — text, author, engagement
+  metrics and embedded media — downloading images locally and generating complete
+  Markdown with image references. Use when retrieving a tweet''s text or '
+category: Réseaux sociaux
+include_in_prompt: true

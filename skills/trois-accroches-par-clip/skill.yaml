@@ -1,0 +1,5 @@
+name: trois-accroches-par-clip
+title: "Trois accroches montées par clip (variantes d'ouverture testables)"
+description: "Monter trois variantes d'ouverture du même clip vertical (question, révélation, image choc) partageant le même corps de vidéo, nommées et prêtes à comparer en publication, au lieu d'une seule accroche écrite. Activer quand un clip doit tester son ouverture. Ne pas activer pour rédiger des accroches texte seules (hook-generator, viral-hooks) ni pour changer tout le script."
+category: Réseaux sociaux
+include_in_prompt: true

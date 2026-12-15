@@ -1,0 +1,8 @@
+name: ugc-creator-persona-design
+title: UGC Creator Persona Design
+description: Design a synthetic creator persona that suits the product and audience, and build the reference
+  set that keeps them consistent. Use whenever the user needs a UGC creator, a recurring on-camera personality,
+  a brand spokesperson character, or several creators for variant testing. Not for building the reusable
+  avatar asset itself (use ai-avatar-presenter).
+category: Design et image
+include_in_prompt: true

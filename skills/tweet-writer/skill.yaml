@@ -1,0 +1,5 @@
+name: tweet-writer
+title: "Tweet Writer"
+description: "Writes X (Twitter) posts and threads in the user's own voice, learned from 5 to 10 of their best posts, using format rules measured on real post data: numbered tutorials and copy-paste config tips beat stories, numbered lists beat arrow..."
+category: Recherche et écriture
+include_in_prompt: true

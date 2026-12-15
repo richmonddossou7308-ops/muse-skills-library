@@ -1,0 +1,6 @@
+name: triage-github-pr
+title: Triage Github Pr
+description: Review and merge a pull request with up to two fix rounds, carrying later
+  findings into a follow-up PR.
+category: Développement logiciel
+include_in_prompt: true

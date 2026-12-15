@@ -1,0 +1,5 @@
+name: twitter-automation
+title: Twitter Automation
+description: Automate Twitter/X posting, engagement and DMs via the inference.sh belt CLI.
+category: Réseaux sociaux
+include_in_prompt: true

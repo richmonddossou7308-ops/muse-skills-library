@@ -1,0 +1,6 @@
+name: ts-coder
+title: Ts Coder
+description: Implement and refactor production TypeScript/TSX, strict types, APIs,
+  and migrations.
+category: Développement logiciel
+include_in_prompt: true

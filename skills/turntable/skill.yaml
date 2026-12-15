@@ -1,0 +1,9 @@
+name: turntable
+title: Blender product turntable
+description: 360-degree Blender turntable camera orbit around a 3D product, front-facing
+  start and seamless loop, with transparent-background ProRes/WebM output. Use when
+  the user asks to rotate/orbit/showcase all angles of a product already in a Blender
+  scene via Blender MCP. Not for AI image-to-video or premium hero product films (use
+  blender-product-film).
+category: Motion design et animation
+include_in_prompt: true

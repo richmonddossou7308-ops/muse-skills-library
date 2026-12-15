@@ -1,0 +1,5 @@
+name: twilio-sms
+title: "Twilio SMS Automation"
+description: "Automate SMS communications, two-way messaging, notifications, and voice workflows with Twilio"
+category: Business et productivité
+include_in_prompt: true

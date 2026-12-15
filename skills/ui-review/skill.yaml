@@ -1,0 +1,7 @@
+name: ui-review
+title: Ui Review
+description: The render is the evidence. A description, DOM text or source code only
+  supports it. Severity, the 13 criteria and the edge cases are in references/criteria.md.
+  An installed design system's own rules come first and count
+category: Design et image
+include_in_prompt: true

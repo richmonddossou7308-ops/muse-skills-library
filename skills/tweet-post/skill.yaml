@@ -1,0 +1,15 @@
+name: tweet-post
+title: Tweet Post
+description: Write a tweet / X post about any kind of technical content — something
+  the user built (a skill, tool, CLI, project), a research paper or finding, a technical
+  insight, or a project update. Use whenever the user asks for a "tweet", "tweet-like
+  post", "X post", or to "post this on Twitter/X," in English or Arabic — even if
+  the user gives a different word/character limit. Also trigger when the user pastes
+  a SKILL.md, README, paper abstract, or technical write-up and asks to "tweet about
+  it" or "announce it on X." Do NOT use for LinkedIn posts or any longer-form social
+  post (LinkedIn has a different pacing and no hashtag/word-count contract — ask the
+  user what they want instead of reusing this skill's constraints) or for long-form
+  technical explainers (use technical-article-writer instead). This skill is specifically
+  for a single tweet-length X post, on any technical subject matter.
+category: Réseaux sociaux
+include_in_prompt: true

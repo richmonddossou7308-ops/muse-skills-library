@@ -1,0 +1,5 @@
+name: typesense
+title: Typesense
+description: 'Typesense is an open-source, typo-tolerant search engine for instant search: sub-50ms queries, filters, facets, geo search and synonyms, self-hosted or in Typesense Cloud. Use when a user wants to run Typesense with Docker, define a collection schema, index documents, search from Node.js or Python, add synonyms or pinned results, create search-only API keys, or replace Algolia or Elasticsearch for site search.'
+category: Développement logiciel
+include_in_prompt: true

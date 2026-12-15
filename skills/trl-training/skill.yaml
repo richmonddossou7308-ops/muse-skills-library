@@ -1,0 +1,7 @@
+name: trl-training
+title: Trl Training
+description: Post-train LLMs with TRL (Transformers Reinforcement Learning) — SFT,
+  DPO, GRPO, KTO, and reward-model training. Use when writing or debugging training
+  code with the TRL Python API or the trl CLI.
+category: IA et agents
+include_in_prompt: true

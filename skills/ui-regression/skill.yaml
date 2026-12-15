@@ -1,0 +1,8 @@
+name: ui-regression
+title: UI Regression
+description: Verify requested UI works from entry to outcome across changed surface and dependencies,
+  with a coverage ledger separating functional behavior, rendered quality and runtime health. Use to verify
+  UI changes, test screens/actions, run regression QA or validate a release. Not for open-ended bug hunting
+  or unrelated product audits.
+category: Design et image
+include_in_prompt: true

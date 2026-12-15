@@ -1,0 +1,7 @@
+name: ui-motion
+title: UI Motion (astudio)
+description: Interface animation for UI components and flows with CSS, WAAPI, View Transitions, or Motion;
+  defines motion systems and tokens. Use to animate a component or page transition; decides whether something
+  should animate at all first.
+category: Motion design et animation
+include_in_prompt: true

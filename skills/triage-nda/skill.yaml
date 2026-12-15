@@ -1,0 +1,5 @@
+name: triage-nda
+title: Triage Nda
+description: Rapidly triage an incoming NDA and classify it as GREEN (standard approval), YELLOW (counsel review), or RED (full legal review).
+category: Business et productivité
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: twilio-whatsapp-send-message
+title: Twilio WhatsApp Messaging
+description: WhatsApp messaging deep-dive reference. Covers the 24-hour service window rules (free-form vs template mode), sandbox setup for testing, template approval workflow, production sender requirements, and WhatsApp-specific error handling. For sending WhatsApp messages, use twilio-send-message instead. Use this skill when setting up WhatsApp for the first time or debugging WhatsApp-specific delivery behavior. Not for Meta Cloud API direct integration (use whatsapp-bot-builder) or unofficial WhatsApp automation.
+category: Réseaux sociaux
+include_in_prompt: true

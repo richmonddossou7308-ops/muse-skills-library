@@ -1,0 +1,5 @@
+name: "tutor-setup"
+title: "Tutor Setup"
+description: "Transforms knowledge sources into an Obsidian StudyVault."
+category: Éducation et formation
+include_in_prompt: true

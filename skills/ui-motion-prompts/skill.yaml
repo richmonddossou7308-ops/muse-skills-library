@@ -1,0 +1,5 @@
+name: ui-motion-prompts
+title: UI Motion Prompts - Six mouvements, un vote, un prompt copier-coller
+description: Montrer un élément d'interface animé de six façons, faire voter le public, et nommer chaque mouvement pour prompter une IA avec précision.
+category: Motion design et animation
+include_in_prompt: true

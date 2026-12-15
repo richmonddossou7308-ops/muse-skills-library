@@ -1,0 +1,7 @@
+name: ui-demo
+title: Ui Demo
+description: Record polished UI demo videos using Playwright. Use when the user asks
+  to create a demo, walkthrough, screen recording, or tutorial video of a web application.
+  Produces WebM videos with visible cursor, natural pacing, a
+category: Design et image
+include_in_prompt: true

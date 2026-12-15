@@ -1,0 +1,5 @@
+name: twitch-automation
+title: Twitch Automation
+description: "Automate Twitch tasks via Rube MCP (Composio). Always search tools first for current schemas."
+category: IA et agents
+include_in_prompt: true

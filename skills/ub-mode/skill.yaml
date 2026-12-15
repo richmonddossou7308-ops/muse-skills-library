@@ -1,0 +1,7 @@
+name: ub-mode
+title: Ub Mode
+description: Apply the reduced engineering principles when the user explicitly invokes
+  ub-mode or requests them. Use for that chosen coding workflow; not as a mandatory
+  process for every code edit.
+category: Développement logiciel
+include_in_prompt: true

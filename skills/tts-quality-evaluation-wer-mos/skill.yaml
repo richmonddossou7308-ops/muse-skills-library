@@ -1,0 +1,5 @@
+name: tts-quality-evaluation-wer-mos
+title: "Évaluation qualité TTS WER MOS intelligibilité"
+description: "Evaluate presenter TTS with intelligibility WER/CER via ASR, human MOS/MUSHRA, UTMOS/DNSMOS predictors, speaker similarity and error taxonomy. Use when comparing Kokoro/Piper/Melo/Bark/ElevenLabs takes or accepting a voice for client. Not for declaring naturalness from one metric, MOS without listeners, or WER on unnormalized numbers/names."
+category: Musique et audio
+include_in_prompt: true

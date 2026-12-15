@@ -1,0 +1,7 @@
+name: ui-design
+title: Ui Design
+description: The user's UI/UX design rules plus this repo's own UI rules, each with
+  its reason and a check. Use when building, restyling, or reviewing a page or component,
+  or when the user states a UI preference to record as a rule.
+category: Design et image
+include_in_prompt: true

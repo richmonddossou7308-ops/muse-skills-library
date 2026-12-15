@@ -1,0 +1,8 @@
+name: ugc-legal-likeness-rights
+title: UGC Legal Likeness & Voice Rights
+description: Handle likeness, voice, publicity and usage rights when generating people or reusing creator
+  content. Use whenever the user generates a person for commercial use, wants to recreate a real person,
+  licenses creator footage, or asks whether they can use someone in an ad. Not for disclosure labelling
+  rules (use ugc-disclosure-compliance).
+category: Business et productivité
+include_in_prompt: true

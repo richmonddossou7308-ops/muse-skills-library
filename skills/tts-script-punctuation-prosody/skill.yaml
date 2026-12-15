@@ -1,0 +1,5 @@
+name: tts-script-punctuation-prosody
+title: "Ponctuation et prosodie script TTS présentateur"
+description: "Write presenter scripts so TTS sounds human: punctuation, breath groups, emphasis, numbers, liaison-friendly French phrasing, pause budgeting. Use when voice is robotic/flat/rushed despite good engine, before changing model. Not for SSML syntax per se, human talent direction, or slicing voice word-by-word to force sync."
+category: Musique et audio
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: turborepo-caching
+title: Turborepo Caching
+description: Configure Turborepo for efficient monorepo builds with local and remote caching. Use when setting up Turborepo, optimizing build pipelines, or implementing distributed caching.
+category: Développement logiciel
+include_in_prompt: true

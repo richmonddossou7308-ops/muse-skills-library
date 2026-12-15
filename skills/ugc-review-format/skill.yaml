@@ -1,0 +1,7 @@
+name: ugc-review-format
+title: UGC Review Format
+description: Produce honest-review-format video — the comparison, the criteria, the caveat — without fabricating
+  a reviewer's experience. Use whenever the user wants review-style creative, "I tried X" content, product
+  comparison video, or verdict-driven short-form. Not for fabricated customer testimonials (use ugc-testimonial-video).
+category: Vidéo et cinéma
+include_in_prompt: true

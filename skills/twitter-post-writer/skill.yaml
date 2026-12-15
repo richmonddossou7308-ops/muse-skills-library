@@ -1,0 +1,7 @@
+name: twitter-post-writer
+title: Twitter Post Writer
+description: Writes a single, publication-ready post for X/Twitter — 280 characters
+  maximum — in a clear journalistic voice that reports or contextualises a story without
+  hollow engagement hooks.
+category: Réseaux sociaux
+include_in_prompt: true

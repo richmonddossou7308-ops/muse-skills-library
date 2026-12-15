@@ -1,0 +1,6 @@
+name: ui-skills-root
+title: Ui Skills Root
+description: Use before UI-related work to select the smallest useful UI Skills context
+  through the ui-skills CLI.
+category: Design et image
+include_in_prompt: true

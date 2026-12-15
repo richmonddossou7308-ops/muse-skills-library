@@ -1,0 +1,7 @@
+name: ui-animation
+title: Ui Animation
+description: Implement, review, and measure UI motion. Reconstruct easing, springs
+  and gestures from a recording using bundled frame extraction, tracking and curve-fitting
+  tools when available.
+category: Motion design et animation
+include_in_prompt: true

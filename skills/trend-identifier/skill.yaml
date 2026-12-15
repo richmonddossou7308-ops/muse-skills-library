@@ -1,0 +1,6 @@
+name: trend-identifier
+title: Trend Identifier
+description: Reads a set of data points or a described data series and identifies
+  the meaningful trends within it, expressed in plain, publication-ready language.
+category: Recherche et écriture
+include_in_prompt: true

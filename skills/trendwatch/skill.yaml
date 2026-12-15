@@ -1,0 +1,5 @@
+name: "trendwatch"
+title: "Trendwatch"
+description: "Reverse-engineer viral organic TikTok/Instagram content from competitor accounts and generate adapted hook ideas for the user's app. Trigger when the user asks about trendwatching, viral content analysis, hook ideation for organic TikTok/Reels growth, \"what's working on TikTok for {category}\", or wants to analyze a competitor's content strategy. Self-bootstrapping — on first run asks 5 discovery questions and creates state files next to itself; on subsequent runs reads existing state and skips bootstrap."
+category: Vidéo et cinéma
+include_in_prompt: true

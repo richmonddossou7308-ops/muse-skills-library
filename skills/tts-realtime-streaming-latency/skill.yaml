@@ -1,0 +1,5 @@
+name: tts-realtime-streaming-latency
+title: "TTS temps réel streaming basse latence"
+description: "Design low-latency streaming TTS presenter/agent: time-to-first-audio, chunking by clause, RTF, buffering, barge-in. Use when voice must answer live or preview instantly, choosing Piper/Melo CPU vs Orpheus/CSM GPU streaming. Not for offline ad rendering where quality/consistency beat latency, not quoting vendor ms without measuring own hardware."
+category: Musique et audio
+include_in_prompt: true

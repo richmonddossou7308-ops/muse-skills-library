@@ -1,0 +1,5 @@
+name: trino-presto-federated-query
+title: Trino Presto Federated Query
+description: "Guides agents through Trino and Presto federated query design. Use when querying across heterogeneous systems, planning semantic consistency, or managing performance and governance in federated analytics. Not when all data lives in a single system or a materialized serving layer would be simpler."
+category: Développement logiciel
+include_in_prompt: true

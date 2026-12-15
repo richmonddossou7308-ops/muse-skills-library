@@ -1,0 +1,6 @@
+name: ui-design-system
+title: UI Design System
+description: 'Use when building a design system: tokens, component docs, responsive
+  scales or developer handoff. Generates tokens with design_token_generator.py.'
+category: Design et image
+include_in_prompt: true

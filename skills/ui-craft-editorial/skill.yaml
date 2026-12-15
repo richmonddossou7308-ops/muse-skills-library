@@ -1,0 +1,8 @@
+name: ui-craft-editorial
+title: ui-craft-editorial
+description: 'Editorial / magazine / long-form / Medium / Substack / content-heavy
+  UIs. Locked knobs: CRAFT=9, MOTION=4, DENSITY=3. Serif display + humanist body,
+  wide reading column, drop caps, OpenType. Trigger on: editorial, magazine, long-form,
+  blog, Medium-like, Substack-like.'
+category: Design et image
+include_in_prompt: true

@@ -1,0 +1,9 @@
+name: ui-ios
+title: Ui Ios
+description: Generate slop-free SwiftUI UI for iOS 17+ (iPhone and iPad). Use whenever the user asks to
+  build, design, scaffold, restyle, or improve a SwiftUI screen, View, sheet, NavigationStack, tab, or
+  any iOS interface. Greenfield mobile coverage — does not replace any existing skill. Two phases — tokens
+  first (with approval gate), then UI — both gated by a self-audit checklist that the model MUST run before
+  claiming done.
+category: Design et image
+include_in_prompt: true

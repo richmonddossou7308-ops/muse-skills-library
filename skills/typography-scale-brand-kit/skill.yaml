@@ -1,0 +1,8 @@
+name: typography-scale-brand-kit
+title: Typographie — échelle et règles du kit
+description: 'Use when defining a brand type system: display/body/price fonts, fluid size scale with clamp(),
+  weights, line-height, and rules for French accents, prices and phone numbers across site, app and posters.
+  Not for choosing a logo lettering (use logo-design), not for long-form editorial layout (use documents
+  skill), not for font licensing advice beyond checking the licence.'
+category: Design et image
+include_in_prompt: true

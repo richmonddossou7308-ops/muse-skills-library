@@ -1,0 +1,8 @@
+name: ugc-ad-production
+title: UGC Ad Production
+description: Provider-independent workflow for producing UGC-style paid and social ads, creator testimonials,
+  product demos, hooks, before/after concepts, app walkthroughs, TikTok/Reels/Shorts variants, synthetic-persona
+  or avatar UGC, ad-policy checks, disclosure planning, rights/consent review, delivery specs, and QA.
+  Not for organic creator sourcing/outreach (use creator-ugc-marketing).
+category: Marketing et vente
+include_in_prompt: true

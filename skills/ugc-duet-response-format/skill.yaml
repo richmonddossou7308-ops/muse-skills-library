@@ -1,0 +1,7 @@
+name: ugc-duet-response-format
+title: UGC Duet & Response Format
+description: Produce duet, stitch and split-screen response video, and understand what you may legally
+  react to. Use whenever the user wants duet or stitch content, split-screen reactions, myth-busting responses,
+  or wants to react to someone else's video. Not for replying to your own comments (use ugc-comment-reaction-format).
+category: Vidéo et cinéma
+include_in_prompt: true

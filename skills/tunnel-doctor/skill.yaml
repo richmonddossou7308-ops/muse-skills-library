@@ -1,0 +1,7 @@
+name: tunnel-doctor
+title: Tunnel Doctor
+description: MUST be used first for tunnel / proxy-path connectivity failures or slow
+  throughput (网络故障 / 连不上 / 代理或隧道下超时). Diagnoses Tailscale, proxy, TUN, DNS and SSH-tunnel
+  problems on macOS and Windows/WSL, e.g. Tailscale ping work
+category: Développement logiciel
+include_in_prompt: true

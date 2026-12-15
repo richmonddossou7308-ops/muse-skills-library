@@ -1,0 +1,7 @@
+name: two-way-brief-writer
+title: Two Way Brief Writer
+description: Writes a briefing document for a live radio two-way — covering the story
+  context, likely presenter questions, suggested answer frameworks, and key facts
+  for the reporter or expert in the studio or on the line.
+category: Recherche et écriture
+include_in_prompt: true

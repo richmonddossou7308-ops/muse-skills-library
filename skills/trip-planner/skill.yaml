@@ -1,0 +1,11 @@
+name: trip-planner
+title: Trip Planner
+description: Builds realistic, day-by-day travel itineraries that balance logistics, budget, pacing, and
+  local highlights, with hour-level day plans, transit links, cost estimates, and contingency buffers.
+  Use this skill when a user asks to "plan a trip", "build an itinerary", "plan X days in <city/country>",
+  "what should I do in <destination>", "make a travel schedule", "plan a road trip / honeymoon / family
+  vacation", or wants help sequencing activities, allocating a travel budget, or pacing days to avoid
+  burnout. Use when building a realistic day-by-day itinerary with hour-level plans, transit, cost estimates
+  and contingency buffers. Not for live…
+category: Business et productivité
+include_in_prompt: true

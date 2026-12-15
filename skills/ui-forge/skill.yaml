@@ -1,0 +1,8 @@
+name: ui-forge
+title: UI Forge
+description: 'Forge production UI from a Figma design or text/brand brief through five gated stages: Discover,
+  Tokenize, Compose, Animate and Polish. Use when building a landing page, dashboard, mobile UI or component
+  library from scratch or converting Figma to code with design-system consistency. Not for a small local
+  style fix or backend work.'
+category: Design et image
+include_in_prompt: true

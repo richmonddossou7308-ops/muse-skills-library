@@ -1,0 +1,7 @@
+name: troubleshooting-dbt-job-errors
+title: Troubleshooting Dbt Job Errors
+description: Diagnoses dbt Cloud/platform job failures by analyzing run logs, querying
+  the Admin API, reviewing git history, and investigating data issues. Use when a
+  dbt Cloud/platform job fails and you need to diagnose the root cau
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: ui-micro
+title: UI Micro-Interactions
+description: Micro-interaction animations for UI feedback including button states, form validation, toggles,
+  tooltips, and haptic-feel effects. Use when adding polish to interactive elements, providing user feedback,
+  or creating delightful UI details.
+category: Design et image
+include_in_prompt: true

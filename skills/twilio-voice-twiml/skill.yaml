@@ -1,0 +1,5 @@
+name: twilio-voice-twiml
+title: Twilio Voice TwiML
+description: Build voice call logic using TwiML (Twilio Markup Language). Covers the core verbs (Say, Play, Gather, Dial, Record, Conference), generating TwiML with Python and Node.js SDKs, and a complete inbound call IVR example. Use this skill to define call behavior for inbound or outbound calls. Not for SMS-only workflows (use twilio-sms).
+category: Musique et audio
+include_in_prompt: true

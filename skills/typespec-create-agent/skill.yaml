@@ -1,0 +1,5 @@
+name: typespec-create-agent
+title: Typespec Create Agent
+description: 'name: typespec-create-agent'
+category: IA et agents
+include_in_prompt: true

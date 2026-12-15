@@ -1,0 +1,7 @@
+name: typescript-advanced
+title: Typescript Advanced
+description: Advanced TypeScript patterns including generics, conditional types, mapped
+  types, template literals, and type guards. Use when working on this backend/API/database/language
+  area; do not use for unrelated frontend, DevOps, or testing-only tasks.
+category: Développement logiciel
+include_in_prompt: true
