@@ -1,0 +1,5 @@
+name: universal-examprep-skill
+title: Universal Exam Prep Skill
+description: "Coach de révision d'examen : enseigner problème par problème à partir des propres cours de l'étudiant, avec variantes, correction ligne par ligne, suivi des erreurs et planning jusqu'à l'examen."
+category: Business et productivité
+include_in_prompt: true

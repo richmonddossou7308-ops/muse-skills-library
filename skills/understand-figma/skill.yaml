@@ -1,0 +1,6 @@
+name: understand-figma
+title: Understand Figma
+description: Analyze a Figma file via the Figma REST API and generate an interactive
+  design knowledge graph.
+category: Design et image
+include_in_prompt: true

@@ -1,0 +1,6 @@
+name: understand-domain
+title: Understand Domain
+description: Extract business domain knowledge from a codebase and generate an interactive
+  domain flow graph.
+category: Développement logiciel
+include_in_prompt: true

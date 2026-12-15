@@ -1,0 +1,7 @@
+name: unocss
+title: Unocss
+description: UnoCSS instant atomic CSS engine, superset of Tailwind CSS. Use when
+  configuring UnoCSS, writing utility rules, shortcuts, or working with presets like
+  Wind, Icons, Attributify.
+category: Design et image
+include_in_prompt: true

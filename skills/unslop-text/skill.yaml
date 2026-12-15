@@ -1,0 +1,7 @@
+name: unslop-text
+title: Unslop Text
+description: 'Rewrites padded, stock or stiff text so it reads plain and natural,
+  then checks the result: a changed number, code block, link or placeholder fails,
+  and a lost name, negation, hedge or condition warns. Works on English t'
+category: Développement logiciel
+include_in_prompt: true

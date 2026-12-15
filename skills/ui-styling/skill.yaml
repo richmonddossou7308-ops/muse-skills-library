@@ -1,0 +1,7 @@
+name: ui-styling
+title: Ui Styling
+description: Create beautiful, accessible user interfaces with shadcn/ui components
+  (built on Radix UI + Tailwind), Tailwind CSS utility-first styling, and canvas-based
+  visual designs.
+category: Design et image
+include_in_prompt: true

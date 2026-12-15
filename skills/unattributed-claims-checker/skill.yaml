@@ -1,0 +1,7 @@
+name: unattributed-claims-checker
+title: Unattributed Claims Checker
+description: Reads a draft article or script and flags every assertion of fact that
+  lacks a named source, adding an inline `[NEEDS SOURCE]` marker so editors can see
+  exactly where attribution is missing.
+category: Recherche et écriture
+include_in_prompt: true

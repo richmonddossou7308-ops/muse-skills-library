@@ -1,0 +1,5 @@
+name: understand-chat
+title: Understand Chat
+description: Ask questions about a codebase or understand code using a knowledge graph.
+category: Développement logiciel
+include_in_prompt: true

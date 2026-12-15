@@ -1,0 +1,5 @@
+name: understand-onboard
+title: Understand Onboard
+description: Generate an onboarding guide for new team members joining a project.
+category: Business et productivité
+include_in_prompt: true

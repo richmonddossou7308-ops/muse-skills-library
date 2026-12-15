@@ -1,0 +1,6 @@
+name: understand-dashboard
+title: Understand Dashboard
+description: Launch the interactive web dashboard to visualize a codebase knowledge
+  graph.
+category: Données et analyse
+include_in_prompt: true

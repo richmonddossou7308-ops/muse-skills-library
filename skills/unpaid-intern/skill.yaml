@@ -1,0 +1,5 @@
+name: unpaid-intern
+title: Unpaid Intern
+description: A second brain for work. It's the intern, not the boss.
+category: IA et agents
+include_in_prompt: true

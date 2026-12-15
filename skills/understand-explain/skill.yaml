@@ -1,0 +1,6 @@
+name: understand-explain
+title: Understand Explain
+description: Deep-dive explanation of a specific file, function, or module in the
+  codebase.
+category: Développement logiciel
+include_in_prompt: true

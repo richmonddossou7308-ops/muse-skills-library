@@ -1,0 +1,7 @@
+name: universal-scraping-architect
+title: Universal Scraping Architect
+description: Build a scraper or extractor for sites, PDFs or paginated APIs and validate
+  the fields (Firecrawl or local Python). Load whenever the user wants data pulled
+  from pages, files or an API, or a scraper broke.
+category: Développement logiciel
+include_in_prompt: true

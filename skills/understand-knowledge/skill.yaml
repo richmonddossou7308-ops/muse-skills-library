@@ -1,0 +1,6 @@
+name: understand-knowledge
+title: Understand Knowledge
+description: Analyze an LLM wiki knowledge base and generate an interactive knowledge
+  graph with entity extraction and topic clustering.
+category: Recherche et écriture
+include_in_prompt: true

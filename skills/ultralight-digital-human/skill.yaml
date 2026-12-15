@@ -1,0 +1,5 @@
+name: ultralight-digital-human
+title: Ultralight Digital Human — entraînement par personne, inférence légère
+description: Use when training a tiny per-person talking-head model from 3-5 minutes of consented video for lightweight/mobile inference. Not for instant photo animation, no-GPU training, or clear commercial licensing.
+category: Motion design et animation
+include_in_prompt: true

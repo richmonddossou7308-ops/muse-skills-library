@@ -1,0 +1,5 @@
+name: unity-webgl-build-optimization
+title: "Unity WebGL Build Optimization"
+description: "Use when preparing a Unity game for WebGL: build size, compression, memory, input, mobile browser limits and honest licence costs. Not for native Unity builds or Godot projects."
+category: Développement logiciel
+include_in_prompt: true

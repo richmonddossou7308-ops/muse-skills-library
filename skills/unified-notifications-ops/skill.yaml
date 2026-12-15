@@ -1,0 +1,7 @@
+name: unified-notifications-ops
+title: Unified Notifications Ops
+description: Operate notifications as one ECC-native workflow across GitHub, Linear,
+  desktop alerts, hooks, and connected communication surfaces. Use when the real problem
+  is alert routing, deduplication, escalation, or inbox collapse.
+category: Développement logiciel
+include_in_prompt: true

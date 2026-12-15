@@ -1,0 +1,8 @@
+name: ui-ux-research
+title: UI/UX Reference Research
+description: Research and adapt UI/UX references for new screens, multi-step flows, substantial redesigns
+  or an explicitly requested style change, preserving the project's visual identity and producing decisions
+  for the screen brief. Use before designing unfamiliar patterns. Not for local visual fixes, which use
+  existing conventions without external research.
+category: Design et image
+include_in_prompt: true

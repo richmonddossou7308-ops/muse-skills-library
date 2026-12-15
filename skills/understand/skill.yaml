@@ -1,0 +1,6 @@
+name: understand
+title: Understand
+description: Analyze a codebase to produce an interactive knowledge graph for understanding
+  architecture, components, and relationships.
+category: Développement logiciel
+include_in_prompt: true
