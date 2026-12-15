@@ -1,0 +1,7 @@
+name: ghost-editor
+title: ghost-editor — talking-head to reel
+description: 'Open-source AI video editor for Claude Code: turns a raw talking-head
+  phone recording into a finished vertical 1080x1920 reel with best-take selection,
+  pause trimming, word-timed captions, motion scenes, sound effects and checked B-roll.'
+category: Motion design et animation
+include_in_prompt: true

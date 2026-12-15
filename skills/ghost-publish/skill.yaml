@@ -1,0 +1,10 @@
+name: ghost-publish
+title: Ghost Publish
+description: 'Publish, update, schedule and verify Ghost blog posts from a markdown
+  file with the official `ghst` CLI: push a draft, update a post, schedule it, set
+  tags, slug, excerpt or feature image, and check that what Ghost holds matches the
+  source. Also for a Ghost upload gone wrong: front matter showing in the post, a
+  stale draft, missing tags, a post that reads differently on the site. Not for writing
+  the prose (clear-and-human).'
+category: Design et image
+include_in_prompt: true

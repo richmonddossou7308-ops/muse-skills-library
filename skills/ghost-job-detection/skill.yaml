@@ -1,0 +1,5 @@
+name: ghost-job-detection
+title: Ghost Job Detection
+description: Auto-activates ghost-job red-flag detection on job postings, ATS pipeline indicators, and pay-transparency gaps
+category: Business et productivité
+include_in_prompt: true

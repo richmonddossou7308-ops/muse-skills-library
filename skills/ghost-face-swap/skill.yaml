@@ -1,0 +1,6 @@
+name: ghost-face-swap
+title: GHOST one-shot (ai-forever)
+description: >-
+  Use when: un swap one-shot image/vidéo sous licence permissive, ou les modèles ghost_1/2/3_256 dans FaceFusion pour un cadre commercial. Not for: attendre une maintenance active du dépôt d'origine: code ancien, préférer l'intégration FaceFusion. Consentement obligatoire: uniquement soi-même, personnages fictifs/IA, ou personnes avec consentement documenté; rejeter usurpation, contournement de détection et suppression de filigrane d'autrui.
+category: Vidéo et cinéma
+include_in_prompt: true
