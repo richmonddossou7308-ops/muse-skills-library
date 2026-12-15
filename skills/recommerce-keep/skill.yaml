@@ -1,0 +1,9 @@
+name: recommerce-keep
+title: Recommerce Keep
+description: Compare keeping, repairing, or upgrading an owned item with a new or
+  pre-owned replacement. Use when deciding whether an existing item still meets the
+  owner's needs or whether a repair is worthwhile. Produces a conditional recommendation
+  grounded in costs, suitability, and uncertainty; does not diagnose faults or arrange
+  repairs or purchases.
+category: Marketing et vente
+include_in_prompt: true

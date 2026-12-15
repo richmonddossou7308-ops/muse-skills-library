@@ -1,0 +1,7 @@
+name: redis-add-intent-router
+title: Redis Add Intent Router
+description: Replace an existing agent's hand-written routing (keyword if/else chains,
+  regex, or an LLM call that only picks a route) with a Redis Iris Intent Router through
+  redis-iris, so a message maps to a defined intent and its d
+category: IA et agents
+include_in_prompt: true

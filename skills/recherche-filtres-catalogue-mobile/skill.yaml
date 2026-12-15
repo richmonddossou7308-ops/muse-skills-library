@@ -1,0 +1,5 @@
+name: recherche-filtres-catalogue-mobile
+title: "Recherche et filtres catalogue mobile (petit catalogue FCFA)"
+description: "Ajouter recherche et filtres utiles à un catalogue boutique mobile sans usine à gaz. Use when: « on ne trouve rien dans le catalogue », filtres prix/catégorie, recherche produit boutique. Not for: moteur de recherche d'entreprise (elasticsearch-search-relevance), SEO (seo-page-produit-contenu-francophone), catalogue de moins de 12 produits (inutile)."
+category: Marketing et vente
+include_in_prompt: true

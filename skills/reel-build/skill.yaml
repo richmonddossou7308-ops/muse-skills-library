@@ -1,0 +1,9 @@
+name: reel-build
+title: Reel Build
+description: Build, board, check and render a reel in ravyn, the editor in studio/. Use when the user
+  says build reel N, edit my reel, make the board, show me the frames, apply my notes, fix the intro,
+  change the style, add sounds, check it, render it, make a test render, or the reel looks generic or
+  unfinished. Covers ingesting the recorded take, choosing a style from styles/ (default window, the facecam
+  styl
+category: Vidéo et cinéma
+include_in_prompt: true

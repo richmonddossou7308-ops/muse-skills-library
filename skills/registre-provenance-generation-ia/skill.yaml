@@ -1,0 +1,5 @@
+name: registre-provenance-generation-ia
+title: "Registre de provenance des générations IA livrées"
+description: "Use when delivering AI-generated visuals to a client or platform and recording provenance: model, service, licence, disclosure and source assets. Not for platform AI-label wording or C2PA signing mechanics."
+category: Vidéo et cinéma
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: regie-pipeline-episodes-fichiers-etats
+title: "Régie pipeline d'épisodes, fichiers et états"
+description: "Activer pour organiser la production d'épisodes en dossiers et états suivis : idée, script, voix, clips, montage, validation, publié. Ne pas activer pour un tableau de bord commercial ni pour publier directement. Voisines : tableau-bord-production-2-posts-jour, journal-production-reprise-sans-refaire, short-form-pipeline."
+category: Business et productivité
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: reenactment-consent-qc
+title: Reenactment Consent and QC Checklist
+description: Consent, provenance and quality-control checklist before publishing any face reenactment or talking portrait. Uniquement soi-même, personnages fictifs/IA, ou consentement documenté de la personne; jamais usurpation, contournement de détection, ni suppression de filigrane. Use before generating or publishing reanimated faces. Not for evading detection, impersonation, or removing watermarks.
+category: Design et image
+include_in_prompt: true

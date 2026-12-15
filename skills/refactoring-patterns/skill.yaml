@@ -1,0 +1,7 @@
+name: refactoring-patterns
+title: Refactoring Patterns
+description: Apply named refactoring transformations to improve code structure without
+  changing behavior. Use when the user mentions "refactor this", "code smells", "extract
+  method", "replace conditional", "technical debt", "move met
+category: Développement logiciel
+include_in_prompt: true

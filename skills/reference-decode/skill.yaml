@@ -1,0 +1,7 @@
+name: reference-decode
+title: Reference Decode — benchmark openings
+description: 'Decode benchmark videos, frames or rough ideas into reusable opening structure: hook essence,
+  viewer question, visual grammar and drift boundaries. Use when a reference exists. Not for copying a
+  creator''s exact hook or footage.'
+category: Vidéo et cinéma
+include_in_prompt: true

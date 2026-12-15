@@ -1,0 +1,14 @@
+name: reel-discovery
+title: Reel Discovery
+description: Find highly-ranking PUBLIC short videos/reels by TOPIC (keyword/hashtag)
+  or by BUSINESS (brand name/handle) across YouTube, TikTok, Instagram and Facebook,
+  then rank them by views/engagement/velocity into one unified manifest. Free-first
+  (YouTube Data API + tikwm + Instagram web endpoints) with an optional paid Apify
+  upgrade for robust TikTok keyword search, Instagram topic search and all Facebook
+  discovery (Facebook has no free anonymous path). Optionally downloads the top N
+  MP4s ready for the video-scene-analysis -> reel-restyle pipeline. Use when the user
+  wants to discover trending/top/viral reels, research a competitor's or topic's best-performing
+  short videos, find reference reels to analyze or restyle, or "what reels are working
+  for <topic/brand> on TikTok/YouTube/Instagram/Facebook".
+category: Vidéo et cinéma
+include_in_prompt: true

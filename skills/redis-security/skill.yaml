@@ -1,0 +1,7 @@
+name: redis-security
+title: Redis Security
+description: Redis security guidance covering authentication (requirepass and ACL
+  users), TLS, ACL-based least-privilege access control, restricting network exposure
+  via bind and protected-mode, firewall rules, and disabling dangerou
+category: Développement logiciel
+include_in_prompt: true

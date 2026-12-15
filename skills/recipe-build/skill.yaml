@@ -1,0 +1,5 @@
+name: recipe-build
+title: Recipe Build
+description: Execute materialized task files in autonomous execution mode
+category: IA et agents
+include_in_prompt: true

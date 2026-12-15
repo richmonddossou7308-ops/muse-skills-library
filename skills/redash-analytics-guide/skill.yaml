@@ -1,0 +1,7 @@
+name: redash-analytics-guide
+title: Redash Analytics Guide
+description: 'Redash SQL-driven BI: queries, parameters, visualizations, dashboards, alerts and sharing/scheduling. Use when
+  building or troubleshooting a Redash dashboard, parameterized query or alert. Not for Metabase/Superset dashboards (use
+  metabase/superset).'
+category: Données et analyse
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: "related-skill"
+title: "Related Skill"
+description: "Discover and install related skills from inference.sh skill registry."
+category: IA et agents
+include_in_prompt: true

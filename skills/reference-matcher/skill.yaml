@@ -1,0 +1,9 @@
+name: reference-matcher
+title: Reference Matcher
+description: Measure the look of a reference frame or photo (tone curve, black/white points, palette,
+  per-hue saturation, split-tone tints, grain, halation) and build a LUT that moves the user's image toward
+  it, with an honest before/after similarity report. Use when the user gives a reference frame/photo and
+  wants its look matched onto their footage as a reusable LUT. Not for inventing a film-stock look from
+  scratch (film-lab). Needs numpy, Pillow, opencv-python-headless, ffmpeg; no account.
+category: Vidéo et cinéma
+include_in_prompt: true

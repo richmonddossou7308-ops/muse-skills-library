@@ -1,0 +1,7 @@
+name: redis-add-lens
+title: Redis Add Lens
+description: Add Redis Iris Lens tracing to an existing AI agent through redis-iris,
+  so every agent turn is one trace in the Lens UI with its LLM calls, tokens, tool
+  calls, memory and document retrievals, and which of them entered th
+category: IA et agents
+include_in_prompt: true

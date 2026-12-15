@@ -1,0 +1,8 @@
+name: recipe
+title: Recipe
+description: Save, organize and search recipes from URLs, pasted text or dictation,
+  with structured ingredients and steps. Use when the user says save recipe, add recipe,
+  or asks to find a saved recipe by ingredient or cuisine. Do not use for inventing
+  a new meal plan.
+category: Marketing et vente
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: release-readiness
+title: Release Readiness
+description: 'Check a release is safe to ship: tests, rollout, monitoring, rollback,
+  support. Use when a build is about to go out and you need to know what could hurt,
+  and how you''d undo it.'
+category: Développement logiciel
+include_in_prompt: true

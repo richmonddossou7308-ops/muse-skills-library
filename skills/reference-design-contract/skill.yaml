@@ -1,0 +1,7 @@
+name: reference-design-contract
+title: Reference Design Contract
+description: Turn vague taste, screenshots, URLs, product notes, or "make it feel
+  like this" references into a grounded DESIGN.md plus an implementation handoff.
+  Use it before prototypes, decks, redesigns, or image remix work when th
+category: Design et image
+include_in_prompt: true

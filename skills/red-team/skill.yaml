@@ -1,0 +1,7 @@
+name: red-team
+title: Red Team
+description: 'Use when planning or running an authorized red team engagement or attack
+  path analysis. Plans the kill chain with engagement_planner.py: MITRE ATT&CK techniques,
+  choke points, OPSEC risk and crown jewels.'
+category: Business et productivité
+include_in_prompt: true

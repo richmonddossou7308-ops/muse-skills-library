@@ -1,0 +1,5 @@
+name: registre-consentement-voix-sponsor
+title: "Registre de consentement voix et sponsor"
+description: "Activer pour tenir la trace écrite des consentements de voix, d'image et d'usage sponsorisé : qui a accordé quoi, pour quel périmètre et jusqu'à quand. Ne pas activer pour rédiger un contrat juridique complet ni pour cloner une voix. Voisines : voice-preservation-cloning-consent-licenses, passage-sponsorise-voix-consentie-divulgation, cosyvoice-clonage-consenti."
+category: Business et productivité
+include_in_prompt: true

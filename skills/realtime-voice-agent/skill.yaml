@@ -1,0 +1,5 @@
+name: realtime-voice-agent
+title: Realtime Voice Agent (Pipecat / LiveKit)
+description: Build a low-latency speech-to-speech conversational voice agent with barge-in, natural turn-taking and mid-call tool calls. Use when asked for a voice agent, voice bot, phone agent, Pipecat, LiveKit Agents or OpenAI Realtime. Not for one-shot text-to-speech voiceover files or batch transcription of recordings.
+category: Musique et audio
+include_in_prompt: true

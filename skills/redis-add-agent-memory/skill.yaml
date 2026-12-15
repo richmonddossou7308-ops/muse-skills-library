@@ -1,0 +1,7 @@
+name: redis-add-agent-memory
+title: Redis Add Agent Memory
+description: Wire Redis Agent Memory into an existing agent with redis-iris so it
+  remembers users across sessions. Asks five questions (what to remember, what to
+  share, what never to keep, how long to keep it, whether users can be fo
+category: IA et agents
+include_in_prompt: true

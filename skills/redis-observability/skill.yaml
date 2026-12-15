@@ -1,0 +1,7 @@
+name: redis-observability
+title: Redis Observability
+description: Redis observability guidance — which metrics to monitor (memory, connections,
+  hit ratio, ops/sec, rejected connections), which built-in commands to reach for
+  during incident triage (SLOWLOG, INFO, MEMORY DOCTOR, CLIENT L
+category: Développement logiciel
+include_in_prompt: true

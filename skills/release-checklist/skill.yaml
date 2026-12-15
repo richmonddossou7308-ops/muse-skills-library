@@ -1,0 +1,5 @@
+name: release-checklist
+title: Release Checklist
+description: 'Builds a dated release plan and checklist for a single, EP or album: distribution lead times, pitching, pre-save, artwork and assets, rights and registrations, promotion and post-release. Use when the user is releasing music and asks what to do, when, or what they forgot. Not for metadata fields (music-metadata).'
+category: Musique et audio
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: recraft-image-design
+title: Recraft Image Design
+description: Build Recraft API workflows for raster graphics and native SVG artwork, routing across Recraft model generations for vectorization and canvas edits. Use when Recraft is named, when editable SVG/logo/icon output is required, or when brand-style raster generation must be integrated. Not for photorealistic video generation.
+category: Design et image
+include_in_prompt: true

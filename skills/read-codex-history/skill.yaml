@@ -1,0 +1,7 @@
+name: read-codex-history
+title: Read Codex History
+description: 'Reads, searches and exports local OpenAI Codex history without continuing
+  work: session inventory, timelines, verbatim user input, indexed search, and rollout
+  identity/fork lineage. Use when the user asks what they told '
+category: IA et agents
+include_in_prompt: true

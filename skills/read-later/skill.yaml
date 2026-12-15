@@ -1,0 +1,7 @@
+name: read-later
+title: Read Later
+description: Save articles to read later with AI-generated summaries and category
+  tags. Use when the user shares a link to save or asks what to read next. Do not
+  use for deep research synthesis.
+category: Recherche et écriture
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: recruiting-pipeline
+title: Recruiting Pipeline
+description: Track and manage recruiting pipeline stages.
+category: Vidéo et cinéma
+include_in_prompt: true

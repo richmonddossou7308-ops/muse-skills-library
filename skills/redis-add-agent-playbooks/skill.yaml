@@ -1,0 +1,7 @@
+name: redis-add-agent-playbooks
+title: Redis Add Agent Playbooks
+description: Add Redis Iris Agent Playbooks to an existing agent. Use when approved
+  answers or repeatable procedures live in prompts, document retrieval, or a semantic
+  response cache. Connect or provision a Playbook, publish FAQs and
+category: IA et agents
+include_in_prompt: true

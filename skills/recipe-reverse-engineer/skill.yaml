@@ -1,0 +1,6 @@
+name: recipe-reverse-engineer
+title: Recipe Reverse Engineer
+description: Generate PRD and Design Docs from existing codebase through discovery,
+  generation, verification, and review workflow
+category: Développement logiciel
+include_in_prompt: true

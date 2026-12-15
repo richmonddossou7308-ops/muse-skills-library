@@ -1,0 +1,7 @@
+name: redis-clustering
+title: Redis Clustering
+description: Redis Cluster and replication guidance covering hash tags for multi-key
+  operations, avoiding CROSSSLOT errors, and reading from replicas to scale read-heavy
+  workloads. Use when designing keys for a sharded Redis Cluster,
+category: Développement logiciel
+include_in_prompt: true

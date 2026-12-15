@@ -1,0 +1,8 @@
+name: relion
+title: RELION Cryo-EM
+description: 'Validates and executes RELION single-particle cryo-EM refinement and half-map postprocessing:
+  STAR optics/acquisition checks, particle-stack consistency, gold-standard half sets, soft-mask validation,
+  Fourier shell correlation and restart guidance. Use for cryo-EM refinement; not for tomography subtomogram
+  averaging without adaptation.'
+category: IA et agents
+include_in_prompt: true

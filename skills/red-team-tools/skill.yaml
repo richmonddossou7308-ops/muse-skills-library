@@ -1,0 +1,8 @@
+name: red-team-tools
+title: Red Team Tools
+description: This skill should be used when the user asks to "follow red team methodology",
+  "perform bug bounty hunting", "automate reconnaissance", "hunt for XSS vulnerabilities",
+  "enumerate subdomains", or needs security researcher techniques and tool configurations
+  from top bug bounty hunters.
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: refactor
+title: "Refactor"
+description: "Use when refactoring, cleaning up code, reducing complexity, fixing code smells, or improving code quality. Audits code for dead code, nesting, and patterns."
+category: Développement logiciel
+include_in_prompt: true

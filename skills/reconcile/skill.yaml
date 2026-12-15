@@ -1,0 +1,5 @@
+name: reconcile
+title: Reconcile
+description: Lines up two or more money files (invoices vs payments, bank or Mobile Money export vs sales export, payout report vs orders) in CSV/XLSX and reports exactly what matches and what does not, line by line. Use when asked to compare exports, find missing or duplicate payments, or prove totals agree. Not for posting entries (use bookkeeping) or editing the source files.
+category: Marketing et vente
+include_in_prompt: true

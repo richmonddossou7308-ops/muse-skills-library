@@ -1,0 +1,7 @@
+name: recherche-normes
+title: Recherche Normes Librejustice
+description: Find and quote legal texts and administrative guidance with the LibreJustice
+  MCP tools, covering French codes at any date, EU law, treaties and bilateral accords,
+  foreign codes (59 countries), collective agreements, BOFi
+category: IA et agents
+include_in_prompt: true

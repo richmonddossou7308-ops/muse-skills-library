@@ -1,0 +1,7 @@
+name: reflect
+title: Reflect
+description: Use when the user says 'step back', 'zoom out', 'are we on track' or
+  'sanity check this', or work has gone deep into details without a check on direction.
+  Reassesses direction, assumptions and bias across five dimensions.
+category: Développement logiciel
+include_in_prompt: true

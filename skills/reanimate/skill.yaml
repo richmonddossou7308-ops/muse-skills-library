@@ -1,0 +1,7 @@
+name: reanimate
+title: Reanimate
+description: Reverse-engineer a motion graphic and rebuild it as an editable HyperFrames
+  (HTML + GSAP) composition, then render it and compare the render to the original
+  frame by frame until it matches.
+category: Motion design et animation
+include_in_prompt: true

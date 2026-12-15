@@ -1,0 +1,8 @@
+name: release-management
+title: Release Management
+description: 'Run the recurring release cycle that turns merged work into a shipped,
+  communicated release: a stated release model, a version derived from the changes,
+  a release candidate and freeze, a written go/no-go gate, staged rollout with an
+  exercised rollback, a hotfix path, and the changelog and release no'
+category: Business et productivité
+include_in_prompt: true

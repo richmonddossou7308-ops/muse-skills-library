@@ -1,0 +1,7 @@
+name: redis-core
+title: Redis Core
+description: 'Core Redis modeling guidance — choose the right data structure (String,
+  Hash, List, Set, Sorted Set, JSON, Stream, Vector Set) and use consistent colon-separated
+  key names. Use when designing a Redis data model, caching '
+category: Développement logiciel
+include_in_prompt: true

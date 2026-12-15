@@ -1,0 +1,5 @@
+name: reference-study
+title: Reference Study
+description: 'Study a film someone supplies, frame by frame, to learn what makes it work: measure it, write a teardown, and propose observations or skill edits for a person to approve. Use when asked ''make one like this'', ''what makes this work?'' or to learn from a reference reel or ad. Not for copying its frames, footage, audio or copy into a deliverable.'
+category: Vidéo et cinéma
+include_in_prompt: true

@@ -1,0 +1,6 @@
+name: reel-video
+title: Reel Video
+description: 'Operate Reel Video (agent-canvas): storyboard → scenes → first/mid/last
+  frames → Grok reference_to_video, with Codex or Grok stills.'
+category: Vidéo et cinéma
+include_in_prompt: true

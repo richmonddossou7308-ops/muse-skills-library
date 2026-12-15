@@ -1,0 +1,7 @@
+name: recipe-quality-profile
+title: Recipe Quality Profile
+description: Proposes repository-specific quality policy for implementation and review
+  and, after confirmation, creates or updates docs/project-context/quality.yaml. Use
+  when asked to create or update a repository quality profile.
+category: IA et agents
+include_in_prompt: true

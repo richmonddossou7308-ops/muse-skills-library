@@ -1,0 +1,6 @@
+name: recipe-design
+title: Recipe Design
+description: Execute from codebase-scoped analysis through optional ADR decisions
+  to complete Design Doc approval
+category: Design et image
+include_in_prompt: true

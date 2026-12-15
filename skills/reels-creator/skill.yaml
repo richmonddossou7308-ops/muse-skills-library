@@ -1,0 +1,6 @@
+name: reels-creator
+title: Reels Creator
+description: Produce presenter-led Reels, Shorts or TikToks with fal media and timed
+  graphics. Requires local rendering dependencies described in the production guide.
+category: Vidéo et cinéma
+include_in_prompt: true

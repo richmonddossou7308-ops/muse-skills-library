@@ -1,0 +1,8 @@
+name: readme-polish
+title: Readme Polish
+description: 'Use when an existing README must be upgraded, audited, or made scannable:
+  polish/美化/升级/优化/打磨 README, add badges, mermaid, callouts, or collapsible sections,
+  compare against top repos in the same ecosystem, or fix a plain/ugly first screen.
+  Calibrates to the repo''s own category, rewrites the hero and'
+category: Développement logiciel
+include_in_prompt: true

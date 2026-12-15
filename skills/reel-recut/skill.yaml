@@ -1,0 +1,8 @@
+name: reel-recut
+title: Reel Recut
+description: 'Recut a raw vertical talking-head reel into a finished short-form edit: a persistent title
+  banner, word-synced karaoke captions, callout boxes for asides and comment-keyword CTAs, and tight silence-cut
+  "talking over myself" pacing — all described in ONE JSON spec and rendered deterministically. Use when
+  the user supplies a talking-head video and wants it edited, styled, or "made to match my other '
+category: Vidéo et cinéma
+include_in_prompt: true

@@ -1,0 +1,6 @@
+name: recommendation-canvas
+title: Recommendation Canvas
+description: Evaluate an AI product idea across outcomes, hypotheses, risks, and positioning.
+  Use when deciding whether an AI solution deserves investment or recommendation.
+category: Design et image
+include_in_prompt: true

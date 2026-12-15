@@ -1,0 +1,5 @@
+name: reaper-mastering
+title: Reaper Mastering
+description: Masters the mix bus in a live REAPER session — gentle corrective EQ, glue compression, and a true-peak limiter targeting a platform LUFS standard — while verifying against metering and preserving the mix's character. Use when the user asks to master, finalize, or prepare a track for Spotify/Apple/streaming or a specific loudness target. Triggers on "master this", "prepare for Spotify", "final master", "hit -14 LUFS", "/mastering".
+category: Musique et audio
+include_in_prompt: true

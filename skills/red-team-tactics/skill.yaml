@@ -1,0 +1,6 @@
+name: red-team-tactics
+title: Red Team Tactics
+description: Red team tactics principles based on MITRE ATT&CK. Attack phases, detection
+  evasion, reporting.
+category: Développement logiciel
+include_in_prompt: true

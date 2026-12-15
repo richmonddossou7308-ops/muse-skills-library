@@ -1,0 +1,7 @@
+name: redis-add-redis-iris
+title: Redis Add Redis Iris
+description: Add Redis Iris to an existing AI agent in any framework (LangGraph, LangChain,
+  OpenAI Agents SDK, Google ADK, Pydantic AI, CrewAI, or a plain loop). Use when the
+  user asks to add Iris, Redis Agent Memory, Agent Playbooks
+category: IA et agents
+include_in_prompt: true

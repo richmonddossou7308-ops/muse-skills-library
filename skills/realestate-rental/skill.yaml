@@ -1,0 +1,5 @@
+name: realestate-rental
+title: Realestate Rental
+description: Estimates rental income from comparable rentals, builds a full expense model, calculates cash flow and key investment metrics across conservative, moderate, and optimistic scenarios Educational/research only, not investment advice; US data sources, adapt locally.
+category: Recherche et écriture
+include_in_prompt: true

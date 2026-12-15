@@ -1,0 +1,7 @@
+name: reel-script
+title: Reel Script
+description: Write a locked short-form reel script, from hook to post copy. Use when the user says write a script, make a reel about X, draft a reel, script this topic, I picked a topic, rewrite the hook,
+  give me hook ideas, make the intro better, write my caption, or write the post copy for Instagram or YouTube. Runs the hook tournament, the but/therefore beat spine, the draft, the plain-English pass,
+  the banned-phrases pass, the emotion pass, an adversarial critique, then packages captions and titles. Saves the locked script to scripts/<date>-<slug>.md.
+category: Vidéo et cinéma
+include_in_prompt: true

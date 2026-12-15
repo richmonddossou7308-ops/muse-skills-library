@@ -1,0 +1,5 @@
+name: realisatrice-monteuse-sept-formats
+title: "Réalisatrice-monteuse : choisir parmi 7 formats"
+description: "Décider quel format de vidéo produire avant de monter : matrice originale de 7 formats (drame vertical en parties, pub motion design, face caméra, tutoriel écran, produit en main, avant/après, annonce événement) avec durée, ratio, rythme de coupe, place de la voix et livrables par format. Activer au cadrage d'un nouveau projet vidéo. Ne pas activer pour exécuter le montage lui-même (techniques-montage-bibliotheque-40) ni pour écrire le script (reel-script)."
+category: Vidéo et cinéma
+include_in_prompt: true

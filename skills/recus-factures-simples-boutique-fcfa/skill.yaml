@@ -1,0 +1,5 @@
+name: recus-factures-simples-boutique-fcfa
+title: "Reçus et factures simples pour boutique en FCFA"
+description: "Émettre des reçus et factures simples et traçables pour une boutique béninoise : numérotation, mentions utiles, copie conservée. Utiliser quand un client demande une preuve d'achat ou qu'un paiement à la livraison doit être tracé. Ne pas utiliser pour la facturation comptable complète (voir invoice-generator)."
+category: Business et productivité
+include_in_prompt: true

@@ -1,0 +1,10 @@
+name: readability
+title: Readability
+description: 'Find where a reader falls off a draft: weak paragraph junctions, back-references
+  with no antecedent, terms used before they are explained, plus a fresh second reader
+  for contradictions. Use when asked whether something is readable, clear, hard to
+  follow or "does this flow", for a readability check or Flesch score (reports locations,
+  never a grade level), or as the last pass before publishing a post, README or runbook.
+  AI texture and voice are clear-and-human.'
+category: Musique et audio
+include_in_prompt: true

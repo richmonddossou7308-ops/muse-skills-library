@@ -1,0 +1,6 @@
+name: recipe-review
+title: Recipe Review
+description: Reviews completed implementation for governing-source compliance, scope
+  economy, repository quality, and security, then applies user-approved corrections.
+category: Développement logiciel
+include_in_prompt: true

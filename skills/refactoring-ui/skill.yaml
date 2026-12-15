@@ -1,0 +1,7 @@
+name: refactoring-ui
+title: Refactoring Ui
+description: Audit and fix visual hierarchy, spacing, color, and depth in web UIs.
+  Use when the user mentions "my UI looks off" (or amateur/unprofessional), "fix the
+  design", "Tailwind styling", "color palette", "visual hierarchy", "
+category: Design et image
+include_in_prompt: true

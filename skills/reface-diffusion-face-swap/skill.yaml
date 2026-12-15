@@ -1,0 +1,6 @@
+name: reface-diffusion-face-swap
+title: REFace diffusion face swap (WACV 2025)
+description: >-
+  Use when: un swap image réaliste par diffusion, robuste pose/couleur/occlusion, pouvant aussi transférer cheveux et accessoires. Not for: du temps réel ou de la vidéo longue image par image sans budget calcul: diffusion = secondes par image. Consentement obligatoire: uniquement soi-même, personnages fictifs/IA, ou personnes avec consentement documenté; rejeter usurpation, contournement de détection et suppression de filigrane d'autrui.
+category: Vidéo et cinéma
+include_in_prompt: true

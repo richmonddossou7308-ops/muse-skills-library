@@ -1,0 +1,5 @@
+name: recipe-front-build
+title: Recipe Front Build
+description: Execute materialized frontend task files in autonomous execution mode
+category: Développement logiciel
+include_in_prompt: true

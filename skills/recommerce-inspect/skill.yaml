@@ -1,0 +1,8 @@
+name: recommerce-inspect
+title: Recommerce Inspect
+description: Assess a supplied new or pre-owned listing against the buyer's needs
+  and prepare a concise inspection card before purchase or collection. Use for listing-specific
+  suitability, missing essentials, cost, and inspection questions; does not perform
+  marketplace-wide discovery or transact.
+category: Marketing et vente
+include_in_prompt: true

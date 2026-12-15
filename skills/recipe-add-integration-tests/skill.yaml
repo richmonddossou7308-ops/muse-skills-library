@@ -1,0 +1,5 @@
+name: recipe-add-integration-tests
+title: Recipe Add Integration Tests
+description: Add integration/E2E tests to existing codebase using Design Docs
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,6 @@
+name: release-kit
+title: Release Kit
+description: Build the album's release kit and open it. The user then fills in the
+  DistroKid and SoundCloud forms from it, and submits them, themselves.
+category: Musique et audio
+include_in_prompt: true

@@ -1,0 +1,6 @@
+name: recipe-implement
+title: Recipe Implement
+description: Orchestrate the complete implementation lifecycle from requirements to
+  deployment
+category: Développement logiciel
+include_in_prompt: true

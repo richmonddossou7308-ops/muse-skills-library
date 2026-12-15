@@ -1,0 +1,7 @@
+name: skill-pour-interroger-judilibre-allison-fiorentino
+title: Recherche Jurisprudence Allison Fiorentino
+description: '>Ce skill donne accès à l''API de judilibre. Vous formulez votre demande
+  en français, il interroge la base Judlibre et renvoie les réponses. Attention le
+  skill ne fonctionne que si des domaines supplémentaires sont utilis'
+category: Développement logiciel
+include_in_prompt: true

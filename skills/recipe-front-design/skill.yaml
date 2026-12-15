@@ -1,0 +1,6 @@
+name: recipe-front-design
+title: Recipe Front Design
+description: Execute from repository evidence through applicable UI Spec and optional
+  ADR decisions to complete frontend Design Doc approval
+category: Design et image
+include_in_prompt: true

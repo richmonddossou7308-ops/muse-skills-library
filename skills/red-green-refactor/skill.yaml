@@ -1,0 +1,9 @@
+name: red-green-refactor
+title: Red Green Refactor
+description: 'Guides the red-green-refactor TDD workflow: write a failing test first,
+  implement the minimum code to make it pass, then refactor while keeping tests green.
+  Use when a user asks to practice TDD, write tests first, follow red-green-refactor,
+  do test-driven development, write failing tests before code, or phrases like ''make
+  the test pass'', ''test coverage'', or ''unit tests before implementation''.'
+category: Développement logiciel
+include_in_prompt: true

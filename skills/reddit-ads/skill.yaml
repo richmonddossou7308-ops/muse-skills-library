@@ -1,0 +1,6 @@
+name: reddit-ads
+title: Reddit Ads
+description: This skill tells you how to create, edit, and report on Reddit ads through
+  AdKit. It covers the steps, not the strategy.
+category: Réseaux sociaux
+include_in_prompt: true

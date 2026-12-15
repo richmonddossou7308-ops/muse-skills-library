@@ -1,0 +1,7 @@
+name: recherche-theses-allison-fiorentino
+title: Recherche Theses Allison Fiorentino
+description: Recherche, cartographie et analyse des thèses de doctorat françaises
+  via theses.fr (API ABES) et TEL (HAL). Spécialisée droit avec filtrage par sous-disciplines
+  juridiques. Ouverte sur d'autres domaines universitaires. C
+category: Développement logiciel
+include_in_prompt: true

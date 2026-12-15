@@ -1,0 +1,6 @@
+name: recipe-front-adjust
+title: Recipe Front Adjust
+description: Adjust an already-implemented UI in-session with verification against
+  the design source
+category: Design et image
+include_in_prompt: true

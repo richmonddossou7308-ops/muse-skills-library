@@ -1,0 +1,5 @@
+name: relight
+title: Image Relighting
+description: Relight a still image, changing lighting setup, color temperature, direction or mood, on RunComfy.
+category: Design et image
+include_in_prompt: true

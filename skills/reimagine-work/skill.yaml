@@ -1,0 +1,5 @@
+name: reimagine-work
+title: Reimagine Work
+description: 'Weekly Elon-algorithm pass over an agent fleet plus a shadow owner judge that stops asking the founder things already answered.'
+category: IA et agents
+include_in_prompt: true

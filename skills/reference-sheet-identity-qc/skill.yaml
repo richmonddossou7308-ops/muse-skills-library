@@ -1,0 +1,5 @@
+name: reference-sheet-identity-qc
+title: Reference Sheet Identity QC
+description: "Quality-control character identity across a series using reference sheets, trait checklists and optional face-embedding similarity with calibrated thresholds and human review. Use when approving generated shots of a recurring fictional or consented character. Not for identifying unknown real people or biometric surveillance."
+category: Vidéo et cinéma
+include_in_prompt: true

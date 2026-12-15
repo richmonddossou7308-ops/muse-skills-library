@@ -1,0 +1,5 @@
+name: reel-scorecard
+title: "Reel Scorecard"
+description: "Reads trial-reel and TikTok results at 72 hours and says which hook won each idea, which reel to graduate to the main feed (the creator taps it), which hooks to kill and which ideas to retire, using matched windows and one data source so..."
+category: Vidéo et cinéma
+include_in_prompt: true

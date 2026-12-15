@@ -1,0 +1,7 @@
+name: redis-add-context-gateway
+title: Redis Add Context Gateway
+description: Put the MCP servers an existing agent uses behind one Redis Iris Context
+  Gateway with redis-iris, so the agent connects to one MCP endpoint with one agent
+  key instead of configuring each server and its secret. Asks wheth
+category: IA et agents
+include_in_prompt: true

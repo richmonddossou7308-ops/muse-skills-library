@@ -1,0 +1,7 @@
+name: redundancy-checker
+title: Redundancy Checker
+description: Scans a draft for repeated ideas, redundant phrases, and unnecessary
+  word clusters, then delivers a flagged report and a tightened version of the text
+  without altering meaning or voice.
+category: Développement logiciel
+include_in_prompt: true

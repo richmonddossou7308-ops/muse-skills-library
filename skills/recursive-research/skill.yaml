@@ -1,0 +1,5 @@
+name: "recursive-research"
+title: "Recursive Research"
+description: "Investigación recursiva profunda con loop auto-regulado hasta nivel PhD."
+category: Recherche et écriture
+include_in_prompt: true

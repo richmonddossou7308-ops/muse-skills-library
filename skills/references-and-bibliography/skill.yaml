@@ -1,0 +1,8 @@
+name: references-and-bibliography
+title: References and Bibliography — citations propres
+description: 'Produces the reference apparatus: resolves the citation style, reconciles in-text citations
+  with the list both ways, formats APA 7/Chicago/Harvard, cleans BibTeX and verifies entries resolve to
+  real records. Use to format references, fix a bibliography, convert citation styles or check citations
+  are real. Not for finding sources (use literature-verification).'
+category: Recherche et écriture
+include_in_prompt: true

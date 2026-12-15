@@ -1,0 +1,7 @@
+name: redis-search
+title: Redis Search
+description: 'Redis Search guidance covering FT.CREATE schema design, field type selection
+  (TEXT, TAG, NUMERIC, GEO, GEOSHAPE, VECTOR, JSON path), DIALECT 2 query syntax,
+  FT.SEARCH / FT.AGGREGATE / FT.HYBRID command selection, vector '
+category: Développement logiciel
+include_in_prompt: true

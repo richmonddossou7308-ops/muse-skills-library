@@ -1,0 +1,5 @@
+name: recipe-plan
+title: Recipe Plan
+description: Create work plan from design document and obtain plan approval
+category: Design et image
+include_in_prompt: true

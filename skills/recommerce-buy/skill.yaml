@@ -1,0 +1,8 @@
+name: recommerce-buy
+title: Recommerce Buy
+description: Find and compare new and pre-owned listings against the buyer's needs,
+  complete cost, compatibility, and collection or delivery constraints. Use for item
+  searches, supplied shortlists, and rechecking options before a decision. Produces
+  an evidence-backed shortlist; does not contact sellers or transact.
+category: Marketing et vente
+include_in_prompt: true

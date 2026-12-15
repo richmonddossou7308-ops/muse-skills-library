@@ -1,0 +1,9 @@
+name: redact-pii-for-tracing
+title: Redact PII For Tracing
+description: Add LLM/agent observability to an app handling sensitive data (finance, healthcare, PII)
+  without shipping raw prompts/PII to a third-party tracing backend. Use when the user says "redact traces",
+  "PII in observability", "can we self-host tracing for compliance", "GDPR/HIPAA/SOC2 and LLM logging",
+  or is instrumenting a regulated app. Not for scrubbing PII from arbitrary user text outside tracing,
+  or general privacy/compliance program design.
+category: Développement logiciel
+include_in_prompt: true

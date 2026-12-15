@@ -1,0 +1,5 @@
+name: recipe-fullstack-build
+title: Recipe Fullstack Build
+description: Execute materialized fullstack task files with layer-aware agent routing
+category: Développement logiciel
+include_in_prompt: true

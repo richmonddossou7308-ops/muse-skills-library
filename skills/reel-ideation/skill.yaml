@@ -1,0 +1,5 @@
+name: reel-ideation
+title: "Reel Ideation"
+description: "Finds the top creators in your niche and their recent viral reels and Shorts with proof (likes, views, comments, date, link, multiple of the creator's own median) using Agent Reach and yt-dlp, turns raw voice-dictation dumps (Wispr Flow,..."
+category: Vidéo et cinéma
+include_in_prompt: true

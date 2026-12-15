@@ -1,0 +1,5 @@
+name: recipe-update-doc
+title: Recipe Update Doc
+description: Update existing design documents (Design Doc / PRD / ADR) with review
+category: Design et image
+include_in_prompt: true

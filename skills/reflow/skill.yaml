@@ -1,0 +1,8 @@
+name: reflow
+title: Reflow
+description: 'Make a web app responsive and at home on mobile: layouts on small laptops,
+  tablets and phones, overflow, touch targets, safe areas, input zoom, tap and hover
+  on a phone, Safari bar color, PWA install. Not for app shells (`armature`), motion
+  (`zoetrope`) or QA reports (`fieldtest`).'
+category: Motion design et animation
+include_in_prompt: true

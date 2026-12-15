@@ -1,0 +1,7 @@
+name: redis-semantic-cache
+title: Redis Semantic Cache
+description: Redis LangCache guidance for semantic caching of LLM responses on Redis
+  Cloud — calling search/set via the SDK or REST API, tuning the similarity threshold,
+  separating caches per task type, and filtering with custom attr
+category: IA et agents
+include_in_prompt: true

@@ -1,0 +1,15 @@
+name: reel-restyle
+title: Reel Restyle
+description: Analyze ONE avatar's reels and re-apply their style to a DIFFERENT avatar.
+  Distills a script-agnostic reel TEMPLATE from a reference avatar's existing video-scene-analysis
+  (scene/beat sequence, talking-head vs B-roll pattern, per-beat camera angle, cut/zoom
+  transitions, SFX placement, caption style and proportional pacing), then applies
+  that template to a NEW avatar given only a picture + a voice sample + a script --
+  auto-scaffolding the new avatar's camera-angle stills, cloned voice, talking profile
+  and copied caption/transition styles, and drafting a composer-ready storyboard.
+  Use when the user wants to reuse one avatar's reel style/structure (e.g. "make a
+  reel for this new person in lolo's style", "same camera angles, transitions, SFX
+  and timing but a different face/voice/script", cross-avatar style transfer, reel
+  templates).
+category: Vidéo et cinéma
+include_in_prompt: true

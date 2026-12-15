@@ -1,0 +1,8 @@
+name: regulatory-affairs-head
+title: regulatory-affairs-head
+description: 'Use for medical device market access strategy: FDA 510(k), De Novo or
+  PMA packages, CE marking under MDR, pre-sub meetings, agency deficiency responses
+  or multi-market plans. Analyzes pathways with regulatory_pathway_analyzer.py and
+  tracks submissions with regulatory_tracker.py.'
+category: Business et productivité
+include_in_prompt: true
