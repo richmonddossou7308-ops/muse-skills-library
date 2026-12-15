@@ -1,0 +1,5 @@
+name: gestion-affilies-commissions-retraits
+title: "Gestion des affiliés : commissions, retraits, suivi multi-plateformes"
+description: "Gérer un programme d'affiliation multi-plateformes (Whop/Chariow/Maketou/Gumroad/Systeme.io) : registre, commissions dues/payées, retraits, communication. Activer pour « suivre mes affiliés et leurs commissions ». Ne pas activer pour la comptabilité générale ni payer hors plateforme sans trace."
+category: Données et analyse
+include_in_prompt: true

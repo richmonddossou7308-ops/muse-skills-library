@@ -1,0 +1,5 @@
+name: fiches-boutiques-coherentes-multi-plateformes
+title: "Fiches boutiques cohérentes multi-plateformes (nom, prix, visuels)"
+description: "Maintenir la cohérence des fiches d'un même produit sur Whop/Chariow/Maketou/Gumroad/Systeme.io : nom, promesse, prix converti, visuels, FAQ. Activer pour « mes boutiques disent des prix différents », mise à jour d'offre. Ne pas activer pour la création initiale d'une fiche unique."
+category: Développement logiciel
+include_in_prompt: true

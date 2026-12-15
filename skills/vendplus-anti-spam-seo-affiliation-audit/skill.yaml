@@ -1,0 +1,5 @@
+name: vendplus-anti-spam-seo-affiliation-audit
+title: "Audit anti-spam SEO et affiliation avant publication VendPlus"
+description: "Contrôler avant publication qu'une action VendPlus (page, fiche, publication affiliée, soumission) ne relève ni du spam SEO ni du faux engagement."
+category: Marketing et vente
+include_in_prompt: true

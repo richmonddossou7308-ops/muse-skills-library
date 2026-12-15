@@ -1,0 +1,5 @@
+name: vendplus-flux-produit-universel-csv-xml
+title: "Flux produit universel VendPlus CSV/XML"
+description: "Un catalogue canonique VendPlus qui génère les flux ChatGPT CSV, Google et Microsoft Merchant Center sans divergence de prix."
+category: Données et analyse
+include_in_prompt: true

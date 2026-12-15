@@ -1,0 +1,5 @@
+name: vendplus-llms-txt-boutiques-multilingues
+title: "llms.txt multilingue pour les boutiques VendPlus"
+description: "Écrire le llms.txt du site VendPlus en sections FR et EN : produits, prix exacts, boutiques par pays et pages de référence pour les outils IA qui le lisent."
+category: IA et agents
+include_in_prompt: true

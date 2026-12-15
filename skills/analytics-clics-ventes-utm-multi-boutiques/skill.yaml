@@ -1,0 +1,5 @@
+name: analytics-clics-ventes-utm-multi-boutiques
+title: "Analytics clics → ventes UTM multi-boutiques produits digitaux"
+description: "Mesurer le parcours clics→ventes de plusieurs boutiques produits digitaux avec UTM normalisés par plateforme/pays/affilié et journal hebdomadaire. Activer pour « quel canal vend vraiment ». Ne pas activer pour générer un lien UTM isolé (utm-tracking-generator) ni l'analytics produit SaaS."
+category: Données et analyse
+include_in_prompt: true

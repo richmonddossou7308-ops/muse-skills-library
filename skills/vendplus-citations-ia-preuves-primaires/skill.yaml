@@ -1,0 +1,5 @@
+name: vendplus-citations-ia-preuves-primaires
+title: "Citations IA : preuves primaires citables pour VendPlus"
+description: "Rendre les affirmations VendPlus citables par les moteurs de réponse : chiffres sourcés, exemples datés, sommaires vérifiables et pages de référence stables."
+category: Recherche et écriture
+include_in_prompt: true

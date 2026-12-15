@@ -1,0 +1,5 @@
+name: vendplus-moteurs-alternatifs-carte-indexation
+title: "Carte d'indexation des moteurs alternatifs VendPlus"
+description: "Décider en une passe où soumettre réellement le hub VendPlus : Brave, Yandex, Mojeek, DuckDuckGo, Ecosia, Qwant, Yahoo, Startpage, Naver, Seznam, Yep."
+category: Divers
+include_in_prompt: true

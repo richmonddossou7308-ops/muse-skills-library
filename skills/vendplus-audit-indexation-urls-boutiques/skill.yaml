@@ -1,0 +1,5 @@
+name: vendplus-audit-indexation-urls-boutiques
+title: "Audit d'indexation des URLs VendPlus"
+description: "Auditer l'indexation des pages propres VendPlus : pages indexées, exclues, dupliquées ou orphelines, avec correction priorisée par page d'achat."
+category: Marketing et vente
+include_in_prompt: true

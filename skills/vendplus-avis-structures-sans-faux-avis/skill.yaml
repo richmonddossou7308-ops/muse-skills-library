@@ -1,0 +1,5 @@
+name: vendplus-avis-structures-sans-faux-avis
+title: "Avis structurés VendPlus sans faux avis"
+description: "Collecter et baliser uniquement des avis clients réels et vérifiables pour VendPlus, avec consentement, modération et affichage fidèle à la note calculée."
+category: Vidéo et cinéma
+include_in_prompt: true

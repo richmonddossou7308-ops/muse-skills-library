@@ -1,0 +1,5 @@
+name: vendplus-profil-wikidata-entite-honnete
+title: 'Wikidata : entité honnête seulement si la notoriété le permet'
+description: Évaluer une fiche Wikidata pour VendPlus/[boulangerie] selon les critères de notoriété réels, préparer des sources indépendantes, et renoncer proprement si les critères ne sont pas remplis.
+category: Données et analyse
+include_in_prompt: true

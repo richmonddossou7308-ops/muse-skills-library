@@ -1,0 +1,5 @@
+name: vendplus-llms-full-txt-catalogue
+title: "llms-full.txt : catalogue complet VendPlus pour agents IA"
+description: "Produire le llms-full.txt de VendPlus : catalogue détaillé des produits, sommaires, prix par boutique et conditions, tenu à jour depuis une source unique."
+category: IA et agents
+include_in_prompt: true

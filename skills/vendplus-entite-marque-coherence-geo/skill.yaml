@@ -1,0 +1,5 @@
+name: vendplus-entite-marque-coherence-geo
+title: "Cohérence d'entité de marque VendPlus pour le GEO"
+description: "Aligner nom, description, logo, prix phare et profils de VendPlus sur toutes les boutiques et annuaires pour que moteurs et IA reconnaissent une seule entité."
+category: Design et image
+include_in_prompt: true

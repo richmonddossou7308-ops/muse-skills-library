@@ -1,0 +1,5 @@
+name: vendplus-syndication-devto-hashnode-canonical
+title: 'Syndication dev.to/Hashnode : republier avec canonical, sans doublon sauvage'
+description: Republier les articles techniques du hub sur dev.to et Hashnode avec URL canonique vers l'original, adaptation au public développeur et mesure du trafic référent.
+category: Développement logiciel
+include_in_prompt: true

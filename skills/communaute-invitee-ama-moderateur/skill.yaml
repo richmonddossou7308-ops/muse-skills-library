@@ -1,0 +1,5 @@
+name: communaute-invitee-ama-moderateur
+title: "Intervention invitée en communauté : AMA autorisé par les modérateurs"
+description: "Intervenir une fois dans une communauté Reddit, Discord, Telegram ou X avec autorisation explicite des modérateurs et divulgation. Use when: AMA invité, session questions-réponses, post communautaire autorisé. Not for: warm-up déguisé, comptes multiples, promotion sans permission."
+category: Réseaux sociaux
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: vendplus-partenariats-offline-qr-commerces
+title: 'Partenariats offline QR : commerces et points de vente physiques'
+description: Placer un QR code traçable chez des commerces partenaires (librairies, cybercafés, boutiques) avec accord écrit, commission ou contrepartie claire et mesure des scans.
+category: Développement logiciel
+include_in_prompt: true

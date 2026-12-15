@@ -1,0 +1,5 @@
+name: vendplus-schema-organization-sameas
+title: "Schéma Organization et sameAs pour l'entité VendPlus"
+description: "Déclarer l'entité VendPlus en JSON-LD Organization avec ses profils officiels sameAs, pour relier boutiques, annuaires et pages pays à une même marque."
+category: Divers
+include_in_prompt: true

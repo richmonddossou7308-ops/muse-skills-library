@@ -1,0 +1,5 @@
+name: vendplus-moteur-ia-claude-recherche-web
+title: 'Claude avec recherche web : faits publics exacts et citables'
+description: 'Rendre VendPlus correctement décrit par Claude quand il cherche sur le web : pages publiques exactes, llms.txt à jour, aucune tentative d''injection de prompt dans les pages.'
+category: Développement logiciel
+include_in_prompt: true

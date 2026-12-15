@@ -1,0 +1,5 @@
+name: pages-pays-produit-digital-seo
+title: "Pages pays/langue SEO pour produit digital multi-boutiques"
+description: "Créer des pages d'atterrissage par pays/langue qui routent vers la bonne boutique (plateforme locale, prix exact) sans contenu dupliqué : angle local unique, hreflang si site propre. Activer pour « une page par pays pour mon produit ». Ne pas activer pour des pages satellites spam ni dupliquer la même page traduite automatiquement."
+category: Marketing et vente
+include_in_prompt: true

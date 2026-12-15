@@ -1,0 +1,5 @@
+name: vendplus-expansion-langue-affilies-locaux
+title: 'Expansion par langue : affiliés locaux avant traduction de masse'
+description: 'Entrer dans une nouvelle langue via des affiliés et relecteurs locaux consentis plutôt que traduire tout le catalogue : pilote, kit localisé, mesures, puis extension.'
+category: Marketing et vente
+include_in_prompt: true

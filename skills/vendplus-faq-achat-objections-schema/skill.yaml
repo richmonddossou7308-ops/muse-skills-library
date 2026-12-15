@@ -1,0 +1,5 @@
+name: vendplus-faq-achat-objections-schema
+title: "FAQ d'achat VendPlus : objections réelles et balisage"
+description: "Transformer les objections d'achat réelles des prospects VendPlus en FAQ visible sur la page produit, puis en balisage FAQPage fidèle au texte affiché."
+category: Réseaux sociaux
+include_in_prompt: true

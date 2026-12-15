@@ -1,0 +1,5 @@
+name: vendplus-utm-affilies-nomenclature-registre
+title: "Nomenclature UTM affiliés VendPlus et registre des liens"
+description: "Définir la convention UTM des liens affiliés et canaux VendPlus par pays et plateforme, avec registre unique pour comparer clics et ventes sans doublons."
+category: Données et analyse
+include_in_prompt: true

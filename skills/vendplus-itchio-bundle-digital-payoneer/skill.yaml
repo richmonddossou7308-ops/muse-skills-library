@@ -1,0 +1,5 @@
+name: vendplus-itchio-bundle-digital-payoneer
+title: "itch.io hors jeu : bundle digital VendPlus en mode Collected by itch.io"
+description: "Vendre un bundle digital non-jeu (templates, guides, toolkits) sur itch.io en mode Collected by itch.io avec payout Payoneer depuis le Bénin. Activer pour « mettre le bundle EN sur itch.io ». Ne pas activer pour publier un jeu web (itch-io-web-game-publishing)."
+category: Développement logiciel
+include_in_prompt: true

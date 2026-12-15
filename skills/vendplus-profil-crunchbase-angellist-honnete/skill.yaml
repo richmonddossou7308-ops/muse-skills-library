@@ -1,0 +1,5 @@
+name: vendplus-profil-crunchbase-angellist-honnete
+title: 'Crunchbase/AngelList : profil d''entreprise exact, sans gonfler'
+description: 'Créer ou corriger un profil Crunchbase/Wellfound (AngelList) exact pour VendPlus/ClientPlus : faits vérifiables, pas de financement inventé, contact de marque.'
+category: Business et productivité
+include_in_prompt: true

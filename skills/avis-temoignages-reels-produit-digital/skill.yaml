@@ -1,0 +1,5 @@
+name: avis-temoignages-reels-produit-digital
+title: "Avis et témoignages réels pour produit digital (collecte propre)"
+description: "Collecter et publier des avis réels d'acheteurs de produit digital : demande après usage, accord écrit, publication non réécrite, réponse aux avis négatifs. Activer pour « obtenir des témoignages », preuve sociale. Ne pas activer pour acheter/inventer des avis ni filtrer uniquement les positifs de façon trompeuse."
+category: Vidéo et cinéma
+include_in_prompt: true

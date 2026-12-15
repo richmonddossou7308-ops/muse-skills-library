@@ -1,0 +1,5 @@
+name: vendplus-registre-mcp-serveur-decouverte
+title: 'Registres MCP : rendre un serveur VendPlus découvrable par les agents'
+description: Publier un serveur MCP utile (catalogue public, FAQ, prix par pays en lecture seule) et l'inscrire aux registres MCP avec description exacte, sans exposer de données privées.
+category: IA et agents
+include_in_prompt: true

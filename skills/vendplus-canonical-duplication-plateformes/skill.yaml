@@ -1,0 +1,5 @@
+name: vendplus-canonical-duplication-plateformes
+title: "Duplication et canonical entre boutiques plateformes VendPlus"
+description: "Gérer le contenu dupliqué quand un même produit VendPlus existe sur Whop, Chariow, Maketou, Gumroad et Systeme.io : page de référence, canonical et routage par pays."
+category: Marketing et vente
+include_in_prompt: true

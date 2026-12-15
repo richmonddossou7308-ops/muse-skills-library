@@ -1,0 +1,5 @@
+name: domaine-whois-privacy-protection-identite
+title: 'WHOIS et privacy : protéger l''identité du titulaire sans se cacher des règles'
+description: Activer la protection WHOIS/RDAP, vérifier ce qui reste public (nom, ville, email relais) et garder le nom personnel hors des fiches publiques, en restant joignable pour les registres.
+category: Business et productivité
+include_in_prompt: true

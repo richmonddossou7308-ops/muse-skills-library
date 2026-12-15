@@ -1,0 +1,5 @@
+name: domaine-transfert-registrar-sans-perte-dns
+title: Transférer un domaine de registrar sans perdre DNS ni email
+description: 'Procédure de transfert sortant/entrant : code d''autorisation, verrous, délais, copie des enregistrements DNS et vérification email/HTTPS avant et après.'
+category: Développement logiciel
+include_in_prompt: true

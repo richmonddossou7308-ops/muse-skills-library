@@ -1,0 +1,5 @@
+name: anti-fraude-affiliation-produit-digital
+title: "Anti-fraude affiliation produit digital (auto-achat, faux trafic)"
+description: "Détecter et traiter la fraude d'affiliation d'un produit digital : auto-achats, faux clics, coupons divulgués, spam au nom de la marque. Activer pour « un affilié triche », avant d'ouvrir un programme. Ne pas activer pour accuser sans preuve ni surveiller hors des données plateformes."
+category: Marketing et vente
+include_in_prompt: true

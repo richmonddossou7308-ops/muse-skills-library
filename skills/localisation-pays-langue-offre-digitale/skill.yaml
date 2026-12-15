@@ -1,0 +1,5 @@
+name: localisation-pays-langue-offre-digitale
+title: "Localisation pays/langue d'une offre digitale (au-delà de la traduction)"
+description: "Adapter un produit digital et sa promotion à un pays/langue : exemples, prix affiché, paiement, idiomes, références, support. Activer pour « vendre ce kit au Sénégal / au Brésil / en anglais ». Ne pas activer pour la seule traduction linguistique ni l'i18n technique d'une app."
+category: Marketing et vente
+include_in_prompt: true

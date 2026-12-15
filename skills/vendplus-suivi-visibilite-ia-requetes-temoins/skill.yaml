@@ -1,0 +1,5 @@
+name: vendplus-suivi-visibilite-ia-requetes-temoins
+title: "Suivi de visibilité IA par requêtes témoins VendPlus"
+description: "Mesurer la présence de VendPlus dans les réponses IA avec un panel fixe de requêtes témoins FR/EN, relevé daté et sans automatisation abusive des plateformes."
+category: Marketing et vente
+include_in_prompt: true

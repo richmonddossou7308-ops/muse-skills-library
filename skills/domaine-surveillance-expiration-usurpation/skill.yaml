@@ -1,0 +1,5 @@
+name: domaine-surveillance-expiration-usurpation
+title: Surveiller expiration, variantes et usurpation de marque en domaine
+description: Veille gratuite sur les domaines proches de la marque (fautes, extensions, pays), alertes d'expiration et conduite à tenir face à un site qui usurpe VendPlus ou [boulangerie].
+category: Recherche et écriture
+include_in_prompt: true

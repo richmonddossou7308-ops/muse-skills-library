@@ -1,0 +1,5 @@
+name: vendplus-sitemap-produits-pays-hreflang
+title: "Sitemap produits-pays et hreflang VendPlus"
+description: "Construire le sitemap du site VendPlus par produit et pays, avec hreflang FR/EN réciproques et dates de modification réelles."
+category: Marketing et vente
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: vendplus-reponses-ia-questions-acheteurs
+title: "Passages-réponses aux questions d'acheteurs pour les IA"
+description: "Écrire des passages courts qui répondent directement aux questions d'achat VendPlus (prix, paiement, accès, langue) dans un format reprenable par les moteurs de réponse."
+category: Marketing et vente
+include_in_prompt: true

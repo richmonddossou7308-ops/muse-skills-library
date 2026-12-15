@@ -1,0 +1,5 @@
+name: domaine-redirections-canoniques-boutiques-pays
+title: Redirections et canonical entre domaine propre et boutiques plateformes
+description: 'Relier le hub propre aux boutiques Whop/Chariow/Maketou/Gumroad par pays : redirections 301, canonical, liens go. traçables sans dupliquer les fiches produits.'
+category: Données et analyse
+include_in_prompt: true

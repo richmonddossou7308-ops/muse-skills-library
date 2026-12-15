@@ -1,0 +1,5 @@
+name: vendplus-moteur-ia-perplexity-sources-citees
+title: 'Perplexity : être une source citable, pas un spammeur de fiches'
+description: 'Rendre les pages VendPlus citables par Perplexity : faits datés, sources primaires, réponses directes aux questions d''acheteurs, et mesure des citations réelles.'
+category: Recherche et écriture
+include_in_prompt: true

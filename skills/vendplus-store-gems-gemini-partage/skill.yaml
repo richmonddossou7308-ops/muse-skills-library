@@ -1,0 +1,5 @@
+name: vendplus-store-gems-gemini-partage
+title: 'Gems Gemini partagés : assistant de marque sans store classique'
+description: 'Partager un Gem Gemini d''aide VendPlus (lien, instructions, exemples) en sachant qu''il n''y a pas de marketplace publique équivalente : diffusion par hub et communautés consenties.'
+category: Marketing et vente
+include_in_prompt: true

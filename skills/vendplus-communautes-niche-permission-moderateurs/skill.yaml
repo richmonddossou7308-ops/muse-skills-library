@@ -1,0 +1,5 @@
+name: vendplus-communautes-niche-permission-moderateurs
+title: 'Communautés de niche : permission des modérateurs avant toute mention'
+description: Entrer dans une communauté de niche (Discord, Reddit, groupe Facebook, forum) par la contribution, demander la permission des modérateurs, puis seulement mentionner le produit.
+category: Réseaux sociaux
+include_in_prompt: true

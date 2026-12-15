@@ -1,0 +1,5 @@
+name: vendplus-store-gpts-openai-fiche
+title: 'GPTs OpenAI : fiche découverte pour un assistant VendPlus utile'
+description: Créer un GPT public qui aide vraiment (choisir un produit par pays, expliquer le kit) avec fiche claire, actions limitées et lien boutique honnête, sans fausse promesse de revenus du GPT Store.
+category: IA et agents
+include_in_prompt: true

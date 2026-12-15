@@ -1,0 +1,5 @@
+name: vendplus-robots-crawlers-ia-politique
+title: "Politique robots.txt pour les crawlers IA de VendPlus"
+description: "Décider et écrire les règles robots.txt de VendPlus pour les crawlers IA (entraînement, recherche, agent) en protégeant checkout et pages privées sans bloquer les fiches."
+category: IA et agents
+include_in_prompt: true

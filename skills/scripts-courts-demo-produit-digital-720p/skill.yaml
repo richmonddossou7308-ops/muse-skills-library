@@ -1,0 +1,5 @@
+name: scripts-courts-demo-produit-digital-720p
+title: "Scripts courts de démo produit digital (720p, sans filigrane)"
+description: "Écrire des scripts vidéo courts (15-45 s) de démonstration d'un produit digital : hook, démo écran, preuve, prix exact, appel unique, tournage 720p sans filigrane. Activer pour « vidéo de présentation de mon kit ». Ne pas activer pour une pub motion design client ni un montage long."
+category: Recherche et écriture
+include_in_prompt: true

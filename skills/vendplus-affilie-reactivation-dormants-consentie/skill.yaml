@@ -1,0 +1,5 @@
+name: vendplus-affilie-reactivation-dormants-consentie
+title: "Réactivation consentie des affiliés dormants VendPlus"
+description: "Relancer les affiliés VendPlus inactifs avec un message utile et consenti : nouveau produit, nouvel angle ou bilan chiffré, en une seule touche respectueuse."
+category: Divers
+include_in_prompt: true

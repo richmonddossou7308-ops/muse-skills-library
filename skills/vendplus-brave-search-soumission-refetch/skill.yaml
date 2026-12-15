@@ -1,0 +1,5 @@
+name: vendplus-brave-search-soumission-refetch
+title: "Brave Search : soumission re-fetch VendPlus"
+description: "Utiliser le seul levier officiel Brave (submit-url re-fetch) et les conditions de crawl Brave pour le hub VendPlus, sans console imaginaire."
+category: Marketing et vente
+include_in_prompt: true

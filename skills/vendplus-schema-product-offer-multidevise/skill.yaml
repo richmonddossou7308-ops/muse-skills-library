@@ -1,0 +1,5 @@
+name: vendplus-schema-product-offer-multidevise
+title: "Schéma Product/Offer VendPlus multi-devises et multi-boutiques"
+description: "Générer le JSON-LD Product et Offer de chaque produit VendPlus avec prix, devise et disponibilité exacts par boutique-pays, sans avis inventés."
+category: Divers
+include_in_prompt: true

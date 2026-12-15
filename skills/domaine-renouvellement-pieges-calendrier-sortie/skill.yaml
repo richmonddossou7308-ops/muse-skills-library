@@ -1,0 +1,5 @@
+name: domaine-renouvellement-pieges-calendrier-sortie
+title: 'Renouvellement de domaine : pièges de prix et calendrier de sortie'
+description: Éviter le renouvellement surprise (première année offerte, prix plein ensuite, auto-renew sur carte absente) avec un calendrier d'alertes et un plan de sortie avant expiration.
+category: Développement logiciel
+include_in_prompt: true

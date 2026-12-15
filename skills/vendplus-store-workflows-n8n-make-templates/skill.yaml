@@ -1,0 +1,5 @@
+name: vendplus-store-workflows-n8n-make-templates
+title: 'Templates de workflows n8n/Make : automatisation utile en vitrine'
+description: Publier des templates d'automatisation gratuits (relance consentie, suivi de commandes, rapport hebdo) sur les galeries n8n/Make, testés, sans clés ni données, menant au hub.
+category: Business et productivité
+include_in_prompt: true

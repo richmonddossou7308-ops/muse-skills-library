@@ -1,0 +1,5 @@
+name: vendplus-maillage-interne-boutiques-pays
+title: "Maillage interne entre pages pays et boutiques VendPlus"
+description: "Relier les pages pays, guides et fiches VendPlus par un maillage qui envoie chaque visiteur vers la boutique de son pays sans créer de boucles ni de pages orphelines."
+category: Marketing et vente
+include_in_prompt: true

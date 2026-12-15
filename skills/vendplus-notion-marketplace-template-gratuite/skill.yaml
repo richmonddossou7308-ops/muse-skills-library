@@ -1,0 +1,5 @@
+name: vendplus-notion-marketplace-template-gratuite
+title: "Notion Marketplace : template gratuite de découverte, vente payante en waitlist"
+description: "Publier une template Notion gratuite VendPlus (CRM clients WhatsApp, suivi commandes) sur Notion Marketplace pour la découverte, et préparer la vente payante (8 % + 0,40 $, waitlist, Stripe). Activer pour « template Notion gratuite / vendre sur Notion ». Ne pas activer pour contourner les règles anti-redirection de Notion."
+category: Marketing et vente
+include_in_prompt: true

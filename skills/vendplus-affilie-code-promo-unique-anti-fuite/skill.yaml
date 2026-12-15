@@ -1,0 +1,5 @@
+name: vendplus-affilie-code-promo-unique-anti-fuite
+title: "Codes promo affiliés uniques et anti-fuite de coupons"
+description: "Attribuer un code promo unique par affilié VendPlus pour tracer les ventes hors lien, tout en empêchant la fuite des codes sur les sites de coupons."
+category: Développement logiciel
+include_in_prompt: true

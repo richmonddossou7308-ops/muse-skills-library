@@ -1,0 +1,5 @@
+name: domaine-dns-email-spf-dkim-dmarc-gratuit
+title: 'DNS email gratuit : SPF, DKIM, DMARC pour un domaine de marque'
+description: Configurer l'authentification email d'un domaine (SPF, DKIM, DMARC en mode observation puis rejet) pour que les messages de marque n'arrivent pas en spam, avec des outils gratuits.
+category: Business et productivité
+include_in_prompt: true

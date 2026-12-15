@@ -1,0 +1,5 @@
+name: page-liens-bio-multi-boutiques-pays
+title: "Page liens bio multi-boutiques par pays/langue"
+description: "Concevoir la page de liens en bio qui route chaque visiteur vers la bonne boutique pays/langue (Whop/Chariow/Maketou/Gumroad/Systeme.io) avec prix exacts. Activer pour « un seul lien pour toutes mes boutiques ». Ne pas activer pour une page liens d'artiste/compte personnel unique (link-in-bio-and-traffic)."
+category: Science et santé
+include_in_prompt: true

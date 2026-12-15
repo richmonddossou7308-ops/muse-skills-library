@@ -1,0 +1,5 @@
+name: priorisation-pays-langues-boutique-digitale
+title: "Prioriser pays et langues d'une boutique de produits digitaux"
+description: "Classer les pays/langues candidats d'un produit digital avec une grille notée (demande, concurrence, langue, retrait, effort de localisation) pour décider l'ordre d'ouverture des boutiques. Activer pour « par quel pays commencer », « quelles langues d'abord ». Ne pas activer pour la traduction du contenu (localisation-pays-langue-offre-digitale) ni l'étude de marché générique."
+category: Divers
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: vendplus-moteur-ia-copilot-bing-answers
+title: 'Copilot et réponses Bing : visibilité via l''index Bing propre'
+description: Travailler la présence VendPlus dans Microsoft Copilot/Bing Answers par l'index Bing (Bing Webmaster, IndexNow) et des pages factuelles, sans promesse de citation.
+category: Recherche et écriture
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: hooks-produits-digitaux-fr-en
+title: "Hooks produits digitaux FR/EN qui arrêtent le scroll"
+description: "Écrire et tester des hooks (2 premières secondes / première ligne) pour produits digitaux en français et anglais : douleur, erreur, curiosité honnête, démo. Activer pour « accroche vidéo produit », faible rétention 3 s. Ne pas activer pour les hooks de série narrative ni le copywriting page de vente complète."
+category: Vidéo et cinéma
+include_in_prompt: true

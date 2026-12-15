@@ -1,0 +1,5 @@
+name: vendplus-affilie-lancement-coordonne-par-pays
+title: "Lancement coordonné affiliés VendPlus par pays"
+description: "Orchestrer un lancement VendPlus où les affiliés de chaque pays publient dans une fenêtre commune avec le prix, la boutique et la langue de leur marché."
+category: Divers
+include_in_prompt: true

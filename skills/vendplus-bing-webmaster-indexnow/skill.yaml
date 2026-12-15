@@ -1,0 +1,5 @@
+name: vendplus-bing-webmaster-indexnow
+title: "Bing Webmaster et IndexNow pour les URLs VendPlus"
+description: "Déclarer le site VendPlus dans Bing Webmaster Tools et notifier les URLs nouvelles ou modifiées via IndexNow, en complément de Google."
+category: Marketing et vente
+include_in_prompt: true

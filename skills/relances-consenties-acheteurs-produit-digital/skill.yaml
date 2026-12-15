@@ -1,0 +1,5 @@
+name: relances-consenties-acheteurs-produit-digital
+title: "Relances consenties acheteurs/prospects produit digital"
+description: "Relancer prospects et acheteurs d'un produit digital avec consentement : abandon checkout plateforme, liste d'attente, post-achat, upsell honnête. Activer pour « relancer sans spammer ». Ne pas activer pour le panier abandonné boutique FCFA (panier-abandonne-relance-consentie-fcfa) ni des listes achetées."
+category: Réseaux sociaux
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: whatsapp-statut-chaine-vente-consentie
+title: "WhatsApp Statut et Chaîne : vente consentie de produit digital"
+description: "Utiliser WhatsApp Statut/Chaîne et listes consenties pour vendre un produit digital sans spam : opt-in, séquence courte, prix exact, lien boutique. Activer pour audience FR/Afrique déjà en contact. Ne pas activer pour envoi de masse à des numéros non consentants ni relance panier (abandon-panier-relance-whatsapp-consentie)."
+category: Réseaux sociaux
+include_in_prompt: true

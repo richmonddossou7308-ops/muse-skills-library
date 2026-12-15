@@ -1,0 +1,5 @@
+name: kwai-likee-scroll-test-marche-fr
+title: "Kwai/Likee/SnackVideo : test scroll à faible priorité FR"
+description: "Tester Kwai, SnackVideo et Likee en recyclage vertical 720p pour un produit digital, en sachant que l'aide et les paiements Kwai sont centrés Brésil (PIX, réal) et que l'audience francophone d'Afrique est faible/non publiée. Activer pour « Kwai », « Likee », « SnackVideo ». Ne pas activer pour TikTok (scroll-organique-tiktok-produit-digital)."
+category: Vidéo et cinéma
+include_in_prompt: true

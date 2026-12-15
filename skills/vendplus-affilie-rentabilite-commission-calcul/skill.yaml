@@ -1,0 +1,5 @@
+name: vendplus-affilie-rentabilite-commission-calcul
+title: "Rentabilité d'une commission affiliée sur produit à 4 900 FCFA"
+description: "Calculer si un taux de commission affilié reste rentable sur le flagship VendPlus à 4 900 FCFA après frais plateforme, paiement, remboursements et support."
+category: Divers
+include_in_prompt: true
