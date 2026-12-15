@@ -1,0 +1,8 @@
+name: hero-image-pipeline-web
+title: Hero image — pipeline site/app
+description: 'Use when producing a website/app hero image from a real photo: art-directed crop per breakpoint,
+  overlay contrast for headline text, responsive sizes and fast loading without covering the subject.
+  Not for product packshots on white (use product-photo-ecommerce-cleanup), not for video hero loops (motion
+  skills), not for stock-photo selection alone.'
+category: Design et image
+include_in_prompt: true

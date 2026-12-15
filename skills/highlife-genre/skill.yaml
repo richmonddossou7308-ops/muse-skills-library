@@ -1,0 +1,5 @@
+name: highlife-genre
+title: Highlife Genre Guide
+description: 'Highlife guitar, horns, palm-wine roots and celebratory structure for AI-music prompts. Use when making a highlife or retro West-African track. Not for modern afrobeats (afrobeats-genre).'
+category: Musique et audio
+include_in_prompt: true

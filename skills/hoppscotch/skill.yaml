@@ -1,0 +1,5 @@
+name: hoppscotch
+title: Hoppscotch — client API open source auto-hébergeable (alternative Postman)
+description: Hoppscotch is an open-source API client for sending and testing REST, GraphQL, WebSocket, SSE, Socket.IO and MQTT requests from the browser, desktop app or a self-hosted server. Use when a user asks to test or debug API endpoints, organize requests into collections, run API tests in CI with the hopp CLI, self-host Hoppscotch, or find an open-source Postman alternative.
+category: Développement logiciel
+include_in_prompt: true

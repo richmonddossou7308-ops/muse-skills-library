@@ -1,0 +1,5 @@
+name: hermes-tweet
+title: Hermes Tweet
+description: '>'
+category: Réseaux sociaux
+include_in_prompt: true

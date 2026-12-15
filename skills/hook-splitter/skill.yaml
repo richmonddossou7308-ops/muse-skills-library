@@ -1,0 +1,9 @@
+name: hook-splitter
+title: Hook Splitter
+description: 'Split ONE long recording that contains many separate hooks/takes into a set of standalone
+  videos — one per hook — and tighten each so there is no dead air, no stumble, and nothing said twice.
+  Use whenever the user hands over a single long file and wants the pieces cut out: "split these hooks
+  out", "there are 20+ hooks in here, make them each their own video", "cut these into individual clips",
+  "on'
+category: Vidéo et cinéma
+include_in_prompt: true

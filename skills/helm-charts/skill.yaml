@@ -1,0 +1,7 @@
+name: helm-charts
+title: Helm Charts
+description: Create, manage, and deploy Helm charts for Kubernetes package management.
+  Build reusable chart templates, manage releases, configure values, and use Helm
+  repositories. Use when packaging Kubernetes applications or managi
+category: Développement logiciel
+include_in_prompt: true

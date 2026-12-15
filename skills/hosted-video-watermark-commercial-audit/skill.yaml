@@ -1,0 +1,5 @@
+name: "hosted-video-watermark-commercial-audit"
+title: "Audit filigrane et droits commerciaux — vidéo hébergée"
+description: "Use when auditing a hosted AI video clip or vendor claim for visible watermark, SynthID, commercial licence, credit cost and deliverability. Not for removing watermarks or giving legal advice."
+category: Vidéo et cinéma
+include_in_prompt: true

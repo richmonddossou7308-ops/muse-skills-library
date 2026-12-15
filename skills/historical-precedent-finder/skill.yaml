@@ -1,0 +1,8 @@
+name: historical-precedent-finder
+title: Historical Precedent Finder
+description: Identifies historical precedents relevant to a current news event or
+  policy debate, provides a structured comparison showing why each precedent is or
+  is not analogous, and lists the sources a journalist should consult to verify and
+  deepen each comparison.
+category: Recherche et écriture
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: history-geopolitics
+title: History Geopolitics
+description: '"Analysis of collapse, resilience, war and institutions in past societies, not a narrative history: evidence versus narrative; models of collapse (stress and trigger, complexity, cascades, feedback, overextension, succession design, norms without enforcement); environment, trade, elites and legitimacy; strategy and logistics (supply radius, sea lanes, frontiers, return on conquest, command, attrition); a republic''s institutions and crisis (Roman case); war and economy (blockade, war finance, punitive peace); causes of a systemic war (First World War, contested, multi-causal); case sheets for the Maya, Angkor, Late Bronze Age, Greenland Norse and about twenty more. Use when the user asks why a state, empire, republic or army failed, wants a multi-causal analysis instead of one cause, compares a past case with a modern system, or needs to judge a claim about the past. Says where historians disagree." allowed-tools: - Read - Grep argument-hint: [society, case, mechanism, or chapter number]'
+category: Business et productivité
+include_in_prompt: true

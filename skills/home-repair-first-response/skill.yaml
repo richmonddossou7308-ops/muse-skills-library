@@ -1,0 +1,20 @@
+name: home-repair-first-response
+title: Home Repair First Response
+description: 'Provides immediate triage guidance for common home emergencies including burst
+
+  pipes, power outages, gas leaks, roof leaks, flooding, no heat in winter, and
+
+  appliance failures. Focuses on what to do in the first 15 minutes to minimize
+
+  damage before a professional arrives. Use when the user has an active home
+
+  emergency, a sudden failure of a major system, or needs to know what to shut
+
+  off and who to call. Do NOT use for routine maintenance (use annual-home-maintenance
+
+  or specific system skills), non-emergency troubleshooting, or commercial building
+
+  emergencies. Not for staying in a home with gas smell, sparking or flooding — evacuate and call emergency
+  services/professionals first.'
+category: Divers
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: hormozi-caption-burn
+title: Hormozi Caption Burn
+description: 'Use when the user says "add captions", "burn captions", "Hormozi captions", "MrBeast captions"
+  or "put bouncing captions on this" for a finished vertical video: headless word-by-word burn-in with
+  ffmpeg+libass. Not for editable NLE tracks or Remotion in-composition captions.'
+category: Vidéo et cinéma
+include_in_prompt: true

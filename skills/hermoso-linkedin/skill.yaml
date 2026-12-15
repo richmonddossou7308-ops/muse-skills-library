@@ -1,0 +1,5 @@
+name: "hermoso-linkedin"
+title: "Hermoso Linkedin"
+description: "Post to LinkedIn with Hermoso, either to the user's personal profile or to a company Page: text, images, video, documents, link cards, polls and reposts, then read comments, reactions, events and Page analytics."
+category: Réseaux sociaux
+include_in_prompt: true

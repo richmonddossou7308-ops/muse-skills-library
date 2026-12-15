@@ -1,0 +1,7 @@
+name: house-style-enforcer
+title: House Style Enforcer
+description: Reviews copy against a defined house style guide and returns a structured
+  list of every deviation, with the correct form per the house style and a reference
+  to the specific rule violated.
+category: Recherche et écriture
+include_in_prompt: true

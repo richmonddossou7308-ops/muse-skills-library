@@ -1,0 +1,5 @@
+name: hotel-auberge-reservation-directe
+title: "Hôtel auberge réservation directe"
+description: "Use when: construire la réservation directe d'un hôtel/auberge béninois sans commission de plateforme : chambres, nuits, acompte Mobile Money. Not for: un channel manager multi-plateformes ou une location saisonnière type marketplace."
+category: Marketing et vente
+include_in_prompt: true

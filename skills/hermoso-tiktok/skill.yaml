@@ -1,0 +1,5 @@
+name: "hermoso-tiktok"
+title: "Hermoso Tiktok"
+description: "Post or schedule a video or photo slideshow to the user's own TikTok account with Hermoso, read the account and each post's stats, and handle comments."
+category: Vidéo et cinéma
+include_in_prompt: true

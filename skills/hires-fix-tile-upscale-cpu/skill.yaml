@@ -1,0 +1,5 @@
+name: hires-fix-tile-upscale-cpu
+title: "Hires fix et upscale tuilé sur CPU"
+description: "Use when enlarging AI images on a CPU-only machine with tiled Real-ESRGAN ONNX, hires-fix logic, tile overlap and seam control. Not for face restoration models, video upscaling, or cloud upscale pricing."
+category: Vidéo et cinéma
+include_in_prompt: true

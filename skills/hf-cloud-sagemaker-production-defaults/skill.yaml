@@ -1,0 +1,7 @@
+name: hf-cloud-sagemaker-production-defaults
+title: Hf Cloud Sagemaker Production Defaults
+description: Create a SageMaker endpoint (real-time, real-time scale-to-zero, or async)
+  with autoscaling, CloudWatch alarms, and tagging enabled by default. Use this skill
+  whenever about to create a SageMaker endpoint, write deployme
+category: Développement logiciel
+include_in_prompt: true

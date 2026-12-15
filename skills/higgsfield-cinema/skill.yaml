@@ -1,0 +1,10 @@
+name: higgsfield-cinema
+title: Higgsfield Cinema
+description: Guides users through professional filmmaking workflows in Higgsfield
+  Cinema Studio, including creating multi-shot sequences, configuring optical stacks,
+  applying color grading, managing Soul Cast AI actors, and structuring per-scene
+  prompts with Director Panel camera movements. Use when the user mentions Cinema
+  Studio, Cinema Studio 2.5, Cinema Studio 3.0, Cinema Studio 3.5, Cinema Studio 4.0
+  (`cinematic_studio_video_4_0` — its four modes, camera/lens/aperture/era/genre/pacin
+category: Vidéo et cinéma
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: hiring-kit
+title: Hiring Kit
+description: 'Generate a complete SMB hiring kit for a single role: job description, screening questions, interview rubric, scorecard, and offer letter template. Use when the user says ''I need to hire a [role]'', ''create a hiring kit'', ''write a job description'', ''interview questions for [role]'', or ''help me hire''.'
+category: Business et productivité
+include_in_prompt: true

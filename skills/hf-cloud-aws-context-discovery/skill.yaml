@@ -1,0 +1,7 @@
+name: hf-cloud-aws-context-discovery
+title: Hf Cloud Aws Context Discovery
+description: Discover the user's local AWS context (active profile, region, account
+  ID, caller identity) at the start of any AWS task. Use this skill before any other
+  AWS work — deploying to SageMaker, creating resources, calling AWS
+category: Développement logiciel
+include_in_prompt: true

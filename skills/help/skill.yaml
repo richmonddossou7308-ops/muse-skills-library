@@ -1,0 +1,5 @@
+name: help
+title: Help
+description: Display this help information to the user in a clear, organized format.
+category: Musique et audio
+include_in_prompt: true

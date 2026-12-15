@@ -1,0 +1,11 @@
+name: historiography
+title: Historiography
+description: Schools of historical thought, methodology debates, and the philosophy of history. Covers
+  the major historiographical traditions (Annales, Marxist, feminist, postcolonial, subaltern, world-systems),
+  their methodological commitments, their contributions and limitations, and the enduring debates about
+  objectivity, narrative, and the nature of historical knowledge. Use when evaluating how different historians
+  approach the same subject, understanding why historical interpretations change over time, or assessing
+  the theoretical framework underlying a historical argument. Not for a simple chronology of events or
+  genealogy (use genealogy-research-recipes); focus on how history is written and debated.
+category: Développement logiciel
+include_in_prompt: true

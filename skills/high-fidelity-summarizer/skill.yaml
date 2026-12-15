@@ -1,0 +1,16 @@
+name: high-fidelity-summarizer
+title: High Fidelity Summarizer
+description: Compress technical, legal, financial, or analytical text into a dense
+  summary that keeps every named entity, number, claim, and the source's structural/chronological
+  flow — but rewrites the prose. Wording is carried over literally by exception only
+  (proper nouns, product names, acronyms, file names, terms of art), plus at most
+  one verbatim quote under 15 words. No outside information, no simplification. Length
+  targets 25% of the source word count. Use whenever the user asks to "summarize,"
+  "condense," "compress," or "shorten" a document, article, contract, report, paper,
+  or transcript — especially where factual precision outranks readability and the
+  summary must stand in as a proxy for the original. Do NOT use for making text easier
+  to understand (that's the simplifier skill — it preserves length and reduces difficulty;
+  this preserves difficulty and reduces length). Do NOT use when the user wants the
+  original's shape and wording kept for study with no length target (that's content-highlighter).
+category: Business et productivité
+include_in_prompt: true

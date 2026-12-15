@@ -1,0 +1,5 @@
+name: "hermoso-setup-check"
+title: "Hermoso Setup Check"
+description: "Check that a Hermoso account is ready to work before a job starts: the brand profile, the connected channels and which accounts this brand may post to, the credit balance and plan, and the default settings (language, posting times and time zone, saved presenter)."
+category: Marketing et vente
+include_in_prompt: true

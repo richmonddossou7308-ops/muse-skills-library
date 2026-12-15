@@ -1,0 +1,5 @@
+name: "hermoso-slack"
+title: "Hermoso Slack"
+description: "Post to the user's Slack with Hermoso: messages to channels and threads, Slack-side scheduled messages, reactions, edits and direct messages to workspace members."
+category: Business et productivité
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: hf-cloud-serving-image-selection
+title: Hf Cloud Serving Image Selection
+description: Pick the right serving container for a SageMaker model deployment and
+  find its current image URI. Use this skill whenever about to deploy a model to a
+  SageMaker endpoint and an image URI needs to be chosen — including wh
+category: Design et image
+include_in_prompt: true

@@ -1,0 +1,10 @@
+name: higgsfield-seedance-2-5
+title: Higgsfield Seedance 2 5
+description: 'Seedance 2.5 prompt director — the omni-reference dialect. Routes the
+  four generation modes (t2v / omni_reference / video_edit / video_extension), writes
+  explicit @Image/@Video/@Audio reference roles with exclusions, stages 30-second
+  videos into end-state beats, and covers video editing, forward/backward extension,
+  first-last-frame and multi-keyframe control, storyboard grids, and seamless transitions.
+  Parts of the prompt-method guidance and the mode templates were withdrawn '
+category: Vidéo et cinéma
+include_in_prompt: true

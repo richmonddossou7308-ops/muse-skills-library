@@ -1,0 +1,7 @@
+name: hexagonal-architecture
+title: Hexagonal Architecture
+description: Design, implement, and refactor Ports & Adapters systems with clear domain
+  boundaries, dependency inversion, and testable use-case orchestration across TypeScript,
+  Java, Kotlin, and Go services. Use when introducing or r
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: hiring-replacement
+title: Hiring Replacement
+description: 'Runs five agents that cover the admin, sales-support and account-management
+  work a small service business would otherwise hire for: lead intake and scoring,
+  client onboarding, recurring SOP tasks,...'
+category: Marketing et vente
+include_in_prompt: true

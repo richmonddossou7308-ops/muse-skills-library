@@ -1,0 +1,9 @@
+name: heroku-deployment
+title: Heroku Deployment
+description: 'Deploy web applications, APIs, or worker processes to Heroku: Procfile process types, buildpacks,
+  git-push and container deploys, pipelines, review apps, release phase and config vars. Use when the
+  user asks to deploy or host an app on Heroku, set up staging/production pipelines, or configure a Procfile.
+  Not for debugging a crashing dyno (use heroku-troubleshooting) or leaving Heroku (use render-migrate-from-heroku).
+  Note: Heroku has no free tier; an account and a paid dyno plan are required.'
+category: Développement logiciel
+include_in_prompt: true

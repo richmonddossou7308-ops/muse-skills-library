@@ -1,0 +1,5 @@
+name: "hermoso-discord"
+title: "Hermoso Discord"
+description: "Run the user's Discord server with Hermoso: post to channels, threads and forums, polls, embeds, announcements, plus events, roles, pins and DMs."
+category: Réseaux sociaux
+include_in_prompt: true

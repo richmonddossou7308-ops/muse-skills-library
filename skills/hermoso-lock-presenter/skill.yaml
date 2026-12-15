@@ -1,0 +1,5 @@
+name: "hermoso-lock-presenter"
+title: "Hermoso Lock Presenter"
+description: "Keep the same person and the same voice across a whole Hermoso job: pick one saved presenter and one voice at the start, then pass exactly those to every render, voiceover, thumbnail and edit in the job, so a series, a week of posts or a set of ad variants never swaps the face or the voice halfway."
+category: Musique et audio
+include_in_prompt: true

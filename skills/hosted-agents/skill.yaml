@@ -1,0 +1,7 @@
+name: hosted-agents
+title: Hosted Agents
+description: 'This skill should be used when designing hosted or background agent
+  infrastructure: sandboxed execution, remote coding environments, warm pools, session
+  persistence, multiplayer collaboration, self-spawning agents, or…'
+category: IA et agents
+include_in_prompt: true

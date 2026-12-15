@@ -1,0 +1,7 @@
+name: hex-notebooks-apps
+title: Hex Notebooks Apps
+description: 'Hex collaborative SQL+Python notebooks deployed as parameterized data apps for stakeholders: input controls,
+  charts, scheduled runs and embedding. Use when building an interactive Hex app or cohort/metric explorer. Not for Streamlit/Evidence
+  code-first reports or static BI dashboards.'
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: "hermoso-generate"
+title: "Hermoso Generate"
+description: "Generate on-brand ad creative with Hermoso (images, videos, talking-avatar clips, and multi-scene stitched videos) from a prompt, returning a served media URL."
+category: Vidéo et cinéma
+include_in_prompt: true

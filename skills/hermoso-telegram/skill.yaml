@@ -1,0 +1,5 @@
+name: "hermoso-telegram"
+title: "Hermoso Telegram"
+description: "Post to the user's Telegram channel, group or chat as their own bot with Hermoso: text, photos, video, albums, files and buttons, plus edits, pins, invite links and bot DMs."
+category: Réseaux sociaux
+include_in_prompt: true

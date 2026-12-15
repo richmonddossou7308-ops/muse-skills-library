@@ -1,0 +1,8 @@
+name: homework-quiz-tutor
+title: Homework Quiz Tutor
+description: 'Tutor homework problems and run quiz sessions with problem/photo confirmation, progressive
+  hints, answer checking, and session summaries; For: "help me with this homework problem but don''t just
+  give the answer", "quiz me on algebra", "check my work after I finish"; Triggers: homework help, photo
+  problem, problem walkthrough, grading, quiz, practice problems, error diagnosis, hint ladder'
+category: Éducation et formation
+include_in_prompt: true

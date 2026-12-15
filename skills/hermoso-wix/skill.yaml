@@ -1,0 +1,5 @@
+name: "hermoso-wix"
+title: "Hermoso Wix"
+description: "Publish, draft, schedule, edit and delete blog posts on the brand's Wix site with Hermoso, with cover image, tags, categories and search title."
+category: Design et image
+include_in_prompt: true

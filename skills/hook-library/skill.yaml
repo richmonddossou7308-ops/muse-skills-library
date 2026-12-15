@@ -1,0 +1,5 @@
+name: hook-library
+title: Hook Library
+description: 'Build a hook library for short-form video with ScrapeAtlas: collect the top TikToks, Instagram Reels and YouTube Shorts in a niche, transcribe their first lines, and group the hooks into reusable formulas with examples and view counts. Use when the user wants viral hooks, video hook ideas, opening lines for TikTok or Reels, a swipe file of short-form scripts, or to know which hook styles work in their niche. Not for video editing/rendering or publishing posts directly.'
+category: Vidéo et cinéma
+include_in_prompt: true

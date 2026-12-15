@@ -1,0 +1,7 @@
+name: hps-academic-paper
+title: Hps Academic Paper
+description: A review deck on compositional generalization in large language models
+  — the field map, the gap, the evidence, and open questions. Built as a decision-grade
+  academic research deck for PI, lab group, reviewers.
+category: Recherche et écriture
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: "hermoso-webflow"
+title: "Hermoso Webflow"
+description: "Publish or draft blog posts as items in the brand's Webflow CMS blog collection with Hermoso, mapped onto the collection's own fields, and schedule them for later."
+category: Marketing et vente
+include_in_prompt: true

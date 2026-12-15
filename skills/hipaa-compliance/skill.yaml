@@ -1,0 +1,6 @@
+name: hipaa-compliance
+title: Hipaa Compliance
+description: Implement HIPAA security and privacy rules. Configure PHI protections
+  and BAA requirements. Use when handling healthcare data.
+category: Développement logiciel
+include_in_prompt: true

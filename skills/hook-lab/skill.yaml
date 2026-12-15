@@ -1,0 +1,7 @@
+name: hook-lab
+title: Hook Lab — generate and score honestly
+description: Generate 10 hooks for a post or video and score specificity, curiosity and promise-kept,
+  flagging over-promising and fake urgency. Use when comparing opening lines before publishing. Not as
+  a view predictor; scores are heuristics.
+category: Science et santé
+include_in_prompt: true

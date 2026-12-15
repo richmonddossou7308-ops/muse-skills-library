@@ -1,0 +1,5 @@
+name: heretic
+title: Heretic - L'outil qui retire les refus d'un modèle open source
+description: Retirer les refus d'un modèle open source téléchargé en local (Qwen, Gemma, Llama) sans le réentraîner — ce que c'est, ce qu'il faut, et les règles d'usage.
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: hook-8-mots-3-secondes
+title: "Hook 8 mots en 3 secondes"
+description: "Produire et classer des hooks parlés et visuels de 8 mots maximum pour drames et vidéos courtes, testés sans son, avec révélation gardée pour la fin."
+category: Réseaux sociaux
+include_in_prompt: true

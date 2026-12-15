@@ -1,0 +1,10 @@
+name: higgsfield-video-generation
+title: Higgsfield Video Generation
+description: 'Generate AI videos and images from Claude Code with the Higgsfield API,
+  using Seedance 2.5, Kling 4.0, Genjutsu motion transfer, Wan, MiniMax Hailuo, Grok
+  Imagine and 80+ other models. Checks the exact price before every run, never spends
+  above a cap, retries without paying twice, and saves results with a cost ledger.
+  Use when the user asks to generate, render or make a video, clip, animation or image,
+  animate a photo, swap a character into a video, extend or edit a clip, or '
+category: Vidéo et cinéma
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: hf-cloud-sagemaker-deployment-planner
+title: Hf Cloud Sagemaker Deployment Planner
+description: 'Plan and coordinate the deployment of a model to Amazon SageMaker AI.
+  Use this skill whenever the user wants to deploy, host, serve, or expose a model
+  on SageMaker or AWS — including phrases like "deploy a model", "host '
+category: Développement logiciel
+include_in_prompt: true

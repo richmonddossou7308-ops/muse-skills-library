@@ -1,0 +1,8 @@
+name: hotjar
+title: Hotjar
+description: 'Add Hotjar heatmaps, session recordings, surveys and feedback widgets: tracking snippet
+  or @hotjar/browser, identify/events, SPA changes, CSP nonce and privacy suppression. Use when asked
+  to add Hotjar, record sessions, set up heatmaps or trigger surveys. Not for free unlimited replay (use
+  microsoft-clarity); consent and masking required where applicable.'
+category: Développement logiciel
+include_in_prompt: true

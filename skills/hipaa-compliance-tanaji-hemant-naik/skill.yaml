@@ -1,0 +1,7 @@
+name: hipaa-compliance
+title: Hipaa Compliance Tanaji Hemant Naik
+description: Expert HIPAA compliance assistant for healthcare and software contexts.
+  Use this skill whenever the user mentions HIPAA, PHI (Protected Health Information),
+  ePHI, covered entities, business associates, healthcare data pr
+category: Développement logiciel
+include_in_prompt: true

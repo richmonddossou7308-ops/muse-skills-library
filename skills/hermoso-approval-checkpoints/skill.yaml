@@ -1,0 +1,5 @@
+name: "hermoso-approval-checkpoints"
+title: "Hermoso Approval Checkpoints"
+description: "Run any paid Hermoso job in three approved steps: the user signs off the script, then the pictures, then the render and its price, and nothing paid runs before the yes for that step."
+category: Vidéo et cinéma
+include_in_prompt: true

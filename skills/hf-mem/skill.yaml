@@ -1,0 +1,7 @@
+name: hf-mem
+title: Hf Mem
+description: Estimate the GPU memory needed to run a Hugging Face model (weights,
+  KV cache and inference overhead) and whether it fits on given GPUs, without downloading
+  it. Use when asked how much VRAM a model needs, whether it fits
+category: IA et agents
+include_in_prompt: true

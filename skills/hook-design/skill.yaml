@@ -1,0 +1,7 @@
+name: hook-design
+title: Hook Design — reusable Hook Brief
+description: 'Structure a rough short-form opening into a reusable Hook Brief: explicit mechanism (bold
+  claim, question gap, proof first, pain, pattern interrupt, identity stake), reveal timing and handoff.
+  Use when a hook idea is fuzzy or product-first. Not for generating many lines.'
+category: Design et image
+include_in_prompt: true

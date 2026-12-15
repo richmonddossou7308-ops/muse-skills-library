@@ -1,0 +1,7 @@
+name: heroku-troubleshooting
+title: Heroku Troubleshooting
+description: 'Debug Heroku apps: H10/H12/H13/H14 errors, log analysis, crashes, boot timeouts, memory
+  issues, performance and scaling strategies. Use when a Heroku app crashes, times out, or the user asks
+  why their dyno is failing. Not for first-time deployment setup (use heroku-deployment).'
+category: Développement logiciel
+include_in_prompt: true

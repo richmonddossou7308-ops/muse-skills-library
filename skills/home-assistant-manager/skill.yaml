@@ -1,0 +1,6 @@
+name: home-assistant-manager
+title: Home Assistant Manager
+description: 'Operate a remote Home Assistant instance precisely: make a change, get
+  it live, prove it'
+category: IA et agents
+include_in_prompt: true

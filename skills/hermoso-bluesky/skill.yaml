@@ -1,0 +1,5 @@
+name: "hermoso-bluesky"
+title: "Hermoso Bluesky"
+description: "Post to the user's own Bluesky account with Hermoso: text, images, video, threads and link cards, plus post metrics, account numbers and direct messages."
+category: Vidéo et cinéma
+include_in_prompt: true

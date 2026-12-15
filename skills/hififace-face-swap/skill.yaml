@@ -1,0 +1,6 @@
+name: hififace-face-swap
+title: HiFiFace 256 (implémentation non officielle)
+description: >-
+  Use when: étudier un swap guidé forme 3D et priors sémantiques, ou hififace_unofficial_256 dans FaceFusion. Not for: un usage commercial fondé sur le seul BSD du code: la licence des poids FaceFusion est inconnue. Consentement obligatoire: uniquement soi-même, personnages fictifs/IA, ou personnes avec consentement documenté; rejeter usurpation, contournement de détection et suppression de filigrane d'autrui.
+category: Développement logiciel
+include_in_prompt: true

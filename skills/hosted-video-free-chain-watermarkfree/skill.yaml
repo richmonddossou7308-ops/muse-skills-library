@@ -1,0 +1,5 @@
+name: hosted-video-free-chain-watermarkfree
+title: "Chaîne d'outils vidéo gratuits sans filigrane"
+description: "Use when a free AI video tool fails, queues too long, hits quota or watermarks output, and production must continue by chaining the next free watermark-free hosted tool with the same start image. Not for paid plans or for removing a watermark from someone else's video."
+category: Vidéo et cinéma
+include_in_prompt: true

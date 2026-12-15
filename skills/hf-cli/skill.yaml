@@ -1,0 +1,7 @@
+name: hf-cli
+title: Hf Cli
+description: 'Hugging Face Hub CLI (`hf`) for downloading, uploading, and managing
+  models, datasets, spaces, buckets, repos, papers, jobs, and more on the Hugging
+  Face Hub. Use when: handling authentication; managing local cache; mana'
+category: Développement logiciel
+include_in_prompt: true

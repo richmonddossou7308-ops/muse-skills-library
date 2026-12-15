@@ -1,0 +1,5 @@
+name: "hermoso-whop"
+title: "Hermoso Whop"
+description: "Post to the community the brand sells on Whop with Hermoso: forum posts (title, Markdown, media, pin, members-only or public, paywall, poll) and chat messages, plus read the brand's Whop products."
+category: Marketing et vente
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: "hermoso-threads"
+title: "Hermoso Threads"
+description: "Post, reply and read insights on the user's own Threads account with Hermoso: text, image, video and carousel posts, threads chained under a post, replies, mentions and keyword search."
+category: Réseaux sociaux
+include_in_prompt: true

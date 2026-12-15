@@ -1,0 +1,5 @@
+name: hiring-screener
+title: Hiring Screener
+description: "Takes a pile of applications and turns it into a ranked shortlist, scored only against the job's stated rubric, with drafted replies to every candidate, scheduled interviews, and an onboarding checklist for whoever gets "
+category: Business et productivité
+include_in_prompt: true
