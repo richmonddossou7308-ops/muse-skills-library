@@ -1,0 +1,5 @@
+name: embedding-models
+title: "Embedding Models Selection"
+description: "Embedding model selection across OpenAI, Voyage, Cohere, BGE, E5, Jina, Nomic and mixedbread: MTEB benchmarks, dimensions, cost, latency, multilingual support, instruction-tuning, query-vs-document modes. Use when asked which embedding model, MTEB, dimensions or embedding cost. Not for vector database choice."
+category: IA et agents
+include_in_prompt: true

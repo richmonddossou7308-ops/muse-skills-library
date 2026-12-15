@@ -1,0 +1,8 @@
+name: embedded-systems
+title: Embedded Systems Firmware
+description: 'Develop microcontroller firmware and RTOS applications: STM32, ESP32, FreeRTOS, bare-metal
+  drivers, interrupts/DMA, peripheral configuration, power optimisation and timing debug. Use for firmware
+  implementation, ISR design, RTOS task structure or low-power work. Not for board/PCB design (use pcb-kicad)
+  or choosing an IoT platform (use embedded-iot-mentor).'
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: emotion-mapping
+title: Emotion Mapping
+description: Transform emotional intent into animation parameters. Use when designing animations that convey mood, tone, or feeling - such as celebratory success states, calming reassurance, urgent warnings, or playful interactions. Part of soilmass motion-design-agent token system; tokens/ files not bundled. Adapt to 720p video, no watermark.
+category: Motion design et animation
+include_in_prompt: true

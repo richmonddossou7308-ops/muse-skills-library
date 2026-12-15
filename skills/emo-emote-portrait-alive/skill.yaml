@@ -1,0 +1,7 @@
+name: emo-emote-portrait-alive
+title: "EMO / EMO2 — référence fermée, pas de poids ouverts vérifiés"
+description: >-
+  Use when assessing Alibaba EMO expressive talking or singing portrait claims, checking whether EMO2 weights exist, or routing to a hosted emo-v1 API versus open alternatives. Not for promising local EMO/EMO2 generation, downloading unofficial weights, or commercial use without current Alibaba terms and documented consent. Personnes réelles : consentement documenté uniquement, jamais
+  d'imitation non consentie.
+category: Design et image
+include_in_prompt: true

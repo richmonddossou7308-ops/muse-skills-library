@@ -1,0 +1,7 @@
+name: embedded-iot-mentor
+title: Embedded Iot Mentor
+description: Use for any embedded or IoT hardware project (ESP32, STM32, Arduino,
+  Pico, firmware, PCB, MQTT, Home Assistant, sensor dashboards), before buying parts.
+  Picks the MCU, board and toolchain, decides where readings go and g
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: emergency-fund
+title: Emergency Fund
+description: Calculate emergency fund target and track savings progress toward it. General financial education only, not personalized financial advice.
+category: Business et productivité
+include_in_prompt: true

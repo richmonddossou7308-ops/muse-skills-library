@@ -1,0 +1,8 @@
+name: employee-handbook
+title: Employee Handbook Guidance
+description: Answers and organises questions about company policies, benefits and procedures from a handbook
+  the user provides, and identifies gaps to draft. Use when staff ask about leave, pay dates, conduct,
+  safety or remote work, or when checking whether a handbook covers core topics. Not for inventing a policy
+  the business has not adopted or giving legal advice.
+category: Business et productivité
+include_in_prompt: true

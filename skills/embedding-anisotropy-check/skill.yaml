@@ -1,0 +1,5 @@
+name: embedding-anisotropy-check
+title: Embedding Anisotropy Check
+description: 'name: embedding-anisotropy-check'
+category: IA et agents
+include_in_prompt: true
