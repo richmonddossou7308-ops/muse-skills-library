@@ -1,0 +1,6 @@
+name: ai-based-api
+title: Ai Based Api
+description: Design LLM tool definitions, agentic workflows, and natural language
+  API interfaces.
+category: IA et agents
+include_in_prompt: true

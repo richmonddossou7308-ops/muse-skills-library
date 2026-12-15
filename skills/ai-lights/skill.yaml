@@ -1,0 +1,6 @@
+name: ai-lights
+title: AI Lights
+description: Builds a React and CSS component whose body morphs between four agent UI surfaces, each announced
+  by a rainbow rim-light pulse. Use for agent working states and morphing surfaces.
+category: IA et agents
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: ai-builder-secrets-vault-hygiene
+title: "Secrets et clés d'API des apps générées"
+description: "Use when: placer et protéger les clés Supabase, SASPay, Flutterwave et autres secrets d'une app générée par IA, hors du chat, du code et du dépôt Git. Not for: l'audit général des fichiers .env d'un parc existant (voir env-secrets-manager)."
+category: IA et agents
+include_in_prompt: true

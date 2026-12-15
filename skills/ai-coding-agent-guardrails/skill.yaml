@@ -1,0 +1,7 @@
+name: ai-coding-agent-guardrails
+title: Ai Coding Agent Guardrails
+description: Secure AI coding agents (Claude Code, Cursor, Codex, Copilot) with permission
+  boundaries, secret protection, code review gates, and safe sandbox configurations
+  for team environments.
+category: IA et agents
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: ai-builder-token-budget-estimator
+title: "Estimation tokens et coûts d'un builder IA"
+description: "Use when: estimer avant de commencer le budget tokens et le coût réel d'un projet sur un builder IA (Biela et équivalents), par prompt, itération et heure de workspace. Not for: l'optimisation des coûts d'API LLM en production (voir llm-cost-optimization) ni le choix de longueur de réponse (voir token-budget-advisor)."
+category: IA et agents
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: ai-agent-builder
+title: "AI Agent Builder"
+description: "Build AI agents with tools, memory, and multi-step reasoning - ChatGPT, Claude, Gemini integration patterns"
+category: IA et agents
+include_in_prompt: true

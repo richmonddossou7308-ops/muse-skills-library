@@ -1,0 +1,5 @@
+name: ai-avatar-video
+title: AI Avatar Video
+description: Create AI avatar and talking-head videos (P-Video-Avatar, OmniHuman, Fabric) via the inference.sh belt CLI.
+category: Vidéo et cinéma
+include_in_prompt: true

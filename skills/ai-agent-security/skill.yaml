@@ -1,0 +1,7 @@
+name: ai-agent-security
+title: Ai Agent Security
+description: 'Secure AI agents against prompt injection, tool abuse, and data exfiltration
+  with defense-in-depth controls. Use when building, deploying, or hardening agentic
+  AI systems that invoke tools, access data, or interact with '
+category: IA et agents
+include_in_prompt: true

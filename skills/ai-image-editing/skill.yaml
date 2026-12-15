@@ -1,0 +1,5 @@
+name: ai-image-editing
+title: Ai Image Editing
+description: The AI image-editing router — inpainting/object removal, background removal, upscaling, outpainting, old-photo restoration, and retouch, routed task-first to the right engine. Use when someone...
+category: Design et image
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: ai-integration
+title: "Ai Integration"
+description: "Use when writing, reviewing, or refactoring code that calls an LLM — the Vercel AI SDK, an AI gateway, OpenAI, Anthropic, or Google SDKs, LangChain, Mastra, or similar — or when adding or swapping a model, adopting a newly released model, adding tools or agents, structured output, or streaming chat,"
+category: IA et agents
+include_in_prompt: true

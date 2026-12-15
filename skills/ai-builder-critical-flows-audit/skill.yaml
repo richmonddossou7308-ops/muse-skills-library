@@ -1,0 +1,5 @@
+name: ai-builder-critical-flows-audit
+title: "Audit des parcours critiques d'une app générée"
+description: "Use when: tester de bout en bout inscription, connexion, paiement et permissions d'une app générée par IA avant ouverture au public. Not for: les tests unitaires d'une fonction isolée ni le design des écrans."
+category: IA et agents
+include_in_prompt: true

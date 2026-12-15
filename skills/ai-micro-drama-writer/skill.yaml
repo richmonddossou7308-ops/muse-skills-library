@@ -1,0 +1,5 @@
+name: ai-micro-drama-writer
+title: AI Micro Drama Writer
+description: Write AI-generated vertical micro dramas (ReelShort / DramaBox / FlareFlow style short dramas produced with video models) as generation-ready scripts - loop structure, CPI end hooks, on-the-nose dialogue, core expectation, shot lists, character locks, and voice locks. Use this skill whenever the user asks to write, outline, structure, punch up, or critique a micro drama, short drama, vertical drama, vertical series, mini drama, 1-minute series, or AI short drama; whenever they ask for episode hooks, cliffhangers, a series bible, a season outline, episode scripts, shot lists, generation prompts, or ad cuts for one; and whenever they paste a premise, logline, trope, or draft and want it turned into something a video model can actually produce. Also use it when someone asks why these shows work, how they are structured, or how to produce one with AI video generation. If a request involve...
+category: IA et agents
+include_in_prompt: true

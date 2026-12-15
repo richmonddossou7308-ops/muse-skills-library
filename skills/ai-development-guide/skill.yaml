@@ -1,0 +1,7 @@
+name: ai-development-guide
+title: Ai Development Guide
+description: Applies technical decision criteria, anti-pattern detection, debugging,
+  and quality gates for backend and frontend code. Use when implementing, reviewing,
+  or diagnosing code, code smells, failures, or implementation comp
+category: IA et agents
+include_in_prompt: true

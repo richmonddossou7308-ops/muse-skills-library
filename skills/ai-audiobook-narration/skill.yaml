@@ -1,0 +1,6 @@
+name: ai-audiobook-narration
+title: Ai Audiobook Narration
+description: An audiobook is not a long TTS clip. It is a structured deliverable of
+  many
+category: Musique et audio
+include_in_prompt: true

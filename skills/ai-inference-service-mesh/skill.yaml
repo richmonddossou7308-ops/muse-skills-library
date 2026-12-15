@@ -1,0 +1,6 @@
+name: ai-inference-service-mesh
+title: Ai Inference Service Mesh
+description: Use service mesh patterns for AI inference traffic management, mTLS,
+  canary releases, policy enforcement, and cross-cluster resilience.
+category: IA et agents
+include_in_prompt: true

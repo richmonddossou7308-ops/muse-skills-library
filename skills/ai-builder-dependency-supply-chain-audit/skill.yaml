@@ -1,0 +1,5 @@
+name: ai-builder-dependency-supply-chain-audit
+title: "Dépendances et chaîne d'approvisionnement du code généré"
+description: "Use when: auditer les bibliothèques que le builder IA a installées : vulnérabilités, licences, paquets abandonnés ou inventés, scripts d'installation. Not for: la mise à jour générale d'un parc applicatif mature ni le choix d'architecture."
+category: IA et agents
+include_in_prompt: true

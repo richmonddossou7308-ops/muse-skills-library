@@ -1,0 +1,5 @@
+name: ai-image-generation
+title: AI Image Generation
+description: Generate AI images with 50+ models (GPT-Image, FLUX, Gemini, Grok, Seedream) via the inference.sh belt CLI.
+category: Design et image
+include_in_prompt: true

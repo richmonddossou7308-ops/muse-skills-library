@@ -1,0 +1,8 @@
+name: ai-avatar-presenter
+title: AI Avatar Presenter
+description: Design and build a reusable synthetic presenter — generate the face, save it as a brand asset,
+  and keep it consistent across every clip. Use whenever the user wants an AI avatar, a virtual spokesperson,
+  a recurring on-camera host, or needs a face they can legally use in ads. Not for one-off talking-head
+  generation without a recurring presenter (use talking-avatar-video).
+category: Design et image
+include_in_prompt: true

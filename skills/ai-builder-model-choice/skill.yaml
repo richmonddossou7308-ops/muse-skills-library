@@ -1,0 +1,5 @@
+name: ai-builder-model-choice
+title: "Choix de modèle dans un builder IA"
+description: "Use when: choisir entre Sonnet, Haiku, Opus et équivalents gratuits ou locaux selon la tâche dans un builder IA, en tenant compte du coût en tokens et de la qualité du code. Not for: le routage de modèles média (image/vidéo) ni l'entraînement de modèles."
+category: IA et agents
+include_in_prompt: true

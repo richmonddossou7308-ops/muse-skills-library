@@ -1,0 +1,7 @@
+name: ai-audit-trail-larissa-meredith-flister
+title: Ai Audit Trail Larissa Meredith Flister
+description: 'This skill builds a structured audit trail of an AI-assisted task: what
+  the tool was asked to do, what materials it was given, what it produced, how the
+  output was verified, and what was ultimately relied upon. It docume'
+category: IA et agents
+include_in_prompt: true

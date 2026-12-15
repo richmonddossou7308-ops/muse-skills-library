@@ -1,0 +1,7 @@
+name: ai-governance-reviewer-carl-ditzler
+title: Ai Governance Reviewer Carl Ditzler
+description: Use this skill when the user wants an AI governance, legal-risk, privacy,
+  compliance, procurement, or vendor-risk review of an internal AI use case, an AI
+  product feature, an LLM workflow, or a third-party AI vendor. The
+category: IA et agents
+include_in_prompt: true

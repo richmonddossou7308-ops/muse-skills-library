@@ -1,0 +1,9 @@
+name: ai-audio-sound-design
+title: Ai Audio Sound Design
+description: Rebuild the audio of an AI-generated video (Arcads / AI actors / UGC-gen / any clip whose
+  voices sound like sterile studio AI) so every scene sounds like it was really filmed in the location
+  shown — location-matched ambience beds, room-matched convolution reverb, outdoor distance treatment,
+  censor bleeps over swears, removal of the AI high-frequency watermark whine, and a social loudness master,
+  a
+category: Musique et audio
+include_in_prompt: true

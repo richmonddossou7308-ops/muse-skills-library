@@ -1,0 +1,7 @@
+name: ai-decision-authority
+title: Ai Decision Authority
+description: Use before letting AI or an agent act on a marketing or GTM task without
+  human review, or when writing an AI review policy. Places each workflow in AI-primary,
+  collaborative or human-primary by stakes and reversibility.
+category: IA et agents
+include_in_prompt: true

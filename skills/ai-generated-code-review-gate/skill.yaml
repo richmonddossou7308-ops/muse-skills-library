@@ -1,0 +1,5 @@
+name: ai-generated-code-review-gate
+title: "Revue du code généré par IA avant usage réel"
+description: "Use when: relire le code produit par un builder IA (Biela, Lovable, Bolt ou équivalent) avant de le brancher à de vrais utilisateurs, de vraies données ou un vrai paiement. Not for: la revue générique d'une pull request humaine (voir code-review) ni l'analyse statique seule (voir codacy-predeploy-quality-gate)."
+category: IA et agents
+include_in_prompt: true

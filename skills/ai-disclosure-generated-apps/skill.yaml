@@ -1,0 +1,5 @@
+name: ai-disclosure-generated-apps
+title: "Divulgation IA dans les apps générées"
+description: "Use when: décider et rédiger la divulgation d'usage de l'IA pour une app ou un site généré (assistant, contenus, images, voix), sans tromper l'utilisateur ni le client. Not for: la divulgation des médias synthétiques sur les réseaux sociaux (voir synthetic-media-disclosure-platforms) ni les mentions légales complètes du site."
+category: IA et agents
+include_in_prompt: true

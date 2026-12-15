@@ -1,0 +1,10 @@
+name: ai-memory
+title: ai-memory
+description: Long-term memory plus lifecycle-hooks MCP for coding agents (ai-memory Rust server compiling
+  sanitized observations into a git-backed markdown wiki). Use when asked about recall/persistent memory,
+  "where did we leave off", cross-agent handoffs, continuing a session in another agent, remembering/annotating
+  decisions, searching past decisions, or forgetting/purging a project with ai-memory. Not for shared
+  knowledge-graph memory via the official MCP memory server (use shared-mcp-memory-graph) or memory architecture
+  design in general (use agent-memory-systems).
+category: IA et agents
+include_in_prompt: true
