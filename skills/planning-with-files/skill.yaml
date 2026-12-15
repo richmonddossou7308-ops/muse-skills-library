@@ -1,0 +1,7 @@
+name: planning-with-files
+title: Planning With Files
+description: Persistent file-based planning for multi-step AI-agent work. Keeps task_plan.md,
+  findings.md, and progress.md on disk; lifecycle hooks inject selected project planning
+  context. Automatic recovery reads project planning…
+category: Business et productivité
+include_in_prompt: true

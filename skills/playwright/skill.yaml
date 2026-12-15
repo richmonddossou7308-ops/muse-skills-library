@@ -1,0 +1,6 @@
+name: playwright
+title: playwright
+description: 'Playwright E2E testing patterns. Trigger: When writing E2E tests - Page
+  Objects, selectors, MCP workflow.'
+category: IA et agents
+include_in_prompt: true

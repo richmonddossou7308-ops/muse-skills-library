@@ -1,0 +1,5 @@
+name: "pixverse"
+title: "Pixverse"
+description: "Generate, extend, compose and edit videos with PixVerse models via inference.sh CLI."
+category: Vidéo et cinéma
+include_in_prompt: true

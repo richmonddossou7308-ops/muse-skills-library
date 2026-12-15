@@ -1,0 +1,7 @@
+name: platform-export
+title: Platform Export
+description: Export a finished master video for YouTube, YouTube Shorts, X/Twitter, LinkedIn, Instagram,
+  TikTok, or website embeds with correct codec, size, loudness and aspect ratio. Use when the user asks
+  to prepare, optimize, compress, or publish a video for a specific platform.
+category: Développement logiciel
+include_in_prompt: true

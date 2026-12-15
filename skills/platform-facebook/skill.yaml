@@ -1,0 +1,5 @@
+name: platform-facebook
+title: Platform Facebook
+description: Use when a business wants Facebook to bring real enquiries rather than empty likes, across its Page, Facebook groups and Messenger; produces the Facebook channel plan with page set-up, post and community choices, enquiry handling and a pilot review; not for building paid Meta ad campaigns (use `playbook-paid-social-advertising`).
+category: Réseaux sociaux
+include_in_prompt: true

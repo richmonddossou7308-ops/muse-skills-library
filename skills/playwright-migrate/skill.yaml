@@ -1,0 +1,6 @@
+name: playwright-migrate
+title: Playwright Migrate
+description: Use when moving tests from Cypress or Selenium to Playwright ('migrate
+  tests', 'convert tests', 'replace selenium').
+category: IA et agents
+include_in_prompt: true

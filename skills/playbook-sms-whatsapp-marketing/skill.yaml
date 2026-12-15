@@ -1,0 +1,5 @@
+name: playbook-sms-whatsapp-marketing
+title: Playbook Sms Whatsapp Marketing
+description: 'Use when a business wants to send offers and reminders to opted-in customers by WhatsApp broadcast or SMS: campaign calendars, templates, automated sequences, catalogue promotion, opt-in and opt-out, delivery metrics; produces the broadcast and SMS campaign plan with message copy; not for setting up WhatsApp Business (use `platform-whatsapp`).'
+category: Réseaux sociaux
+include_in_prompt: true

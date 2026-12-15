@@ -1,0 +1,9 @@
+name: plan
+title: Plan
+description: Creates a structured task-by-task implementation plan for a gflow-cli
+  feature. Gathers predict/scenario context, asks ≤3 clarifying questions, decomposes
+  the feature into atomic committable tasks with step and test checklists, and writes
+  .local/plans/<YYYY-MM-DD>-<slug>/PLAN.md (untracked). Invoke after /gflow:predict
+  returns GO or CAUTION and /gflow:scenario output is available.
+category: Développement logiciel
+include_in_prompt: true

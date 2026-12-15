@@ -1,0 +1,6 @@
+name: playwright-coverage
+title: Playwright Coverage
+description: 'Find what is not tested: map untested pages and flows and coverage gaps.
+  Use whenever the user asks what needs tests, about missing tests or test coverage.'
+category: Développement logiciel
+include_in_prompt: true

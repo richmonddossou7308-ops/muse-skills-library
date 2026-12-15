@@ -1,0 +1,8 @@
+name: plausible-query
+title: Plausible Query
+description: 'Query the Plausible Stats API v2: visitors, pageviews, bounce rate, sources, countries,
+  pages and goals, with metrics, dimensions, filters and date ranges. Use when asked to fetch Plausible
+  stats or build an API query. Not for installing the tracker (use plausible); requires a Plausible account/site
+  and API key kept in a secret store.'
+category: Développement logiciel
+include_in_prompt: true

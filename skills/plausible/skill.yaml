@@ -1,0 +1,8 @@
+name: plausible
+title: Plausible Analytics
+description: 'Add privacy-friendly Plausible web analytics: script tag or npm tracker, custom events/goals,
+  outbound and revenue tracking, self-hosting notes. Use when installing Plausible on a site or as a lightweight
+  GA alternative. Not for API reporting (use plausible-query) or GA4 setup (use google-analytics); cookie-free
+  is not a blanket legal guarantee.'
+category: Développement logiciel
+include_in_prompt: true

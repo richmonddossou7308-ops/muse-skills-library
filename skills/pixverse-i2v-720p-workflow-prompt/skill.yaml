@@ -1,0 +1,5 @@
+name: pixverse-i2v-720p-workflow-prompt
+title: "PixVerse image-to-video 720p 5 s : workflow et prompts optimaux"
+description: "Use when: preparing a PixVerse image-to-video or text-to-video generation (paid Standard plan or API with explicit budget approval) for a 5 s vertical 720p clip, choosing parameters and writing the prompt. Not for: free Basic delivery (540p, watermark, non-commercial), local execution, or generating without explicit account/budget approval."
+category: Vidéo et cinéma
+include_in_prompt: true

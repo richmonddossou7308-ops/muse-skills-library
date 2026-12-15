@@ -1,0 +1,5 @@
+name: platform-whatsapp
+title: Platform Whatsapp
+description: 'Use when a business wants to run WhatsApp Business well: profile, catalogue, greeting and away messages, broadcast lists, Status, groups, opt-in and a service rota; produces the WhatsApp channel plan with a 30-day broadcast calendar and message templates; not for bulk SMS or API messaging campaigns (use `playbook-sms-whatsapp-marketing`).'
+category: Réseaux sociaux
+include_in_prompt: true

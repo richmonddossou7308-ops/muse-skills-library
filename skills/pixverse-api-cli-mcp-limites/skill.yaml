@@ -1,0 +1,5 @@
+name: pixverse-api-cli-mcp-limites
+title: "PixVerse API, CLI et MCP officiels : limites, coûts, pas de local"
+description: "Use when: evaluating PixVerse API, official CLI, MCP, SDK or local installation for automating video generation, including authentication, credits pricing, webhooks and concurrency. Not for: creating accounts or API keys without explicit approval, assuming free API quota, or expecting to run PixVerse models locally on CPU."
+category: Vidéo et cinéma
+include_in_prompt: true

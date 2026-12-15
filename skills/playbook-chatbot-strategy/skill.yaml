@@ -1,0 +1,5 @@
+name: playbook-chatbot-strategy
+title: Playbook Chatbot Strategy
+description: Use when a business wants automated replies in WhatsApp, Messenger or Instagram DMs, or an AI chatbot that answers customers in local languages; produces the go/no-go decision, conversation flows, FAQ replies and human-handoff rules; not for running the WhatsApp Business channel itself (use `platform-whatsapp`).
+category: IA et agents
+include_in_prompt: true

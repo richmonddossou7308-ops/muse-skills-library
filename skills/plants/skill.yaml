@@ -1,0 +1,7 @@
+name: plants
+title: Plants
+description: Track houseplants, watering schedules, status and care needs. Use when
+  the user adds a plant, asks when to water, or wants a plant care overview. Do not
+  use for outdoor garden planning or plant disease diagnosis.
+category: Business et productivité
+include_in_prompt: true

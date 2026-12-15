@@ -1,0 +1,6 @@
+name: pl-env
+title: Pl Env
+description: PL role sub-skill — environment doctoring. Loaded ONLY by the pl core
+  via its routing table; NEVER auto-load from context, never invoke directly.
+category: Recherche et écriture
+include_in_prompt: true

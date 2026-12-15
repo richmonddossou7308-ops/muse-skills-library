@@ -1,0 +1,6 @@
+name: playwright-fix
+title: Playwright Fix
+description: Diagnose and fix a failing or flaky Playwright test. Use whenever a test
+  fails, passes only sometimes, breaks intermittently or needs fixing.
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: playwright-recording
+title: Playwright recording
+description: "Record browser interactions as video using Playwright: demo videos, app walkthroughs and UI flows for Remotion videos."
+category: Motion design et animation
+include_in_prompt: true

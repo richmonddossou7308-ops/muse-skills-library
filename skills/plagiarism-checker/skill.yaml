@@ -1,0 +1,5 @@
+name: plagiarism-checker
+title: Plagiarism Checker
+description: 1. Get lyrics for the specified track(s)
+category: Musique et audio
+include_in_prompt: true

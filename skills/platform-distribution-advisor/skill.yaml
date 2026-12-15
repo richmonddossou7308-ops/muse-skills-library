@@ -1,0 +1,7 @@
+name: platform-distribution-advisor
+title: Platform Distribution Advisor
+description: Recommends the best platforms for distributing a finished piece of content,
+  with a ranked list and a brief rationale for each recommendation based on the content
+  type, format, length, and intended audience.
+category: Recherche et écriture
+include_in_prompt: true

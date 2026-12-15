@@ -1,0 +1,5 @@
+name: plan-user-flows
+title: Plan User Flows
+description: 'Use when planning a user flow, mapping screens/states for a feature, defining entry/exit points, or planning a Figma file structure before designing/building. Produces a complete flow map. Not for building the screens themselves.'
+category: Design et image
+include_in_prompt: true

@@ -1,0 +1,8 @@
+name: playwright-skill
+title: Playwright Browser Automation
+description: Complete browser automation with Playwright. Auto-detects dev servers,
+  writes reusable test scripts, and supports screenshots, responsive checks, UX validation,
+  login flows, link checks, and arbitrary browser automation. Use when the user wants
+  to test a website, automate browser interactions, valid
+category: Développement logiciel
+include_in_prompt: true

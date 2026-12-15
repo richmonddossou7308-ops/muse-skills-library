@@ -1,0 +1,5 @@
+name: pixijs-sprite-atlas-batching
+title: "PixiJS — atlas, batching et particules"
+description: "Use when optimizing a PixiJS 2D game with texture atlases, sprite batching, ParticleContainer, culling and resolution scaling. Not for Phaser scenes/physics or general PixiJS introduction."
+category: Science et santé
+include_in_prompt: true

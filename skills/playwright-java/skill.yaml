@@ -1,0 +1,6 @@
+name: playwright-java
+title: Playwright Java
+description: Scaffold, write, debug, and enhance enterprise-grade Playwright E2E tests
+  in Java using Page Object Model, JUnit 5, Allure reporting, and parallel execution.
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: pixverse-modeles-choix-v6-c1-v56
+title: "PixVerse choix de modèle V6 Max, C1, V6, V5.6, V5 et tiers"
+description: "Use when: choosing which PixVerse model (V6 Max, C1, V6, V5.6, V5, legacy, or third-party models in the PixVerse interface) fits a video task, duration, audio need, first/last frame, references or budget. Not for: free Basic delivery decisions already settled as test-only, or assuming PixVerse commercial rights cover third-party models."
+category: Vidéo et cinéma
+include_in_prompt: true

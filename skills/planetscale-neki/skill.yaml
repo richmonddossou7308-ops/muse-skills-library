@@ -1,0 +1,7 @@
+name: planetscale-neki
+title: Planetscale Neki
+description: Guidance for Neki, PlanetScale's distributed (sharded) Postgres. Load
+  when working with a Neki database — connecting, data topology and shard keys, query
+  routing and fanout, cross-shard transactions, schema changes, resh
+category: Développement logiciel
+include_in_prompt: true

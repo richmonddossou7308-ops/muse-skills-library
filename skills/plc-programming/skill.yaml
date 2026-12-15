@@ -1,0 +1,8 @@
+name: plc-programming
+title: PLC Programming
+description: 'Design, write and extend PLC programs end to end: control narrative and I/O list, ISA-88
+  architecture, state machines, IEC 61131-3 ST/LD/FBD/SFC and vendor dialects (Siemens SCL/TIA, CODESYS,
+  TwinCAT, Logix), validation and test plans. Use for new PLC logic, function blocks, sequences, interlocks
+  or restructuring automation code. Not for panel electrical design (use electrical-engineer).'
+category: Développement logiciel
+include_in_prompt: true

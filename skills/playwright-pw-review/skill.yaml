@@ -1,0 +1,6 @@
+name: playwright-pw-review
+title: Playwright Pw Review
+description: Use when reviewing Playwright tests for quality ('review tests', 'audit
+  tests', 'playwright best practices check').
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,6 @@
+name: playwright-patterns-skill
+title: Playwright Patterns Skill
+description: Apply these when you write or review Playwright code. They are ordered
+  by how often they cause real failures.
+category: Développement logiciel
+include_in_prompt: true

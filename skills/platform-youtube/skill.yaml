@@ -1,0 +1,5 @@
+name: platform-youtube
+title: Platform Youtube
+description: 'Use when a brand wants a YouTube channel people find through search: set-up, video types, titles and descriptions for YouTube search, Shorts, Community posts and upload rhythm; produces the YouTube channel plan with a 30-day content plan and KPIs; not for video formats shared across all platforms (use `strategy-video-content`).'
+category: Vidéo et cinéma
+include_in_prompt: true

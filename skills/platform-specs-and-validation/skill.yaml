@@ -1,0 +1,5 @@
+name: platform-specs-and-validation
+title: Platform Specs And Validation
+description: Platform specs and publish validation — per-platform requirements and the validate-before-publish step for multi-platform fan-out. Use when fanning a post out to multiple platforms, when a post is...
+category: Développement logiciel
+include_in_prompt: true

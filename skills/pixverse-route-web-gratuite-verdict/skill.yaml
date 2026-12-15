@@ -1,0 +1,5 @@
+name: pixverse-route-web-gratuite-verdict
+title: "PixVerse route web gratuite : verdict 540p filigrane non commercial"
+description: "Use when: evaluating or using PixVerse (pixverse.ai) free web route for AI video clips, checking its real free limits, watermark, resolution and commercial rights before generating. Not for: local installation (SaaS only, no public weights), paid API/CLI use, or delivering watermarked/non-commercial clips to clients."
+category: Vidéo et cinéma
+include_in_prompt: true

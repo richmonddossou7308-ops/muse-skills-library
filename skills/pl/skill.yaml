@@ -1,0 +1,7 @@
+name: pl
+title: Pl
+description: 'MANUAL-ONLY — load solely when the human owner types `/pl`, uses `$pl`,
+  or asks you to act as the Project Lead (PL). Supervise one project lane and its
+  executor agents. A charter or dispatch means: you are an EXECUTOR, n'
+category: Marketing et vente
+include_in_prompt: true

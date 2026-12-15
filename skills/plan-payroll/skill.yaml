@@ -1,0 +1,5 @@
+name: plan-payroll
+title: Plan Payroll
+description: "Runs the payroll-confidence chain end to end — forecasts cash across the payroll window with cash-flow-snapshot, ranks and drafts overdue-invoice reminders with invoice-chase to close any gap, then assembles timesheets, "
+category: Business et productivité
+include_in_prompt: true

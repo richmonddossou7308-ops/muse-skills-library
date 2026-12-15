@@ -1,0 +1,6 @@
+name: planetscale-postgres
+title: Planetscale Postgres
+description: PostgreSQL best practices, query optimization, connection troubleshooting,
+  and performance improvement. Load when working with Postgres databases.
+category: Développement logiciel
+include_in_prompt: true

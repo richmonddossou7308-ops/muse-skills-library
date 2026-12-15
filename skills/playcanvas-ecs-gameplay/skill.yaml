@@ -1,0 +1,5 @@
+name: playcanvas-ecs-gameplay
+title: "PlayCanvas ECS Gameplay"
+description: "Use when designing PlayCanvas gameplay with its entity-component system, script attributes, templates and scene hierarchy. Not for generic WebGL rendering or Three.js scenes."
+category: Design et image
+include_in_prompt: true

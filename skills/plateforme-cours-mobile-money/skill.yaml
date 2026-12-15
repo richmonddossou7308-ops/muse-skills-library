@@ -1,0 +1,5 @@
+name: plateforme-cours-mobile-money
+title: "Plateforme de cours avec paiement Mobile Money"
+description: "Plateforme de cours avec paiement Mobile Money. Use when un formateur au Bénin vend des cours en ligne payés par Mobile Money/SASPay, avec accès après paiement, progression et certificats simples. Not for concevoir le contenu pédagogique d'un cours, une école complète avec notes officielles, ou encaisser sans agrégateur déclaré."
+category: Réseaux sociaux
+include_in_prompt: true

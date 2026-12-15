@@ -1,0 +1,5 @@
+name: playlist-video-planner
+title: Playlist Video Planner
+description: 'Plans long music compilation videos for YouTube (lo-fi, study, sleep, gaming, focus mixes): track count and order, total length, energy flow, transitions, titles, chapters and thumbnails. Use when a creator wants a 1-hour or multi-hour music mix video or a compilation channel. Not for background music under a spoken video (youtube-background-music).'
+category: Vidéo et cinéma
+include_in_prompt: true

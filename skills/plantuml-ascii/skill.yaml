@@ -1,0 +1,7 @@
+name: plantuml-ascii
+title: Plantuml Ascii
+description: 'description: "Generate ASCII art diagrams using PlantUML text mode.
+  Use when user asks to create ASCII diagrams, text-based diagrams, terminal-friendly
+  diagrams, or mentions plantuml ascii, text diagram, ascii art diagra'
+category: Design et image
+include_in_prompt: true
