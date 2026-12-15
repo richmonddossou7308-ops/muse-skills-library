@@ -1,0 +1,5 @@
+name: cockroachdb-sql
+title: cockroachdb-sql
+description: Use when writing, generating, or optimizing SQL for CockroachDB, designing CockroachDB schemas, or when the user asks about CockroachDB-specific SQL patterns, type mappings, and distributed database best practices. Also use when encountering CockroachDB anti-patterns like missing primary keys, sequential ID hotspots, or incorrect type usage.
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: clip-selection-brief
+title: Clip Selection Brief
+description: Analyses an interview transcript and recommends the best actuality clips
+  to use in a radio news package, with suggested in-points, out-points, and editorial
+  justification for each selection.
+category: Vidéo et cinéma
+include_in_prompt: true

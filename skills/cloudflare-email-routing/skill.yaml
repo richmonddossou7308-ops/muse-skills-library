@@ -1,0 +1,5 @@
+name: cloudflare-email-routing
+title: Cloudflare Email Routing
+description: "Receive, parse, forward, filter, and reply to email with Cloudflare Email Routing and Email Workers (postal-mime + mimetext), and send from Workers to verified destination addresses. Use when the domain is on Cloudflare and the user wants free inbound routing/forwarding or Worker email processing with concrete code patterns. Not for outbound sending to arbitrary recipients (see cloudflare-email-service), other providers, or bulk marketing. Requires a domain on Cloudflare."
+category: Business et productivité
+include_in_prompt: true

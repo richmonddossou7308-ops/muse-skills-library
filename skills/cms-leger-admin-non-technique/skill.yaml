@@ -1,0 +1,5 @@
+name: cms-leger-admin-non-technique
+title: "CMS léger pour admin non-technique (brouillon/publié)"
+description: "CMS léger pour admin non-technique (brouillon/publié). Use when un propriétaire non-technique doit publier lui-même articles, produits, annonces ou pages avec brouillon, aperçu et publié, sans toucher au code. Not for un blog Next.js+Sanity d'entreprise (building-blog), un CMS headless complexe multi-équipes, ou laisser l'admin modifier la mise en page librement."
+category: Développement logiciel
+include_in_prompt: true

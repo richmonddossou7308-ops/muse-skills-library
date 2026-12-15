@@ -1,0 +1,7 @@
+name: cloud-migration
+title: Cloud Migration
+description: Guides moving workloads to or between clouds using the 6 Rs, a phased
+  cutover with a real rollback path, data sync, and avoiding a lift-and-shift that
+  just relocates old problems. Use this whenever the user is planning a
+category: Business et productivité
+include_in_prompt: true

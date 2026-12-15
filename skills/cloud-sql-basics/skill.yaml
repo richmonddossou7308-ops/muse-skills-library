@@ -1,0 +1,7 @@
+name: cloud-sql-basics
+title: Cloud Sql Basics
+description: Creates and manages Cloud SQL instances for MySQL, PostgreSQL, and SQL
+  Server. Handles backups, high availability, and secure connectivity for relational
+  database workloads on Google Cloud.
+category: Développement logiciel
+include_in_prompt: true

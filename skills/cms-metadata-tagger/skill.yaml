@@ -1,0 +1,8 @@
+name: cms-metadata-tagger
+title: Cms Metadata Tagger
+description: Takes a finished piece of content and produces a complete, archive-ready
+  metadata record — including descriptive tags, subject classifications, rights notes,
+  and an archival summary — for entry into a content management or digital archive
+  system.
+category: Développement logiciel
+include_in_prompt: true

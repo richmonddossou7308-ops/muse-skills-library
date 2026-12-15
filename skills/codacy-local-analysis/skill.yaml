@@ -1,0 +1,5 @@
+name: codacy-local-analysis
+title: Codacy — analyse locale gratuite sans compte
+description: "Use when: analyser localement la qualité et la sécurité d'un dépôt (Next.js/TypeScript, Python…) avec Codacy Analysis CLI avant un déploiement Vercel, sans compte ni clé (plan Developer gratuit, Node.js >= 20 + git requis, analyseurs téléchargés au premier run). Not for: tableau de bord cloud, revue de PR, quality gates ou upload de résultats — voir codacy-cloud-review (compte + token requis, Team 18 $/dev/mois en annuel)."
+category: Développement logiciel
+include_in_prompt: true

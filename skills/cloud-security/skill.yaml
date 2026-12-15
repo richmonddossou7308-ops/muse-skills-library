@@ -1,0 +1,7 @@
+name: cloud-security
+title: Cloud Security
+description: 'Use when checking AWS, Azure or GCP for security misconfigurations:
+  IAM privilege escalation, public buckets, open security groups, IaC gaps. Runs cloud_posture_check.py
+  and maps findings to MITRE ATT&CK.'
+category: Développement logiciel
+include_in_prompt: true

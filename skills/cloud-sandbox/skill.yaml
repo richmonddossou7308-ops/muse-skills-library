@@ -1,0 +1,5 @@
+name: "cloud-sandbox"
+title: "Cloud Sandbox"
+description: "Spin up isolated cloud Linux sandboxes (Ubuntu 24.04 VMs) for AI agents via inference.sh belt CLI."
+category: IA et agents
+include_in_prompt: true

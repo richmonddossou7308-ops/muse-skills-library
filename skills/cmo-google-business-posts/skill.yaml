@@ -1,0 +1,5 @@
+name: cmo-google-business-posts
+title: Cmo Google Business Posts
+description: 'Write Google Business Profile posts that nearby customers act on: a first line that says what''s new, why it matters locally, one action that matches the post''s button, about 300 characters, no links, phone numbers, hashtags or regulated-product claims; adapt an idea or article, then queue it in CMO.so. Use when the user says things like "write a Google post for this"; "turn this article into a Google Business update"; "what should our Google post say about the new hours?"; "is this OK for Google?"; "which button should this Google post have?". Works with the CMO.so MCP server (cmo-so plugin). Not for video editing/rendering or publishing posts directly.'
+category: Business et productivité
+include_in_prompt: true

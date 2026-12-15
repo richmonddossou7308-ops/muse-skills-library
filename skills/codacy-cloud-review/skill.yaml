@@ -1,0 +1,5 @@
+name: codacy-cloud-review
+title: Codacy Cloud — PR, gates et API (compte requis)
+description: "Use when: l'utilisateur a (ou décide de créer) un compte Codacy et veut la revue de PR, les quality gates, la couverture, l'upload de résultats SARIF ou l'interrogation de Codacy Cloud via CLI/API/MCP (token API requis ; Team 18 $/dev/mois en annuel ou 21 $ en mensuel, jusqu'à 30 devs et 100 dépôts privés, gratuit pour l'open source, essai 14 jours sans carte ; Business sur devis au-delà). Not for: analyse locale sans compte — voir codacy-local-analysis (gratuit, déjà installé) ; ne jamais créer de compte ni saisir de token sans accord explicite."
+category: IA et agents
+include_in_prompt: true

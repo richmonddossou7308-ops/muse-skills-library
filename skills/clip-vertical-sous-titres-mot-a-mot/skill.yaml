@@ -1,0 +1,5 @@
+name: clip-vertical-sous-titres-mot-a-mot
+title: "Clips verticaux : sous-titres mot à mot synchronisés à la voix entière"
+description: "Produire des sous-titres mot à mot synchronisés (mot actif surligné) pour clips verticaux 720×1280 depuis faster-whisper, en ASS incrusté par ffmpeg, safe zones TikTok/Instagram, sans jamais découper la voix. Activer quand un clip vertical parlé doit être compris en muet. Ne pas activer pour des sous-titres de film longs formats ni quand seuls 2-3 mots-clés à l'écran sont demandés."
+category: Vidéo et cinéma
+include_in_prompt: true

@@ -1,0 +1,6 @@
+name: clipboard
+title: Clipboard
+description: Copy content from track files to the system clipboard for pasting into
+  Suno or other tools.
+category: Musique et audio
+include_in_prompt: true

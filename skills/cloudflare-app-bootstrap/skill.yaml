@@ -1,0 +1,7 @@
+name: cloudflare-app-bootstrap
+title: Cloudflare App Bootstrap
+description: Get a Cloudflare Workers app to a working local request by connecting
+  its bindings, secrets, and initial data, then verifying real application behavior.
+  Use for app setup or onboarding after the project exists; use frame
+category: Business et productivité
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: codacy-predeploy-quality-gate
+title: "Porte qualité Codacy avant déploiement"
+description: "Use when: utiliser Codacy local installé sur cette machine comme porte qualité chiffrée avant déploiement d'une app générée ou d'un site Next.js, avec seuils et triage des constats. Not for: l'installation et les commandes de base de Codacy (voir codacy-local-analysis) ni le tableau de bord cloud payant (voir codacy-cloud-review)."
+category: Développement logiciel
+include_in_prompt: true

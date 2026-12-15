@@ -1,0 +1,7 @@
+name: cloud-finops
+title: Cloud Finops
+description: Use for any cloud cost question on AWS, Azure or Google Cloud - a bill
+  that jumped or one service that spiked (NAT gateway, egress, storage), cost anomaly
+  alert thresholds, untagged or unallocated spend and tag cleanup f
+category: Marketing et vente
+include_in_prompt: true

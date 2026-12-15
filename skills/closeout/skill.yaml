@@ -1,0 +1,7 @@
+name: closeout
+title: Closeout
+description: 'Check whether this session is safe to close: unsaved work, running jobs,
+  open PRs, unanswered questions, and steps still to run. Each open item names its
+  fix, and closeout runs the fixes the user picks.'
+category: Divers
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: clonage-cross-langue-fr-en
+title: "Clonage cross-langue FR vers EN consenti"
+description: "Use when making your own/consented French voice speak English (or reverse) with cross-lingual cloning models. Not for unconsented voices or promising a native accent. Clonage uniquement de la voix propre de l'utilisateur ou avec consentement documenté de la personne — jamais d'usurpation ni de deepfake vocal de tiers."
+category: Musique et audio
+include_in_prompt: true

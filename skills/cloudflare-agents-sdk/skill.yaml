@@ -1,0 +1,6 @@
+name: cloudflare-agents-sdk
+title: Cloudflare Agents Sdk
+description: Build, debug, or review Cloudflare Agents SDK applications using the
+  agents package.
+category: IA et agents
+include_in_prompt: true

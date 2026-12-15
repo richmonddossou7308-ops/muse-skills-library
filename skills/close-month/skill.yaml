@@ -1,0 +1,5 @@
+name: close-month
+title: Close Month
+description: "Closes the books and turns them into a decision as a three-link chain — month-end-prep reconciles the ledger against every connected payment processor and writes the P&L narrative, cash-flow-snapshot then refreshes the 3"
+category: Business et productivité
+include_in_prompt: true

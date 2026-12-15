@@ -1,0 +1,7 @@
+name: cloudflare-wrangler
+title: Cloudflare Wrangler
+description: Run or troubleshoot Wrangler CLI commands in projects that have a wrangler.jsonc,
+  wrangler.json, or wrangler.toml file, including local development, Previews, deployment,
+  and resource management. For new projects and pro
+category: Développement logiciel
+include_in_prompt: true

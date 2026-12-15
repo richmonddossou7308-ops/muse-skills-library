@@ -1,0 +1,8 @@
+name: cloudflare-r2
+title: Cloudflare R2
+description: 'Manage Cloudflare R2 buckets, objects, lifecycle and signed URLs: S3-compatible object storage
+  with zero egress fees. Use for low-egress object storage, media delivery, replacing AWS S3 for read-heavy
+  workloads, Workers R2 bindings, or presigned uploads to R2. Not for image transformations (use cloudinary
+  or imagekit-upload) or self-hosting (use minio).'
+category: Design et image
+include_in_prompt: true

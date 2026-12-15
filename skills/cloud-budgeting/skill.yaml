@@ -1,0 +1,7 @@
+name: cloud-budgeting
+title: Cloud Budgeting
+description: Forecasts cloud spend from trend and known upcoming changes, sets budgets
+  and alerts that fire before an overrun becomes a surprise invoice, catches anomalies
+  early, and turns raw spend into unit economics and showback/c
+category: Business et productivité
+include_in_prompt: true

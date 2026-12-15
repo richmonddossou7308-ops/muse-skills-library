@@ -1,0 +1,8 @@
+name: cloudinary
+title: Cloudinary
+description: 'Manage images and videos with Cloudinary: upload, transform, optimize and deliver via CDN.
+  Use when a user asks to optimize images, add image transformations, implement responsive images, upload
+  media to Cloudinary, or serve optimized assets from a CDN. Not for generic S3 buckets (use s3-storage)
+  or ImageKit URLs (use imagekit-upload).'
+category: Vidéo et cinéma
+include_in_prompt: true

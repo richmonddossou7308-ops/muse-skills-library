@@ -1,0 +1,5 @@
+name: clinique-rendez-vous-patient
+title: "Clinique rendez-vous patient"
+description: "Use when: construire la prise de rendez-vous d'une clinique/cabinet au Bénin : praticiens, motifs, créneaux, rappels, sans dossier médical complet. Not for: un dossier patient électronique, une téléconsultation vidéo, ou un diagnostic en ligne."
+category: Vidéo et cinéma
+include_in_prompt: true

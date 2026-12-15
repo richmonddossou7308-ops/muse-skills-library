@@ -1,0 +1,7 @@
+name: cms-metadata-writer
+title: Cms Metadata Writer
+description: Writes structured metadata fields — title tag, meta description, tags,
+  category, slug, and Open Graph text — for a CMS entry, optimized for search discoverability
+  and social sharing.
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: cloud-architecture
+title: Cloud Architecture
+description: Designs systems for the cloud's actual shape — regions and availability
+  zones, managed vs self-run tradeoffs, statelessness, failure-domain isolation, and
+  the cost and lock-in consequences of each choice. Use this whenev
+category: Design et image
+include_in_prompt: true

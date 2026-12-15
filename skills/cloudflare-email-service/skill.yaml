@@ -1,0 +1,5 @@
+name: cloudflare-email-service
+title: Cloudflare Email Service
+description: Implement or troubleshoot Cloudflare Email Sending and Email Routing integrations and delivery configuration. Use when the user works on Cloudflare email (sending, routing, DNS records). Not for Gmail, other email providers, or general email marketing.
+category: Business et productivité
+include_in_prompt: true

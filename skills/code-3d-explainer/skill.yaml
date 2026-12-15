@@ -1,0 +1,8 @@
+name: code-3d-explainer
+title: 3D explainers built from code
+description: 'Make a 3D explainer video of something you cannot film (a cell, an atom,
+  a virus, a protein, an engine, a reactor, a black hole, a maths idea) entirely in
+  code: a sourced fact sheet checked by a fresh critic subagent before any 3D work,
+  the subject built in three.js from procedural geometry (and rea'
+category: Développement logiciel
+include_in_prompt: true

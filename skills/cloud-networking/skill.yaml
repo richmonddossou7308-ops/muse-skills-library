@@ -1,0 +1,7 @@
+name: cloud-networking
+title: Cloud Networking
+description: 'Covers the virtual network layer of a cloud deployment — VPCs, subnets,
+  route tables, peering and transit, private endpoints, egress control, and hybrid
+  or on-prem connectivity. Use this whenever the user is designing a '
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,8 @@
+name: clinical-research
+title: clinical-research
+description: 'Use when designing a prospective clinical study: choosing primary and
+  secondary endpoints, estimating sample size and power, or scoring feasibility before
+  submission. Runs endpoint_selector.py, sample_size_estimator.py and phase_gate_scorer.py;
+  outputs are estimates for a biostatistician to confirm.'
+category: Recherche et écriture
+include_in_prompt: true

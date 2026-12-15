@@ -1,0 +1,5 @@
+name: cloudflare
+title: Cloudflare Platform Guide
+description: Discover and choose Cloudflare products for apps, APIs, AI agents, storage, networking, and security; diagnose Cloudflare error pages and 52x/1xxx/403 errors.
+category: IA et agents
+include_in_prompt: true

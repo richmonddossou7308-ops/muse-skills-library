@@ -1,0 +1,5 @@
+name: cmo-open-social
+title: Cmo Open Social
+description: 'Build a presence on Threads, Bluesky and Mastodon: fit check, profile and server setup, native posts within each network''s limits, discovery, reply routine and honest measurement. Use when the user says things like "should we be on Bluesky or Threads?"; "set up our brand on Mastodon"; "which Mastodon server should we join?"; "turn this article into Bluesky posts"; "adapt my LinkedIn post for Threads and Bluesky"; "our Threads posts get no replies". Works with the CMO.so MCP server (cmo-so plugin). Not for video editing/rendering or publishing posts directly.'
+category: Réseaux sociaux
+include_in_prompt: true

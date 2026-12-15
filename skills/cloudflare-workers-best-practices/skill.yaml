@@ -1,0 +1,6 @@
+name: cloudflare-workers-best-practices
+title: Cloudflare Workers Best Practices
+description: Cloudflare Workers best practices for production applications. Use when
+  writing, reviewing, or configuring Workers.
+category: Développement logiciel
+include_in_prompt: true

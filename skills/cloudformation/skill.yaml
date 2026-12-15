@@ -1,0 +1,6 @@
+name: cloudformation
+title: Cloudformation
+description: Deploy AWS resources with CloudFormation templates. Create stacks, use
+  nested stacks, and implement drift detection. Use when deploying AWS-native IaC.
+category: Développement logiciel
+include_in_prompt: true

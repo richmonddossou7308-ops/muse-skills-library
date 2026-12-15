@@ -1,0 +1,8 @@
+name: cmmc-readiness
+title: cmmc-readiness
+description: Use when a defense contractor or subcontractor is preparing for a CMMC
+  2.0 Level 2 self-assessment or C3PAO assessment, calculating or checking an SPRS
+  score against NIST SP 800-171 Rev 2, deciding what can go on a POA&M, tracking POA&M
+  closeout before Conditional status expires, or scoping asset...
+category: Données et analyse
+include_in_prompt: true

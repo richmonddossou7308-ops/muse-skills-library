@@ -1,0 +1,5 @@
+name: cockroachdb-local-cluster
+title: Setting Up a Local CockroachDB Cluster
+description: Downloads and starts a local CockroachDB cluster for development using the official binary. Use when a developer needs a local CockroachDB instance, when no cluster is available, or when setting up a new development environment.
+category: Développement logiciel
+include_in_prompt: true

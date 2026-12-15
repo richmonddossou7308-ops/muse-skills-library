@@ -1,0 +1,5 @@
+name: closed-loop-analytics-upgrade
+title: Closed Loop Analytics Upgrade
+description: 'Pull analytics after a marketing change, compare to baseline, and update the playbook from platform data. Use to check whether a shipped change worked.'
+category: Données et analyse
+include_in_prompt: true

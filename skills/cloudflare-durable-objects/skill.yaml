@@ -1,0 +1,6 @@
+name: cloudflare-durable-objects
+title: Cloudflare Durable Objects
+description: Build, debug, or review Cloudflare Durable Objects code for persistent
+  state and coordination.
+category: Développement logiciel
+include_in_prompt: true

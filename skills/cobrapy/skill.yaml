@@ -1,0 +1,7 @@
+name: cobrapy
+title: Cobrapy
+description: Performs constraint-based metabolic modeling with COBRApy, including
+  FBA, pFBA, FVA, gene knockouts, flux sampling, growth media, production envelopes,
+  gap filling, and SBML model validation for systems biology and metab
+category: Marketing et vente
+include_in_prompt: true

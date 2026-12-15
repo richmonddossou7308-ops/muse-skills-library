@@ -1,0 +1,6 @@
+name: cmo-review
+title: cmo-review
+description: Use for /c-level-agents:cmo-review, or to challenge positioning, ICP,
+  messaging or channel mix before a launch.
+category: IA et agents
+include_in_prompt: true
