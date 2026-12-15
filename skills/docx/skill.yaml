@@ -1,0 +1,5 @@
+name: docx
+title: DOCX - Créer, lire et modifier des documents Word
+description: Create, read, edit, and manipulate Word documents (.docx) and templates (.dotx), including tracked changes, comments, tables of contents, and images.
+category: Design et image
+include_in_prompt: true

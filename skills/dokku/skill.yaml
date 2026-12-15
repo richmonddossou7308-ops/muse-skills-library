@@ -1,0 +1,10 @@
+name: dokku
+title: Dokku
+description: 'Dokku is an open-source, single-server platform-as-a-service: it builds an app from a git
+  push (buildpacks or a Dockerfile), runs it in Docker containers behind nginx, and manages domains, TLS,
+  config and datastores through one CLI. Use when a user asks to "self-host a Heroku alternative", "set
+  up git push deploys on a VPS", "deploy my app with Dokku", "add Postgres or Redis to a Dokku app", "get
+  Let''s Encrypt on Dokku", or "fix ports for a Dockerfile app on Dokku". Covers installation from the
+  apt repository, deploys, environment variables, plugins, zero-downtime checks, storage and the k3s scheduler.'
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,6 @@
+name: dotnet-backend
+title: Dotnet Backend
+description: Build ASP.NET Core 8+ backend services with EF Core, auth, background
+  jobs, and production API patterns.
+category: Développement logiciel
+include_in_prompt: true

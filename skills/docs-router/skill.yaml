@@ -1,0 +1,7 @@
+name: docs-router
+title: Docs Router
+description: Word/PDF/PPTX/HTML→MD;MD/Word→PDF;new Word;PDF HTML/translate;Excel/xlsm/Mac;photo/signed
+  scan;Mermaid;DOCX review;doc cleanup Reads one bundled Daymade specialist. New slide
+  decks use deck-creator when installed; generi
+category: Design et image
+include_in_prompt: true

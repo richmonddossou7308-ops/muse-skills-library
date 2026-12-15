@@ -1,0 +1,5 @@
+name: documentation
+title: Documentation
+description: Write and maintain technical documentation.
+category: Recherche et écriture
+include_in_prompt: true

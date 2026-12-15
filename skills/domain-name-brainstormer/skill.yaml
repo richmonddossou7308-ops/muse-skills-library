@@ -1,0 +1,5 @@
+name: domain-name-brainstormer
+title: Domain Name Brainstormer
+description: Generates creative domain name ideas for your project and checks availability across multiple TLDs (.com, .io, .dev, .ai, etc.).
+category: Marketing et vente
+include_in_prompt: true

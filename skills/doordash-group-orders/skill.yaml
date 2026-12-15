@@ -1,0 +1,9 @@
+name: doordash-group-orders
+title: Doordash Group Orders
+description: 'Group food ordering through the DoorDash CLI (dd-cli) from a persistent
+  team roster. One request ("lunch for the team") fans out into a single merged cart
+  with every line attributed to its eater via a person-to-cart-item-id ledger, per-person
+  cost split with fee proration, payer rotation history, and a checkout gate that
+  re-derives allergen conflicts against the roster live. Use when ordering for '
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,9 @@
+name: doordash-spend-guard
+title: Doordash Spend Guard
+description: Hard spending policy for agent-driven DoorDash ordering through the DoorDash
+  CLI (dd-cli). Per-order ceiling, daily/weekly/monthly caps, cooldown between orders,
+  and blocked hours — enforced deterministically by routing every cart-mutation and
+  checkout through the dd-guard wrapper script, which prices the cart, checks the
+  policy against a persistent spend ledger, and refuses out-of-policy checkout
+category: IA et agents
+include_in_prompt: true

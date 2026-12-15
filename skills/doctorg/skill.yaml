@@ -1,0 +1,8 @@
+name: doctorg
+title: Doctor G -- Evidence-Based Health Research
+description: Evidence-based health research using tiered trusted sources with GRADE-inspired evidence
+  ratings. Integrates Apple Health data for personalized context. Use when user asks health, nutrition,
+  exercise, sleep, or wellness questions. Not for personal diagnosis, prescription, or emergency care.
+  Information only, never diagnosis or prescription; refer medical concerns to a qualified professional.
+category: Recherche et écriture
+include_in_prompt: true

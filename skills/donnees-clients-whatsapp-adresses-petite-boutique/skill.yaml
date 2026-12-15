@@ -1,0 +1,5 @@
+name: donnees-clients-whatsapp-adresses-petite-boutique
+title: "Données clients d'une petite boutique : numéros WhatsApp et adresses"
+description: "Protéger les numéros WhatsApp, adresses et historiques d'achat des clients d'une petite boutique : collecte minimale, accès limité, conservation courte. Utiliser quand les adresses circulent entre téléphones et coursiers. Ne pas utiliser pour la conformité RGPD d'entreprise (voir data-privacy-compliance)."
+category: Réseaux sociaux
+include_in_prompt: true

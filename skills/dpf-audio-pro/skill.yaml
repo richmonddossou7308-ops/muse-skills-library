@@ -1,0 +1,5 @@
+name: dpf-audio-pro
+title: Dpf Audio Pro
+description: Professional audio editing, repair, mastering, and stems separation via the audaMcp MCP server. Use whenever the user wants to clean up audio (remove noise, reverb, echo, clicks, clips, silence), isolate or separate stems (vocals, drums, bass), master a track for Spotify/Apple/YouTube/Podcast/EBU targets, or run any audio post-production workflow. Trigger on phrases like "clean up this audio", "remove noise/hiss/reverb/echo", "master this track", "isolate vocals", "make a karaoke version", "separate stems", "fix clipping", "remove silence", "normalize loudness", "podcast post-production", "restore this recording", or any mention of LUFS, mastering, or Demucs — even when the user doesn't explicitly name a tool.
+category: Musique et audio
+include_in_prompt: true

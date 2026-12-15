@@ -1,0 +1,5 @@
+name: double-optin-email-ressource-gratuite
+title: "Double opt-in e-mail pour ressource gratuite"
+description: "Activer pour collecter un e-mail en échange d'une ressource gratuite avec consentement explicite et confirmation double opt-in, dans les limites d'un envoi Gmail SMTP modeste. Ne pas activer pour de la prospection à froid, des listes achetées, ni un envoi de masse. Voisines : linkmagnet-commentaire-ressource-officiel, lead-magnet-strategy, email-management."
+category: Marketing et vente
+include_in_prompt: true

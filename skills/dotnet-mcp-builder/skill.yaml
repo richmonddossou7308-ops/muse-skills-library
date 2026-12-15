@@ -1,0 +1,5 @@
+name: dotnet-mcp-builder
+title: Dotnet Mcp Builder
+description: 'name: dotnet-mcp-builder'
+category: IA et agents
+include_in_prompt: true

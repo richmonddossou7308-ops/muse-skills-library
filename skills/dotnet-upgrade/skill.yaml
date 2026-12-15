@@ -1,0 +1,6 @@
+name: dotnet-upgrade
+title: Dotnet Upgrade
+description: 'description: ''Ready-to-use prompts for comprehensive .NET framework
+  upgrade analysis and execution'''
+category: Développement logiciel
+include_in_prompt: true

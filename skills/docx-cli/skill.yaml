@@ -1,0 +1,6 @@
+name: docx-cli
+title: Docx Cli
+description: 'docx is a command-line tool for working on Microsoft Word .docx files:
+  fill'
+category: Développement logiciel
+include_in_prompt: true

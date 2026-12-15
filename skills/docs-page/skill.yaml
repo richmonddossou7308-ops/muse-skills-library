@@ -1,0 +1,7 @@
+name: docs-page
+title: Docs Page
+description: A documentation page — inline-start nav, scrollable article body, inline-end
+  table of contents. Use when the brief mentions "docs", "documentation", "guide",
+  "API reference", or "tutorial".
+category: Développement logiciel
+include_in_prompt: true

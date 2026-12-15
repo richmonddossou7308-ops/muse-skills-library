@@ -1,0 +1,7 @@
+name: docx-creator
+title: Docx Creator
+description: Produces Word (.docx) and exports existing Word/WPS manuscripts to PDF,
+  preserving revisions, tables and images, especially Chinese formal documents via
+  a verified OpenXML generator with mandatory visual verification. Us
+category: Design et image
+include_in_prompt: true

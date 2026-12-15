@@ -1,0 +1,6 @@
+name: documentation-templates
+title: Documentation Templates
+description: Documentation templates and structure guidelines. README, API docs, code
+  comments, and AI-friendly documentation.
+category: Recherche et écriture
+include_in_prompt: true

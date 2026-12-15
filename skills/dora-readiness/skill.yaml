@@ -1,0 +1,8 @@
+name: dora-readiness
+title: dora-readiness
+description: Use when a bank, payment or e-money institution, investment firm, insurer,
+  crypto-asset service provider or fund manager in the EU faces DORA (Regulation 2022/2554,
+  Digital Operational Resilience Act) - is an ICT outage or cyber incident major,
+  when the initial (4h/24h), intermediate (72h) and fi...
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: doublecheck
+title: Doublecheck
+description: 'description: ''Three-layer verification pipeline for AI output. Extracts
+  verifiable claims, finds supporting or contradicting sources via web search, runs
+  adversarial review for hallucination patterns, and produces a stru'
+category: Développement logiciel
+include_in_prompt: true

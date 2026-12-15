@@ -1,0 +1,8 @@
+name: dossier
+title: dossier
+description: Use for diligence or meeting prep on a specific company, person or organization
+  ('prep me for a meeting with X', 'due diligence on Y'). Tests the user's stated
+  hypothesis with balanced evidence (disconfirming_evidence_balance.py) and writes
+  a .docx dossier.
+category: Business et productivité
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: docx-manipulation
+title: DOCX Manipulation
+description: Create, edit, and manipulate Word documents programmatically using python-docx.
+category: Développement logiciel
+include_in_prompt: true

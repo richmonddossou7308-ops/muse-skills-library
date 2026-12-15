@@ -1,0 +1,9 @@
+name: doordash-allergy-shield
+title: Doordash Allergy Shield
+description: Persistent dietary safety layer for DoorDash CLI (dd-cli) ordering. Stores
+  a personal/household dietary profile (allergens with severity tiers, diets, dislikes)
+  that every cart is vetted against before checkout, with a deterministic tripwire
+  — the vetting step saves the full cart contents to a vetted-cart dump, and a PreToolUse
+  hook re-greps that dump against the anaphylaxis-severity allergen list
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,37 @@
+{
+  "name": "dpf-audio-pro",
+  "version": "1.0.0",
+  "description": "Audio post-production skill using audaMcp MCP server",
+  "author": "Dream Pixels Forge",
+  "license": "MIT",
+  "files": [
+    "SKILL.md",
+    "REFERENCE.md",
+    "audacity_bridge.py",
+    "scripts/",
+    "install.bat",
+    "install.sh",
+    "README.md"
+  ],
+  "keywords": [
+    "audio",
+    "mcp",
+    "audacity",
+    "mastering",
+    "denoise",
+    "stems",
+    "demucs",
+    "loudness",
+    "audio-post-production",
+    "podcast",
+    "music",
+    "skill"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "test": "python -m pytest tests/ -v",
+    "check": "python scripts/install_audaMCP.py --check"
+  }
+}

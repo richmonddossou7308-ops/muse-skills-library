@@ -1,0 +1,7 @@
+name: downloadable-asset-engineering
+title: Downloadable Asset Engineering
+description: Builds and releases self-contained downloadable ZIP assets (skill packs,
+  template kits, example projects, small local tools) so the released bytes, not just
+  the source folder, are proven to work:...
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: docs-governance
+title: Docs Governance
+description: Route broad documentation-governance requests to existing ECC skills
+  and run an opt-in, read-only audit of mapped documentation roles, links, ADR indexes,
+  and evidence references. Use when a user asks for documentation g
+category: Recherche et écriture
+include_in_prompt: true

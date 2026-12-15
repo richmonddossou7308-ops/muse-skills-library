@@ -1,0 +1,7 @@
+name: domain-authority-auditor
+title: Domain Authority Auditor
+description: Audit one domain's citation-trust signals relative to a declared peer
+  cohort. Produce a complete CITE score only when all applicable evidence and comparison
+  context are present. CITE is advisory; it does not predict whet
+category: Recherche et écriture
+include_in_prompt: true

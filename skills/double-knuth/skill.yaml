@@ -1,0 +1,5 @@
+name: double-knuth
+title: Double Knuth
+description: Double-Knuth — generic two-pass review
+category: IA et agents
+include_in_prompt: true

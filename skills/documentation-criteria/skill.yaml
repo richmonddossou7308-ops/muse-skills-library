@@ -1,0 +1,7 @@
+name: documentation-criteria
+title: Documentation Criteria
+description: Determines which of PRD, ADR, UI Spec, Design Doc, and Work Plan a change
+  requires, and where each is stored. Use when deciding documentation scope, or when
+  creating or reviewing a technical document.
+category: Recherche et écriture
+include_in_prompt: true
