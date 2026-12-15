@@ -1,0 +1,5 @@
+name: known-errors
+title: Known Errors
+description: Use when a OpenChatCut tool call fails or returns an unexpected shape.
+category: Vidéo et cinéma
+include_in_prompt: true

@@ -1,0 +1,8 @@
+name: kinde-organizations
+title: Kinde Organizations
+description: 'Kinde organizations: implements organization lifecycle against the kinde-b2b tenant contract.
+  Use when creating or configuring Kinde tenants or workspaces; managing membership or invitations; switching
+  or suspending organizations; setting organization policies, default roles, or SSO/portal touchpoints;
+  or when another Kinde skill needs organization lifecycle work.'
+category: Divers
+include_in_prompt: true

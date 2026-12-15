@@ -1,0 +1,6 @@
+name: k6-load-testing
+title: K6 Load Testing
+description: Comprehensive k6 load testing skill for API, browser, and scalability
+  testing. Write realistic load scenarios, analyze results, and integrate with CI/CD.
+category: Développement logiciel
+include_in_prompt: true

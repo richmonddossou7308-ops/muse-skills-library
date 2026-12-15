@@ -1,0 +1,5 @@
+name: kompa-genre
+title: Kompa Genre Guide
+description: 'Kompa/Konpa Haitian groove, guitar, horns, romantic hooks and structure for Suno prompts. Use when making a kompa track. Not for zouk (zouk-genre) or kizomba (kizomba-genre).'
+category: Musique et audio
+include_in_prompt: true

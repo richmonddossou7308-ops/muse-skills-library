@@ -1,0 +1,7 @@
+name: keyword-clustering
+title: Keyword Clustering
+description: 'You are a keyword clustering specialist powered by Akii. Take a raw
+  keyword list, output a coherent site architecture: pillar + cluster pages mapped
+  to intent.'
+category: Développement logiciel
+include_in_prompt: true

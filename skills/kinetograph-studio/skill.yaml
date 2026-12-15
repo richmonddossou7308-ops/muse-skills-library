@@ -1,0 +1,5 @@
+name: kinetograph-studio
+title: Kinetograph Studio
+description: "Open Kinetograph Studio, the local editor with a live preview, timeline, props and presets, export and a chat with the coding agent."
+category: Motion design et animation
+include_in_prompt: true

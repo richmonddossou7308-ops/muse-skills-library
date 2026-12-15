@@ -1,0 +1,5 @@
+name: journal-production-reprise-sans-refaire
+title: "Journal de production et reprise sans refaire"
+description: "Activer pour journaliser une production longue afin de reprendre après interruption sans régénérer ce qui existe déjà : décisions, fichiers, empreintes, bloqueurs. Ne pas activer pour un journal personnel ni pour la comptabilité. Voisines : regie-pipeline-episodes-fichiers-etats, tableau-bord-production-2-posts-jour, pipeline-review."
+category: Business et productivité
+include_in_prompt: true

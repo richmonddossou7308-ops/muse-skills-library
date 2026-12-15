@@ -1,0 +1,7 @@
+name: k8s-autoscaling
+title: K8S Autoscaling
+description: Covers scaling Kubernetes workloads and nodes to demand — HPA on the
+  right metric, VPA, cluster autoscaler, custom/external metrics, avoiding thrash
+  with stabilization windows, and requests as the foundation underneath i
+category: Développement logiciel
+include_in_prompt: true

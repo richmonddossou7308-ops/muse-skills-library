@@ -1,0 +1,5 @@
+name: joyvasa-audio-expression
+title: "JoyVASA — photo + audio, expression par diffusion"
+description: "Use when turning one portrait photo plus a speech audio into a talking video with generated head motion and facial dynamics, including animal or stylized faces. Not for exact emotion labels or real-time streaming: expression control refinement and real-time are stated future work. Personnes réelles : consentement documenté uniquement (photo, voix et vidéo de conduite), jamais d'usurpation."
+category: Musique et audio
+include_in_prompt: true

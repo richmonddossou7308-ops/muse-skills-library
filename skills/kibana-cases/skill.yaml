@@ -1,0 +1,9 @@
+name: kibana-cases
+title: Kibana Cases
+description: Manage investigation and incident cases across Elastic Security, Observability,
+  and Stack Management — create, search, update, and enrich cases with comments, alerts,
+  events, and observables (IOCs). Use when tracking incidents, correlating alerts
+  to a case, adding investigation notes, updating status or severity, or managing
+  triage output.
+category: Développement logiciel
+include_in_prompt: true

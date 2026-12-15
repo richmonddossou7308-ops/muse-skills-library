@@ -1,0 +1,7 @@
+name: k8s-manifest-generator
+title: K8S Manifest Generator
+description: Create production-ready Kubernetes manifests for Deployments, Services,
+  ConfigMaps, and Secrets following best practices and security standards. Use when
+  generating Kubernetes YAML manifests, creating K8s resources, or i
+category: Design et image
+include_in_prompt: true

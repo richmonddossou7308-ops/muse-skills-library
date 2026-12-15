@@ -1,0 +1,5 @@
+name: keystatic-setup
+title: Keystatic Setup
+description: Keystatic setup (scaffold-time, opt-in)
+category: Développement logiciel
+include_in_prompt: true

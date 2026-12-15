@@ -1,0 +1,5 @@
+name: kinetograph
+title: Kinetograph
+description: "Entry point for making videos and motion graphics with Kinetograph, a video engine with no browser in it; says which kinetograph skill to load next."
+category: Motion design et animation
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: kinetic-typography
+title: Kinetic Typography
+description: 'Animate headlines and text expressively: split-text reveals, stagger
+  by character/word/line, masking, variable-font animation, text on a path, in CSS,
+  GSAP, Framer Motion and Remotion.'
+category: Motion design et animation
+include_in_prompt: true

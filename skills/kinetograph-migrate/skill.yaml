@@ -1,0 +1,5 @@
+name: kinetograph-migrate
+title: Kinetograph migrate
+description: "Move an existing Remotion project onto Kinetograph so it renders without a browser."
+category: Motion design et animation
+include_in_prompt: true

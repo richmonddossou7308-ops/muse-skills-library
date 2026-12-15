@@ -1,0 +1,7 @@
+name: join-talk
+title: Join Talk
+description: Register this agent and terminal with Reach for cards, calls and wake-ups.
+  Use when asked to join, connect, or become reachable, or when a manually opened
+  agent lacks `SNO_EXECUTOR_ADDR`.
+category: IA et agents
+include_in_prompt: true

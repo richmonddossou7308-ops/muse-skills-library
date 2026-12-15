@@ -1,0 +1,8 @@
+name: kling-4-prompting
+title: 'Kling 4 prompting: compose in pixels, animate with Kling'
+description: 'How to prompt Kling 4 (Kling 4.0, kling_v4) for cinematic AI video that
+  does not look like AI slop: let a strong image model compose every shot, then give
+  Kling 4 two to four key frames and a short director''s prompt. Covers reference-to-video
+  inputs (@Image, @Element, @Video, @Voice), multi-shot pro'
+category: Vidéo et cinéma
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: knowledge-ops
+title: Knowledge Ops
+description: Use when writing, checking or cleaning up SOPs and runbooks. Generates
+  them with sop_generator.py, checks 5W2H completeness and links with runbook_validator.py
+  and ingests an existing knowledge base with kb_ingester.py.
+category: Recherche et écriture
+include_in_prompt: true

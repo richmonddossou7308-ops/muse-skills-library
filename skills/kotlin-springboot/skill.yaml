@@ -1,0 +1,5 @@
+name: kotlin-springboot
+title: Kotlin Springboot
+description: Best practices for building Spring Boot applications in Kotlin (setup, dependency injection, JPA, project structure). Use when writing or reviewing Kotlin + Spring Boot code. Not for Java-only Spring projects or other languages/frameworks.
+category: Développement logiciel
+include_in_prompt: true

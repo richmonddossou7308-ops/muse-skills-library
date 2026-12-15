@@ -1,0 +1,5 @@
+name: kobiton-migration-skill
+title: Kobiton Migration Skill
+description: Kobiton to TestMu AI migration
+category: Développement logiciel
+include_in_prompt: true

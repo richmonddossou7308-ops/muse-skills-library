@@ -1,0 +1,5 @@
+name: kizomba-genre
+title: Kizomba Genre Guide
+description: 'Kizomba slow groove, romantic vocals, zouk/kompa roots and Suno tags. Use when making a kizomba love/dance song. Not for zouk (zouk-genre) or kompa (kompa-genre).'
+category: Musique et audio
+include_in_prompt: true

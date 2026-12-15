@@ -1,0 +1,7 @@
+name: kotlin-exposed-patterns
+title: Kotlin Exposed Patterns
+description: JetBrains Exposed ORM patterns including DSL queries, DAO pattern, transactions,
+  HikariCP connection pooling, Flyway migrations, and repository pattern. Use when
+  working with the Exposed ORM — DSL or DAO queries, transac
+category: Développement logiciel
+include_in_prompt: true

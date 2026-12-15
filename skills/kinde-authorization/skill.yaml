@@ -1,0 +1,8 @@
+name: kinde-authorization
+title: Kinde Authorization
+description: 'Kinde authorization: designs, provisions, assigns, enforces, refreshes, and verifies permission-first
+  RBAC for organizations. Use when designing roles or permissions; provisioning or assigning organization
+  access; enforcing permission checks in APIs or application code; troubleshooting claims or stale access;
+  or when another Kinde skill needs authorization work.'
+category: Recherche et écriture
+include_in_prompt: true

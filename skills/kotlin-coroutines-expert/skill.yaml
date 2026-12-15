@@ -1,0 +1,6 @@
+name: kotlin-coroutines-expert
+title: Kotlin Coroutines Expert
+description: Expert patterns for Kotlin Coroutines and Flow, covering structured concurrency,
+  error handling, and testing.
+category: Musique et audio
+include_in_prompt: true

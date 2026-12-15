@@ -1,0 +1,7 @@
+name: keep-mac-awake
+title: Keep Mac Awake
+description: keepmacawake controls Keep Mac Awake, a macOS app that keeps a MacBook
+  with Apple silicon (macOS 26 or later) awake with the lid closed during a session.
+  Even with the lid open, a Mac sleeps when nobody touches it, which
+category: IA et agents
+include_in_prompt: true

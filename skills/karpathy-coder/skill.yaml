@@ -1,0 +1,7 @@
+name: karpathy-coder
+title: Karpathy Coder
+description: 'Check a diff for overbuilt code: hidden assumptions, needless abstraction,
+  non-surgical changes, unverified goals (Karpathy''s four principles). Load whenever
+  the user thinks they overcomplicated something or wants a pre-'
+category: Développement logiciel
+include_in_prompt: true

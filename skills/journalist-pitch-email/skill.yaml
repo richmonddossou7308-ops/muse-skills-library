@@ -1,0 +1,7 @@
+name: journalist-pitch-email
+title: Journalist Pitch Email
+description: Writes a targeted pitch email to a specific journalist offering an exclusive,
+  interview, or story angle, matched to their known beat and written in the brief,
+  direct register that working journalists respond to.
+category: Business et productivité
+include_in_prompt: true

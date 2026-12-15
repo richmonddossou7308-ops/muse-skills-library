@@ -1,0 +1,7 @@
+name: k8s-networking
+title: K8S Networking
+description: Explains how traffic reaches and moves between pods — Services (ClusterIP/NodePort/LoadBalancer),
+  Ingress and controllers, cluster DNS, NetworkPolicy default-deny, and debugging
+  selector mismatches or empty endpoints. Us
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,11 @@
+name: keda-event-driven-autoscaling-configuration
+title: KEDA Event-Driven Autoscaling
+description: Configures KEDA (Kubernetes Event-Driven Autoscaling) `ScaledObject` and `ScaledJob` custom
+  resources to scale pods based on external event-source metrics — Kafka consumer lag, SQS/Azure Queue
+  depth, a Prometheus query, or a cron schedule — rather than only CPU/memory like the built-in HPA. Use
+  when the user asks to "scale a deployment on Kafka lag," "autoscale on SQS queue depth," "write a KEDA
+  ScaledObject," "scale to zero when idle," "add a cron-based scaling schedule," or "scale pods on a custom
+  Prometheus metric." Distinct from Karpenter (which scales cluster nodes) and the stock HorizontalPodAutoscaler
+  (CPU/memory only).
+category: Développement logiciel
+include_in_prompt: true

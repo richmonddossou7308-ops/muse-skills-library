@@ -1,0 +1,8 @@
+name: khan-explainer
+title: Khan Explainer
+description: Use when the user wants a Khan Academy style explainer video, a blackboard or whiteboard lesson, a hand-drawn chalk-talk animation, a short narrated video that teaches a concept ("explain X
+  in a video", "explainer video", "teach X in 30 seconds"), or a tutorial that draws hand-written arrows, circles and captions over product screenshots ("draw over the UI", "annotated walkthrough"), or
+  clips cut from a YouTube video or podcast where the speaker's real audio plays under a blackboard drawn to it ("khanify this video", "clip this with the Khan visual"), especially when it must be free,
+  local, and use no paid APIs or keys. Runs on macOS and Windows; Linux needs espeak-ng.
+category: Motion design et animation
+include_in_prompt: true

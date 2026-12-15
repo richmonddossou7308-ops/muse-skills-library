@@ -1,0 +1,8 @@
+name: kimball-data-modeling
+title: Kimball Data Modeling
+description: 'Kimball dimensional modeling: fact/dimension tables, SCD types 1/2/3/4/6, star/snowflake
+  schemas, conformed and role-playing dimensions, bridge and date dimensions, DDL/DML load patterns. Use
+  when designing a warehouse dimensional model or slowly changing dimensions. Not for Data Vault hubs/links/satellites
+  (use data-vault-2).'
+category: Données et analyse
+include_in_prompt: true

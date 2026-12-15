@@ -1,0 +1,5 @@
+name: journal-trading-revue-hebdomadaire
+title: "Journal de trading et revue hebdomadaire"
+description: "Journal de trading complet et revue hebdomadaire centrée processus : plan, taille, SL TP, respect des règles 0,5 % 1 % 2 positions, émotions, erreurs récurrentes, une seule correction par semaine. Use when the user veut journaliser, analyser ses trades, comprendre ses pertes ou préparer sa semaine. Not for réécrire l'histoire ou ne garder que les gains."
+category: Divers
+include_in_prompt: true

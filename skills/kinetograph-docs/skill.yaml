@@ -1,0 +1,5 @@
+name: kinetograph-docs
+title: Kinetograph docs
+description: "Search the Kinetograph docs at kinetograph.dev and read a page as Markdown when a fact is needed that the other skills do not give."
+category: Développement logiciel
+include_in_prompt: true

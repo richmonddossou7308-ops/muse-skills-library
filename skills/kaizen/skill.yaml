@@ -1,0 +1,7 @@
+name: kaizen
+title: Kaizen
+description: Guide for continuous improvement, error proofing, and standardization.
+  Use this skill when the user wants to improve code quality, refactor, or discuss
+  process improvements.
+category: Développement logiciel
+include_in_prompt: true

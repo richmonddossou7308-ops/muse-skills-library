@@ -1,0 +1,8 @@
+name: kibana-dashboards
+title: Kibana Dashboards
+description: Create and manage Kibana Dashboards and Lens visualizations. Use when
+  you need to define dashboards and visualizations declaratively, version control
+  them, automate their deployment, or improve layout, sections, controls, or chart
+  design.
+category: Données et analyse
+include_in_prompt: true

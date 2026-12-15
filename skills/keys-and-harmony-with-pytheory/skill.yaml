@@ -1,0 +1,5 @@
+name: keys-and-harmony-with-pytheory
+title: Keys and Harmony with PyTheory
+description: "Music-theory harmony work with PyTheory: keys, diatonic chords by function, Roman-numeral analysis, key detection, secondary dominants, borrowed chords, negative harmony and modulation. Use when analysing or building progressions, reharmonizing, or explaining why chords work. Not for rendering full arrangements (composing-with-pytheory), single-chord voicing lab work, or audio transcription. Requires Python and the pytheory package (not installed by this skill)."
+category: Musique et audio
+include_in_prompt: true

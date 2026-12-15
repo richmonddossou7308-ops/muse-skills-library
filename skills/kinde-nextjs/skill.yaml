@@ -1,0 +1,9 @@
+name: kinde-nextjs
+title: Kinde Next.js
+description: Implements and repairs Kinde authentication in existing Next.js App Router projects. Use
+  for Kinde plus App Router setup; route protection or merging a Next.js 16 proxy.ts or older middleware.ts;
+  server auth data or client-side navbar sessions; organization-aware auth and portal links; production,
+  preview, subdomain, or edge deployment configuration; and Kinde SDK, callback, cookie, token-refresh,
+  or compatibility troubleshooting.
+category: Développement logiciel
+include_in_prompt: true

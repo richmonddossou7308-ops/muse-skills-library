@@ -1,0 +1,5 @@
+name: kinetograph-upgrade
+title: Kinetograph upgrade
+description: "Upgrade Kinetograph in a project: the kinetograph CLI, its packages and plugins together, and the installed agent skills."
+category: IA et agents
+include_in_prompt: true

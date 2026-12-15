@@ -1,0 +1,6 @@
+name: keenable-search
+title: Keenable Search
+description: Web search for agents using the Keenable API. Works without an API key
+  through the free public endpoint; KEENABLE_API_KEY unlocks the keyed endpoint
+category: IA et agents
+include_in_prompt: true

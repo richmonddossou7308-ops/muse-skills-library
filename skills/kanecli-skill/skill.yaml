@@ -1,0 +1,5 @@
+name: kanecli-skill
+title: Kanecli Skill
+description: Kane CLI — Browser Automation Skill
+category: Développement logiciel
+include_in_prompt: true

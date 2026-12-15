@@ -1,0 +1,7 @@
+name: jupyter
+title: Jupyter
+description: Inspect, edit, execute or convert a Jupyter .ipynb artifact when notebook-specific
+  cell, output or metadata handling is needed. Reading/editing does not imply executing
+  cells or overwriting the source notebook.
+category: Développement logiciel
+include_in_prompt: true

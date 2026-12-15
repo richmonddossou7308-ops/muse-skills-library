@@ -1,0 +1,6 @@
+name: known-issues
+title: Known Issues
+description: Surface open known issues. Call before touching auth, reCAPTCHA, or anything
+  previously flagged.
+category: Développement logiciel
+include_in_prompt: true

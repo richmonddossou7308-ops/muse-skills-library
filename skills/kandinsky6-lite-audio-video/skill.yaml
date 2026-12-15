@@ -1,0 +1,5 @@
+name: kandinsky6-lite-audio-video
+title: Kandinsky 6.0 Video Lite — audio natif GPU 16 Go
+description: "Kandinsky 6.0 Video Lite (3B, MIT), plus petit modèle ouvert vidéo+audio natif synchronisé 44 kHz avec lip-sync, mais GPU 16 Go VRAM minimum officiel et ~27,8 Go de poids avec encodeur texte. Use when choosing a future GPU for native audio-video or comparing LTX-2.5/MiniMax H3 licences. Not for CPU machines or this Muse VM. Personnes réelles : consentement documenté uniquement."
+category: Vidéo et cinéma
+include_in_prompt: true

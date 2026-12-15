@@ -1,0 +1,5 @@
+name: kinetograph-create
+title: Kinetograph create
+description: "Start a new Kinetograph project or add to one: a new video from scratch, or install a component, template or taste."
+category: Vidéo et cinéma
+include_in_prompt: true

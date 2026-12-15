@@ -1,0 +1,5 @@
+name: kinetograph-render
+title: Kinetograph render
+description: "Look at, check and export a Kinetograph composition: frames, inspection, linting and rendering to a file."
+category: Développement logiciel
+include_in_prompt: true

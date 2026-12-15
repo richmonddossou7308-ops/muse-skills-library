@@ -1,0 +1,5 @@
+name: kb-article
+title: Kb Article
+description: Draft a knowledge base article from a resolved issue or common question.
+category: Recherche et écriture
+include_in_prompt: true

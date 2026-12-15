@@ -1,0 +1,5 @@
+name: knex
+title: Knex.js — SQL Query Builder for Node.js
+description: Knex.js is a SQL query builder for Node.js with a chainable API, schema migrations, seeds and transactions for PostgreSQL, MySQL, MariaDB, SQLite and MSSQL. Use when writing queries without a full ORM, setting up knexfile.js and migrations, running knex migrate:latest, building joins, subqueries and transactions, or typing results with TypeScript.
+category: Développement logiciel
+include_in_prompt: true

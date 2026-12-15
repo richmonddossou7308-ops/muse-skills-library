@@ -1,0 +1,17 @@
+name: keywords
+title: keywords
+description: 'Quoi écrire ensuite sur ton site : la recherche de mots-clés à partir
+  de ce que Google Search Console montre déjà (la seule source qui dit où Google te
+  place), complétée par les suggestions Google, sans outil payant. Le script chiffre
+  les gisements (requêtes déjà en page 1 sans page dédiée, page 2 à renforcer, gros
+  groupes de requêtes lointaines, cannibalisation, requêtes neuves, questions pour
+  une FAQ), met à part ce qui est sous le bruit, et pose un verdict par candidat :
+  nouvelle page, ou renforcer une page qui existe. À utiliser quand on dit « quoi
+  écrire ensuite ? », « fais-moi une recherche de mots-clés pour monsite.com », «
+  trouve-moi des idées d''articles », « sur quels mots-clés je peux me positionner
+  ? », « quelle page écrire cette semaine ? », « nouvelle page ou je renforce celle-ci
+  ? », « mes pages se cannibalisent ? », « des questions pour ma FAQ », « what should
+  I write next? », « keyword research for my site », « find content gaps in my Search
+  Console ».'
+category: Recherche et écriture
+include_in_prompt: true

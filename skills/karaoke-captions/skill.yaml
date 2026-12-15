@@ -1,0 +1,5 @@
+name: karaoke-captions
+title: "Karaoke Captions"
+description: "Generate TikTok/Shorts-style karaoke captions using MLX Whisper, ASS subtitles, and FFmpeg libass. Use when burning word-level highlight captions into a video, matching caption style from a screenshot, rendering ASS karaoke subtitles, or when the user runs /karaoke-captions."
+category: Vidéo et cinéma
+include_in_prompt: true

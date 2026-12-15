@@ -1,0 +1,7 @@
+name: kibana-agent-builder
+title: Kibana Agent Builder
+description: Create and manage Kibana Agent Builder agents and custom tools. Use when
+  asked to create, update, delete, test, or inspect agents or tools in Agent Builder,
+  or when the user wants to understand what agents or tools already exist.
+category: IA et agents
+include_in_prompt: true

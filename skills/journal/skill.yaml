@@ -1,0 +1,7 @@
+name: journal
+title: Journal
+description: Capture quick journal entries with mood detection, tagged and linked
+  to a daily page. Use when the user wants to journal, log their day or reflect. Do
+  not use for formal reports or meeting notes.
+category: Business et productivité
+include_in_prompt: true

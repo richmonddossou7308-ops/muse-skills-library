@@ -1,0 +1,7 @@
+name: keycloak
+title: Keycloak
+description: 'Expert Keycloak IAM assistance: OIDC realms, clients, identity brokering, user federation,
+  themes and deployment. Use when configuring enterprise SSO, managing Keycloak realms, or securing microservices
+  with self-hosted Keycloak. Not for hosted Auth0 (use auth0) or Authentik (use authentik).'
+category: Développement logiciel
+include_in_prompt: true

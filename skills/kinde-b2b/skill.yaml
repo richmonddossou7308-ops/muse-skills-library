@@ -1,0 +1,9 @@
+name: kinde-b2b
+title: Kinde B2B Tenancy
+description: 'Kinde B2B tenancy: owns the shared isolation, partition, active-tenant, and tenant-credential
+  contract for organization, default-organization/B2C-shaped, and dedicated-business models. Use when
+  choosing a Kinde tenancy model, binding data to org_code or another trusted tenant source, defining
+  no-org behavior or tenant credentials, or before organization, authorization, billing, MCP, or framework
+  work needs tenant boundaries.'
+category: IA et agents
+include_in_prompt: true

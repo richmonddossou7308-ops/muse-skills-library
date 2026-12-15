@@ -1,0 +1,9 @@
+name: kamal
+title: Kamal
+description: Deploy web applications to any server with Kamal — zero-downtime Docker deployments without
+  Kubernetes. Use when someone asks to "deploy to a VPS", "deploy without Kubernetes", "Kamal deploy",
+  "simple Docker deployment", "deploy Rails/Node/Python to a server", "zero-downtime deployment to bare
+  metal", or "replace Heroku with a VPS". Covers Docker-based deployment, zero downtime with kamal-proxy,
+  multi-server, secrets, and accessory services.
+category: Développement logiciel
+include_in_prompt: true

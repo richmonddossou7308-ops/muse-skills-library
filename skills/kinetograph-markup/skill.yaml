@@ -1,0 +1,5 @@
+name: kinetograph-markup
+title: Kinetograph markup
+description: "Write or change a Kinetograph composition: the Remotion API, native elements, layout, type, fonts, media, effects, Web Audio sound, timing and plugins."
+category: Motion design et animation
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: kokoro-tts
+title: Kokoro TTS (Local / Self-Hosted)
+description: Local and self-hosted text-to-speech with Kokoro, the ~82M-parameter open-weight Apache 2.0 model by hexgrad. Use when synthesizing speech offline, on-device, in the browser or on your own server without per-character API cost, for narration, audiobooks or privacy-constrained pipelines. Not for voice cloning or highly expressive performance - Kokoro cannot clone voices.
+category: Musique et audio
+include_in_prompt: true

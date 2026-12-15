@@ -1,0 +1,5 @@
+name: jotform-automation
+title: Jotform Automation
+description: "Automate Jotform form listing, user management, activity history, folder organization, and plan inspection through natural language commands"
+category: IA et agents
+include_in_prompt: true
