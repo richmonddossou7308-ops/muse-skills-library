@@ -1,0 +1,8 @@
+name: shift-scheduling
+title: Shift Scheduling
+description: 'Designs fair shift schedules and rotas for shops, bakeries and service businesses: templates,
+  skill coverage, availability, preferences, swaps, peak demand and rest rules to verify locally. Use
+  when building a weekly rota, covering peak days, or fixing unfair or understaffed shifts. Not for payroll
+  calculation or stating labour-law rules without a local source.'
+category: Développement logiciel
+include_in_prompt: true

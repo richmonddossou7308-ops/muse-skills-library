@@ -1,0 +1,7 @@
+name: shoot-outline-writer
+title: Shoot Outline Writer
+description: Generates a structured shooting outline — organised by scene or sequence
+  — listing locations, interviewees, interview topic areas, and B-roll requirements,
+  so the director and crew know exactly what needs to be captured on each shoot day.
+category: Recherche et écriture
+include_in_prompt: true

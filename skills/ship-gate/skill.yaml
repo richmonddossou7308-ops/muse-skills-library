@@ -1,0 +1,7 @@
+name: ship-gate
+title: Ship Gate
+description: Use before deploying or going live ('am I ready to ship', 'can I deploy',
+  'preflight check'). Scans the codebase with ship_gate_scanner.py across security,
+  database, deploy, AI, dependencies and observability, and blocks
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,6 @@
+name: shoot-equipment-list
+title: Shoot Equipment List
+description: Generates a complete, shoot-specific packing and equipment checklist
+  organized by category, crew role, and travel constraints.
+category: Recherche et écriture
+include_in_prompt: true

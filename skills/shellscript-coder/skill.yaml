@@ -1,0 +1,7 @@
+name: shellscript-coder
+title: Shellscript Coder
+description: Implement and refactor production shell scripts, command-line tools,
+  automation, process wrappers, and Git or infrastructure helpers with reliable failures,
+  useful logs, and machine-readable output.
+category: Développement logiciel
+include_in_prompt: true

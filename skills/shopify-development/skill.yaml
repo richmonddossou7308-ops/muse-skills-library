@@ -1,0 +1,9 @@
+name: shopify-development
+title: Shopify Development
+description: 'Build Shopify apps, extensions, themes using GraphQL Admin API, Shopify
+  CLI, Polaris UI, and Liquid. TRIGGER: "shopify", "shopify app", "checkout extension",
+  "admin extension", "POS extension", "shopify theme", "liquid template", "polaris",
+  "shopify graphql", "shopify webhook", "shopify billing", "app subscription", "metafields",
+  "shopify functions"'
+category: Marketing et vente
+include_in_prompt: true

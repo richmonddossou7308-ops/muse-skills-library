@@ -1,0 +1,10 @@
+name: shared-mcp-memory-graph
+title: Shared MCP Memory Graph
+description: Cross-agent shared memory architecture using the official MCP knowledge-graph server (@modelcontextprotocol/server-memory)
+  so two or more agents read and write ONE graph. Use when wiring agent X and agent Y to the same memory/knowledge
+  graph, transferring durable facts between agents, or debugging a memory graph that fragments per-agent
+  or fails to parse. Covers the JSONL format, the MEMORY_FILE_PATH fragmentation gotcha, corruption repair,
+  seeding, and end-to-end verification. Not for designing memory policy/consolidation (use agent-memory-consolidation)
+  or a single agent's private memory store.
+category: IA et agents
+include_in_prompt: true
