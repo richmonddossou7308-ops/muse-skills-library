@@ -1,0 +1,5 @@
+name: bytedance-seedream
+title: ByteDance Seedream Image
+description: Generate and edit images with ByteDance Seedream models via their documented API/gateway routes. Use when Seedream is named or when its text rendering, editing or multi-reference behaviour fits the brief. Not for video generation (Seedance) and not when a local open-weight pipeline is required.
+category: Vidéo et cinéma
+include_in_prompt: true

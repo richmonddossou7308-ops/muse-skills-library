@@ -1,0 +1,5 @@
+name: cache-chaud-froid-session
+title: "Cache chaud / froid : planifier les sessions Muse sans reprise coûteuse"
+description: "Use when scheduling heavy Muse work across pauses: batch related work while the session context is warm, write a handoff before any break, and restart cold from files and memory instead of re-reading huge histories. Honest Muse adaptation: no live usage rings or UI meters are promised."
+category: IA et agents
+include_in_prompt: true

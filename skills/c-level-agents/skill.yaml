@@ -1,0 +1,6 @@
+name: c-level-agents
+title: c-level-agents
+description: Use when the founder wants a virtual executive team or a /c-level-agents
+  command. Lists the 13 C-suite agents and 21 commands and routes multi-role decisions.
+category: IA et agents
+include_in_prompt: true

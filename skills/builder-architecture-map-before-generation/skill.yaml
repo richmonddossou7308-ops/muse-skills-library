@@ -1,0 +1,5 @@
+name: builder-architecture-map-before-generation
+title: "Builder IA — carte d'architecture avant génération"
+description: "Use when: avant la première génération d'une app, produire et faire valider la carte des écrans, routes, données et règles, plutôt que laisser le builder improviser la structure. Not for: l'architecture système d'infrastructure (Kubernetes, microservices) ni un correctif local."
+category: Développement logiciel
+include_in_prompt: true

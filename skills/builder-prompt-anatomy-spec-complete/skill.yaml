@@ -1,0 +1,5 @@
+name: builder-prompt-anatomy-spec-complete
+title: "Anatomie d'un prompt builder complet"
+description: "Use when: writing the first prompt for an AI app builder (Biela/Lovable/Bolt/v0) and needing a complete specification structure — goal, users, screens, data, rules, integrations, constraints, acceptance tests — instead of a one-line wish. Not for: follow-up fixes (builder-followup-correction-prompts), template remix (builder-template-gallery-remix), or generic prompt engineering theory."
+category: IA et agents
+include_in_prompt: true

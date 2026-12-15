@@ -1,0 +1,5 @@
+name: cadence-timing
+title: Cadence & Timing
+description: Recommend posting frequency and per-platform posting windows from the account's own analytics (peak activity, first-60-minutes impressions, audience geography/timezones, production capacity), with benchmarks only as fallback. Use when asked 'how often should I post', 'best time for my account', setting up a platform, engagement declining, or quarterly cadence review. Not for generic internet best-time tables presented as account data, scheduling/queue mechanics (use scheduling-and-queue), or content calendar filling (use content-calendar).
+category: Business et productivité
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: business-operations-skills
+title: Business Operations Skills
+description: 'Route internal operations requests to the right BizOps skill: process,
+  vendors, capacity, internal comms, SOPs, procurement. Use whenever the user asks
+  where the bottleneck is or about vendor health.'
+category: Business et productivité
+include_in_prompt: true

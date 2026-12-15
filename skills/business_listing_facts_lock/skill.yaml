@@ -1,0 +1,21 @@
+name: business_listing_facts_lock
+title: Business Listing Facts Lock
+description: Submit and verify business directory listings from one locked facts block so no published fiche carries superseded wording or banned names.
+category: Business et productivité
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:1aca6604-b669-47b2-a424-f8f8b1c780b1
+  - assistant-msg-12919b2f-db6e-5fcd-9057-1537c897d97f
+  - ~/MEMORY.md
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the next 5 business listing submissions or verifications, each live fiche is checked against the locked facts block before it is reported, with no published fiche carrying a forbidden variant and no credential or code requested in chat.
+    window_days: 30
+  needs_review: false
+  rationale: The [boulangerie] directory campaign published fiches carrying factual defects against user confirmed wording. The L Officiel d Afrique listing went live with the owner personal name in a subtitle after the user banned that name from publications (message 1aca6604-b669-47b2-a424-f8f8b1c780b1), and the Baoobab fiche described the salad with the wrong main ingredient against the confirmed recipe recorded in MEMORY.md. The agent also asked for a Microsoft verification code in chat (assistant-msg-12919b2f-db6e-5fcd-9057-1537c897d97f). The unmanaged directory_submission skill covers SaaS and app launch directories such as Product Hunt and Taaft and teaches generic name address phone consistency, but it does not lock a facts block with forbidden variants for local business listings or require verifying each live fiche before reporting it published. This skill builds the block from user confirmed sources, submits only from the block, verifies every live fiche field by field and reports published, moderation or blocked status with the exact reason.
+  review_after: 2027-01-13T09:58:12.250548+00:00
+  reviewed_at: 2026-12-14T09:58:12.250548+00:00
+  run_id: sirun_f30035d4849445888442b185b2126f2e

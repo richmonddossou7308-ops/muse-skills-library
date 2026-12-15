@@ -1,0 +1,5 @@
+name: builder-media-quotas-local-alternatives
+title: "Images/vidéos dans un builder : quotas et alternatives locales"
+description: "Use when: planning image/video generation inside an AI app builder under tight quotas (e.g. Biela 1 AI video/month even on paid plans) and routing overflow to local tools — sd.cpp/DreamShaper, Remotion, HyperFrames, ffmpeg. Not for: hosted video generation services, watermark-removal tricks, or GPU video models on this CPU machine."
+category: Motion design et animation
+include_in_prompt: true

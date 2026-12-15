@@ -1,0 +1,5 @@
+name: c-review
+title: C Review
+description: Performs comprehensive C/C++ security review for memory corruption, integer overflows, race conditions, and platform-specific vulnerabilities. Use when auditing native C/C++ applications, reviewing daemons or services for memory safety, or hunting integer overflow / use-after-free / race conditio...
+category: Développement logiciel
+include_in_prompt: true

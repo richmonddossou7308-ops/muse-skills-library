@@ -1,0 +1,10 @@
+name: business-plan
+title: Business Plan
+description: 'Build an honest, investor-credible business plan from a founder''s idea:
+  full plan, one-page summary and a short investor pitch, as editable Markdown. Use
+  to plan, pitch or pressure-test a venture: "write a business plan for my idea",
+  "is this worth building", size a market, competitor teardown, go-to-market, 3-year
+  financials, "should I raise". Cites sources, computes from the user''s assumptions,
+  never invents a number, and ends with a go / no-go / reshape verdict.'
+category: Business et productivité
+include_in_prompt: true

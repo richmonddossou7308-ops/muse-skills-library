@@ -1,0 +1,8 @@
+name: build-house-from-plan
+title: Build House From Plan
+description: 'Turn a 2D house plan into a photoreal 3D house in Blender Cycles, checked by overlaying
+  the build on the drawing: stills, a film of the walls rising off the drawing, whole streets, and shop,
+  cafe or kitchen fit-outs with equipment clearances and clash checks. Use for a floor plan, house plan,
+  blueprint or fit-out that should become a real-looking 3D house.'
+category: Motion design et animation
+include_in_prompt: true

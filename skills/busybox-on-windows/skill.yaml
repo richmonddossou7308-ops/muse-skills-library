@@ -1,0 +1,6 @@
+name: busybox-on-windows
+title: Busybox On Windows
+description: How to use a Win32 build of BusyBox to run many of the standard UNIX
+  command line tools on Windows.
+category: Développement logiciel
+include_in_prompt: true

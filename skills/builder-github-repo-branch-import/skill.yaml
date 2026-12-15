@@ -1,0 +1,5 @@
+name: builder-github-repo-branch-import
+title: "Builder IA — import d'un repo ou d'une branche GitHub"
+description: "Use when: importing an existing GitHub repository or a single branch into an AI app builder as a project (Biela imports repo and branch), auditing it first and choosing the right branch. Not for: creating a repo from scratch, GitHub administration, or migrating a monorepo without a build audit."
+category: Développement logiciel
+include_in_prompt: true

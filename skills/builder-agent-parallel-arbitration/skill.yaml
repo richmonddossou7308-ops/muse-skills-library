@@ -1,0 +1,5 @@
+name: builder-agent-parallel-arbitration
+title: "Builder IA — parallélisme et arbitrage entre agents"
+description: "Use when: lancer plusieurs agents en parallèle sur une app (écrans, recherche, tests) et arbitrer leurs conflits de fichiers, de design ou de données. Not for: paralléliser des tâches qui partagent le même fichier ou le même schéma sans isolation."
+category: IA et agents
+include_in_prompt: true

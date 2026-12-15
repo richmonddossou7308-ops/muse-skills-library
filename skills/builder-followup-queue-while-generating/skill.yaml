@@ -1,0 +1,5 @@
+name: builder-followup-queue-while-generating
+title: "Builder IA — file de suivis pendant la génération"
+description: "Use when: pendant qu'un builder génère ou qu'un agent travaille, capturer les idées, corrections et questions dans une file priorisée au lieu d'interrompre ou d'oublier. Not for: les urgences qui invalident la génération en cours (mauvais prix, mauvaise règle) — celles-là interrompent."
+category: IA et agents
+include_in_prompt: true

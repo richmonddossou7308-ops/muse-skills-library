@@ -1,0 +1,5 @@
+name: builder-prompt-saas-dashboard
+title: "Prompt builder SaaS / dashboard"
+description: "Use when: prompting an AI app builder to create a SaaS product or admin dashboard — auth, multi-tenant data, subscription states, metrics that reflect real data, settings. Not for: SaaS pricing/metrics strategy (saas-metrics), multi-tenancy architecture deep-dives, or BI dashboards on existing warehouses."
+category: Données et analyse
+include_in_prompt: true

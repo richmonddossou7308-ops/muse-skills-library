@@ -1,0 +1,6 @@
+name: bulletin-script-writer
+title: Bulletin Script Writer
+description: Writes a broadcast-ready radio news bulletin script from raw story notes,
+  structured for clear on-air delivery at a specified duration.
+category: Recherche et écriture
+include_in_prompt: true

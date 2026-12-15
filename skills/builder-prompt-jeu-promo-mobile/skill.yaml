@@ -1,0 +1,5 @@
+name: builder-prompt-jeu-promo-mobile
+title: "Prompt builder jeu promo / app mobile"
+description: "Use when: prompting an AI app builder to create a small promotional game or mobile app prototype — one mechanic, score, share loop, prize rules, Expo/phone-frame preview. Not for: full game development (engines, 3D), app-store release engineering, or gambling mechanics."
+category: Marketing et vente
+include_in_prompt: true

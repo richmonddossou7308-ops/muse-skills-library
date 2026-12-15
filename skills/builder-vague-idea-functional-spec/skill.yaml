@@ -1,0 +1,5 @@
+name: builder-vague-idea-functional-spec
+title: "Builder IA — spécification fonctionnelle depuis une idée vague"
+description: "Use when: transformer une idée vague (« une app pour ma boutique », « un site pour le concours ») en spécification fonctionnelle courte et validable avant tout prompt de génération. Not for: un produit déjà spécifié ni une étude de marché complète."
+category: Divers
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: builder-dev-staging-prod-environments
+title: "Builder IA — environnements dev, staging, production"
+description: "Use when: mapping an AI builder workspace, preview deployments and production into clean dev/staging/prod environments with separate data and variables. Not for: enterprise multi-region platform design or generic environment parity theory."
+category: Développement logiciel
+include_in_prompt: true

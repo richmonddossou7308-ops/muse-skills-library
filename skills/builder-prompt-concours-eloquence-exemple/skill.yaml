@@ -1,0 +1,5 @@
+name: builder-prompt-concours-eloquence-exemple
+title: "Exemple complet : prompt builder concours d'éloquence"
+description: "Use when: building or prototyping a contest/registration site like the INSTI Lokossa reading-eloquence competition in an AI builder — public site, admin publishing, 1 100 FCFA SASPay registration, receipt. Not for: inventing jury/dates/texts/links, publishing unvalidated content, or replacing the production sites without validation."
+category: Recherche et écriture
+include_in_prompt: true

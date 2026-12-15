@@ -1,0 +1,5 @@
+name: caddy-reverse-proxy
+title: Caddy Reverse Proxy
+description: "Caddy reverse proxy configuration, Caddyfile syntax, automatic HTTPS, Docker integration, and common patterns"
+category: Développement logiciel
+include_in_prompt: true

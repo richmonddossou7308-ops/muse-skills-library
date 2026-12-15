@@ -1,0 +1,5 @@
+name: builder-agent-handoff-contracts
+title: "Builder IA — contrats de handoff entre agents"
+description: "Use when: passer le relais entre agents d'un builder d'app (Design vers Coding, Coding vers Testing, Testing vers Git) sans perdre décisions, fichiers ni critères. Not for: la passation humaine d'astreinte (on-call) ni la documentation client finale."
+category: IA et agents
+include_in_prompt: true

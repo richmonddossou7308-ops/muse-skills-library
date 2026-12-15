@@ -1,0 +1,5 @@
+name: builder-project-cost-quota-planning
+title: "Builder IA — coûts, tokens et quotas de projet"
+description: "Use when: estimating the true cost of an AI-builder project (tokens, workspace hours, deploy quotas, third-party fees) and choosing a plan or exit point, in FCFA for a Benin client. Not for: generic SaaS pricing strategy or negotiating enterprise contracts."
+category: Business et productivité
+include_in_prompt: true

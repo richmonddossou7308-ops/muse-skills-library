@@ -1,0 +1,5 @@
+name: builder-integrations-supabase-github-paiement-benin
+title: "Intégrations builder : Supabase, GitHub, paiement Bénin"
+description: "Use when: wiring an AI-builder app to real services — Supabase database/auth with row-level security, GitHub import/export, and Benin payment via SASPay/Flutterwave Mobile Money instead of default Stripe. Not for: Supabase internals deep-dives (supabase-rls-policies), Flutterwave API reference (flutterwave-integration), or handling raw secret keys in chat."
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: builder-git-merge-rebase-workflow
+title: "Builder IA — merge et rebase des branches d'agent"
+description: "Use when: merging an AI builder branch back to main or rebasing it onto updated main, choosing merge vs rebase for agent-generated history. Not for: day-to-day save/push/pull sync or hand-resolving conflicted hunks."
+category: Développement logiciel
+include_in_prompt: true

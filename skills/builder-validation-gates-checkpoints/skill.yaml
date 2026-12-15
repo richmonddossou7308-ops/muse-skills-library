@@ -1,0 +1,5 @@
+name: builder-validation-gates-checkpoints
+title: "Builder IA — portes de validation utilisateur"
+description: "Use when: placer les points de contrôle où l'utilisateur valide avant que la génération continue (brief, carte, MVP, paiement, publication). Not for: la validation technique automatisée (tests, lint) qui relève de Testing."
+category: Développement logiciel
+include_in_prompt: true

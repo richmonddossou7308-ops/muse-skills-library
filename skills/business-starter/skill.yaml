@@ -1,0 +1,7 @@
+name: business-starter
+title: Business Starter
+description: 'Sets up the four files that make Claude know a business: a CLAUDE.md
+  about the business (what you do, who you sell to, offers, voice, rules), a context/
+  folder (pricing, offers, customers) Claude...'
+category: Business et productivité
+include_in_prompt: true

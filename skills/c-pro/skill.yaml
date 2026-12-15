@@ -1,0 +1,5 @@
+name: c-pro
+title: C Pro
+description: Write efficient C code with proper memory management, pointer
+category: Développement logiciel
+include_in_prompt: true

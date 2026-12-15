@@ -1,0 +1,5 @@
+name: builder-brand-kit-applied
+title: "Brand Kit appliqué à un builder d'apps IA"
+description: "Use when: defining or applying a Brand Kit (colors, fonts, logo, tone of voice, imagery rules) inside an AI app builder such as Biela/Lovable/Bolt so every generated page, screen and asset stays on-brand. Not for: designing a logo from scratch (brand-identity), generating a brand-board image (brandkit), or Anthropic brand styling (brand-guidelines)."
+category: Marketing et vente
+include_in_prompt: true

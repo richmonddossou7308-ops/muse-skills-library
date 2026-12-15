@@ -1,0 +1,7 @@
+name: build-optimization
+title: Build Optimization
+description: Makes builds fast and reproducible through incremental and hermetic builds,
+  remote or shared caching, dependency caching, and parallelism, without trading correctness
+  for speed. Use this whenever the user complains build
+category: Design et image
+include_in_prompt: true

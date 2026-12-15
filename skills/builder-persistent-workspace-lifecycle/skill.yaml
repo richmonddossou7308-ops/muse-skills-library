@@ -1,0 +1,5 @@
+name: builder-persistent-workspace-lifecycle
+title: "Builder IA — cycle de vie du workspace persistant"
+description: "Use when: structuring, resuming, hibernating or auditing the persistent cloud workspace of an AI app builder (Biela/Lovable/Bolt type): project layout, dev server, database, env vars, disk and awake-hours quotas. Not for: local monorepo layout, generic cloud VMs, or writing app features."
+category: Développement logiciel
+include_in_prompt: true

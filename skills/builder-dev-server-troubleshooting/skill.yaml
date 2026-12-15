@@ -1,0 +1,5 @@
+name: builder-dev-server-troubleshooting
+title: "Builder IA — dev server en panne dans le builder"
+description: "Use when: the builder preview is blank, the dev server crashed, HMR loops or ports conflict, and you must diagnose from logs without burning tokens. Not for: debugging application business logic or local IDE setup."
+category: Business et productivité
+include_in_prompt: true

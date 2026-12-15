@@ -1,0 +1,5 @@
+name: calendrier-publication-creneaux-benin
+title: "Calendrier de publication créneaux Bénin"
+description: "Placer les publications dans la semaine selon les créneaux réellement observés sur les comptes de [nom] (matin 9h-11h et après-midi 15h-17h forts, soir 18h-20h faible, WAT) et la cadence tenable de production. Activer"
+category: Réseaux sociaux
+include_in_prompt: true

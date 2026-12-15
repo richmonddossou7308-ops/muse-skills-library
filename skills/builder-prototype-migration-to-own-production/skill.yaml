@@ -1,0 +1,5 @@
+name: builder-prototype-migration-to-own-production
+title: "Builder IA → production propre : Next.js, Neon, SASPay, Vercel"
+description: "Use when: migrating a prototype born inside an AI builder out to production we own: cleaning agent code, moving data/media, rewiring payments to SASPay FCFA, cutting the builder off. Not for: building a fresh Next.js/Neon/SASPay app from zero or keeping the builder as production host."
+category: IA et agents
+include_in_prompt: true

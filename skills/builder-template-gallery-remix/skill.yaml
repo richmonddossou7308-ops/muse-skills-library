@@ -1,0 +1,5 @@
+name: builder-template-gallery-remix
+title: "Galerie de templates builder et remix"
+description: "Use when: choosing a template from an AI app builder gallery and remixing it — auditing structure, replacing content/brand/data, checking licence and hidden demo content before building on it. Not for: copying a proprietary prompt library, website cloning of third-party brands, or scaffolding code templates (app-builder)."
+category: Musique et audio
+include_in_prompt: true

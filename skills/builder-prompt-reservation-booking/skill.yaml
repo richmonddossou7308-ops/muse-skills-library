@@ -1,0 +1,5 @@
+name: builder-prompt-reservation-booking
+title: "Prompt builder réservation / booking"
+description: "Use when: prompting an AI app builder to create a booking app — services, availability slots, deposits via Mobile Money, reminders, cancellation rules. Not for: restaurant/hotel reservation research, calendar scheduling between people (scheduling), or ticketing platforms."
+category: Business et productivité
+include_in_prompt: true

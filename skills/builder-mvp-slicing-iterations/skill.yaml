@@ -1,0 +1,5 @@
+name: builder-mvp-slicing-iterations
+title: "Builder IA — découpage MVP puis itérations"
+description: "Use when: découper une app demandée en MVP minimal de bout en bout puis en itérations ordonnées, pour livrer vite sans construire la V3 d'abord. Not for: estimer un budget commercial ni rédiger un cahier des charges contractuel."
+category: Développement logiciel
+include_in_prompt: true

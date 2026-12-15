@@ -1,0 +1,5 @@
+name: byagent
+title: Byagent
+description: 'Canonical copy: https://github.com/anup-a/agent-artifacts'
+category: IA et agents
+include_in_prompt: true

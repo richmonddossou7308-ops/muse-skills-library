@@ -1,0 +1,5 @@
+name: build-in-public-content
+title: Build in Public Content
+description: Find publishable build-in-public stories inside a builder's real project context and turn a selected story into reader-centric content for a desired action. Use when unsure what to post from recent work. Not for generic copywriting without source material or performance guarantees.
+category: Recherche et écriture
+include_in_prompt: true

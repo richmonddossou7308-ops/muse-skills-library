@@ -1,0 +1,5 @@
+name: builder-screen-route-data-mapping
+title: "Builder IA — correspondance écrans, routes et données"
+description: "Use when: relier chaque écran d'une app générée à sa route, ses données lues/écrites, ses états et son bouton retour, pour éviter écrans orphelins et données fantômes. Not for: le design visuel détaillé d'un écran isolé."
+category: Données et analyse
+include_in_prompt: true

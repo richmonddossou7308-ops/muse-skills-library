@@ -1,0 +1,5 @@
+name: builder-clarify-before-guessing
+title: "Builder IA — demander avant de deviner"
+description: "Use when: un prompt d'app laisse ambigu un prix, un rôle, un écran, une règle de paiement ou une donnée, et qu'il faut poser les questions qui débloquent avant de générer. Not for: les détails réversibles sans impact (nom d'une variable, ordre d'une liste décorative)."
+category: Divers
+include_in_prompt: true

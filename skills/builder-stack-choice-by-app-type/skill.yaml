@@ -1,0 +1,5 @@
+name: builder-stack-choice-by-app-type
+title: "Builder IA — choix de stack selon le type d'app"
+description: "Use when: choisir la stack d'une app à générer (vitrine, boutique, SaaS, réservation, concours, jeu, mobile) avec nos outils Next.js, Vercel, Neon et SASPay/Flutterwave, en tenant compte du Bénin. Not for: migrer une app existante ni comparer des frameworks en profondeur."
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: builder-env-vars-secrets-hygiene
+title: "Builder IA — variables d'environnement et secrets"
+description: "Use when: declaring, scoping and rotating env vars and secrets inside an AI builder and Vercel without leaking them to the browser, Git or prompts. Not for: enterprise secret-manager selection or auditing an unrelated repo."
+category: Développement logiciel
+include_in_prompt: true

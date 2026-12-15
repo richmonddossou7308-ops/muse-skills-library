@@ -1,0 +1,5 @@
+name: builder-acceptance-criteria-screens
+title: "Builder IA — critères d'acceptation par écran"
+description: "Use when: écrire, pour chaque écran d'une app générée, les critères observables qui prouvent qu'il est fini (contenu, états, retour, mobile, performance). Not for: les tests unitaires du code interne."
+category: Développement logiciel
+include_in_prompt: true

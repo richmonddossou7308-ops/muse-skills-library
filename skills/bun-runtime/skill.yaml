@@ -1,0 +1,6 @@
+name: bun-runtime
+title: Bun Runtime
+description: Bun as runtime, package manager, bundler, and test runner. When to choose
+  Bun vs Node, migration notes, and Vercel support.
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: build-kit
+title: Build Kit
+description: 'Build a new cinecode set kit (a place: a harbour, a cave, a beach, a
+  city street, a snowy wood, a room) when no built-in kit can be the location, and
+  pass its gate (`cinecode verify-kit`).'
+category: Vidéo et cinéma
+include_in_prompt: true

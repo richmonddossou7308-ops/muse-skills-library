@@ -1,0 +1,5 @@
+name: building-blog
+title: Building Blog (Next.js + Sanity)
+description: "Ajouter un blog à un site Next.js + Sanity : section blog, intégration du CMS Sanity et surface d'articles optimisée SEO."
+category: Recherche et écriture
+include_in_prompt: true

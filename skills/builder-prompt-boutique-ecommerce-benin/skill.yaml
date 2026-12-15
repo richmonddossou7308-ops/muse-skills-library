@@ -1,0 +1,5 @@
+name: builder-prompt-boutique-ecommerce-benin
+title: "Prompt builder boutique / e-commerce Bénin (FCFA, WhatsApp, Mobile Money)"
+description: "Use when: prompting an AI app builder to create an online shop for a Beninese/West-African seller — FCFA catalogue, cart, WhatsApp ordering, Mobile Money payment (SASPay/Flutterwave), delivery zones. Not for: Shopify store operations (shopify), marketplace listings, or a full custom e-commerce codebase."
+category: Marketing et vente
+include_in_prompt: true

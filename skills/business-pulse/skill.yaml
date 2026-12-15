@@ -1,0 +1,5 @@
+name: business-pulse
+title: Business Pulse
+description: "Produces a one-page cross-functional business snapshot for SMB owners — cash position (the ledger: MYOB, NetSuite, QuickBooks, Xero, or Zoho Books), sales trend (PayPal/Square/Stripe), pipeline movement (HubSpot), this w"
+category: Business et productivité
+include_in_prompt: true

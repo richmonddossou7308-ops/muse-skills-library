@@ -1,0 +1,5 @@
+name: builder-prompt-crm-pme
+title: "Prompt builder CRM pour PME"
+description: "Use when: prompting an AI app builder to create a small-business CRM — contacts, pipeline, follow-ups, WhatsApp/email touchpoints, roles and privacy. Not for: enterprise Salesforce/HubSpot administration, CRM data hygiene audits (crm-hygiene-check), or marketing automation campaigns."
+category: Marketing et vente
+include_in_prompt: true

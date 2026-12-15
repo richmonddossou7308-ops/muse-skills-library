@@ -1,0 +1,5 @@
+name: builder-deployment-rollback-recovery
+title: "Builder IA — rollback de déploiement et reprise"
+description: "Use when: a builder or Vercel deployment breaks production and you must roll back fast, then recover forward safely including database caveats. Not for: blue-green/canary platform engineering or disaster recovery of a whole cloud account."
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: build-rig
+title: Build Rig
+description: 'Build a new cinecode rig (a character or a prop the camera frames: a
+  wolf, a crow, a dragon, a kite, a strawberry, a lantern) when no built-in rig reads
+  as it, and pass its gate (`cinecode verify-rig`).'
+category: Motion design et animation
+include_in_prompt: true

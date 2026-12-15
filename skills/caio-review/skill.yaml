@@ -1,0 +1,6 @@
+name: caio-review
+title: caio-review
+description: Use for /c-level-agents:caio-review, or to challenge a plan involving
+  AI (no eval set, API vs fine-tune vs self-host, EU AI Act class).
+category: IA et agents
+include_in_prompt: true

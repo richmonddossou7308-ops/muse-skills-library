@@ -1,0 +1,5 @@
+name: builder-prompt-brief-six-points
+title: "Builder IA — prompt en 6 points (brief complet)"
+description: "Use when: rédiger le premier prompt d'un builder d'app IA (Lovable, Bolt, Biela, Muse) pour un site, une boutique, un CRM ou un jeu, en couvrant type, objectif, utilisateurs, écrans, données, règles, style et exclusions. Not for: un petit correctif sur une app existante (voir builder-one-change-per-message)."
+category: Marketing et vente
+include_in_prompt: true

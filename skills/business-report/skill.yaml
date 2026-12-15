@@ -1,0 +1,5 @@
+name: business-report
+title: "Business Report"
+description: "Use when writing or setting up a recurring report on how a product or business is doing, built from several systems or exported files, such as a weekly or monthly business report, weekly metrics, monthly numbers, KPI report, revenue or MRR report, 'how did we do last month', the figures for an inves"
+category: Business et productivité
+include_in_prompt: true

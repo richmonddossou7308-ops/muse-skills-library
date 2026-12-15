@@ -1,0 +1,5 @@
+name: builder-exclusions-non-goals-scope
+title: "Builder IA — exclusions et non-objectifs"
+description: "Use when: écrire ce qu'une app générée ne fera pas en V1 pour empêcher le builder d'ajouter écrans, comptes ou paiements non demandés et protéger le périmètre. Not for: refuser une demande utilisateur explicite — les exclusions se renégocient avec lui."
+category: Recherche et écriture
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: builder-preview-sharing-client-review
+title: "Builder IA — partage de preview et validation client"
+description: "Use when: sharing an AI builder preview URL with a client for review, protecting it, collecting structured feedback and freezing the validated version. Not for: public launch, SEO, or sending production credentials to a client."
+category: Marketing et vente
+include_in_prompt: true

@@ -1,0 +1,8 @@
+name: bulk-rnaseq
+title: Bulk RNA-seq
+description: Prepares bulk RNA-seq FASTQ, Salmon, STAR or featureCounts output for gene-level differential
+  expression, covering nf-core/rnaseq and standalone quantification, replication, strandedness, reference
+  provenance and a PyDESeq2 handoff. Use for FASTQ-to-counts work; for single-cell use scanpy, for DE
+  statistics alone use pydeseq2.
+category: Données et analyse
+include_in_prompt: true

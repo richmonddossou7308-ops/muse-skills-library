@@ -1,0 +1,5 @@
+name: business-expert
+title: Business Expert
+description: "Strategic business advisor that generates specific, data-backed business ideas and plans — not generic advice. Runs a 5-phase workflow: deep discovery, real web research, framework analysis, scored concept development, and full business plans with financials. Use when someone asks about business ideas, what business to start, rental property opportunities, market analysis, competitive analysis, or evaluating any business concept."
+category: Business et productivité
+include_in_prompt: true

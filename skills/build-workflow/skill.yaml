@@ -1,0 +1,5 @@
+name: build-workflow
+title: Build Workflow - Build n8n workflows from Kiro
+description: Build or change an n8n workflow using the code in the workspace. Use for automation, scheduled jobs, webhooks, or connecting n8n to the application in this repository.
+category: Business et productivité
+include_in_prompt: true

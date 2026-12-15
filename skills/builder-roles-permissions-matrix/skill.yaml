@@ -1,0 +1,5 @@
+name: builder-roles-permissions-matrix
+title: "Builder IA — matrice rôles et permissions"
+description: "Use when: définir qui peut voir, créer, modifier et supprimer quoi dans une app générée (client, admin, coordinateur, public), avant que le builder n'improvise les accès. Not for: l'implémentation technique d'un fournisseur d'authentification précis."
+category: Divers
+include_in_prompt: true

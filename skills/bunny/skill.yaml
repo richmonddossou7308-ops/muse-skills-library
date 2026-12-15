@@ -1,0 +1,6 @@
+name: bunny
+title: Bunny
+description: Integrate Bunny.net services (CDN, Storage, Stream, DNS, Edge Scripting,
+  Shield, Magic Containers, Optimizer, Database).
+category: Développement logiciel
+include_in_prompt: true

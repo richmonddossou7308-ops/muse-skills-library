@@ -1,0 +1,5 @@
+name: builder-git-save-push-pull
+title: "Builder IA — save, push, pull depuis l'interface"
+description: "Use when: saving checkpoints, pushing agent changes to GitHub or pulling human edits back into an AI builder workspace, and keeping the two sides from diverging. Not for: merge/rebase history surgery or resolving already-conflicted files."
+category: Développement logiciel
+include_in_prompt: true

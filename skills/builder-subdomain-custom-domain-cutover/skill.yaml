@@ -1,0 +1,5 @@
+name: builder-subdomain-custom-domain-cutover
+title: "Builder IA — du sous-domaine builder au domaine propre"
+description: "Use when: moving a site from a builder subdomain (onbiela.dev type) to the client's own domain with DNS, SSL and redirect checks. Not for: buying domains at the cheapest registrar or email DNS administration."
+category: Business et productivité
+include_in_prompt: true

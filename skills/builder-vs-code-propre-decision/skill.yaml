@@ -1,0 +1,5 @@
+name: builder-vs-code-propre-decision
+title: "Builder IA ou code propre : choisir selon le projet"
+description: "Use when: deciding between an AI app builder and hand-written code for a project — prototype speed vs production control, token economics, data/payment criticality, exit path. Not for: choosing a JS framework, estimating agency quotes, or migrating code already exported."
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,9 @@
+name: caffeine-sleep-advisor
+title: Caffeine and Sleep Advisor
+description: Analyzes the relationship between caffeine consumption and sleep quality by coordinating
+  caffeine tracking, sleep analysis, and trend correlation. Identifies personal sensitivity thresholds
+  and optimal caffeine cutoff times. Use when the user wants to understand how coffee affects their sleep.
+  Not for diagnosing sleep disorders (use sleep-analyzer for sleep data). Information only, never diagnosis
+  or prescription; refer medical concerns to a qualified professional.
+category: Science et santé
+include_in_prompt: true

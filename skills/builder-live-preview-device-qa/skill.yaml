@@ -1,0 +1,5 @@
+name: builder-live-preview-device-qa
+title: "Builder IA — preview live et QA multi-appareils"
+description: "Use when: checking an AI builder live preview across mobile, tablet and desktop frames (and QR/Expo-style phone test) for overflow, fluidity and back-navigation before sharing or deploying. Not for: producing device-frame marketing visuals or native store screenshots."
+category: Marketing et vente
+include_in_prompt: true

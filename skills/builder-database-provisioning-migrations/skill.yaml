@@ -1,0 +1,5 @@
+name: builder-database-provisioning-migrations
+title: "Builder IA — base de données du builder et migrations"
+description: "Use when: provisioning or connecting a database in an AI builder (Supabase/Neon type), structuring schema, migrations, row security and data export. Not for: generic SQL tutoring or warehouse analytics design."
+category: Développement logiciel
+include_in_prompt: true

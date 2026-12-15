@@ -1,0 +1,5 @@
+name: builder-vercel-preview-production-deploy
+title: "Builder IA — déploiement Vercel preview vs production"
+description: "Use when: deploying from an AI builder to Vercel, distinguishing preview and production deployments, deploy quotas and builder subdomains. Not for: generic Vercel CLI usage outside a builder or non-Vercel hosting."
+category: Développement logiciel
+include_in_prompt: true

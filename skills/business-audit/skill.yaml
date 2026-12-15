@@ -1,0 +1,7 @@
+name: business-audit
+title: Business Audit
+description: 'Researches everything public about a business with web search (directory
+  and map listings, reviews, mentions, competitors) and returns a prioritised fix
+  list: wrong or duplicate listings,...'
+category: Business et productivité
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: builder-code-export-portability-proof
+title: "Builder IA — export du code et preuve de portabilité"
+description: "Use when: exporting code from an AI builder and proving it runs outside it: fresh clone, install, build and run locally or on our Vercel. Not for: rewriting the app in another stack or auditing licences of dependencies."
+category: Développement logiciel
+include_in_prompt: true

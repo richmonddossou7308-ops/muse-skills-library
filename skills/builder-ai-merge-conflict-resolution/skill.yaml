@@ -1,0 +1,5 @@
+name: builder-ai-merge-conflict-resolution
+title: "Builder IA — conflits de fusion générés par l'IA"
+description: "Use when: an AI builder and a human (or two agents) edited the same files and Git reports conflicts, especially generated files, lockfiles and reformatted code. Not for: generic Git conflict theory on hand-written code only."
+category: IA et agents
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: business-investment-advisor
+title: Business Investment Advisor
+description: Use when deciding whether a capital expense is worth it (equipment, property,
+  an acquisition, hiring, technology), or for ROI, IRR, NPV, payback, build vs buy
+  or lease vs buy.
+category: Business et productivité
+include_in_prompt: true

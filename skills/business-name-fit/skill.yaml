@@ -1,0 +1,5 @@
+name: business-name-fit
+title: business-name-fit
+description: Choisir ou vérifier un nom d'entreprise / marque / produit (prononciation, sens, confiance par marché).
+category: Business et productivité
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: c2pa-provenance-verify-sign
+title: C2PA Provenance Verify and Sign
+description: "Read, verify and plan signing of Content Credentials manifests on generated video and images, interpreting assertions, signer trust and broken chains without removing provenance. Use when checking origin history of a media file or adding credentials to own synthetic exports. Not for stripping metadata, forging manifests, or judging whether depicted events are true."
+category: Vidéo et cinéma
+include_in_prompt: true

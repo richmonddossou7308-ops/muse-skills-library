@@ -1,0 +1,5 @@
+name: builder-subscription-end-deployment-survival
+title: "Builder IA — piège de l'arrêt 30 jours après abonnement"
+description: "Use when: planning what happens to builder-deployed sites when the subscription stops (Biela: sites run 30 more days then stop) and preparing survival/export before cancellation. Not for: negotiating builder pricing or recovering an already-deleted account."
+category: Développement logiciel
+include_in_prompt: true

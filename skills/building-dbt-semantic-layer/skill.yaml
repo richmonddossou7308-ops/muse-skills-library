@@ -1,0 +1,7 @@
+name: building-dbt-semantic-layer
+title: Building Dbt Semantic Layer
+description: 'Use when creating or modifying dbt Semantic Layer components — semantic
+  models, metrics, dimensions, entities, measures, or time spines. Covers MetricFlow
+  configuration, metric types (simple, derived, cumulative, ratio, '
+category: Développement logiciel
+include_in_prompt: true

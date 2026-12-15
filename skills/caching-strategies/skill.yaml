@@ -1,0 +1,7 @@
+name: caching-strategies
+title: Caching Strategies
+description: 'Covers caching correctly — deciding what is worth caching, choosing
+  between cache-aside, write-through, and write-behind, setting TTLs from real staleness
+  tolerance, invalidating on write instead of hoping a TTL catches '
+category: Développement logiciel
+include_in_prompt: true

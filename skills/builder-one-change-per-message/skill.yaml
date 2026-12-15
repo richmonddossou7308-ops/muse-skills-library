@@ -1,0 +1,5 @@
+name: builder-one-change-per-message
+title: "Builder IA — un changement par message"
+description: "Use when: itérer sur une app générée par IA en demandant un seul changement vérifiable par message, avec périmètre et non-régression explicites. Not for: la génération initiale complète ni une refonte validée comme telle."
+category: Divers
+include_in_prompt: true

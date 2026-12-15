@@ -1,0 +1,5 @@
+name: builder-followup-correction-prompts
+title: "Prompts de suivi et correction efficaces dans un builder"
+description: "Use when: writing follow-up prompts to fix or extend an AI-builder app without breaking what works — one change per prompt, citing the broken rule, protecting validated screens, regression checks. Not for: the initial build prompt (builder-prompt-anatomy-spec-complete) or debugging hand-written code outside a builder."
+category: Développement logiciel
+include_in_prompt: true

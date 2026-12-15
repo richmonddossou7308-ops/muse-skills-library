@@ -1,0 +1,6 @@
+name: business-continuity
+title: Business Continuity
+description: Develop business continuity plans and impact analysis. Implement BCP
+  testing and communication procedures. Use when building organizational resilience.
+category: Business et productivité
+include_in_prompt: true

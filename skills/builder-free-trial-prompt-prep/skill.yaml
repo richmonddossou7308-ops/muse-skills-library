@@ -1,0 +1,5 @@
+name: builder-free-trial-prompt-prep
+title: "Préparer l'essai gratuit non rechargeable d'un builder"
+description: "Use when: preparing a complete trial plan before opening a free AI-builder account whose credits never refill (e.g. Biela Free 1M tokens once, 1h workspace, no deployment) — prompt ready, assets ready, test script, exit criteria. Not for: creating accounts for the user, evading quotas with multiple accounts, or paid-plan negotiation."
+category: Développement logiciel
+include_in_prompt: true

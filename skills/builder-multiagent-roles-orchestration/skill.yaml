@@ -1,0 +1,5 @@
+name: builder-multiagent-roles-orchestration
+title: "Builder IA — orchestration multi-agents par rôles"
+description: "Use when: coordonner des agents spécialisés (Coding, Design, Mobile, Game, Research, Testing, Git) pour construire une app depuis un prompt, décider qui fait quoi et dans quel ordre. Not for: un correctif isolé sur un seul fichier, ni le choix d'un framework d'agents autonome en production (LangGraph/CrewAI)."
+category: IA et agents
+include_in_prompt: true

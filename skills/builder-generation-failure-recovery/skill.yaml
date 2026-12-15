@@ -1,0 +1,5 @@
+name: builder-generation-failure-recovery
+title: "Builder IA — reprise après échec de génération"
+description: "Use when: une génération d'app échoue, boucle, casse ce qui marchait ou produit un résultat inutilisable, et qu'il faut reprendre proprement sans brûler les crédits. Not for: le débogage fin d'un bug applicatif précis déjà reproduit."
+category: Divers
+include_in_prompt: true
