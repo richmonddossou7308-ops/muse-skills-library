@@ -1,0 +1,5 @@
+name: anidoodle
+title: Anidoodle - Du dessin à la main écrit en code, en 32 styles
+description: Faire dessiner Claude en code — illustrations, films, vidéos explicatives, logos qui se dessinent — dans 32 styles, de l'aquarelle au pixel art, musique composée en code.
+category: Vidéo et cinéma
+include_in_prompt: true

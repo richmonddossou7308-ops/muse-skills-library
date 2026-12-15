@@ -1,0 +1,8 @@
+name: animate-characters
+title: Animate Characters
+description: 'Animate characters, creatures and props in 2D and 3D in any style: the 12 principles, timing
+  and spacing, keys and breakdowns, graph editor curves, cycles, IK or FK, face swaps, frame by frame,
+  cut-out and playblast checks. Use for character animation, walk, run and idle cycles, squash and stretch,
+  Grease Pencil or Krita animation ("walk cycle").'
+category: Motion design et animation
+include_in_prompt: true
