@@ -1,0 +1,5 @@
+name: avalonia-layout-zafiro
+title: Avalonia Layout Zafiro
+description: Guidelines for modern Avalonia UI layout using Zafiro.Avalonia — shared styles, generic components, avoiding XAML redundancy. Use when building or changing an Avalonia UI layout with Zafiro. Not for WPF, WinUI, web, or other UI frameworks.
+category: Développement logiciel
+include_in_prompt: true

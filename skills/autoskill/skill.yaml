@@ -1,0 +1,6 @@
+name: autoskill
+title: Autoskill
+description: Analyzes Screenpipe history windows to detect repeated research workflows
+  and stage new skill drafts for review.
+category: Business et productivité
+include_in_prompt: true

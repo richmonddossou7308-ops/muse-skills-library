@@ -1,0 +1,7 @@
+name: authentik
+title: Authentik
+description: Authentik self-hosted IdP on Kubernetes. This skill should be used when deploying via Helm,
+  configuring SAML/OAuth2 providers, blueprints, Google Workspace SSO, forward-auth, branding, or app
+  SSO.
+category: Développement logiciel
+include_in_prompt: true

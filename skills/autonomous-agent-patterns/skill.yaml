@@ -1,0 +1,8 @@
+name: autonomous-agent-patterns
+title: Autonomous Agent Patterns
+description: Design patterns for building autonomous coding agents. Covers tool integration,
+  permission systems, browser automation, and human-in-the-loop workflows. Use when
+  building AI agents, designing tool APIs, implementing permission systems, or creating
+  autonomous coding assistants.
+category: IA et agents
+include_in_prompt: true

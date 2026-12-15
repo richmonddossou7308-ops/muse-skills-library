@@ -1,0 +1,8 @@
+name: autosar
+title: AUTOSAR Classic and Adaptive
+description: AUTOSAR Classic/Adaptive platform selection, layered BSW/RTE architecture, SW-C development,
+  SOME/IP and Classic-Adaptive integration with ISO 26262 traceability. Use for AUTOSAR ECUs, ARXML, RTE/BSW
+  or adaptive applications questions. Not for claiming certification or for non-AUTOSAR bare-metal firmware
+  (use embedded-systems).
+category: Recherche et écriture
+include_in_prompt: true

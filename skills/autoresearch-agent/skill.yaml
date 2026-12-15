@@ -1,0 +1,8 @@
+name: autoresearch-agent
+title: Autoresearch Agent
+description: 'Make a file measurably better by trial: faster code, smaller bundle,
+  higher pass rate or prompt score. Use whenever the user wants something optimized
+  against a metric, before hand-tuning; loops edits, keeps wins, resets losses. Needs
+  an eval command.'
+category: IA et agents
+include_in_prompt: true

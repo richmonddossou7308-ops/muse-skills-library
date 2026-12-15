@@ -1,0 +1,7 @@
+name: authentication-patterns
+title: Authentication Patterns
+description: Authentication and authorization patterns including OAuth2, JWT, RBAC,
+  session management, and PKCE flows. Use when working on this backend/API/database/language
+  area; do not use for unrelated frontend, DevOps, or testing-only tasks.
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,9 @@
+name: automotive
+title: Automotive Diagnostics and Repair
+description: 'Vehicle diagnostics, repair and maintenance by system elimination: no-start (crank/no-crank),
+  fuel/spark/compression, brakes, charging, OBD-II fault codes, plus vintage restoration notes. Use when
+  a car will not start, check-engine light, brake noise, oil/maintenance or classic-car work. Not for
+  software testing tools that borrow driving words, and not a substitute for model-specific service manuals
+  on safety systems.'
+category: Développement logiciel
+include_in_prompt: true

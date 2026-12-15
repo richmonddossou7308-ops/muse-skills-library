@@ -1,0 +1,6 @@
+name: audit-skill
+title: Audit Skill
+description: Check the rule-based security grade (safe, caution, unsafe, reject, unaudited)
+  and quality score of any GitHub AI agent skill or MCP server before installing it.
+category: IA et agents
+include_in_prompt: true

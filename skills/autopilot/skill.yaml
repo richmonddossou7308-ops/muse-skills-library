@@ -1,0 +1,8 @@
+name: autopilot
+title: Autopilot
+description: Build a whole spec while you are away. Asks every question up front,
+  then a runner drives parallel fresh top-level Claude Code, Codex, or Grok sessions,
+  one per ticket in its own worktree, onto one integration branch, delivered as one
+  PR or a stack of PRs.
+category: Développement logiciel
+include_in_prompt: true

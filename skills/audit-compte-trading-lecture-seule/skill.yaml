@@ -1,0 +1,5 @@
+name: audit-compte-trading-lecture-seule
+title: "Audit compte trading en lecture seule"
+description: "Audite un compte de trading Capital.com ou CFD en lecture seule avant toute décision : solde, marge, positions, SL TP posés, exposition, corrélations, perte du jour, frais et historique. Use when the user demande où en est son compte, avant une session, après une perte ou avant de déposer. Not for passer, modifier ou fermer un ordre."
+category: Développement logiciel
+include_in_prompt: true

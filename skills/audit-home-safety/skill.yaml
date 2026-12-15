@@ -1,0 +1,7 @@
+name: audit-home-safety
+title: Audit Home Safety
+description: Use when systematically checking a home for fire, fall, poison, and structural hazards to
+  protect occupants. Not for certified fire, gas or electrical inspection — hazards found here still need
+  a qualified professional.
+category: Divers
+include_in_prompt: true

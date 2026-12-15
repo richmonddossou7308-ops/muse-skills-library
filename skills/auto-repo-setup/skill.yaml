@@ -1,0 +1,7 @@
+name: auto-repo-setup
+title: Auto Repo Setup
+description: Diagnoses and repairs repository setup and guarded Git workflows for
+  Claude Code or Codex — environment repair, startup sync, hook auditing, collaborator
+  handoff. Use when a repo won't run, a teammate onboards, hook outp
+category: Développement logiciel
+include_in_prompt: true

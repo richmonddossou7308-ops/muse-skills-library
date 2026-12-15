@@ -1,0 +1,5 @@
+name: avatar-elearning-quiz-checkpoints
+title: Quiz avatar e-learning points de contrôle
+description: "Use when designing quiz checkpoints inside an avatar-led course: question timing, feedback spoken by the presenter, remediation loops and score reporting choices. Not for high-stakes proctored exams or generating questions without subject-matter validation."
+category: Design et image
+include_in_prompt: true

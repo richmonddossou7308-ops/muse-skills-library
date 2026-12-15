@@ -1,0 +1,12 @@
+name: avatar-ambient-sfx
+title: Avatar Ambient Sfx
+description: Add a spatial ambient SFX layer to a finished avatar reel and deliver
+  it as final-espacial.mp4, without overwriting final.mp4. Generates positioned ambient/foley
+  beds + one-shots (birds, water, gulls, fire crackle, crickets, wind, etc.) with
+  audio-theater (ElevenLabs Sound Effects), mixes them on a virtual stereo stage (pan
+  + distance + movement) with mix_spatial.py, and overlays them ducked under the narration.
+  Use when the user wants to "ambientar más" / add ambient or positional/spatial sound
+  to a reel, or asks for sound design / atmosphere that follows different worlds/locations
+  in a video. Builds on the audio-theater skill.
+category: Musique et audio
+include_in_prompt: true

@@ -1,0 +1,6 @@
+name: avalonia-viewmodels-zafiro
+title: Avalonia Viewmodels Zafiro
+description: Optimal ViewModel and Wizard creation patterns for Avalonia using Zafiro
+  and ReactiveUI.
+category: Divers
+include_in_prompt: true

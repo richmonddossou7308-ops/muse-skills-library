@@ -1,0 +1,5 @@
+name: audit-promesse-packaging
+title: "Audit promesse titre miniature script"
+description: "Vérifier avant publication que titre, miniature, hook et script promettent la même chose et que la vidéo paie chaque promesse, avec liste de corrections priorisée."
+category: Réseaux sociaux
+include_in_prompt: true

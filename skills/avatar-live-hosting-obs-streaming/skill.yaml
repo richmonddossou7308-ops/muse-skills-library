@@ -1,0 +1,5 @@
+name: avatar-live-hosting-obs-streaming
+title: Avatar live OBS streaming
+description: "Use when putting a synthetic presenter on a live stream through OBS or similar: virtual camera, scenes, lower thirds, chat-driven segments and a human operator fallback. Not for undisclosed impersonation of a real host or fully unattended live selling."
+category: Design et image
+include_in_prompt: true

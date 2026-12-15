@@ -1,0 +1,6 @@
+name: audit-current-ux
+title: Audit Current UX
+description: Audit the current UX state of a product area by analyzing existing Figma designs and identifying
+  usability issues, inconsistencies, and improvement opportunities. Use before redesigning.
+category: Design et image
+include_in_prompt: true

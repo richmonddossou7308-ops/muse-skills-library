@@ -1,0 +1,7 @@
+name: audit-rgpd-site-internet
+title: Audit Conformite Rgpd Site Internet Hugo Salard
+description: Audit de conformité RGPD complet d'un site internet. Réalise une observation
+  systématique du site selon une checklist de 10 sections (mentions légales, hébergeur,
+  formulaires, newsletter, politique de confidentialité, co
+category: Développement logiciel
+include_in_prompt: true

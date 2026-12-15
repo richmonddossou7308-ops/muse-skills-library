@@ -1,0 +1,5 @@
+name: avatar-correction-retraction-playbook
+title: Correction et retrait avatar playbook
+description: "Use when an avatar video must be corrected or withdrawn: wrong price, revoked consent, platform warning, misleading claim or client dispute, with version control and audience notice. Not for hiding errors or evading platform enforcement."
+category: Design et image
+include_in_prompt: true

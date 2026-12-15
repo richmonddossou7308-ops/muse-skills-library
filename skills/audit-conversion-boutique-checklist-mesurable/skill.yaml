@@ -1,0 +1,5 @@
+name: audit-conversion-boutique-checklist-mesurable
+title: "Audit conversion d'une boutique existante : checklist mesurable"
+description: "Auditer une boutique FCFA existante avec une checklist mesurable et prioriser les corrections qui vendent. Use when: « audite ma boutique », « pourquoi ça ne vend pas », revue [boulangerie]/ClientPlus avant refonte. Not for: CRO générique pages marketing (cro), refonte design seule, audit technique performance complet."
+category: Marketing et vente
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: automate-whatsapp
+title: Automate WhatsApp (Kapso)
+description: Build and debug Kapso WhatsApp workflows, triggers, functions, and executions. Official Meta WhatsApp Cloud API via Kapso; account and API key required, nothing connected.
+category: Réseaux sociaux
+include_in_prompt: true

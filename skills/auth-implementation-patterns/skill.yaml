@@ -1,0 +1,6 @@
+name: auth-implementation-patterns
+title: Auth Implementation Patterns
+description: Master authentication and authorization patterns including JWT, OAuth2, session management, and RBAC to build secure, scalable access control systems. Use when implementing auth systems, securing
+  APIs, or debugging security issues.
+category: Développement logiciel
+include_in_prompt: true

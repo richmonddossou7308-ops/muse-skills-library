@@ -1,0 +1,7 @@
+name: autonomous-investigation
+title: Autonomous Investigation
+description: 'The protocol behind every investigation skill. Use when AI research
+  must proceed without you: search-plan gate, Fact/Inference/Assumption labels, confidence
+  stacking, diffable outputs.'
+category: Recherche et écriture
+include_in_prompt: true

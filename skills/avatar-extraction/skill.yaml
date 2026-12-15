@@ -1,0 +1,5 @@
+name: avatar-extraction
+title: Avatar Extraction
+description: Define exactly who the buyer is, what they want, what they've tried, and what's driving their decisions.
+category: Design et image
+include_in_prompt: true

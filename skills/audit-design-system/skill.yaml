@@ -1,0 +1,5 @@
+name: audit-design-system
+title: Audit Design System
+description: 'Use to analyze/audit/inventory/document an existing Figma design system (components, variables, tokens, patterns, design debt, usage rules) read-only by default, creating documentation pages only on request. Not for building screens or repairing variable bindings.'
+category: Design et image
+include_in_prompt: true

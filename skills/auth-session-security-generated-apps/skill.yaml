@@ -1,0 +1,5 @@
+name: auth-session-security-generated-apps
+title: "Authentification et sessions des apps générées"
+description: "Use when: durcir inscription, connexion, sessions et réinitialisation dans une app générée : mots de passe, jetons, expiration, limitation des tentatives, comptes admin. Not for: la fédération d'identité d'entreprise (SAML/OIDC complexe) ni l'auth Supabase de base (voir nextjs-supabase-auth)."
+category: Développement logiciel
+include_in_prompt: true

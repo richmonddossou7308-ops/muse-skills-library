@@ -1,0 +1,5 @@
+name: auto-editor-transcribe
+title: "Auto Editor Transcribe"
+description: "Transcribe a media file or live microphone to text or subtitles with auto-editor's whisper subcommand, then edit by spoken content — cut to keep (or drop) sections whose subtitles match a word or regex. Use when someone wants a transcript, captions, live speech transcription, or to cut a video based on what is said rather than on loudness."
+category: Vidéo et cinéma
+include_in_prompt: true

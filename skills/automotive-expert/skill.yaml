@@ -1,0 +1,9 @@
+name: automotive-expert
+title: Automotive Expert
+description: Expert guidance for automotive systems, connected vehicles, fleet management,
+  telematics, advanced driver assistance systems (ADAS), electric vehicles, and automotive
+  software development. Use when the user mentions connected car, fleet, telematics,
+  ADAS, CAN bus, OBD-II diagnostics, OTA updates, EV range or charging, or vehicle
+  data platforms. Do not use for hands-on mechanical repair diagnosis; that is auto-repair-technician.
+category: Développement logiciel
+include_in_prompt: true

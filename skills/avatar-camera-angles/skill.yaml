@@ -1,0 +1,13 @@
+name: avatar-camera-angles
+title: Avatar Camera Angles
+description: Generate realistic camera-angle variations of a talking-head avatar from
+  a single reference frame, reusing the gpt-image-2 skill. Produces the SAME person,
+  outfit, room and lighting seen from a different virtual camera position (push-in,
+  pull-out, low/high angle, three-quarter, Dutch tilt, off-center negative space for
+  captions) so a reel can "cut" the camera every 4-8s while the speaker keeps addressing
+  the lens. Each still then drives a lip-synced clip (seedance-2 / VEED Fabric). Use
+  when the user wants to create reel shots / camera cuts / multiple angles / perspectives
+  for an avatar or talking-head video, simulate a multi-cam talking head, or vary
+  the framing of a presenter while keeping identity and scene consistent.
+category: Design et image
+include_in_prompt: true

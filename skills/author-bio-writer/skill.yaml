@@ -1,0 +1,7 @@
+name: author-bio-writer
+title: Author Bio Writer
+description: Writes a concise, publication-ready author bio in the appropriate register
+  and length for the target outlet — from a one-line byline tag to a full contributor
+  page paragraph.
+category: Recherche et écriture
+include_in_prompt: true

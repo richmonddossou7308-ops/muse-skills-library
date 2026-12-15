@@ -1,0 +1,7 @@
+name: audit-responsive
+title: Audit Responsive
+description: Audit and fix layouts at every breakpoint; desktop is not a wide phone.
+  Use when "responsive audit", desktop looks stretched, there is no max-width, or
+  1440 looks like a phone. Touch-first build → design-mobile-first.
+category: Design et image
+include_in_prompt: true

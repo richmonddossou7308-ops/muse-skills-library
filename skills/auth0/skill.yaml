@@ -1,0 +1,9 @@
+name: auth0
+title: Auth0
+description: Use when adding, fixing, or improving how an app authenticates users or protects an API,
+  or when using or configuring any Auth0 feature — signing users in and out, sessions and tokens, guarding
+  routes and endpoints, MFA, passwordless passkey login (WebAuthn), letting a user's personal AI agent
+  use an app (Personal Agent Protocol, Poppy), SSO, Organizations, RBAC, custom domains, Universal Portals
+  for hosted account and organization self-service, or Universal Login…
+category: IA et agents
+include_in_prompt: true

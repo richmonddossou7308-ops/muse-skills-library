@@ -1,0 +1,12 @@
+name: automating-dokploy
+title: Automating Dokploy
+description: Scripts a Dokploy instance from its CLI and REST API — the mapping that turns `dokploy application
+  deploy` into `/api/application.deploy` and reaches the whole surface the published documentation only
+  partly describes, authenticating with `dokploy auth` or an `x-api-key` header, discovering resources
+  and actions from `--help` and Swagger, deploy recipes for CI pipelines, git and DockerHub auto-deploy
+  webhooks, and scheduled jobs. Use when the user wants to deploy Dokploy from a pipeline, automate it
+  in a script, call its API, set up a deploy webhook, or find the command for something the documentation
+  does not list — including webhook failures reporting "Branch Not Match". For deciding what a setting
+  should be rather than how to set it, use deploying-apps-to-dokploy or operating-dokploy-servers.
+category: Développement logiciel
+include_in_prompt: true

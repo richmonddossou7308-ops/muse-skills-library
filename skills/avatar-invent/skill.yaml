@@ -1,0 +1,17 @@
+name: avatar-invent
+title: Avatar Invent
+description: Invent a brand-new FICTIONAL avatar from a text description — no real
+  person, photo or recording needed. Generates a front-facing, well-lit, seated half-body
+  presenter still (photorealistic by default; soft3d/Pixar, anime or a custom style
+  on request) in a room that fits the topic, derives camera-angle variations, and
+  DESIGNS a matching voice with ElevenLabs Voice Design which is then cloned with
+  MiniMax — all written into the same per-avatar folder structure (scene.json, talking_profile.json,
+  refs/, angles/, voices/, avatar.json) that avatar-reel-composer and reel-restyle
+  consume. Defaults follow UGC talking-head reel best practices (eyes to lens, soft
+  key from the left + soft backlight, vertical 9:16). Use when the user wants to make
+  up / invent / fabricate an avatar, character or presenter for a reel from just a
+  description (e.g. "inventa un avatar de una psicóloga para un reel", "create a fictional
+  presenter", "necesito un personaje para generar un reel"), rather than cloning an
+  existing person.
+category: Design et image
+include_in_prompt: true
