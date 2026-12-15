@@ -1,0 +1,7 @@
+name: launch-asset-packager
+title: Launch Asset Packager
+description: Assembles the tier-scoped asset manifest for a launch — every artifact
+  the moment needs, its owner, its spec source, and its production status — in the
+  Assemble phase of the RAMP loop (Research → Assemble → Mobilize → Pr
+category: Recherche et écriture
+include_in_prompt: true

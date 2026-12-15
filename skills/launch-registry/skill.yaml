@@ -1,0 +1,6 @@
+name: launch-registry
+title: Launch Registry
+description: The canonical launch-record authority. It stores what was decided/observed;
+  it never plans a launch or issues a RAMP verdict.
+category: Recherche et écriture
+include_in_prompt: true

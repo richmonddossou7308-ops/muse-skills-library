@@ -1,0 +1,7 @@
+name: launch-day-conductor
+title: Launch Day Conductor
+description: Runs the launch-day war room — the Mobilize step of the [RAMP loop](../../../references/ramp-benchmark.md)
+  where the launch stops being a plan and becomes a sequence of irreversible actions.
+  It takes the SHIP verdict and
+category: Recherche et écriture
+include_in_prompt: true

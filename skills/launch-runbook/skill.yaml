@@ -1,0 +1,5 @@
+name: launch-runbook
+title: Launch Runbook
+description: Plan and execute a launch runbook covering pre-launch verification, go-live procedures, DNS cutover, post-launch monitoring, and rollback procedures.
+category: Développement logiciel
+include_in_prompt: true

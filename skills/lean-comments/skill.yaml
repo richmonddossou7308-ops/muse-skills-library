@@ -1,0 +1,7 @@
+name: lean-comments
+title: Lean Comments
+description: 'description: ''Audits, writes, and refines maintained first-party source-code
+  comments and declaration-level documentation across languages. Use when adding,
+  editing, reviewing, cleaning up, or auditing comments, doc comm'
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: layout-placement-advisor
+title: Layout Placement Advisor
+description: Recommends where to place visual elements — images, pull quotes, infographics,
+  and sidebars — within a specific article, based on the article's structure, pacing,
+  and editorial logic.
+category: Design et image
+include_in_prompt: true

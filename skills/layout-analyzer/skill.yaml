@@ -1,0 +1,5 @@
+name: layout-analyzer
+title: "CLAUDE OFFICE SKILL - Enhanced Metadata v2.0"
+description: "This skill enables document layout analysis using **surya** - an advanced document understanding system. Detect text blocks, tables, figures, headings, and determine reading order in complex documents."
+category: IA et agents
+include_in_prompt: true

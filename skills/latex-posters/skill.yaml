@@ -1,0 +1,7 @@
+name: latex-posters
+title: Latex Posters
+description: Creates research posters in LaTeX using beamerposter, tikzposter, or
+  baposter. Use for conference posters, academic presentations, multi-column scientific
+  layouts, figure integration, typography, compilation, and PDF pre
+category: Design et image
+include_in_prompt: true

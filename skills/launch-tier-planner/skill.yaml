@@ -1,0 +1,7 @@
+name: launch-tier-planner
+title: Launch Tier Planner
+description: Decides how big a launch is and what kind it is — the tier (Tier 1 flagship
+  all-channel / Tier 2 targeted / Tier 3 changelog-level), the type (new-product /
+  feature / relaunch / partnership), the effort that tier justifi
+category: Développement logiciel
+include_in_prompt: true

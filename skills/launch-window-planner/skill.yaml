@@ -1,0 +1,7 @@
+name: launch-window-planner
+title: Launch Window Planner
+description: Picks when to launch — the timing lever of the RAMP loop Research phase.
+  It scans industry-event and conference cycles, maps the competitor launch calendar,
+  pads for store-review latency, chooses a launch-week vs rolling
+category: Business et productivité
+include_in_prompt: true

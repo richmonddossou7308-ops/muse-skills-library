@@ -1,0 +1,7 @@
+name: lawve-prep
+title: Lawve Prep Seth Chandler
+description: Takes a skill — a .skill or .zip archive, a bare SKILL.md, a folder,
+  or just a raw idea — and produces a package ready for public distribution on lawve.ai,
+  plus the exact entries for the submission form. Runs a gate firs
+category: Développement logiciel
+include_in_prompt: true

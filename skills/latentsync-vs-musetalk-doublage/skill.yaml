@@ -1,0 +1,5 @@
+name: latentsync-vs-musetalk-doublage
+title: "LatentSync ou MuseTalk pour doubler une vidéo : test A/B"
+description: "Use when: trancher entre LatentSync et MuseTalk sur une vidéo précise par un test A/B du même extrait. Not for: photo parlante, corps entier, ou choix théorique sans extrait. GPU NVIDIA requis pour les rendus (4-8 Go MuseTalk/LatentSync 1.5, 18 Go LatentSync 1.6)."
+category: Données et analyse
+include_in_prompt: true

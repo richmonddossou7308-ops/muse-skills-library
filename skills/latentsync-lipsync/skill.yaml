@@ -1,0 +1,5 @@
+name: "latentsync-lipsync"
+title: "LatentSync Lip-Sync (ByteDance, Diffusion)"
+description: "LatentSync audio-conditioned latent diffusion lip-sync: 1.5 needs 8 GB VRAM, 1.6 at 512px needs 18 GB, Apache-2.0 code with OpenRAIL++ weights. Use when mouth sharpness matters more than speed on an existing video. Not for low-VRAM laptops or unrestricted commercial use of the weights."
+category: Données et analyse
+include_in_prompt: true

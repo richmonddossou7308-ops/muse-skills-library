@@ -1,0 +1,7 @@
+name: latchbio-integration
+title: Latchbio Integration
+description: Latch platform for bioinformatics workflows. Build pipelines with Latch
+  SDK, @workflow/@task decorators, deploy serverless workflows, LatchFile/LatchDir,
+  Nextflow/Snakemake integration.
+category: Développement logiciel
+include_in_prompt: true

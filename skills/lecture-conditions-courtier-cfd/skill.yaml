@@ -1,0 +1,5 @@
+name: lecture-conditions-courtier-cfd
+title: "Lecture des conditions d'un courtier CFD"
+description: "Lit et traduit en clair les conditions d'un courtier CFD type Capital.com : marge, appel de marge, clôture forcée, financement overnight, spread, slippage, inactivité, retraits, bonus, plaintes. Use when the user envoie des conditions, demande ce que signifie une clause ou avant de signer déposer. Not for avis juridique définitif."
+category: Business et productivité
+include_in_prompt: true

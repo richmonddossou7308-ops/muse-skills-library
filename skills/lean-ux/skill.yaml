@@ -1,0 +1,7 @@
+name: lean-ux
+title: Lean Ux
+description: 'Apply lean thinking to UX: hypothesis-driven design, collaborative sketching,
+  and rapid experiments instead of heavy deliverables. Use when the user mentions
+  "Lean UX", "design hypothesis", "outcome over output", "design'
+category: Design et image
+include_in_prompt: true

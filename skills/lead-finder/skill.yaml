@@ -1,0 +1,5 @@
+name: lead-finder
+title: Lead Finder
+description: "Builds a ranked list of prospects worth contacting. Works out the owner's ideal customer profile from the customers they already have, finds look-alike companies and the right contact at each, enriches them with firmogra"
+category: Marketing et vente
+include_in_prompt: true

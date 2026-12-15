@@ -1,0 +1,8 @@
+name: learning-practice-auditor
+title: Learning Practice Auditor
+description: Audits study habits for five evidence-based anti-patterns (rereading trap, massed practice,
+  illusions of knowing, learning-styles myth, errorless learning) and routes to fixes. Use when a student
+  studies for hours but nothing sticks, or crams and highlights. Not for building the replacement schedule
+  (use retrieval-practice-study-system).
+category: Éducation et formation
+include_in_prompt: true

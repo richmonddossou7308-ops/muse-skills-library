@@ -1,0 +1,5 @@
+name: lead-triage
+title: Lead Triage
+description: Score and route an inbound lead, or rank a backlog of leads, against your ICP and qualification framework, then recommend a priority and next action.
+category: Marketing et vente
+include_in_prompt: true

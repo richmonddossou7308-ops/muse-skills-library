@@ -1,0 +1,7 @@
+name: launch-readiness-auditor
+title: Launch Readiness Auditor
+description: Audit one launch at one lifecycle read. Preflight evaluates readiness/assets
+  plus planned policy and instrumentation red lines; execution evaluates observed
+  launch-window operation; outcome evaluates post-lag proof. Ther
+category: Musique et audio
+include_in_prompt: true

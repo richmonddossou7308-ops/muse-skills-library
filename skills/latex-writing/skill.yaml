@@ -1,0 +1,7 @@
+name: latex-writing
+title: Latex Writing
+description: Author or review LaTeX source for semantic structure, equations, references
+  and class-compatible markup. Use for .tex work or LaTeX portions of noweb .nw files;
+  not every academic writing task or a mandatory…
+category: Recherche et écriture
+include_in_prompt: true

@@ -1,0 +1,8 @@
+name: learning-calibration-audit
+title: Learning Calibration Audit
+description: Diagnoses false confidence in mastery (fluency illusion, Dunning-Kruger, hindsight bias)
+  and prescribes calibration tests plus a retest cycle before a high-stakes exam. Use when a student feels
+  confident but fails tests or blanks without notes. Not for building a spaced schedule from scratch (use
+  practice-schedule-designer).
+category: Éducation et formation
+include_in_prompt: true

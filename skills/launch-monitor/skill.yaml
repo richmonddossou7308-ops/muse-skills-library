@@ -1,0 +1,7 @@
+name: launch-monitor
+title: Launch Monitor
+description: 'Watches the launch window — T-0 through T+30 — so traction is verifiable
+  while it happens, not reconstructed afterwards. It is the first Prove-phase skill
+  in the [RAMP loop](../../../references/ramp-benchmark.md): its pr'
+category: Divers
+include_in_prompt: true

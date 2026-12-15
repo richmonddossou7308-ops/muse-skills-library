@@ -1,0 +1,7 @@
+name: latent-briefing
+title: Latent Briefing
+description: This skill should be used when the user asks to \"share memory between
+  agents\", \"KV cache compaction for multi-agent\", \"orchestrator worker context\",
+  \"latent briefing\", \"reduce worker tokens\", \"cross-agent…
+category: Données et analyse
+include_in_prompt: true

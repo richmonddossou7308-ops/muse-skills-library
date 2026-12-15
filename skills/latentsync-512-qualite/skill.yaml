@@ -1,0 +1,5 @@
+name: latentsync-512-qualite
+title: "LatentSync 1.6 en 512 : quand la netteté vaut 18 Go de VRAM"
+description: "Use when: décider et préparer un rendu LatentSync 1.6 512x512 pour un gros plan net, en connaissant le coût VRAM et la licence OpenRAIL++ des poids. Not for: petit GPU, temps réel, photo parlante, CPU. GPU NVIDIA 18 Go minimum publié."
+category: Données et analyse
+include_in_prompt: true

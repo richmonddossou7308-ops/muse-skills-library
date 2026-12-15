@@ -1,0 +1,5 @@
+name: latentsync-reglages-inference
+title: "LatentSync — réglages d'inférence et préparation"
+description: "Use when: régler inference_steps et guidance_scale de LatentSync et préparer vidéo 25 fps / audio 16 kHz pour éviter flou, jitter et distorsion. Not for: installer LatentSync, choisir le modèle, ou compenser une mauvaise vidéo source. GPU NVIDIA 8 Go (1.5) ou 18 Go (1.6) requis."
+category: Données et analyse
+include_in_prompt: true

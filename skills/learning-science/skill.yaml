@@ -1,0 +1,8 @@
+name: learning-science
+title: Learning Science
+description: 'Evidence-based guardrail: only techniques with empirical support (retrieval practice, spacing,
+  worked examples with fading, interleaving, metacognitive checks) and never neuromyths (learning styles,
+  10,000-hour rule). Use when building or choosing any study, review or teaching method. Not for running
+  the study session itself (use retrieval-practice-study-system).'
+category: Éducation et formation
+include_in_prompt: true

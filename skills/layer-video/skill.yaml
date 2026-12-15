@@ -1,0 +1,5 @@
+name: layer-video
+title: Layer Video
+description: 'Use when generating video with Layer: text-to-video, animating a still image, extending a clip, adding camera motion, generating native audio or lip sync, looping animations, or planning a multi-shot ad, trailer, or cutscene. Also when a video prompt produces the wrong motion or the shot drifts off the source image. Keywords: txt2vid, img2vid, image to video, camera motion, video effects, loop, seamless, trailer, cutscene, lipsync.'
+category: Vidéo et cinéma
+include_in_prompt: true

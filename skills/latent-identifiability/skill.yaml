@@ -1,0 +1,7 @@
+name: latent-identifiability
+title: Latent Identifiability
+description: Develop, prove, or audit identifiability claims for latent-variable and
+  representation-learning models, including VAEs, nonlinear ICA, and spatial or multi-view
+  biological models. Use to turn a model idea into a…
+category: Données et analyse
+include_in_prompt: true

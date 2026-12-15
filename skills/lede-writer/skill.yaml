@@ -1,0 +1,7 @@
+name: lede-writer
+title: Lede Writer
+description: Write the opening paragraph of a news article, feature, or opinion piece
+  — the single most important paragraph that determines whether a reader continues,
+  crafted to match the conventions of the article type.
+category: Recherche et écriture
+include_in_prompt: true

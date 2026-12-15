@@ -1,0 +1,5 @@
+name: legacy-code-testing
+title: "Legacy Code Testing - seams et couverture par le risque"
+description: "Add tests to legacy code that has none, safely: characterization tests pinning current behaviour including bugs, seam identification for breaking untestable dependencies, and risk-ranked coverage strategy. Use for untested or inherited codebases about to change."
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: lean-analytics
+title: Lean Analytics
+description: 'Choose and audit startup metrics using Croll and Yoskovitz''''s "Lean
+  Analytics". Use when the user mentions "what metrics should we track", "KPIs", "north
+  star metric", "One Metric That Matters (OMTM)", "vanity metrics", '
+category: Données et analyse
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: layer-motion-templates
+title: Layer Motion Templates
+description: 'Use when one Layer video edit must be rendered many times with different media: an ad template filled per hook, per language, per placement or per character, a reusable intro or end-card template, or a batch of variants from one timeline. Also when a voice-over or clip should set the edit''s length, or when a re-render must update an existing board timeline instead of adding a copy. Keywords: video template, slots, variants, batch render, auto length, reusable edit. REQUIRES Layer account/credits (paid platform) — do not use or pay without explicit user agreement. Prefer free local HyperFrames/Remotion routes.'
+category: Motion design et animation
+include_in_prompt: true

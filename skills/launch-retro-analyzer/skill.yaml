@@ -1,0 +1,7 @@
+name: launch-retro-analyzer
+title: Launch Retro Analyzer
+description: 'Runs the structured D1/W1/M1 retrospective after a launch: the per-channel
+  actual-vs-target read, the 5-Whys on the single largest miss, the keep / kill /
+  change call per channel, and the 3-5 learnings that change the ne'
+category: Business et productivité
+include_in_prompt: true

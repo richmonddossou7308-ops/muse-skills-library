@@ -1,0 +1,8 @@
+name: launch-video
+title: Launch Video
+description: This skill should be used when the user asks to "make a launch video",
+  "create a product hype/sizzle film", "build a teaser/trailer for a drop", "do a
+  reveal montage with an end-card CTA", "cut a hero video to the beat", or "export
+  a lau...
+category: Vidéo et cinéma
+include_in_prompt: true

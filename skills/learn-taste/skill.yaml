@@ -1,0 +1,6 @@
+name: learn-taste
+title: Learn Taste
+description: Turn a session's design corrections into rules, with their why, in DESIGN.md,
+  a project skill, or a lint check.
+category: Design et image
+include_in_prompt: true

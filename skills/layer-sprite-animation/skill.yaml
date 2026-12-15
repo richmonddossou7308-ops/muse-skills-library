@@ -1,0 +1,5 @@
+name: layer-sprite-animation
+title: Layer Sprite Animation
+description: 'Use when animating a hand-painted, vector-style or HD 2D game character with Layer: idle, walk, run, attack, hit or death cycles, 4-direction or 8-direction sprites for a top-down or isometric game, or a character sprite sheet from a single approved design. Also when frames drift off-model, feet slide, or directions do not match. Keywords: sprite animation, animation cycle, walk cycle, idle, attack, 8-direction, 4-direction, turnaround, sprite sheet, flipbook, top-down, isometric. REQUIRES Layer account/credits (paid platform) — do not use or pay without explicit user agreement. Prefer free local HyperFrames/Remotion routes.'
+category: Motion design et animation
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: last30days
+title: Last30Days
+description: Research the last 30 days; doctor diagnoses broken sources.
+category: Recherche et écriture
+include_in_prompt: true

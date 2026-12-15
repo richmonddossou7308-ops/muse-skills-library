@@ -1,0 +1,6 @@
+name: lead
+title: lead
+description: 'Run a project as the lead: write briefs, hand each one to a fresh Opus
+  worker'
+category: Marketing et vente
+include_in_prompt: true

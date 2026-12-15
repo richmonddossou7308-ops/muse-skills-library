@@ -1,0 +1,5 @@
+name: legacy-testing
+title: "Legacy Testing - filet de sécurité avant refactor"
+description: "Test legacy code safely: assess first, then propose a plan. Use when a codebase or module has few or no tests and must change: adding tests to untested code, a safety net before refactor, or taking over code you did not write. Waits for one approval, then runs approved steps."
+category: Développement logiciel
+include_in_prompt: true

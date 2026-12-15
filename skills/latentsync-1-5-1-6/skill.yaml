@@ -1,0 +1,5 @@
+name: latentsync-1-5-1-6
+title: "LatentSync 1.5 / 1.6 (ByteDance)"
+description: "Use when: re-synchroniser la bouche d'une vidéo existante avec LatentSync 1.5 (8 Go VRAM) ou 1.6 512px (18 Go VRAM), diffusion latente audio-conditionnée. Not for: photo parlante, temps réel, CPU sans GPU, ou usage sans vérifier la licence des poids OpenRAIL++ en 1.6. GPU NVIDIA CUDA obligatoire."
+category: Données et analyse
+include_in_prompt: true
