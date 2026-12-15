@@ -1,0 +1,7 @@
+name: eu-ai-act-classification-oliver-schmidt-prietz
+title: Eu Ai Act System Classifier Oliver Schmidt Prietz
+description: Determines whether a technology qualifies as an AI system under Art.
+  3(1) of the EU AI Act and classifies its risk tier (prohibited, high-risk, GPAI
+  with systemic risk, limited risk, minimal risk). This skill should be u
+category: Divers
+include_in_prompt: true

@@ -1,0 +1,6 @@
+name: eval
+title: Eval
+description: Rank finished AgentHub agents by metric or judge. Use when asked which
+  agent won.
+category: IA et agents
+include_in_prompt: true

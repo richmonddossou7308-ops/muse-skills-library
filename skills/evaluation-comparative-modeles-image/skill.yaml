@@ -1,0 +1,5 @@
+name: evaluation-comparative-modeles-image
+title: "Évaluation comparative de modèles image : protocole A/B équitable"
+description: "Use when comparing two or more image models/services on the same prompts to choose one, with frozen prompts, seeds and a scoring grid. Not for a one-off generation or benchmark claims from vendor pages."
+category: Design et image
+include_in_prompt: true

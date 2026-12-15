@@ -1,0 +1,7 @@
+name: eu-ai-act-triage-oliver-schmidt-prietz
+title: Eu Ai Act Quick Assessment Oliver Schmidt Prietz
+description: Fast 15-25 minute triage for preliminary EU AI Act classification and
+  compliance assessment. This skill should be used when the user asks to "do a quick
+  AI Act assessment", "check if the AI Act applies to us", "run a pre
+category: Développement logiciel
+include_in_prompt: true

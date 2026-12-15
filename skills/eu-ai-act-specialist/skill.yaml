@@ -1,0 +1,8 @@
+name: eu-ai-act-specialist
+title: eu-ai-act-specialist
+description: 'Use for EU AI Act (Regulation 2024/1689) compliance work: classifying
+  an AI system''s risk tier, planning the Art. 43 conformity route and Annex IV file,
+  or listing obligations by role. Runs ai_system_risk_classifier.py, conformity_assessment_planner.py
+  and ai_act_obligation_tracker.py, citing Art...'
+category: Business et productivité
+include_in_prompt: true

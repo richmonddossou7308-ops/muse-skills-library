@@ -1,0 +1,5 @@
+name: evaluate-content
+title: Evaluate Content
+description: Use when evaluating UGC scripts, scoring content quality, reviewing scripts before delivery, or running a quality gate on generated content. Triggers on phrases like "evaluate this script", "score this content", "review this script", "rate this UGC", "is this good enough", or after scripts have been generated and need quality assessment. Not for audience analytics or rewriting the script without a quality gate.
+category: Recherche et écriture
+include_in_prompt: true
