@@ -1,0 +1,5 @@
+name: charles-design-principles
+title: Charles Design Principles
+description: 'Builds and critiques UI on principles: few alignment lines, optical spacing, one style and one temperature, OKLCH colour, type by role, clean layers (fades, blends, masks, shadows), every state mapped, no visible waiting. Use when designing, building or critiquing a screen, component or design system, even one that just looks off. AI-looking UI goes to charles-unslop; finishing to charles-polish.'
+category: Design et image
+include_in_prompt: true

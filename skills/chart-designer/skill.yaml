@@ -1,0 +1,5 @@
+name: chart-designer
+title: "CLAUDE OFFICE SKILL - Chart Designer"
+description: "Design effective data visualizations and charts. Generate chart configurations for ECharts, Chart.js, and other libraries. Create dashboards and reports."
+category: Données et analyse
+include_in_prompt: true

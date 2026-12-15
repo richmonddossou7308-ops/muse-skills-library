@@ -1,0 +1,7 @@
+name: chart-annotation-writer
+title: Chart Annotation Writer
+description: Writes the annotation text for a data chart — axis labels, callout boxes,
+  trend labels, source lines, and explanatory notes — so that a reader can understand
+  the chart's key finding without reading the surrounding article.
+category: Recherche et écriture
+include_in_prompt: true

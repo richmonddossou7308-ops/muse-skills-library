@@ -1,0 +1,6 @@
+name: chart-labels-writer
+title: Chart Labels Writer
+description: Writes clear, precise axis labels, legends, annotations, and source lines
+  for a chart — the text layer that makes a graphic publishable.
+category: Recherche et écriture
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: characterization-tests
+title: "Characterization Tests - épingler le comportement actuel"
+description: "Pin down existing behaviour of untested or legacy code with characterization (golden-master/approval) tests before changing it. Use when refactoring, upgrading or modifying code with no tests, or capturing current behaviour as an oracle even where it looks wrong. Distinct from TDD, which specifies new behaviour test-first."
+category: Développement logiciel
+include_in_prompt: true

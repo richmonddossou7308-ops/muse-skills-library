@@ -1,0 +1,5 @@
+name: chatmu-studio-humanize
+title: Chatmu Studio Humanize
+description: Use when MIDI feels robotic and needs genre-specific swing, micro-timing, velocity accents, ghost notes or rolled chords, with ms-to-beats math and when-not-to-humanize rules. Not for fixing wrong notes/voice leading (midi-cleanup) or quantizing a live recording to grid. Live rewrite needs paid Ableton Live 12 + Chatmu Desktop; amounts apply in any DAW.
+category: Musique et audio
+include_in_prompt: true

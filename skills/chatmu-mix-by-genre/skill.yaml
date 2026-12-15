@@ -1,0 +1,5 @@
+name: chatmu-mix-by-genre
+title: Chatmu Mix By Genre
+description: 'Use when balancing a mix to genre conventions: who owns low end, vocal/lead height over beat, relative drum/bass/chord/FX levels, width, wetness and loudness target, measured per track. Not for EQ/compression tone shaping, mastering, or arrangement. Measurement needs Chatmu Ears + paid Ableton Live 12; target tables guide any DAW mix.'
+category: Musique et audio
+include_in_prompt: true

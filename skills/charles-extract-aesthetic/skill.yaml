@@ -1,0 +1,5 @@
+name: charles-extract-aesthetic
+title: Charles Extract Aesthetic
+description: 'Extracts the visual aesthetic of real examples (a creator''s posts, a board, a site) so it can be recreated: names the look and each effect, measures why it works, and writes a guide an agent follows to make new pieces, tested until blind judges can''t tell them from the originals. Use to extract or recreate a style, or break down a vibe. A poster in a charles-create-graphics look goes there.'
+category: Design et image
+include_in_prompt: true

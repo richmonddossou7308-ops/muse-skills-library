@@ -1,0 +1,5 @@
+name: chat-with-pdf
+title: "CLAUDE OFFICE SKILL - Enhanced Metadata v2.0"
+description: "Answer questions about PDF content, summarize, and extract information"
+category: Développement logiciel
+include_in_prompt: true

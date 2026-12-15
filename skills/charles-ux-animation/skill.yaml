@@ -1,0 +1,5 @@
+name: charles-ux-animation
+title: Charles Ux Animation
+description: 'Decides how an interface moves and responds, and whether people can find, choose and finish things: easing, timing, springs, stagger, arcs, number rolls, text morphs, press and hover states, tap targets and the laws of UX. Use when animating a modal, menu, tooltip, button, list or page change, or reviewing an app''s motion or a flow. Frame-by-frame checks and jank fixes go to charles-polish.'
+category: Motion design et animation
+include_in_prompt: true

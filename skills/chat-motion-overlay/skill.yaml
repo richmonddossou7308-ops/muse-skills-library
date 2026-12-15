@@ -1,0 +1,7 @@
+name: chat-motion-overlay
+title: Chat Motion Overlay
+description: Generate configurable chat motion overlays from a transcript or screenshot,
+  including plain bubble scenes, app-style chat containers, optional device frames,
+  preset or uploaded avatars, nickname display rules, and transp
+category: Motion design et animation
+include_in_prompt: true

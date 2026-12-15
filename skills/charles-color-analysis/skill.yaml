@@ -1,0 +1,5 @@
+name: charles-color-analysis
+title: Charles Color Analysis
+description: 'Critiques the colour of a visual or palette with measurements: routes by what it''s for (graphic, landing page, app, palette), measures area, lightness, hue gaps, chroma, temperature and contrast, and ranks fixes in exact OKLCH and hex with before/after previews. Use when colours clash or feel muddy, garish or off, when asked whether a palette or accent works, or to check someone''s colour critique.'
+category: Design et image
+include_in_prompt: true

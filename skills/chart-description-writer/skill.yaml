@@ -1,0 +1,7 @@
+name: chart-description-writer
+title: Chart Description Writer
+description: Writes a precise, accessible text description of a data visualization
+  — covering the chart type, what it shows, the key finding, and the data range —
+  suitable for publication as a caption, alt-text, or standfirst alongside the chart.
+category: Recherche et écriture
+include_in_prompt: true

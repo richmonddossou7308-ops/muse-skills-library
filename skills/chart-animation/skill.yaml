@@ -1,0 +1,7 @@
+name: chart-animation
+title: Chart Animation
+description: This skill should be used when the user asks to "make a bar chart race",
+  "turn a CSV into a video", "make a motion graphic from these numbers/percentages/statistics"
+  (any short video whose subject is a set of figures), "build an animated...
+category: Motion design et animation
+include_in_prompt: true

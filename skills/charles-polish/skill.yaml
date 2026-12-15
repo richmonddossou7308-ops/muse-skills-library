@@ -1,0 +1,5 @@
+name: charles-polish
+title: Charles Polish
+description: 'Takes a working interface from fine to exceptional: names the weakest thing, fixes the invisible details (states, hit areas, contrast, layout shift, type) and makes motion correct, checked frame by frame. Use when a screen works but feels off or unfinished, or to polish or review UI, motion, easing, or hover and press states. A screen that still looks AI-made goes to charles-unslop first.'
+category: Motion design et animation
+include_in_prompt: true
