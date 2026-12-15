@@ -1,0 +1,5 @@
+name: fluss
+title: Apache Fluss Expert
+description: "Design, deploy, and operate Apache Fluss streaming storage. Use for Fluss log or primary-key tables, retention and bucket sizing, tiering to Paimon, Iceberg, or Hudi, Flink integration and Delta Join, $changelog and $binlog virtual tables, Spark access, REST Gateway, native client SDKs, or hot storage for real-time analytics and AI context. Not for the cold lakehouse side (use paimon or iceberg) or Flink job internals (use flink)."
+category: Développement logiciel
+include_in_prompt: true

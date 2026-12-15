@@ -1,0 +1,7 @@
+name: flutter-setup-localization
+title: Flutter Setup Localization
+description: Add `flutter_localizations` and `intl` dependencies, enable "generate
+  true" in `pubspec.yaml`, and create an `l10n.yaml` configuration file. Use when
+  initializing localization support for a new Flutter project.
+category: Développement logiciel
+include_in_prompt: true

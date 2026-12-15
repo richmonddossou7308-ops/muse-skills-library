@@ -1,0 +1,5 @@
+name: flutter-fcm-push-notifications
+title: Flutter FCM Push Notifications
+description: 'Use when adding Firebase Cloud Messaging push to a Flutter app: firebase_messaging setup, Android 13+ POST_NOTIFICATIONS permission, APNs on iOS, foreground/background/terminated handling, data vs notification messages, token lifecycle. Not for web push (use web-push-vapid-notifications) or Capacitor apps.'
+category: Développement logiciel
+include_in_prompt: true

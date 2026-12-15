@@ -1,0 +1,7 @@
+name: flaky-test-fixes-skill
+title: Flaky Test Fixes Skill
+description: A flaky test gives different results on the same code. Find the cause
+  before you change anything. Adding a retry, a sleep or a longer timeout without
+  a diagnosis hides the problem and usually moves it.
+category: Développement logiciel
+include_in_prompt: true

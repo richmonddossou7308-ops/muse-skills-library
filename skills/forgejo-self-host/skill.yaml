@@ -1,0 +1,5 @@
+name: forgejo-self-host
+title: Forgejo auto-hébergé — forge Git (alternative GitHub/GitLab)
+description: Use when the user wants a self-hosted, private Git server (repos, issues, pull requests, CI, wiki) running locally via Docker instead of relying on GitHub or GitLab.
+category: Développement logiciel
+include_in_prompt: true

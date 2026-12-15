@@ -1,0 +1,5 @@
+name: forecast
+title: Forecast
+description: Generate the commit / best-case / pipeline narrative for a forecast call or a 1:1 with your manager - what's closing, what's at risk, what changed since last time.
+category: Données et analyse
+include_in_prompt: true

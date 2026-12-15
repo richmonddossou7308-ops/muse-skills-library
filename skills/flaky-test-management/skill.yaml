@@ -1,0 +1,5 @@
+name: flaky-test-management
+title: "Flaky Test Management - quarantaine avec date de fin"
+description: "Detect, quarantine, root-cause and re-enable flaky tests without the just-retry anti-pattern. Use when a test fails inconsistently or CI flake rate exceeds threshold. Gives every flake a finite lifespan: quarantine within 24h, maximum 30 days."
+category: Business et productivité
+include_in_prompt: true

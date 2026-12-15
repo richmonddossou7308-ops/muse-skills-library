@@ -1,0 +1,5 @@
+name: fitness-functions
+title: "Fitness Functions - garde-fous d'architecture automatisés"
+description: "Architecture fitness functions as automated quality-attribute guardrails: taxonomy, implementation patterns, catalog template, evolutionary governance. Use when defining architectural guardrails, automating NFR validation, or building architecture health dashboards. Not for ordinary unit-test strategy."
+category: Science et santé
+include_in_prompt: true

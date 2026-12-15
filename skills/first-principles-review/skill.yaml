@@ -1,0 +1,7 @@
+name: first-principles-review
+title: First Principles Review
+description: 'MANUAL-ONLY: challenge a product idea, design, PRD, or architecture
+  from first principles. Use only when the user names this skill. Research first,
+  then write a local review and PRD handoff.'
+category: Recherche et écriture
+include_in_prompt: true

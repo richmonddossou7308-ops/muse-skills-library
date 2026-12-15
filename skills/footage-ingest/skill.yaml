@@ -1,0 +1,5 @@
+name: footage-ingest
+title: "Footage Ingest"
+description: "The 'card is in' step: after a recording session, finds the camera or mic card (DJI Osmo/Action/Mic, GoPro, Sony, any DCIM card), copies every clip with size verification, checks audio length == video length on every clip, transcribes th..."
+category: Vidéo et cinéma
+include_in_prompt: true

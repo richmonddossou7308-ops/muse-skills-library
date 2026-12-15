@@ -1,0 +1,9 @@
+name: flashcards-srs
+title: Flashcards Srs
+description: Activate when the user wants to create atomic flashcards for Anki or Spaced Repetition Systems
+  (SRS), including Q&A, Cloze Deletion, and CSV or Markdown export. DO NOT activate for interactive graded
+  quizzes (use quiz-master), Socratic concept explanations (use feynman-tutor), study roadmaps (use study-roadmap),
+  active language roleplay or reverse translation (use idiom-coach), or active doc reading before summarizing
+  (use docs-deconstructor).
+category: Développement logiciel
+include_in_prompt: true

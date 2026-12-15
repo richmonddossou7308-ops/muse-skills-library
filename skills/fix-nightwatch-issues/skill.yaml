@@ -1,0 +1,6 @@
+name: fix-nightwatch-issues
+title: Fix Nightwatch Issues
+description: Triage open Laravel Nightwatch production issues by root cause, fix the
+  legit ones, and resolve them with evidence.
+category: IA et agents
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: fit-scorer
+title: Fit Scorer
+description: Score each shortlisted creator on the typed STAR Suitability (S) dimension,
+  then keep deal-specific commercial fit in a separate prioritization matrix. Suitability
+  includes the STAR-S8 brand/category and audience-brand e
+category: Marketing et vente
+include_in_prompt: true

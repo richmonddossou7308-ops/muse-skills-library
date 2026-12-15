@@ -1,0 +1,5 @@
+name: firsttake
+title: "Firsttake"
+description: "FirstTake production-to-post method: shoot planning, syncing footage, transcripts, rough cuts and subtitles, assembling in DaVinci Resolve, Premiere Pro or CapCut (or no NLE). Use when running a shoot and its edit end to end. Not for a quick ffmpeg trim (use ffmpeg-cut-concat)."
+category: Vidéo et cinéma
+include_in_prompt: true

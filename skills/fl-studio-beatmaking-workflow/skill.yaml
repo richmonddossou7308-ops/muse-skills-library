@@ -1,0 +1,5 @@
+name: fl-studio-beatmaking-workflow
+title: Fl Studio Beatmaking Workflow
+description: 'Use when making a beat end-to-end in FL Studio: genre/key/BPM, Channel Rack/Step Sequencer drum backbone, Piano Roll melody/bass/chords, velocity/swing groove, Playlist arrangement, Mixer routing/EQ/compression/sends, automation and export. Not for Ableton Live work, FL MIDI controller scripting (flstudio-scripting), or mastering-only. Needs paid FL Studio for hands-on use.'
+category: Business et productivité
+include_in_prompt: true

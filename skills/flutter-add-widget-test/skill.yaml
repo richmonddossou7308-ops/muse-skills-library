@@ -1,0 +1,7 @@
+name: flutter-add-widget-test
+title: Flutter Add Widget Test
+description: Implement a component-level test using `WidgetTester` to verify UI rendering
+  and user interactions (tapping, scrolling, entering text). Use when validating that
+  a specific widget displays correct data and responds to events as expected.
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: firecrawl-automation
+title: Firecrawl Automation
+description: "Automate web crawling and data extraction with Firecrawl -- scrape pages, crawl sites, extract structured data, batch scrape URLs, and map website structures through the Composio Firecrawl integration."
+category: Développement logiciel
+include_in_prompt: true

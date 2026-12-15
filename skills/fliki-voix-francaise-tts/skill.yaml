@@ -1,0 +1,5 @@
+name: fliki-voix-francaise-tts
+title: "Fliki voix françaises : 42 voix, moteurs, qualité réelle à tester"
+description: "Use when evaluating Fliki French text-to-speech voices, female narration quality, pronunciation of Beninese names and prices, emotion and pace controls, or voice cloning conditions for a French voiceover. Not for cloning another person's voice without documented consent, assuming free voices are ultra-realistic, or publishing free MP3 narration commercially."
+category: Musique et audio
+include_in_prompt: true

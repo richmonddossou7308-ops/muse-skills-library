@@ -1,0 +1,5 @@
+name: fliki-api-premium-limites
+title: "Fliki API Premium : REST officiel, aucun local, clé à ne pas créer sans accord"
+description: "Use when assessing Fliki API access, endpoints, API keys, credit billing, Zapier or Make integrations, and whether any official CLI, MCP or local installation exists. Not for creating API keys or accounts without explicit approval, scripting around plan limits, or assuming Standard includes API access."
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: first-order-motion-model-fomm
+title: First Order Motion Model (FOMM)
+description: Animate a source image with FOMM first-order keypoint motion transfer from a driving video (vox-256). Uniquement soi-même, personnages fictifs/IA, ou consentement documenté de la personne; jamais usurpation, contournement de détection, ni suppression de filigrane. Use when a lightweight MIT baseline for face reenactment is needed. Not for audio-driven speech, high-resolution production, or impersonation.
+category: Motion design et animation
+include_in_prompt: true

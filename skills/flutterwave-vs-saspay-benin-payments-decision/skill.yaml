@@ -1,0 +1,5 @@
+name: flutterwave-vs-saspay-benin-payments-decision
+title: "Paiements au Bénin : SASPay, Flutterwave, Stripe, Paystack"
+description: "Use when: choosing a payment provider for a Benin-based seller (Mobile Money XOF, cards, diaspora) and stating honestly what Stripe/Paystack/Flutterwave cannot do locally. Not for: implementing a specific provider already chosen, or tax/legal advice."
+category: Développement logiciel
+include_in_prompt: true

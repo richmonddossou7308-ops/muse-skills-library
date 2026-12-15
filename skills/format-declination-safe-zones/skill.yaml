@@ -1,0 +1,8 @@
+name: format-declination-safe-zones
+title: Déclinaisons formats — safe zones 9:16/1:1/16:9
+description: Use when recomposing one campaign visual into 9:16, 1:1, 4:5 and 16:9 with platform safe
+  zones so logo, price, face and CTA are never covered by app interface or cropped. Not for generic image
+  resizing/cropping only (use 50-asset-resize-global), not for video editing timelines, not for print
+  posters.
+category: Vidéo et cinéma
+include_in_prompt: true

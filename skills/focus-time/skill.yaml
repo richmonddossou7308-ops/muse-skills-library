@@ -1,0 +1,5 @@
+name: focus-time
+title: Focus Time
+description: Time-block planner that reads a pasted calendar, finds deep work windows, and assigns tasks to slots. Use when user says 'plan my day', 'focus time', 'time block', 'what should I work on today', 'find free time', or 'schedule my tasks'.
+category: Business et productivité
+include_in_prompt: true

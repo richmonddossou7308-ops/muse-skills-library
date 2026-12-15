@@ -1,0 +1,6 @@
+name: fix-ci-failures
+title: Fix Ci Failures
+description: Read a branch's latest failed CI runs, triage each failure from its existing
+  logs, and fix the real ones.
+category: Recherche et écriture
+include_in_prompt: true

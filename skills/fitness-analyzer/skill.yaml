@@ -1,0 +1,10 @@
+name: fitness-analyzer
+title: Fitness Analyzer Skill
+description: Analyzes fitness data, identifies exercise patterns, evaluates workout progress, and provides
+  personalized training recommendations. Supports correlation analysis with chronic disease data such
+  as blood pressure and blood glucose. Use when the user wants to review their exercise trends, track
+  running progress, or understand how workouts affect other health metrics. Not for designing a gym program
+  from scratch (use gym-training-expert). Information only, never diagnosis or prescription; refer medical
+  concerns to a qualified professional.
+category: Science et santé
+include_in_prompt: true

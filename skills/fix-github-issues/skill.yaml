@@ -1,0 +1,6 @@
+name: fix-github-issues
+title: Fix Github Issues
+description: Verify, triage, fix, and close review-bot GitHub issues one finding at
+  a time.
+category: Développement logiciel
+include_in_prompt: true

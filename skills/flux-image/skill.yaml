@@ -1,0 +1,5 @@
+name: "flux-image"
+title: "Flux Image"
+description: "Generate images with FLUX models (Black Forest Labs) via inference.sh CLI."
+category: Design et image
+include_in_prompt: true

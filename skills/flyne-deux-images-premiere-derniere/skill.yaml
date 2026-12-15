@@ -1,0 +1,5 @@
+name: flyne-deux-images-premiere-derniere
+title: "Flyne : préparer la paire première/dernière frame et enchaîner les clips"
+description: "Use when preparing first-frame/last-frame image pairs for Flyne AI free MiniMax H3 image-to-video and chaining consecutive 5s clips with continuity. Not for single-image animation tools like Flow or Vids."
+category: Vidéo et cinéma
+include_in_prompt: true

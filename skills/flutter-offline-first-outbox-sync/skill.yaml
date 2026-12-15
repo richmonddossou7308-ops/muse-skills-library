@@ -1,0 +1,5 @@
+name: flutter-offline-first-outbox-sync
+title: Flutter Offline-First Outbox Sync
+description: 'Use when a Flutter app must keep working without network in Benin or low-coverage areas: local Drift/SQLite source of truth, outbox queue for writes, deferred sync, conflict handling. Not for simple HTTP caching or read-only content (use flutter-use-http-package).'
+category: Développement logiciel
+include_in_prompt: true

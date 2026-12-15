@@ -1,0 +1,5 @@
+name: forgejo-api
+title: Forgejo API
+description: "Interact with Forgejo and Gitea REST APIs: create repos, manage issues and PRs, administer users and orgs, search, releases and workflows. Use for Forgejo, Gitea, or self-hosted git alternatives to GitHub/GitLab."
+category: Développement logiciel
+include_in_prompt: true

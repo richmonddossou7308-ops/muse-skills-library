@@ -1,0 +1,5 @@
+name: flaq-api-payg-prix-modeles
+title: "Flaq API pay-as-you-go : prix par modèle et calcul coût clip 720p 5 s (payant, accord requis)"
+description: "Use when estimating Flaq AI paid API cost per 5 s 720p clip by model (Wan, Kling, Seedance, Veo) from official per-second rates before asking approval. Not for buying credits, creating accounts/keys, or assuming free-tool output equals API output."
+category: Vidéo et cinéma
+include_in_prompt: true

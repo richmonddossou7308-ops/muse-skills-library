@@ -1,0 +1,5 @@
+name: flaq-prompt-dual-frame-5s-vertical
+title: "Flaq dual-frame MiniMax H3 : prompt image début/fin pour clip vertical 5 s"
+description: "Use when writing Flaq AI free MiniMax H3 prompts with start/end frames for a 5 s 9:16 clip (action, camera, continuity locks). Not for text-only generation on other tools, lip-sync guarantees, or sensitive/real-person content without consent."
+category: Vidéo et cinéma
+include_in_prompt: true

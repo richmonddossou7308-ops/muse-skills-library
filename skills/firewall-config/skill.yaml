@@ -1,0 +1,7 @@
+name: firewall-config
+title: Firewall Config
+description: Configure iptables, nftables, and cloud firewalls. Implement network
+  segmentation and traffic filtering. Use when securing network perimeters or implementing
+  security zones.
+category: Développement logiciel
+include_in_prompt: true

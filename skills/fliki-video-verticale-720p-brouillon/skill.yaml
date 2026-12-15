@@ -1,0 +1,5 @@
+name: fliki-video-verticale-720p-brouillon
+title: "Fliki vidéo verticale 720p : brouillon filigrané, pas un livrable"
+description: "Use when planning a vertical 720x1280 Fliki draft from a script, blog or slides, checking export length, scenes, stock visuals, captions and why the free export cannot be delivered. Not for publishing watermarked exports, cropping out the watermark, promising AI video clips or avatars on the free plan, or replacing Remotion and ffmpeg finishing."
+category: Vidéo et cinéma
+include_in_prompt: true

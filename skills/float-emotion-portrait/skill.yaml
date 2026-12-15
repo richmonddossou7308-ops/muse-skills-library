@@ -1,0 +1,5 @@
+name: float-emotion-portrait
+title: "FLOAT — émotion pilotée ou redirigée (recherche)"
+description: "Use when generating a talking portrait from one frontal photo plus audio with speech-driven emotion enhancement or a redirected named emotion, for research or non-commercial tests. Not for commercial work: CC BY-NC-ND 4.0, research only. Personnes réelles : consentement documenté uniquement (photo, voix et vidéo de conduite), jamais d'usurpation."
+category: Design et image
+include_in_prompt: true

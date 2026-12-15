@@ -1,0 +1,7 @@
+name: form-cro
+title: Form CRO
+description: 'Use when a lead, contact, demo or checkout form is underperforming or
+  being designed, before changing fields. Scores field friction with form_field_analyzer.py.
+  Signup forms: signup-flow-cro.'
+category: Marketing et vente
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: flowai-live-dashboard-template
+title: Flowai Live Dashboard Template
+description: Team-management dashboard skill in the FlowAI aesthetic — three tabs
+  (Team Members, Team Details, Activity Log), KPI stat row, member table, role distribution
+  bar chart, online presence and activity sparklines, and a top
+category: Données et analyse
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: form-strategy
+title: Form Strategy
+description: Design forms that convert, validate well, resist spam, and integrate cleanly with downstream systems.
+category: Business et productivité
+include_in_prompt: true

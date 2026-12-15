@@ -1,0 +1,5 @@
+name: flyne-prompt-minimax-h3-5s
+title: "Flyne MiniMax H3 : prompts types 5 s vertical, produit, série, pub"
+description: "Use when writing English motion prompts for Flyne AI free MiniMax H3 5-second vertical clips (text-to-video or first/last frame). Not for long multi-shot prompts or paid model pages."
+category: Vidéo et cinéma
+include_in_prompt: true

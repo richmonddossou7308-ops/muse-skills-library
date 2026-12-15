@@ -1,0 +1,6 @@
+name: firecrawl-scraper
+title: Firecrawl Scraper
+description: Deep web scraping, screenshots, PDF parsing, and website crawling using
+  Firecrawl API
+category: Développement logiciel
+include_in_prompt: true

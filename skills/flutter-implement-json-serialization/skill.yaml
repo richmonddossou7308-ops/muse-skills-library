@@ -1,0 +1,6 @@
+name: flutter-implement-json-serialization
+title: Flutter Implement Json Serialization
+description: Create model classes with `fromJson` and `toJson` methods using `dart:convert`.
+  Use when manually mapping JSON keys to class properties for simple data structures.
+category: Développement logiciel
+include_in_prompt: true

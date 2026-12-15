@@ -1,0 +1,5 @@
+name: fish-speech-open-source-consenti
+title: "Fish Speech open source — clonage consenti"
+description: "Use when self-hosting Fish Speech/OpenAudio to clone your own/consented voice and checking its current community licence. Not for hosted-service resale, nor any unconsented voice. Clonage uniquement de la voix propre de l'utilisateur ou avec consentement documenté de la personne — jamais d'usurpation ni de deepfake vocal de tiers."
+category: Musique et audio
+include_in_prompt: true

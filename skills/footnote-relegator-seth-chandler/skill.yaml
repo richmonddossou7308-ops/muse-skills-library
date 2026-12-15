@@ -1,0 +1,7 @@
+name: footnote-relegator
+title: Footnote Relegator Seth Chandler
+description: Condense a scholarly legal article by moving nonessential detail from
+  the body into substantive footnotes while preserving every word and keeping the
+  argument self-sufficient. Handles Markdown and Word (.docx), integrate
+category: Business et productivité
+include_in_prompt: true

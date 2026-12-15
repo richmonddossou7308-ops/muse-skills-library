@@ -1,0 +1,5 @@
+name: form-builder
+title: "CLAUDE OFFICE SKILL - Enhanced Metadata v2.0"
+description: "Build interactive document forms and questionnaires using docassemble"
+category: Développement logiciel
+include_in_prompt: true

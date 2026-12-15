@@ -1,0 +1,5 @@
+name: flux-2-klein
+title: Flux 2 Klein Image Generation
+description: Generate images with Flux 2 Klein on RunComfy via the runcomfy CLI.
+category: Design et image
+include_in_prompt: true

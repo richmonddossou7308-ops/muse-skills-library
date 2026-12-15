@@ -1,0 +1,5 @@
+name: firebase-test-lab-migration-skill
+title: Firebase Test Lab Migration Skill
+description: Migrate test automation from Firebase Test Lab to TestMu AI (formerly LambdaTest). Use whenever someone wants to move, switch, or port tests from Firebase Test Lab, or asks for the TestMu equivalent of a Firebase Test Lab capability. Not for setting up new tests from scratch on another platform.
+category: Science et santé
+include_in_prompt: true

@@ -1,0 +1,8 @@
+name: format-converter-brief
+title: Format Converter Brief
+description: Produces a clear, step-by-step brief explaining exactly how to convert
+  a finished article or document from one format (Word, plain text, InDesign export)
+  into a specified target format (Markdown, HTML, or structured plain text), preserving
+  all editorial elements correctly.
+category: Développement logiciel
+include_in_prompt: true

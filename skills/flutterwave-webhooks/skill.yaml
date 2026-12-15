@@ -1,0 +1,5 @@
+name: flutterwave-webhooks
+title: Flutterwave Webhooks
+description: "Receive and verify Flutterwave webhooks, v4 and v3. Use when setting up a Flutterwave webhook URL and secret hash, verifying the v4 flutterwave-signature header (base64 HMAC-SHA256 of the raw body) or the v3 verif-hash header, debugging signature mismatches, or handling events like charge.completed, transfer.disburse, transfer.completed, refund.completed and subscription.cancelled."
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,8 @@
+name: flux-3-1-image
+title: FLUX 3.1 Image on varg
+description: 'Guide to Black Forest Labs'' FLUX 3.1 Image on varg (flux_3_1_image
+  and flux_3_1_image_fast): Quality vs Fast, 1K/2K/4K and how to ask for them, edits
+  that leave every other pixel untouched (measured), up to 10 reference images for
+  one consistent person, product or pet, layouts placed with bounding b'
+category: Design et image
+include_in_prompt: true

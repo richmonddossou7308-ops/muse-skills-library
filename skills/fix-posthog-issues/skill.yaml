@@ -1,0 +1,6 @@
+name: fix-posthog-issues
+title: Fix Posthog Issues
+description: Triage active PostHog error-tracking issues by root cause, fix the legit
+  ones, and resolve or suppress the rest with evidence.
+category: IA et agents
+include_in_prompt: true

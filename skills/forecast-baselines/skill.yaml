@@ -1,0 +1,5 @@
+name: forecast-baselines
+title: Forecast Baselines
+description: 'Benchmark forecasts (mean, naive, seasonal naive, drift), residual checks, transformations, and evaluation design: train/test splits, time-series CV/backtesting, MASE/RMSSE/CRPS/coverage. Use for "baseline forecast", "backtest", "which accuracy metric". Not for hierarchical reconciliation (use forecast-hierarchical).'
+category: Données et analyse
+include_in_prompt: true

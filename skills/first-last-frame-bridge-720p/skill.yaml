@@ -1,0 +1,5 @@
+name: first-last-frame-bridge-720p
+title: "Premier/dernier frame : pont entre deux plans"
+description: "Use when a hosted video model accepts a start frame and an end frame (Kling, Luma, Veo/Flow, Hailuo) and two shots must connect, transform or loop cleanly in 720p. Not for single-image animation without an end target or for morph effects in post-production."
+category: Motion design et animation
+include_in_prompt: true

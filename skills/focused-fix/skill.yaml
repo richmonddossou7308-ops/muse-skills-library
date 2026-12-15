@@ -1,0 +1,7 @@
+name: focused-fix
+title: Focused Fix
+description: 'Use when a whole feature or module is broken and needs fixing end to
+  end (''make X work'', ''the Y module is broken''). Maps every file and dependency
+  of the area before changing anything. Single quick bug fixes do not need '
+category: Développement logiciel
+include_in_prompt: true

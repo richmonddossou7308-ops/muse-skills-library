@@ -1,0 +1,5 @@
+name: flutter-state-management-selection
+title: Flutter State Management Selection
+description: 'Use when choosing how a Flutter app holds state: setState vs Provider vs Riverpod vs Bloc, decision criteria by app size and team, migration paths, avoiding over-engineering. Not for architecture layering in general (use flutter-apply-architecture-best-practices) or React state.'
+category: Développement logiciel
+include_in_prompt: true

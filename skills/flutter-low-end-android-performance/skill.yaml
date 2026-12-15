@@ -1,0 +1,5 @@
+name: flutter-low-end-android-performance
+title: Flutter Low-End Android Performance
+description: 'Use when a Flutter app janks, starts slowly, or is too large on entry-level Android phones (2-3 GB RAM, Mali GPUs, Tecno/Infinix/Itel). Covers profile-mode measurement, Impeller, list virtualization, image memory, split-per-abi and size analysis. Not for general widget design.'
+category: Développement logiciel
+include_in_prompt: true

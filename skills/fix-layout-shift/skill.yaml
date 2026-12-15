@@ -1,0 +1,7 @@
+name: fix-layout-shift
+title: Fix Layout Shift
+description: Find and fix every layout shift in an app — content that jumps when fonts,
+  images, or data arrive, buttons that move right before you click them, text that
+  changes width when a number updates, and shifts that happen afte
+category: Design et image
+include_in_prompt: true

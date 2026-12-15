@@ -1,0 +1,6 @@
+name: flutter-apply-architecture-best-practices
+title: Flutter Apply Architecture Best Practices
+description: Architects a Flutter application using the recommended layered approach
+  (UI, Logic, Data). Use when structuring a new project or refactoring for scalability.
+category: Développement logiciel
+include_in_prompt: true

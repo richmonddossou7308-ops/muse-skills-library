@@ -1,0 +1,5 @@
+name: footage-cutlist
+title: "Footage Cutlist"
+description: "Watch a brand's own product footage (screen recording, product film), pick the moment that proves each line with the user, and render those picks as a product layer — free, local. survey.py turns footage into timestamped contact sheets + scene cuts + motion so the agent can actually look at it; the agent writes a cut list (beat → source window + framing); preview.py draws it as a review sheet the user corrects round by round; cut.py renders the approved list into a silent 1080x1920 layer with the creator's area left as a plate. Also frames footage as a filmed screen (keystone, bezel, handheld . Use when the task matches footage-cutlist in video editing/post-production. Not for unrelated generation or publishing tasks."
+category: Vidéo et cinéma
+include_in_prompt: true

@@ -1,0 +1,8 @@
+name: fly-io
+title: Fly.io
+description: 'Assists with deploying applications globally on Fly.io edge infrastructure. Use when deploying
+  Docker-based apps, configuring multi-region machines, setting up persistent storage, or managing global
+  databases. Trigger words: fly.io, fly deploy, fly machines, fly launch, multi-region, edge deployment,
+  flyctl.'
+category: Développement logiciel
+include_in_prompt: true

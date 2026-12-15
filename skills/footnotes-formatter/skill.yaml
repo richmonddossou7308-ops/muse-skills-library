@@ -1,0 +1,7 @@
+name: footnotes-formatter
+title: Footnotes Formatter
+description: Takes a list of messy, inconsistent, or unnumbered notes and references
+  and returns them correctly numbered, consistently formatted, and matched to your
+  chosen citation style.
+category: Recherche et écriture
+include_in_prompt: true

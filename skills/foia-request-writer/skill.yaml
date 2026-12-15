@@ -1,0 +1,7 @@
+name: foia-request-writer
+title: Foia Request Writer
+description: Drafts legally complete public records requests (federal FOIA and all
+  50 state laws), administrative appeals, and redaction challenge strategies for U.S.
+  government records.
+category: Recherche et écriture
+include_in_prompt: true

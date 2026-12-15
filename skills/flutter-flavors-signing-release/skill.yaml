@@ -1,0 +1,5 @@
+name: flutter-flavors-signing-release
+title: Flutter Flavors, Signing and Release Builds
+description: 'Use when preparing a Flutter release: dev/staging/prod flavors, Android keystore and Play App Signing, AAB build, obfuscation with split-debug-info, versionCode strategy, iOS signing basics. Not for store listing content or ASO (use store-listing-screenshots-and-assets).'
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,8 @@
+name: footage-effects
+title: 'Footage effects: glow, glitch, CRT, halftone and more on real video'
+description: 'Eight effects for footage you already have, each as tested ffmpeg filter
+  chains plus HyperFrames and Remotion equivalents: glow and bloom (soft, film halation,
+  sci-fi, sunset, anamorphic streaks, ominous), digital glitch (subtle to corrupt),
+  CRT screen (consumer TV, arcade grille, green and amber te'
+category: Vidéo et cinéma
+include_in_prompt: true

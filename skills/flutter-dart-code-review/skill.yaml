@@ -1,0 +1,7 @@
+name: flutter-dart-code-review
+title: Flutter Dart Code Review
+description: 'Library-agnostic Flutter/Dart code review checklist covering widget
+  best practices, state management patterns (BLoC, Riverpod, Provider, GetX, MobX,
+  Signals), Dart idioms, performance, accessibility, security, and clean '
+category: Développement logiciel
+include_in_prompt: true

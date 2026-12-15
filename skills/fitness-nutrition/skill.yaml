@@ -1,0 +1,9 @@
+name: fitness-nutrition
+title: Fitness and Nutrition
+description: 'Workout planning, macros, and body metrics via wger/USDA plus offline
+  calculators: BMI, TDEE, one-rep max, macro splits, body-fat estimates. Use for exercises,
+  routines, muscle groups, food macros, meal planning, calorie targets, progressive
+  overload. General education only, never diagnosis or treatment; medical conditions,
+  pregnancy, eating-disorder history or medication questions go to qualified professionals.'
+category: Science et santé
+include_in_prompt: true

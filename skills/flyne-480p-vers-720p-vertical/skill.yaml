@@ -1,0 +1,5 @@
+name: flyne-480p-vers-720p-vertical
+title: "Flyne 480p vers 720p vertical : upscale Real-ESRGAN/ffmpeg et QC"
+description: "Use when upscaling Flyne AI free 480p 5s clips to 720x1280 vertical delivery with local Real-ESRGAN or ffmpeg and deciding if quality is sufficient. Not for native 720p sources."
+category: Vidéo et cinéma
+include_in_prompt: true

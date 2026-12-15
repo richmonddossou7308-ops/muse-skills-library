@@ -1,0 +1,5 @@
+name: forecast-practical
+title: Forecast Practical
+description: 'Practical forecasting problems: intermittent demand/small counts (Croston), positive/bounded forecasts, combinations, intervals for multi-period totals, backcasting, missing values, outliers. Use for "intermittent demand", "lots of zeros", "combine forecasts". Not for regular dense series (use forecast-baselines).'
+category: Données et analyse
+include_in_prompt: true

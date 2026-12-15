@@ -1,0 +1,5 @@
+name: fish-audio-tts
+title: Fish Audio TTS
+description: Produce speech and clone voices with Fish Audio hosted TTS API and its open-weight OpenAudio/Fish-Speech models for self-hosting. Use when generating narration or dialogue with Fish Audio, choosing hosted versus self-hosted routes, or preparing instant/persistent voice clones. Not for cloning any voice without explicit consent - own voice or consented voices only.
+category: Musique et audio
+include_in_prompt: true

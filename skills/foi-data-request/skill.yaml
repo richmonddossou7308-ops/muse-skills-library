@@ -1,0 +1,7 @@
+name: foi-data-request
+title: Foi Data Request
+description: Drafts a Freedom of Information request specifically targeting datasets,
+  databases, or digital records — written to maximise the chance of receiving complete,
+  machine-readable data rather than summary PDFs or partial tables.
+category: Données et analyse
+include_in_prompt: true

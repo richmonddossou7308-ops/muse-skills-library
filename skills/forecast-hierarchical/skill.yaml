@@ -1,0 +1,5 @@
+name: forecast-hierarchical
+title: Forecast Hierarchical
+description: Forecasts hierarchical and grouped time series so every level adds up, comparing bottom-up, top-down, middle-out and MinT reconciliation, checking coherence and scoring accuracy at each level. Use when the user says "hierarchical forecast", "reconcile forecasts", "MinT", "forecasts don't add up", "store and region totals" or "grouped time series". Not for a single series.
+category: Données et analyse
+include_in_prompt: true

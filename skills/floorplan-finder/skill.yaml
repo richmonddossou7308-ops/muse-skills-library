@@ -1,0 +1,7 @@
+name: floorplan-finder
+title: Floorplan Finder
+description: Finds existing residential floor plans online and checks layout, entrance
+  orientation, and source identity. Use for 找户型图、按楼栋房号找原图、核对同款或镜像户型. Not for designing,
+  generating, or certifying architectural drawings.
+category: Design et image
+include_in_prompt: true

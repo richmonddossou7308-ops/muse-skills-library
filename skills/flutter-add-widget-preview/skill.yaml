@@ -1,0 +1,7 @@
+name: flutter-add-widget-preview
+title: Flutter Add Widget Preview
+description: Adds interactive widget previews to the project using the previews.dart
+  system. Use when creating new UI components or updating existing screens to ensure
+  consistent design and interactive testing.
+category: Développement logiciel
+include_in_prompt: true

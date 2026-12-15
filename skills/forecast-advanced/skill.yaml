@@ -1,0 +1,5 @@
+name: forecast-advanced
+title: Forecast Advanced
+description: 'Advanced forecasting when standard models miss a feature: multiple seasonality (MSTL/Fourier), Prophet, VAR, NNAR, bagged ETS, always vs ETS/ARIMA. Use when user says "Prophet", "VAR", "multiple seasonality", "hourly data". Not for plain seasonal series (use forecast-baselines).'
+category: Données et analyse
+include_in_prompt: true

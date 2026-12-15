@@ -1,0 +1,6 @@
+name: footballbin-predictions
+title: Footballbin Predictions
+description: Get AI-powered match predictions for Premier League and Champions League
+  including scores, next goal, and corners.
+category: IA et agents
+include_in_prompt: true

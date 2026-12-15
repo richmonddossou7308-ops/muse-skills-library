@@ -1,0 +1,5 @@
+name: food-photography-brief
+title: Food Photography Brief
+description: Creates food photography shot lists with styling direction, composition notes, and platform-specific dimensions. Use when planning photo shoots for menus, social media, or marketing. Not for product e-commerce shots (use product-photography-brief) or retouching finished photos (use alterlab-vcd-photo-editor).
+category: Vidéo et cinéma
+include_in_prompt: true

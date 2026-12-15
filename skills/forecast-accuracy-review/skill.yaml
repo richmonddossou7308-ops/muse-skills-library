@@ -1,0 +1,9 @@
+name: forecast-accuracy-review
+title: Forecast Accuracy Review
+description: Evaluate demand-forecast quality honestly - WMAPE, bias and Forecast
+  Value Added against a naive benchmark over a rolling-origin backtest. Use when the
+  user mentions forecast accuracy, MAPE, demand planning performance, tahmin doğruluğu,
+  talep tahmini, or asks whether a forecasting process or tool is worth it. Differentiator
+  - judges the process (value added vs doing nothing), not just the model.
+category: Données et analyse
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: flutter-fix-layout-issues
+title: Flutter Fix Layout Issues
+description: Fixes Flutter layout errors (overflows, unbounded constraints) using
+  Dart and Flutter MCP tools. Use when addressing "RenderFlex overflowed", "Vertical
+  viewport was given unbounded height", or similar layout issues.
+category: Développement logiciel
+include_in_prompt: true

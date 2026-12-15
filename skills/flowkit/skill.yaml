@@ -1,0 +1,7 @@
+name: flowkit
+title: FlowKit Cytometry
+description: 'Analyzes flow cytometry FCS data in Python with FlowKit: compensation matrices, logicle/biexponential
+  transforms, gating and extraction of gates from FlowJo 10 workspaces. Use for reproducible cytometry
+  analysis; not for microscopy segmentation (cellprofiler).'
+category: Développement logiciel
+include_in_prompt: true
