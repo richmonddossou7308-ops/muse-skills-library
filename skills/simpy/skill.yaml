@@ -1,0 +1,7 @@
+name: simpy
+title: Simpy
+description: Builds, inspects, tests, and analyzes bounded process-based discrete-event
+  simulations with SimPy. Use for event scheduling, resource queues, interrupts, monitoring,
+  independent replications, warm-up, and reproducible ou
+category: Développement logiciel
+include_in_prompt: true

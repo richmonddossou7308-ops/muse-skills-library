@@ -1,0 +1,7 @@
+name: shorts-script-adapter
+title: Shorts Script Adapter
+description: Adapts a section of a long-form YouTube script into a self-contained
+  Shorts script (up to 3 minutes, default under 60 seconds) — optimized for vertical
+  format and the Shorts feed.
+category: Vidéo et cinéma
+include_in_prompt: true

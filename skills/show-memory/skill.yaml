@@ -1,0 +1,6 @@
+name: show-memory
+title: Show Memory
+description: 'description: Display your current LinkedIn content memory and preferences.
+  Usage: /show-memory'
+category: Réseaux sociaux
+include_in_prompt: true

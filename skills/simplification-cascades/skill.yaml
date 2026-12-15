@@ -1,0 +1,6 @@
+name: simplification-cascades
+title: Simplification Cascades
+description: Find one insight that eliminates multiple components - "if this is true,
+  we don't need X, Y, or Z
+category: Divers
+include_in_prompt: true

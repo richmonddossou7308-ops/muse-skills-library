@@ -1,0 +1,8 @@
+name: signup
+title: Signup Flow CRO
+description: 'When the user wants better signup, registration, and trial start flows,
+  or asks which fields or steps to cut or whether to require a card: SSO and drop-off
+  before an account exists. For what happens after signup, see onboarding. For lead
+  forms that don''t create an account, see cro.'
+category: Marketing et vente
+include_in_prompt: true

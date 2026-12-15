@@ -1,0 +1,7 @@
+name: sidebar-fact-box-writer
+title: Sidebar Fact Box Writer
+description: Writes a structured, print-ready fact box or sidebar to accompany a feature
+  article — either a statistical overview, a glossary, a timeline, a "by the numbers"
+  panel, or a key quotes box.
+category: Recherche et écriture
+include_in_prompt: true

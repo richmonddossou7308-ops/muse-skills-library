@@ -1,0 +1,7 @@
+name: skill-governance
+title: Skill Governance
+description: 'Governs Claude Code/Codex/Antigravity Skill surfaces: reconciles source/install/catalog-visibility
+  drift and adaptive hot/cold evolution without losing cold capability. Use when users
+  ask how many Skills load, why catalo'
+category: Développement logiciel
+include_in_prompt: true

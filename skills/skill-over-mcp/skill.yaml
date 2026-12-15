@@ -1,0 +1,7 @@
+name: skill-over-mcp
+title: Skill Over Mcp
+description: Build an MCP server that serves skills (Skills over MCP, extension io.modelcontextprotocol/skills)
+  with the official TypeScript SDK. Use when the user wants their MCP server to ship
+  skills to Claude Code.
+category: IA et agents
+include_in_prompt: true

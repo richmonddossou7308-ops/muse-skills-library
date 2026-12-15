@@ -1,0 +1,7 @@
+name: skill-create
+title: Skill Create
+description: Guides users through creating effective Agent Skills for Cursor. Use
+  when the user wants to create, write, or author a new skill, or asks about skill
+  structure, best practices, or SKILL.md format.
+category: IA et agents
+include_in_prompt: true

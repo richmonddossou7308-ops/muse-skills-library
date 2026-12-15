@@ -1,0 +1,7 @@
+name: skill-optimizer-lawvable
+title: Skill Improvement Malik Taiar
+description: Guide to analyze a current work session and propose improvements to skills.
+  Use (1) automatically after working with a skill to capture learnings, (2) when
+  the user suggests improvements, corrections, or additions during
+category: Éducation et formation
+include_in_prompt: true

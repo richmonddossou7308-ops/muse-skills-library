@@ -1,0 +1,8 @@
+name: short-form-ffmpeg-cookbook
+title: 'Short-form FFmpeg cookbook: copyable commands for Reels'
+description: 'Short-form FFmpeg cookbook: copyable commands for Reels. Turns raw footage
+  into a 1080×1920 9:16 MP4 for Reels, TikTok and Shorts with burned-in captions (SRT
+  or ASS), trims and joins clips, and lays music under the voice with ducking. Every
+  command was run on test media. Free and local; works in Cl'
+category: Vidéo et cinéma
+include_in_prompt: true

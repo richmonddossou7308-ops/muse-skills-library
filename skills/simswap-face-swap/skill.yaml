@@ -1,0 +1,6 @@
+name: simswap-face-swap
+title: SimSwap (256 / 512 HQ)
+description: >-
+  Use when: comparer un modèle de recherche one-shot image+vidéo, ou l'essayer via FaceFusion (simswap_256, simswap_unofficial_512). Not for: un usage commercial ou un rendu client: licence non commerciale. Consentement obligatoire: uniquement soi-même, personnages fictifs/IA, ou personnes avec consentement documenté; rejeter usurpation, contournement de détection et suppression de filigrane d'autrui.
+category: Vidéo et cinéma
+include_in_prompt: true

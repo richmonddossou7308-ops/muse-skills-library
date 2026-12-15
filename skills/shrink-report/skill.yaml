@@ -1,0 +1,9 @@
+name: shrink-report
+title: Shrink Report
+description: 'Write a retail shrink report: how much stock was lost, where, split
+  into theft, damage and waste, supplier and delivery error, and administrative error,
+  with evidence for each and a short action plan. Use when asked to write a shrink
+  report, explain stock loss, why shrinkage is up, or analyse shrink by department.
+  Not for planning the count itself (use stock-take-plan).'
+category: Marketing et vente
+include_in_prompt: true

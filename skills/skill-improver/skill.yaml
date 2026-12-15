@@ -1,0 +1,5 @@
+name: skill-improver
+title: Skill Improver
+description: Runs an autonomous review-and-fix improvement loop over a Claude Code skill until a review comes back clean, with a cross-round findings ledger, escalation when fixes stop converging, and a mechanical scope guard. Reviews are performed by the plugin-dev skill-reviewer agent. Use to fix skill qual...
+category: IA et agents
+include_in_prompt: true

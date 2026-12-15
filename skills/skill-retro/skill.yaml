@@ -1,0 +1,8 @@
+name: skill-retro
+title: Skill Retro
+description: Use when the user wants their skills graded from real session history,
+  asks which installed skills actually work, or wants evidence-backed skill edits.
+  Collects local sessions with collect_sessions.py, scores them against two rubrics
+  and gates edits with score_aggregator.py.
+category: IA et agents
+include_in_prompt: true

@@ -1,0 +1,6 @@
+name: skill-authoring-workflow
+title: Skill Authoring Workflow
+description: Turn raw PM content into a compliant, publish-ready skill. Use when creating
+  or updating a repo skill without breaking standards.
+category: Business et productivité
+include_in_prompt: true

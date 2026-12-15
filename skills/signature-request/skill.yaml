@@ -1,0 +1,5 @@
+name: signature-request
+title: Signature Request
+description: Prepare and route a document for e-signature — run a pre-signature checklist, configure signing order, and send for execution.
+category: Divers
+include_in_prompt: true

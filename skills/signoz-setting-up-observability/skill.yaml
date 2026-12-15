@@ -1,0 +1,8 @@
+name: signoz-setting-up-observability
+title: SigNoz Setting Up Observability
+description: 'Run the full SigNoz observability setup for a service whose telemetry already flows in:
+  SLI/SLO, RED/USE exploration, dashboards, saved views and burn-rate alerts. Use when asked to onboard
+  a service to SigNoz end-to-end or get dashboards plus alerts. Not for connecting SigNoz MCP (use signoz-mcp-setup)
+  or a single alert only.'
+category: IA et agents
+include_in_prompt: true

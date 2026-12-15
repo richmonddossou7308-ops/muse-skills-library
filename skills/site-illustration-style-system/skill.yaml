@@ -1,0 +1,8 @@
+name: site-illustration-style-system
+title: Illustrations site — système de style
+description: 'Use when defining and producing a consistent illustration style for a website/app (empty
+  states, onboarding, sections): palette-locked flat shapes, character/scene rules and SVG delivery. Not
+  for product photography, not for logo/icon sets, not for copying a named illustrator''s style or a stock
+  library''s artwork.'
+category: Design et image
+include_in_prompt: true

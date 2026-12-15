@@ -1,0 +1,7 @@
+name: skill-injection-defense
+title: Skill Injection Defense Adrian Lerer
+description: Audits legal AI skills, prompts, workflows, MCP/tool instructions, and
+  agent packages for prompt injection, malicious instructions, unsafe scripts, suspicious
+  metadata, credential exposure, exfiltration paths, persistenc
+category: IA et agents
+include_in_prompt: true

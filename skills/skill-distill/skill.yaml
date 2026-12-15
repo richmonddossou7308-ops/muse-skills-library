@@ -1,0 +1,5 @@
+name: skill-distill
+title: Skill Distill - Claude apprend ton travail à un modèle gratuit
+description: Transformer une tâche réussie avec Claude en fiche d'instructions qu'un modèle open source gratuit sait refaire, en corrigeant la fiche jusqu'à ce que l'élève égale le prof.
+category: Développement logiciel
+include_in_prompt: true

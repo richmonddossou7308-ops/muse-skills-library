@@ -1,0 +1,5 @@
+name: shorts-metadata
+title: "Shorts Metadata"
+description: "Use when asked for posting metadata for a short-form vertical video (YouTube Short, Instagram Reel, TikTok, X native video): titles, descriptions, captions, hashtags, YouTube tags, pinned comments, an optional offer or consulting plug, or a social_metadata.md file. Typical asks: \"create YT, IG, TikTok metadata\", \"write the description and tags for this short\", \"add my consulting plug\", usually right after a Short or Reel is rendered."
+category: Vidéo et cinéma
+include_in_prompt: true

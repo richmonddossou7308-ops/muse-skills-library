@@ -1,0 +1,5 @@
+name: shuffle-json-data
+title: Shuffle Json Data
+description: 'name: shuffle-json-data'
+category: Données et analyse
+include_in_prompt: true

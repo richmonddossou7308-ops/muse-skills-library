@@ -1,0 +1,13 @@
+name: skill-doctor
+title: Skill Doctor
+description: Diagnose an existing AI Skill (SKILL.md) — plain explanation of what/why/how/when,
+  an optional workflow diagram, a two-lane review (design quality + technical/domain
+  accuracy), and ranked enhancement suggestions. Hands off actual edits to skill-creator
+  rather than duplicating its update logic. Use whenever the user wants to "understand,"
+  "explain," "review," "audit," "evaluate," or "get a second opinion on" a skill they
+  already have (their own or someone else's) — e.g. "what does this skill do," "is
+  this skill any good," "how could this be better," "diagram how this skill works."
+  Not for building a new skill from scratch or running trigger-optimization loops
+  — route those to skill-creator instead.
+category: Design et image
+include_in_prompt: true

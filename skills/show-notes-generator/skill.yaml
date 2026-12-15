@@ -1,0 +1,7 @@
+name: show-notes-generator
+title: Show Notes Generator
+description: Generates complete, SEO-friendly podcast show notes from a transcript
+  or episode summary — including episode description, key takeaways, timestamps, guest
+  bio, and links section — ready to paste into a podcast host platform.
+category: Musique et audio
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: shot-list
+title: Shot list
+description: Turn a reel script into a phone-only shot list for filming real footage, in filming order, grouped by location, with framing, duration and the line each shot covers, and check your Otto media library for footage you already have. Use when someone says "shot list for this script", "what should I film for this", "plan my B-roll", or "plan my filming day". Not for multi-camera/crew production planning (use shoot-plan).
+category: Vidéo et cinéma
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: skill-creation-walkthrough
+title: Skill Creation Walkthrough
+description: Step-by-step guide for creating your own Claude Skills, from deciding whether a skill is the right tool to writing the SKILL.md file, structuring reference material, and making it trigger reliably.
+category: Développement logiciel
+include_in_prompt: true

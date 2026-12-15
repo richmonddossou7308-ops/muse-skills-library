@@ -1,0 +1,5 @@
+name: sidebar-prioritizer
+title: Sidebar Prioritizer
+description: 'Reset Codex sidebar priorities and label tasks by work category and inactivity. P0-P4 priorities, B7 age markers.'
+category: Développement logiciel
+include_in_prompt: true

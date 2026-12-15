@@ -1,0 +1,7 @@
+name: sidebar-writer
+title: Sidebar Writer
+description: Writes a focused sidebar or infobox that packages key facts, context,
+  or supporting detail alongside a main article, without repeating the article's primary
+  narrative.
+category: Recherche et écriture
+include_in_prompt: true

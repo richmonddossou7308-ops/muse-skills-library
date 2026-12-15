@@ -1,0 +1,8 @@
+name: showreel-guide
+title: guide
+description: Open the showreel visual setup guide, or walk the user through installing
+  the plugin's dependencies. Use when the user asks how to set up showreel, install
+  its dependencies, pre-warm the capture motor, install vhs, or says "showreel guide",
+  "setup guide", "como instalar o showreel".
+category: Vidéo et cinéma
+include_in_prompt: true

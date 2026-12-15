@@ -1,0 +1,7 @@
+name: signup-flow-cro
+title: Signup Flow Cro
+description: Use when signup, registration or trial-start conversion is low or a signup
+  flow is being designed. Finds the drop-off step with funnel_drop_analyzer.py and
+  removes friction field by field.
+category: Marketing et vente
+include_in_prompt: true

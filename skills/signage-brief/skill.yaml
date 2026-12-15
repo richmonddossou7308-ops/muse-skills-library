@@ -1,0 +1,5 @@
+name: signage-brief
+title: Signage Brief
+description: Creates signage and environmental graphics briefs with location specs, materials, messaging, compliance requirements, and vendor specifications. Use when planning physical signage. Not for digital signage software, billboard ad campaigns, or website banners; for exhibition wayfinding systems use alterlab-vcd-exhibition.
+category: Design et image
+include_in_prompt: true

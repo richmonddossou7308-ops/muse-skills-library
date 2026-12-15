@@ -1,0 +1,8 @@
+name: signoz-migrating-datadog-monitors
+title: SigNoz Migrating Datadog Monitors
+description: Recreate a Datadog monitor as a SigNoz alert rule, translating its query, thresholds and
+  options and reporting anything unsupported. Use when asked to migrate or convert a Datadog monitor or
+  alert to SigNoz, the open-source Datadog alternative. Not for Datadog setup itself (use datadog) or
+  new SigNoz alerts from scratch.
+category: Développement logiciel
+include_in_prompt: true

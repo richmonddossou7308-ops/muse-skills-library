@@ -1,0 +1,7 @@
+name: signoz-mcp-setup
+title: SigNoz MCP Setup
+description: Initialize or repair SigNoz MCP server configuration and connect SigNoz Cloud or a self-hosted
+  SigNoz endpoint to an MCP client. Use when SigNoz tools are unavailable, MCP auth fails, or the user
+  asks to set up SigNoz. Not for building dashboards or alerts once connected (use signoz-setting-up-observability).
+category: IA et agents
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: shortform-production
+title: Shortform Production
+description: 'Produce readable shorts and deliver approved clips through the API. V5 style, hook previews, editorial review, Metricool delivery.'
+category: Vidéo et cinéma
+include_in_prompt: true

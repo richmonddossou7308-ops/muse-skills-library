@@ -1,0 +1,5 @@
+name: "simplify-codebase"
+title: "Simplify Codebase"
+description: "Simplification audit or authorized codebase simplification whose stated objective is to remove accidental complexity."
+category: Développement logiciel
+include_in_prompt: true

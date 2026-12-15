@@ -1,0 +1,9 @@
+name: show-look-builder
+title: Show Look Builder
+description: 'Build one signature look for a whole project or brand across every camera (phones, mirrorless,
+  log cameras, drones): profile and normalise each camera, compose the look per camera into one LUT each,
+  verify consistency, and write a look bible. Use when one signature look must hold across mixed cameras
+  (phone, mirrorless, log, drone) for a series, brand or channel. Not for grading a single clip (color-correct).
+  Needs numpy, Pillow, opencv-python-headless, ffmpeg; no account.'
+category: Vidéo et cinéma
+include_in_prompt: true
