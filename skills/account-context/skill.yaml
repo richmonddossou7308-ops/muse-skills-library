@@ -1,0 +1,5 @@
+name: account-context
+title: Account Context
+description: 360-degree view of an account - CRM data, recent email threads, docs, transcripts, and internal chat chatter, synthesized into one brief.
+category: Réseaux sociaux
+include_in_prompt: true

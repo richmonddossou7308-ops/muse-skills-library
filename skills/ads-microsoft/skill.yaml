@@ -1,0 +1,6 @@
+name: ads-microsoft
+title: Ads Microsoft
+description: Audit Microsoft Advertising (Bing Ads) UET, search and audience campaigns,
+  Google Ads imports, syndication, Copilot inventory, and immutable settings. Read-only.
+category: Marketing et vente
+include_in_prompt: true

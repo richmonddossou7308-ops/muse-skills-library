@@ -1,0 +1,6 @@
+name: ads-research
+title: Ads Research
+description: Refresh stale paid-ads API, policy, benchmark, and GitHub research sources,
+  handling expired refresh_due dates and reverify-or-demote checks cleanly.
+category: Marketing et vente
+include_in_prompt: true

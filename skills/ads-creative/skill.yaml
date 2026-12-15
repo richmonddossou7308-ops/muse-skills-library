@@ -1,0 +1,6 @@
+name: ads-creative
+title: Ads Creative
+description: Audit paid-ad copy, images, video hooks, creative diversity, format coverage,
+  message match, and creative fatigue across platforms. Read-only review.
+category: Marketing et vente
+include_in_prompt: true

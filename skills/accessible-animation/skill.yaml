@@ -1,0 +1,5 @@
+name: accessible-animation
+title: Accessible Animation
+description: 'Use when honoring prefers-reduced-motion, fixing vestibular/motion-sickness issues, adding a useReducedMotion hook, gating GSAP/Framer Motion/Lenis, or meeting WCAG 2.3.3/C39 with tiered reduced-motion patterns. Not for removing all animation indiscriminately.'
+category: Motion design et animation
+include_in_prompt: true

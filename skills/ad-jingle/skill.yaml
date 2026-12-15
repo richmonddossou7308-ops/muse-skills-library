@@ -1,0 +1,5 @@
+name: ad-jingle
+title: Ad Jingle Writer
+description: 'Write jingles and audio ads: brand-name melody hooks, short lyrics cut to exact 6/15/30/60-second spot lengths, sung tagline, timing at sung/speech word rates, and a music-model prompt. Use for a jingle, radio/social audio ad, sonic tagline or catchy brand song. Not for full song-ad video scripts (use song-ad). Generating audio needs a music model account/credits; writing is free.'
+category: Marketing et vente
+include_in_prompt: true

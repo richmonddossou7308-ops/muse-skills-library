@@ -1,0 +1,5 @@
+name: "account-takeovers-creator-handoff"
+title: "Account Takeovers Creator Handoff"
+description: "Documented playbook for handing brand account to a guest creator: briefing doc + posting schedule + voice guidelines + approval flow + safety net. Channel-handoff via temporary access tokens. Buffer `createUpdate({needsApproval: true})` for dual-publisher review. Revocation script post-takeover. Common formats: 24-hr account takeover, \"guest week\" series, exec-led week, creator-co-host AMA. Use when planning free, worldwide organic promotion in this area. Not for paid ads, fake engagement, spam, black-hat tactics, or guaranteed virality."
+category: Réseaux sociaux
+include_in_prompt: true

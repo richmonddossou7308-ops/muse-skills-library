@@ -1,0 +1,5 @@
+name: ad-angle-generator
+title: Ad Angle Generator (RMBC)
+description: 'Generate 5-7 unique ad angles for paid media using the RMBC framework: each a strategic positioning direction (not a hook/headline) with target emotion, headline/body/visual direction and platform fit. Use when brainstorming campaign angles by market sophistication. Not for inventing angles from buyer pains for one offer (use ad-angles).'
+category: Marketing et vente
+include_in_prompt: true

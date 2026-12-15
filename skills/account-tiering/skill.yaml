@@ -1,0 +1,5 @@
+name: account-tiering
+title: Account Tiering
+description: Score and tier a list of accounts (or your full book) against ICP fit and engagement signals to prioritize where to spend time.
+category: Business et productivité
+include_in_prompt: true

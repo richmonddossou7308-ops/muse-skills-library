@@ -1,0 +1,7 @@
+name: ads-audit
+title: Ads Audit
+description: Run a complete multi-platform paid advertising account audit with deterministic
+  diagnostics, platform workers, partial-audit weighting, and unscored beta checks.
+  Read-only.
+category: Marketing et vente
+include_in_prompt: true

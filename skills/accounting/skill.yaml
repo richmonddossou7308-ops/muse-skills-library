@@ -1,0 +1,5 @@
+name: accounting
+title: Accounting
+description: 'Level-adaptive accounting support from basic bookkeeping to professional practice: explains statements in practical terms, separates personal and business money, and asks jurisdiction and entity type before any tax or standards guidance. Use when a small-business owner or learner asks how accounting works, what their statements mean, or when to hire an accountant. Not for posting entries (use bookkeeping) or jurisdiction-specific tax filing.'
+category: Business et productivité
+include_in_prompt: true

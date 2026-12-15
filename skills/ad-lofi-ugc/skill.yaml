@@ -1,0 +1,5 @@
+name: ad-lofi-ugc
+title: Lo-Fi UGC Ad Creatives
+description: 'Make cheap lo-fi UGC-style ad creatives/short video ads that read as real phone photos: camera-and-era-first prompts, ffmpeg degrade recipes for 2000s camera-roll look, consistent synthetic character (bible + last-frame chaining), muted-first sound, QA gates. Use for UGC/lo-fi ads, fake-phone-photo creatives, cheap TikTok/Reels ad batches. Not for clean photoreal stills or polished generated ads (use ad-video-styles).'
+category: Marketing et vente
+include_in_prompt: true

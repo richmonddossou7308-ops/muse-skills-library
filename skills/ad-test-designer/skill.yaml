@@ -1,0 +1,7 @@
+name: ad-test-designer
+title: Ad Test Designer
+description: 'Designs paid-ad creative/landing A/B/n and incrementality tests and
+  reads them out: hypothesis, variant matrix, sample-size/duration/power plan, effect
+  size, uncertainty, practical-effect status, and guardrail state. Thi'
+category: Marketing et vente
+include_in_prompt: true

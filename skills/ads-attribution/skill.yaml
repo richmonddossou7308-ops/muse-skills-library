@@ -1,0 +1,6 @@
+name: ads-attribution
+title: Ads Attribution
+description: Audit cross-platform attribution, conversion definitions, reporting windows,
+  GA4, AdServices, MMPs, and discrepancies. Refuses incompatible conversion totals.
+category: Marketing et vente
+include_in_prompt: true

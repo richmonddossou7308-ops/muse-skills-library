@@ -1,0 +1,7 @@
+name: ae-mcp
+title: After Effects MCP
+description: 'Drive Adobe After Effects through the ae-mcp tools: compositions, text,
+  shape layers, masks, keyframes, expressions, effects, 3D layers, and the render
+  queue.'
+category: IA et agents
+include_in_prompt: true

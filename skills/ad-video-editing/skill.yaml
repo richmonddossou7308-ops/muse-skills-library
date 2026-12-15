@@ -1,0 +1,5 @@
+name: ad-video-editing
+title: Ad Video Editing (fast-cut)
+description: 'Fast-cut editing for short ad videos (TikTok/Reels/Shorts, 10-30s): dead-air/word-gap removal from word transcripts, review-gated mistake cuts, punch-in zooms, whip transitions, SFX on cuts, word-by-word captions from local whisper, post-render QA (-14 LUFS, sync, flash/freeze). Use for punchy ad edit from raw clips plus voiceover. Not for long-form or talking-head paper-style shorts (use short-editing).'
+category: Vidéo et cinéma
+include_in_prompt: true

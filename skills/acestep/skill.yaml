@@ -1,0 +1,5 @@
+name: acestep
+title: ACE-Step music
+description: "AI music generation with ACE-Step 1.5: background music, vocal tracks, covers, stem extraction, audio repainting and continuation for video production."
+category: Vidéo et cinéma
+include_in_prompt: true

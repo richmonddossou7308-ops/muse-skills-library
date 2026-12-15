@@ -1,0 +1,7 @@
+name: ads-create
+title: Ads Create
+description: 'Write paid-ad concepts, copy, and creative briefs from a brand profile;
+  text only, no image files or video. Triggers on: campaign brief, campaign concepts,
+  ad copy, ad messaging, campaign from brand-profile.json.'
+category: Marketing et vente
+include_in_prompt: true

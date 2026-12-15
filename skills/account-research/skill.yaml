@@ -1,0 +1,5 @@
+name: account-research
+title: Account Research
+description: Research a company using Common Room data, including companies not yet in your workspace.
+category: Recherche et écriture
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: admin-backoffice-commandes-roles
+title: "Admin back-office commandes et rôles"
+description: "Use when: construire le back-office d'une boutique/service béninois : commandes, statuts, rôles équipe, journal d'audit, exports. Not for: le dashboard SaaS multi-clients (voir dashboard-saas-pme-benin) ou un CRM commercial."
+category: Business et productivité
+include_in_prompt: true

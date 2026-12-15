@@ -1,0 +1,6 @@
+name: ads-launch
+title: Ads Launch
+description: Draft a campaign launch and prepare an approved apply plan through capability-gated
+  adapters with rollback and guardrails. Defaults to --draft.
+category: Marketing et vente
+include_in_prompt: true

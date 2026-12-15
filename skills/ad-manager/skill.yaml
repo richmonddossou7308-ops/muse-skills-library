@@ -1,0 +1,5 @@
+name: ad-manager
+title: Ad Manager
+description: "The ads consultant that becomes an ads agent. Reads paid-ad performance natively through the TikTok Ads connector, or via a build-connector Zapier connection for other ad platforms, explains in plain English what is work"
+category: Marketing et vente
+include_in_prompt: true

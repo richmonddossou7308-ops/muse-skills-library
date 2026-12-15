@@ -1,0 +1,7 @@
+name: ads-photoshoot
+title: Ads Photoshoot
+description: 'Generate rights-cleared product photography variants from an authorized
+  product image. Triggers on: product photo, product photography, photoshoot, enhance
+  product image, studio shot, lifestyle shot.'
+category: Marketing et vente
+include_in_prompt: true

@@ -1,0 +1,6 @@
+name: ads-optimize
+title: Ads Optimize
+description: Optimize campaign bids and budget with a reversible draft change, counter-hypothesis,
+  and rollback. Campaign optimization defaults to --draft; refuses deletion.
+category: Marketing et vente
+include_in_prompt: true

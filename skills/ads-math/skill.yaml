@@ -1,0 +1,6 @@
+name: ads-math
+title: Ads Math
+description: Calculate paid-media CPA, CPL, CPC, CPM, ROAS, MER, break-even targets,
+  contribution margin, LTV:CAC, and budget forecast models via claude-ads-core.
+category: Marketing et vente
+include_in_prompt: true

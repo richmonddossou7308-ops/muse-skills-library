@@ -1,0 +1,10 @@
+name: ad-creative-writer
+title: Ad Creative Writer
+description: Use this skill when the user wants to create, write, design, or critique an advertisement
+  or ad creative — for any platform (Meta/Instagram, TikTok, YouTube, Google Display, Google Search, LinkedIn,
+  Twitter/X), any format (static image, video script, carousel, story, search ad, HTML mockup), any goal
+  (awareness, clicks, conversions, app installs). Trigger phrases include "make an ad", "write an ad",
+  "create a creative", "ad copy", "write a hook", "ad script", "social media ad", "Facebook ad", "TikTok
+  ad", "/ad", "/creative".
+category: Marketing et vente
+include_in_prompt: true

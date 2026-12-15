@@ -1,0 +1,6 @@
+name: ads-snapchat
+title: Ads Snapchat
+description: Audit Snapchat Ads Snap Pixel, AR Lens ads, app-install campaigns, catalog
+  formats, mobile creative, and brand safety. Read-only.
+category: Réseaux sociaux
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: accessibility-wcag-mobile-forms-french
+title: "Accessibilité WCAG : formulaires mobiles en français"
+description: "Use when: auditing and fixing accessibility of French mobile web forms and checkout flows (labels, focus, contrast, touch targets, error messages). Not for: legal certification claims or native app accessibility audits."
+category: Business et productivité
+include_in_prompt: true

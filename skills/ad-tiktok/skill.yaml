@@ -1,0 +1,8 @@
+name: ad-tiktok
+title: TikTok Ads Production Spec
+description: TikTok ad production spec — In-Feed, Spark Ads, TopView, Branded Effect/Mission, Carousel,
+  Lead Gen and TikTok Shop Video/LIVE/Product Shopping Ads slots, limits, 9:16 spec, safe zones, CTA enum
+  and native-feel rules. Use when writing TikTok ad copy or a TikTok video ad brief. Not for audience
+  setup, pixel events or account audit (use ads-tiktok).
+category: Vidéo et cinéma
+include_in_prompt: true

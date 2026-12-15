@@ -1,0 +1,6 @@
+name: ads-google
+title: Ads Google
+description: Audit Google Ads Search, Shopping, Performance Max, PMax, Demand Gen,
+  GAQL export, search terms, negative keywords, and conversion tracking. Read-only.
+category: Marketing et vente
+include_in_prompt: true

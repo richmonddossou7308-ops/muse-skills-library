@@ -1,0 +1,5 @@
+name: ad-angles
+title: Ad Angles (invented per offer)
+description: Write five or six genuinely different advertising angles for one fixed offer, each naming a different buyer, pain and promised outcome, checked against competitor claims, with no invented proof or urgency. Use when launching an offer or testing has killed existing angles. Not for multiplying variants of a known angle (use ad-angle-multiplier) or the full brief (use ad-brief).
+category: Marketing et vente
+include_in_prompt: true

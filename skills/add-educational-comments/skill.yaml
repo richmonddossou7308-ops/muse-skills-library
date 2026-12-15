@@ -1,0 +1,5 @@
+name: add-educational-comments
+title: Add Educational Comments
+description: Add educational comments to a code file so it becomes a learning resource. Use when the user asks to explain or comment code for learning. Not for refactoring, fixing bugs, or writing new code.
+category: Éducation et formation
+include_in_prompt: true

@@ -1,0 +1,6 @@
+name: ads-tiktok
+title: Ads Tiktok
+description: Audit TikTok Ads Pixel, Smart+, TikTok Shop, GMV Max, Spark Ads, mobile
+  creative, and attribution. Read-only; use ads-server-side-tracking for server events.
+category: Vidéo et cinéma
+include_in_prompt: true

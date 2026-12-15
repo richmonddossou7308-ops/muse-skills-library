@@ -1,0 +1,6 @@
+name: acquisition-channel-advisor
+title: Acquisition Channel Advisor
+description: Evaluate acquisition channels using unit economics, customer quality,
+  and scalability. Use when deciding whether to scale, test, or kill a growth channel.
+category: Marketing et vente
+include_in_prompt: true

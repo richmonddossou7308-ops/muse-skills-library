@@ -1,0 +1,7 @@
+name: ads-plan
+title: Ads Plan
+description: Build paid-advertising strategy, media plan, channel architecture, budget
+  cadence, and a prioritized test roadmap. Plans what to test; ads-test owns single-test
+  design, power, and readout.
+category: Marketing et vente
+include_in_prompt: true

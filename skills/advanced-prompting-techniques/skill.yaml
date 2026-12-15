@@ -1,0 +1,5 @@
+name: advanced-prompting-techniques
+title: "Advanced Prompting Techniques"
+description: "Apply advanced prompting beyond basic instructions: Chain-of-Thought, Self-Consistency, Tree-of-Thoughts, constrained sampling, and modular prompt engineering. Use when basic prompts hit a quality ceiling, reasoning needs step-by-step thinking, or prompts are designed as composable modules. Not for guaranteed JSON schema enforcement alone."
+category: IA et agents
+include_in_prompt: true

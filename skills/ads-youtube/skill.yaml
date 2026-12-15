@@ -1,0 +1,7 @@
+name: ads-youtube
+title: Ads Youtube
+description: Audit YouTube Ads Shorts, skippable in-stream, pre-roll, bumper, CTV
+  campaigns, video creative, brand safety, and measurement. Read-only; use ads-google
+  for Search.
+category: Vidéo et cinéma
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: ace-step
+title: ACE Step Music Generation
+description: Generate, inpaint, and outpaint music with ACE Step on RunComfy via the runcomfy CLI.
+category: Musique et audio
+include_in_prompt: true

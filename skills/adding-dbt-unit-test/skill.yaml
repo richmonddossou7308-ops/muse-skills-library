@@ -1,0 +1,7 @@
+name: adding-dbt-unit-test
+title: Adding Dbt Unit Test
+description: Creates unit test YAML definitions that mock upstream model inputs and
+  validate expected outputs. Use when adding unit tests for a dbt model or practicing
+  test-driven development (TDD) in dbt.
+category: Développement logiciel
+include_in_prompt: true

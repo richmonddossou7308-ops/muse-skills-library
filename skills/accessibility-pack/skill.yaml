@@ -1,0 +1,5 @@
+name: accessibility-pack
+title: Video Accessibility Pack
+description: 'Accessibility pack for a finished edit (needs video-studio-core): SDH subtitles with sound tags/speaker IDs, broadcast caption files (SRT/VTT/TTML), clean transcript, audio-description script and AD voice track in a described version. Use for make it accessible, SDH/closed captions, audio description, WCAG captions. Not for stylised social captions.'
+category: Vidéo et cinéma
+include_in_prompt: true

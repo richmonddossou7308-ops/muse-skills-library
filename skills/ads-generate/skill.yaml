@@ -1,0 +1,7 @@
+name: ads-generate
+title: Ads Generate
+description: 'Render paid-ad image files from an approved creative brief via a configured
+  provider; writes no copy or concepts. Triggers on: generate ad images, create ad
+  creatives, make ad images, generate visuals, campaign visuals.'
+category: Marketing et vente
+include_in_prompt: true

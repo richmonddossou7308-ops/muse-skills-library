@@ -1,0 +1,10 @@
+name: account-structure-review
+title: Account Structure Review
+description: Reviews how a Google Ads or Meta account is split into campaigns, ad
+  groups and ad sets, and says where to consolidate or separate, from campaign and
+  ad group exports. Use when asked to review account structure, whether there are
+  too many campaigns, how to consolidate, or how to set up an inherited account. Not
+  for bid targets (use bid-strategy-recommendations), keyword overlap (use keyword-cannibalization-check)
+  or Meta audience overlap (use audience-overlap-analysis).
+category: Marketing et vente
+include_in_prompt: true

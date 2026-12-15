@@ -1,0 +1,7 @@
+name: activity-log
+title: Activity Log
+description: 'description: Append structured events to a local append-only JSONL activity
+  log (~/.copilot/activity-log.jsonl). Use after creating a pull request, committing
+  or pushing code, triggering CI workflows, or when the user as'
+category: Développement logiciel
+include_in_prompt: true

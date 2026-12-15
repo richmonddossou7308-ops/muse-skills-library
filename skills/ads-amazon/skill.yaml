@@ -1,0 +1,6 @@
+name: ads-amazon
+title: Ads Amazon
+description: Audit Amazon Ads Sponsored Products, Sponsored Brands, Sponsored Display,
+  DSP, ACOS, TACOS, ASIN targeting, retail readiness, and search terms. Read-only.
+category: Marketing et vente
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: ad-account-auditor
+title: Ad Account Auditor
+description: Audit one paid-media account or portfolio for incremental contribution
+  and operating quality under declared constraints. Platform-reported ROAS is one
+  input, never the objective or truth set by itself.
+category: Marketing et vente
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: ad-ab-test-designer
+title: Ad A/B Test Designer
+description: 'Designs a valid creative A/B test: one isolated variable, hypothesis, primary metric, budget/duration
+  guidance and a pre-committed decision rule. Use when asked to ''design an ad A/B test'', ''test my ad
+  creative'' or read ambiguous results. Not for running campaigns in Ads Manager or email tests.'
+category: Marketing et vente
+include_in_prompt: true

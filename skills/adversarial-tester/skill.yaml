@@ -1,0 +1,5 @@
+name: adversarial-tester
+title: "Adversarial Tester - casser une suite verte"
+description: "Attack a PR or green test suite in a fresh agent to break it. Use before merge, on AI-written code with AI-written tests, or when asked to find what is wrong with a change. Proves findings with failing tests where possible, labels reasoned findings separately, gives a merge verdict, fixes nothing."
+category: IA et agents
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: ad-brief
+title: Ad Brief (angles + variants, claim-grounded)
+description: 'Write an ad brief: 3-5 angles from eight families plus copy variants per platform/persona inside character limits, retargeting variants, target CPL/CPA economics and a source for every claim. Use for ''creative brief for the campaign'', ''ad variants'' or ''ad copy for LinkedIn''. Not for inventing angles for one fixed offer (use ad-angles) or production visual briefs (use ad-creative-brief).'
+category: Marketing et vente
+include_in_prompt: true

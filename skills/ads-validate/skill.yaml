@@ -1,0 +1,7 @@
+name: ads-validate
+title: Ads Validate
+description: Validate the Claude Ads run bundle, schemas, maturity, capabilities,
+  ownership-manifest uninstall, and release readiness via ads validate, ads status,
+  and ads next.
+category: Marketing et vente
+include_in_prompt: true

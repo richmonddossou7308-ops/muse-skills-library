@@ -1,0 +1,5 @@
+name: accessibility-review
+title: Accessibility Review
+description: Run a WCAG 2.1 AA accessibility audit on a design or page.
+category: Design et image
+include_in_prompt: true

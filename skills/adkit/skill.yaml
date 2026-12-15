@@ -1,0 +1,6 @@
+name: adkit
+title: Adkit
+description: Agent interface for managing ads. Draft-first — nothing publishes until
+  explicitly confirmed.
+category: Marketing et vente
+include_in_prompt: true

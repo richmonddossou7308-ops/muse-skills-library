@@ -1,0 +1,5 @@
+name: accessibility
+title: "Accessibility"
+description: "Use when building or reviewing UI for accessibility — screen readers (VoiceOver, TalkBack), keyboard and focus, colour contrast, Dynamic Type and text scaling, reduced motion, touch targets, accessible forms, captions — or when auditing against WCAG 2.2, the European Accessibility Act, or before an "
+category: Motion design et animation
+include_in_prompt: true

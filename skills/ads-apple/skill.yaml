@@ -1,0 +1,6 @@
+name: ads-apple
+title: Ads Apple
+description: Audit Apple Ads Search Match, App Store placements, custom product pages,
+  AdServices and AdAttributionKit attribution, keywords, and MMP reconciliation. Read-only.
+category: Marketing et vente
+include_in_prompt: true

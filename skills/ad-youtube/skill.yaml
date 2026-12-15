@@ -1,0 +1,8 @@
+name: ad-youtube
+title: YouTube Ads Production Spec
+description: YouTube ad production spec — skippable and non-skippable in-stream, bumper, in-feed, Masthead,
+  Shorts, Demand Gen, CTV/QR and Pause Ads slots, durations, ratios, CTA limits and the first-5-seconds
+  rule. Use when writing a YouTube ad brief, pre-roll or bumper script, or choosing a YouTube ad format.
+  Not for audience targeting or Google Ads campaign setup (use ads-youtube).
+category: Vidéo et cinéma
+include_in_prompt: true

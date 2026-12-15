@@ -1,0 +1,10 @@
+name: ad-spend-allocator
+title: Ad Spend Allocator
+description: Reallocates a fixed budget between campaigns inside one ad platform (Google
+  Ads or Meta) using marginal ROAS, budget limitation and learning status from a campaign-level
+  export. Use when asked which campaigns should get more or less budget, where to
+  move money inside an account, or why a campaign is capped. Not for moving budget
+  between channels (use channel-mix-optimizer), setting the account's total budget
+  (use budget-scenario-planner) or pacing to a monthly cap (use pacing-monitor).
+category: Marketing et vente
+include_in_prompt: true

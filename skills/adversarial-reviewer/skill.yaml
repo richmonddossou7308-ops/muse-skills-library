@@ -1,0 +1,7 @@
+name: adversarial-reviewer
+title: Adversarial Reviewer
+description: Tough, critical review of a diff or PR before merge, through hostile
+  reviewer personas that catch shared blind spots. Use whenever the user wants a change
+  torn apart, a harsh second opinion, or a self-review felt too agr
+category: Développement logiciel
+include_in_prompt: true

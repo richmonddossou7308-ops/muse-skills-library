@@ -1,0 +1,5 @@
+name: ads-monitor
+title: Ads Monitor
+description: Monitor weekly pacing, delivery, post-launch performance, creative fatigue, tracking health, policy status, and anomalies across paid-ad snapshots. Read-only. Use when checking how paid ads are performing. Not for creating, editing, or pausing campaigns.
+category: Marketing et vente
+include_in_prompt: true

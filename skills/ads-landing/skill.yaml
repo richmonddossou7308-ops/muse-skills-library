@@ -1,0 +1,7 @@
+name: ads-landing
+title: Ads Landing
+description: Audit paid-ad landing pages for message match, mobile UX, forms, tracking,
+  and conversion friction via guarded fetch. Blocks redirects to private or metadata
+  IPs.
+category: Marketing et vente
+include_in_prompt: true

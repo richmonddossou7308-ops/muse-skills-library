@@ -1,0 +1,6 @@
+name: ads-server-side-tracking
+title: Ads Server Side Tracking
+description: Audit server-side tracking, sGTM, Meta CAPI, TikTok Events API, browser/server
+  deduplication, event_id, consent, and hashing. Read-only.
+category: Marketing et vente
+include_in_prompt: true

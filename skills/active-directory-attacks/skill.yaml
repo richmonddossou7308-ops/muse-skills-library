@@ -1,0 +1,8 @@
+name: active-directory-attacks
+title: Active Directory Attacks
+description: This skill should be used when the user asks to "attack Active Directory",
+  "exploit AD", "Kerberoasting", "DCSync", "pass-the-hash", "BloodHound enumeration",
+  "Golden Ticket", "Silver Ticket", "AS-REP roasting", "NTLM relay", or needs guidance
+  on Windows domain penetration testing.
+category: Marketing et vente
+include_in_prompt: true

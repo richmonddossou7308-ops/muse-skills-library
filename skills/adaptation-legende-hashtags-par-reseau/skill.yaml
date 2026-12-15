@@ -1,0 +1,5 @@
+name: adaptation-legende-hashtags-par-reseau
+title: "Adaptation légende et hashtags par réseau"
+description: "Adapter une même idée de légende à chaque réseau (longueur, première ligne, hashtags, mentions, liens cliquables ou non) en français d'abord, sans copier-coller identique partout. Activer pour « légende Instagram », « te"
+category: Réseaux sociaux
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: adjudicate-regression
+title: Adjudicate Regression
+description: Use when deciding whether source and live reproduction evidence establish a new regression or an exclusion.
+category: Données et analyse
+include_in_prompt: true

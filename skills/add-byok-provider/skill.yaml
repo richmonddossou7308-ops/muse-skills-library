@@ -1,0 +1,7 @@
+name: add-byok-provider
+title: Add Byok Provider
+description: Add or maintain a built-in BYOK media provider in the OpenMotion repository,
+  including official API research, credentials, model discovery, generation adapters,
+  editor configuration, provider references and verification.
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: ad-creative-video
+title: Ad Creative Video
+description: This skill should be used when the user asks to "make a video ad", "create
+  an animated ad", "build a performance/UGC-style ad", "batch-produce ad creative
+  variations", "generate ad variants for A/B testing", "swap headline/offer/CTA acro...
+category: Vidéo et cinéma
+include_in_prompt: true
