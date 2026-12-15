@@ -1,0 +1,5 @@
+name: skill-scanner
+title: Skill Scanner
+description: Scan agent skills for security issues. Use when asked to "scan a skill",
+category: IA et agents
+include_in_prompt: true

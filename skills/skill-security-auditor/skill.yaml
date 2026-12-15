@@ -1,0 +1,7 @@
+name: skill-security-auditor
+title: Skill Security Auditor
+description: Use before installing any skill or plugin from an untrusted source, or
+  when asked if a skill is safe. Scans scripts, SKILL.md and dependencies for exfiltration,
+  dangerous calls and prompt injection with skill_security_au
+category: Développement logiciel
+include_in_prompt: true

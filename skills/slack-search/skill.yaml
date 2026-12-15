@@ -1,0 +1,5 @@
+name: slack-search
+title: Slack Search
+description: Guidance for effectively searching Slack to find messages, files, channels, and people
+category: Business et productivité
+include_in_prompt: true

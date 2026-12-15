@@ -1,0 +1,7 @@
+name: sno-cli
+title: Sno Cli
+description: 'Operate the `sno` command-line tool: install, update, check, and uninstall
+  Sno products, read the exact commands and flags of the installed version, and run
+  the account, skills, onboarding, Station telemetry and REM comm'
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: social-listening-monitor
+title: Social Listening Monitor
+description: Runs a weekly social listening report on X, YouTube, Reddit and your own Facebook and Instagram
+  comments, with brand mentions, share of voice, sentiment, spikes and draft replies to complaints. Use
+  when asked for social listening, share of voice or what people say about us or a competitor.
+category: Réseaux sociaux
+include_in_prompt: true

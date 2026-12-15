@@ -1,0 +1,5 @@
+name: smb-onboard
+title: Smb Onboard
+description: "Claude as the trainer. Walks an SMB owner through connecting their first two tools, runs one recipe to prove immediate value, interviews them about their business (industry, size, top three headaches), stores that contex"
+category: Business et productivité
+include_in_prompt: true

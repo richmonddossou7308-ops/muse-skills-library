@@ -1,0 +1,5 @@
+name: slackbot-automation
+title: Slackbot Automation
+description: "Automate Slackbot tasks via Rube MCP (Composio). Always search tools first for current schemas."
+category: Business et productivité
+include_in_prompt: true

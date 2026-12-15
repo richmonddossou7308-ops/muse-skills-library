@@ -1,0 +1,5 @@
+name: smb-router
+title: Smb Router
+description: "The front door to the Small Business plugin. Listens to what the owner needs right now — vague or specific — and routes them to the best skill or slash command for the moment. Also serves as a guide: explains what's avai"
+category: Business et productivité
+include_in_prompt: true

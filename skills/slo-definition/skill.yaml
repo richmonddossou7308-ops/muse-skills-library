@@ -1,0 +1,7 @@
+name: slo-definition
+title: Slo Definition
+description: Covers turning "the service should be reliable" into a falsifiable number
+  — SLIs that reflect real user experience, SLO targets meaningfully below 100%, the
+  error budget those targets imply, and the policy that gates rel
+category: Design et image
+include_in_prompt: true

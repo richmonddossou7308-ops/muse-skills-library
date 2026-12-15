@@ -1,0 +1,5 @@
+name: social-commerce-strategy
+title: Social Commerce Strategy
+description: 'Use when a business sells straight from social media: product catalogue, WhatsApp orders, Instagram DM selling, Mobile Money payment, delivery and shoppable posts; produces the social shop set-up with order flow, payment confirmation and DM scripts; not for diagnosing why clicks do not become orders (use `playbook-post-click-strategy`).'
+category: Réseaux sociaux
+include_in_prompt: true

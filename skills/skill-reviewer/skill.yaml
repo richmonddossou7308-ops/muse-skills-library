@@ -1,0 +1,7 @@
+name: skill-reviewer
+title: Skill Reviewer
+description: Reviews skill quality with evidence-based design rubrics and read-only
+  batch inventories. Use for self-review, external skill or repository audits, and
+  authorized auto-PR improvements. Separates design quality from measu
+category: Recherche et écriture
+include_in_prompt: true

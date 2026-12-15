@@ -1,0 +1,5 @@
+name: social-customer-service-handoff
+title: Social Customer Service Handoff
+description: Route social media customer-service conversations (comments and DMs) to support with triage, SLAs, macros and escalation handoffs. Use when complaints or support requests arrive on social channels. Not for marketing replies.
+category: Réseaux sociaux
+include_in_prompt: true

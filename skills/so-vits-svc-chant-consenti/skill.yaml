@@ -1,0 +1,5 @@
+name: so-vits-svc-chant-consenti
+title: "so-vits-svc — chant converti consenti"
+description: "Use when training a singing voice conversion model on your own/consented singing data with so-vits-svc. Not for cloning a real singer without consent, nor for TTS. Clonage uniquement de la voix propre de l'utilisateur ou avec consentement documenté de la personne — jamais d'usurpation ni de deepfake vocal de tiers."
+category: Musique et audio
+include_in_prompt: true

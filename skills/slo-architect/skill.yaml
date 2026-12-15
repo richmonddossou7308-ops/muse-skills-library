@@ -1,0 +1,7 @@
+name: slo-architect
+title: Slo Architect
+description: Use when defining or reviewing SLOs, SLIs, error budgets or burn-rate
+  alerts. Designs SLOs with slo_designer.py, computes budgets and multi-window burn-rate
+  thresholds with error_budget_calculator.py and catches common S
+category: Business et productivité
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: social-keyword-research
+title: Social Keyword Research
+description: "Research high-intent TikTok and Instagram search keywords using ScaleBrick's framework. Returns categorized keywords with intent type, search volume estimate, difficulty score, and content angle for each."
+category: Réseaux sociaux
+include_in_prompt: true

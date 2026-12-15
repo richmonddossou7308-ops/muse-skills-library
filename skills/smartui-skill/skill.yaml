@@ -1,0 +1,5 @@
+name: smartui-skill
+title: Smartui Skill
+description: SmartUI Visual Regression Skill
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: soc-cialdini
+title: Cialdini Persuasion Principles
+description: Applies Cialdini's six principles (reciprocity, commitment, social proof, liking, authority,
+  scarcity) to design or audit ethical influence in ads and video, with an anti-dark-pattern test. Use
+  for 'make this more persuasive' or 'why does this ad work'. Not for deceptive manipulation or fake proof/scarcity.
+category: Vidéo et cinéma
+include_in_prompt: true

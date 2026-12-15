@@ -1,0 +1,5 @@
+name: slack-messaging
+title: Slack Messaging
+description: Guidance for composing well-formatted, effective Slack messages using mrkdwn syntax
+category: Business et productivité
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: skill-tester
+title: Skill Tester
+description: Use when authoring or auditing a skill in this ecosystem, before release.
+  Validates structure with skill_validator.py, runs its scripts with script_tester.py
+  and grades quality and security with quality_scorer.py and sec
+category: Développement logiciel
+include_in_prompt: true

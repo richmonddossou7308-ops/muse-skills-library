@@ -1,0 +1,7 @@
+name: skill-stocktake
+title: Skill Stocktake
+description: Use when auditing Claude skills and commands for quality. Supports Quick
+  Scan (changed skills only) and Full Stocktake modes with sequential subagent batch
+  evaluation.
+category: IA et agents
+include_in_prompt: true

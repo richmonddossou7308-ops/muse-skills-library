@@ -1,0 +1,7 @@
+name: skill-security-auditor
+title: Skill Security Auditor Lawve
+description: Audit an AI agent skill before installing it. Use proactively whenever
+  the user is about to add, install, enable, or evaluate an unfamiliar skill — including
+  phrases like "audit this skill", "is this skill safe", "scan s
+category: Développement logiciel
+include_in_prompt: true

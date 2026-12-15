@@ -1,0 +1,7 @@
+name: soc2
+title: Soc2 Tanaji Hemant Naik
+description: Expert SOC 2 compliance assistant covering all five Trust Services Criteria
+  (Security/CC, Availability/A, Confidentiality/C, Processing Integrity/PI, Privacy/P).
+  Use this skill whenever a user mentions SOC 2, Trust Servi
+category: Développement logiciel
+include_in_prompt: true

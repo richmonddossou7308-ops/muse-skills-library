@@ -1,0 +1,7 @@
+name: snowflake-development
+title: snowflake-development
+description: 'Use for Snowflake work: SQL, Dynamic Tables, Streams and Tasks, Cortex
+  AI functions and agents, Snowpark Python, dbt on Snowflake, or Snowflake errors.
+  Helps with queries via snowflake_query_helper.py.'
+category: IA et agents
+include_in_prompt: true

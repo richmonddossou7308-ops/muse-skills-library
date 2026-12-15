@@ -1,0 +1,6 @@
+name: skill
+title: Skill
+description: One body that becomes four agent UI components in turn, each announced
+  by a pulse of light around its rim. See it live at https://design.how/vault/ai-lights.
+category: IA et agents
+include_in_prompt: true

@@ -1,0 +1,8 @@
+name: social-image-prep
+title: Social Image Prep
+description: 'Resize and format an image for a social platform: LinkedIn, Bluesky,
+  Reddit, Hacker News and others. Use for "resize for LinkedIn", "image for social",
+  "prepare this image for posting", or any request to fit an image to a specific platform''s
+  dimensions.'
+category: Design et image
+include_in_prompt: true

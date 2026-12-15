@@ -1,0 +1,7 @@
+name: skill-writer
+title: Skill Writer
+description: Create, synthesize, and iteratively improve agent skills following the
+  Agent Skills specification. Use when asked to "create a skill", "write a skill",
+  "synthesize sources into a skill", "improve a skill from positive/ne
+category: Recherche et écriture
+include_in_prompt: true

@@ -1,0 +1,6 @@
+name: soc2-audit-prep
+title: soc2-audit-prep
+description: Use for /compliance-os:soc2-audit-prep, or before or during a SOC 2 Type
+  II observation period.
+category: Business et productivité
+include_in_prompt: true

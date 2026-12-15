@@ -1,0 +1,5 @@
+name: social-content-engine
+title: Social Content Engine
+description: "Runs the owner's content operation as a standing thing rather than a one-off: keeps a rolling posting calendar, learns the owner's voice, generates on-brand Canva graphics, writes captions that sound like them, repurpose"
+category: Réseaux sociaux
+include_in_prompt: true

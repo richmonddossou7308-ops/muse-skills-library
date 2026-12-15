@@ -1,0 +1,7 @@
+name: skills-search
+title: Skills Search
+description: Runtime Tool-Search-Tool for local cold/hot Skills and configured local
+  repositories before searching CCPM. Use BEFORE improvising whenever a task needs
+  an external service, platform workflow, media/doc tool, or domain S
+category: Business et productivité
+include_in_prompt: true

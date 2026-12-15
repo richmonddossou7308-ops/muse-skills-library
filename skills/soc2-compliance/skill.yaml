@@ -1,0 +1,6 @@
+name: soc2-compliance
+title: Soc2 Compliance
+description: Implement SOC 2 Trust Services Criteria. Configure security, availability,
+  and processing integrity controls. Use when achieving SOC 2 certification.
+category: Développement logiciel
+include_in_prompt: true

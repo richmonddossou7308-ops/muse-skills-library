@@ -1,0 +1,5 @@
+name: "social-hackernews"
+title: "Social Hackernews"
+description: "Prepare Hacker News submissions: Show HN, Ask HN, Tell HN and Launch HN briefs, comment replies, author voice kept. Use when posting or replying on HN."
+category: Réseaux sociaux
+include_in_prompt: true

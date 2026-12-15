@@ -1,0 +1,7 @@
+name: smart-video-editor
+title: Smart Video Editor
+description: 'Edit raw footage into a finished video: understand each clip with vision
+  models, decide cuts, order, duration, color and BGM, then render with ffmpeg (Chinese-language
+  skill).'
+category: Vidéo et cinéma
+include_in_prompt: true

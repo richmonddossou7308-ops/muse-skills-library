@@ -1,0 +1,5 @@
+name: small-agency-operations
+title: Small Agency Operations
+description: '"Practical theory for running and growing a small marketing, design or digital agency with a team: hiring and evaluating people, delegation and documented processes, culture and accountability, community and events as a channel, founder-led content (with cautions), growth, margins and acquisitions, plus client operations: onboarding, written scope and change control, approvals, access by role, deliverable handover, remote asynchronous communication, appointment booking flows, quotes, contracts and usage rights (dated Italy/EU outline), retainers, capacity arithmetic, retention and referrals, utilisation, sales and support hiring, and a diagnosis table. Use when the user owns, manages or advises a small agency, plans hires, wants to stop scope creep, set client terms, or weighs buying an agency. Labels evidence levels and flags unverified figures. Gives no legal, tax, employment or financial advice; solo practice goes to freelance-designer-ops." allowed-tools: - Read - Grep argument-hint: [situation, topic, or chapter number]'
+category: Business et productivité
+include_in_prompt: true

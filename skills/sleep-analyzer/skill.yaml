@@ -1,0 +1,9 @@
+name: sleep-analyzer
+title: Sleep Analyzer
+description: Analyzes sleep data to compute efficiency, quality score (0-100), and stage distribution.
+  Detects patterns like irregular schedules, chronic short sleep, and weekend oversleep. Use when the
+  user provides sleep records, imports Apple Health data, or asks about sleep quality. Not for diagnosing
+  sleep disorders; use circadian-rhythm-optimizer for timing/jet lag. Information only, never diagnosis
+  or prescription; refer medical concerns to a qualified professional.
+category: Musique et audio
+include_in_prompt: true
