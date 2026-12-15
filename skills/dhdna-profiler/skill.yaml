@@ -1,0 +1,6 @@
+name: dhdna-profiler
+title: DHDNA Profiler
+description: Applies the DHDNA framework as an exploratory rubric for reasoning and
+  writing patterns in supplied text.
+category: Développement logiciel
+include_in_prompt: true

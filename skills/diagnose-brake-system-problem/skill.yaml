@@ -1,0 +1,7 @@
+name: diagnose-brake-system-problem
+title: Diagnose Brake System Problem
+description: Use when experiencing brake warning signs such as noise, pulsation, pulling, soft pedal,
+  or brake warning light to identify the fault before driving or seeking repair. Not for declaring brakes
+  safe from text alone — safety-critical brake work needs physical inspection by a qualified technician.
+category: Éducation et formation
+include_in_prompt: true

@@ -1,0 +1,8 @@
+name: diagnose-suspension-problem
+title: Diagnose Suspension Problem
+description: Use when a vehicle exhibits pulling, bouncing, drifting, uneven tire wear, or noise over
+  bumps — systematically inspecting and testing suspension and steering components to identify worn or
+  failed parts before replacement. Not for wheel alignment settings without the vehicle specification,
+  or steering work declared safe without physical verification.
+category: Développement logiciel
+include_in_prompt: true

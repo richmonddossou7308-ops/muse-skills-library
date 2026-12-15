@@ -1,0 +1,8 @@
+name: diagnose-electrical-fault
+title: Diagnose Electrical Fault
+description: Use when a vehicle has a blown fuse, inoperative accessory, warning light, or intermittent
+  electrical failure — applying a systematic test sequence (visual, OBD-II codes, voltage/continuity testing)
+  to isolate the fault to a specific component or circuit without replacing parts blindly. Not for home
+  wiring or EV high-voltage battery work (professional only); general repair guidance is in auto-repair-technician.
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: dia-dialogue-tts
+title: "Dia dialogue multi-locuteurs"
+description: "Nari Labs Dia-1.6B open-weights text-to-dialogue: [S1]/[S2] transcript, (laughs)/(coughs) nonverbals, audio-prompt conditioning. Use when English two-host presenter/podcast dialogue in one pass. Not for French/African narration (English only), not single consistent brand voice without audio prompt, GPU required."
+category: Musique et audio
+include_in_prompt: true

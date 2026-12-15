@@ -1,0 +1,5 @@
+name: dia-dialogue-clonage-consenti
+title: "Dia — dialogue cloné consenti"
+description: "Use when generating English multi-speaker dialogue with Dia audio-prompt voice conditioning from consented references. Not for French, nor unconsented voices. Clonage uniquement de la voix propre de l'utilisateur ou avec consentement documenté de la personne — jamais d'usurpation ni de deepfake vocal de tiers."
+category: Musique et audio
+include_in_prompt: true

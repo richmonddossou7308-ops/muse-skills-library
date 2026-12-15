@@ -1,0 +1,8 @@
+name: diagnose-cooling-system-failure
+title: Diagnose Cooling System Failure
+description: Use when a vehicle overheats, loses coolant, has heater problems, or shows temperature gauge
+  anomalies — systematically pressure-testing the cooling system, inspecting components, and identifying
+  the root cause before adding coolant or driving. Not for just topping up coolant without diagnosis,
+  or opening a hot pressurised system; general engine repair is in auto-repair-technician.
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: diagnose-check-engine-light
+title: Diagnose Check Engine Light
+description: Use when a check engine light is illuminated and you need to identify the fault code, assess
+  severity, and decide next steps. Not for clearing codes to pass inspection or disabling emissions systems;
+  deep circuit diagnosis is in diagnose-electrical-fault.
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: devsecops-free-dns
+title: DevSecOps Free DNS
+description: Compare free DNS, CDN, SSL, DDoS, dynamic-DNS, and shared-subdomain services such as Cloudflare, DuckDNS, No-IP, Afraid.org, and Let’s Encrypt. Use when choosing a zero-cost DNS/SSL stack. Not for claiming a permanent free .com; verify current free-tier terms before recommending a provider.
+category: Développement logiciel
+include_in_prompt: true

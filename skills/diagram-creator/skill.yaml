@@ -1,0 +1,5 @@
+name: diagram-creator
+title: "CLAUDE OFFICE SKILL - Diagram Creator"
+description: "Create professional diagrams using Mermaid, PlantUML, and other text-based diagram tools. Generate flowcharts, sequence diagrams, architecture diagrams, and more."
+category: Design et image
+include_in_prompt: true

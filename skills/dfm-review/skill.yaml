@@ -1,0 +1,9 @@
+name: dfm-review
+title: DFM Review
+description: Design-for-manufacturing and assembly review of a part or assembly (CAD,
+  STEP, drawing, or description) for CNC machining, sheet metal, injection molding,
+  casting, and 3D printing — flags rule violations, cost drivers, and process mismatches,
+  and proposes specific geometry changes. Use when the user asks if a part is manufacturable,
+  how to make it cheaper, which process to use, or for a DFM/DFA review.
+category: Design et image
+include_in_prompt: true

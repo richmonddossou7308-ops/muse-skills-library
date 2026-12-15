@@ -1,0 +1,5 @@
+name: diagnose-conversion-gap
+title: Diagnose Conversion Gap
+description: Funnel teardown from past-launch data. Ingests stage-by-stage metrics (ads → opt-ins → apps → booked → showed → closed → cash), surfaces the biggest $ leaks, triangulates root cause via 40/40/20 Audience/Offer/Copy framework, outputs ranked fix list with $-impact estimates and recommended next-skill. Runnable on any creator with funnel history. Used as the first-pass diagnostic on every new client before any asset work begins.
+category: Marketing et vente
+include_in_prompt: true

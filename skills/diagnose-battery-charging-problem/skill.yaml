@@ -1,0 +1,8 @@
+name: diagnose-battery-charging-problem
+title: Diagnose Battery and Charging Problem
+description: Use when a vehicle has starting problems, battery warning lights, or electrical symptoms
+  — systematically testing battery condition, alternator output, and charging circuit integrity to identify
+  the root cause before replacing components. Not for EV high-voltage traction batteries (professional
+  only) or jump-starting without checking polarity and manufacturer procedure.
+category: Développement logiciel
+include_in_prompt: true

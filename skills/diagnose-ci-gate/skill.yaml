@@ -1,0 +1,5 @@
+name: diagnose-ci-gate
+title: Diagnose Ci Gate
+description: 'name: ''diagnose-ci-gate'''
+category: Divers
+include_in_prompt: true

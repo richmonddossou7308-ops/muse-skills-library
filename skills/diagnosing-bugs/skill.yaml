@@ -1,0 +1,5 @@
+name: diagnosing-bugs
+title: Diagnosing Bugs - Boucle de diagnostic pour les bugs difficiles
+description: Diagnosis loop for hard bugs and performance regressions, built around a tight pass/fail feedback loop.
+category: Développement logiciel
+include_in_prompt: true

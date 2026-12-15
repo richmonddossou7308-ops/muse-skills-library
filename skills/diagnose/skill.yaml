@@ -1,0 +1,7 @@
+name: diagnose
+title: Diagnose
+description: 'description: "Perform a systematic diagnostic scan of an AI workflow
+  across 5 quality dimensions — prompt quality, context efficiency, tool health, architecture
+  fitness, and safety — producing a scored report with priori'
+category: Business et productivité
+include_in_prompt: true

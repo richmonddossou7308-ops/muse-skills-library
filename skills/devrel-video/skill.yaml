@@ -1,0 +1,6 @@
+name: devrel-video
+title: Devrel Video
+description: Produce a silent DevRel-style product walkthrough video from a web URL. Playwright records the live flow, HyperFrames composes title/frame/chapters/CTA, FFmpeg masters. Use when asked to record,
+  make, or update a product demo, feature walkthrough, catalog tour, or promo video from a web product.
+category: Vidéo et cinéma
+include_in_prompt: true

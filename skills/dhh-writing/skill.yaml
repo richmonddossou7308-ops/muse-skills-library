@@ -1,0 +1,8 @@
+name: dhh-writing
+title: dhh-writing
+description: This skill should be used when writing in the distinctive style of David
+  Heinemeier Hansson (DHH). It applies when creating blog posts, technical articles,
+  business content, manifestos, or any prose requiring a clear, punchy, opinionated
+  style.
+category: Recherche et écriture
+include_in_prompt: true

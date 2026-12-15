@@ -1,0 +1,5 @@
+name: dh-live-mini
+title: DH_live_mini — digital human CPU/web temps réel
+description: Use when a no-training lightweight 2D talking avatar must run on CPU, web or mobile with DH_live_mini. Not for photorealistic diffusion quality, body generation, or dubbing existing video.
+category: Vidéo et cinéma
+include_in_prompt: true
