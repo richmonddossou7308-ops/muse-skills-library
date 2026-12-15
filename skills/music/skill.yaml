@@ -1,0 +1,7 @@
+name: music
+title: Music
+description: Music generation via Mureka, MiniMax, Atlas Cloud, and Sonilo. Use for
+  instrumentals, songs, soundtracks, track/stem generation, covers, or video-conditioned
+  scoring of the finished cut through `submit_music`.
+category: Musique et audio
+include_in_prompt: true

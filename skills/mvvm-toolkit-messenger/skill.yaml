@@ -1,0 +1,5 @@
+name: mvvm-toolkit-messenger
+title: Mvvm Toolkit Messenger
+description: CommunityToolkit.Mvvm Messenger pub/sub for decoupled communication between ViewModels (WeakReferenceMessenger vs StrongReferenceMessenger, IRecipient, request messages, channels). Use when two ViewModels must react to the same event without holding references, or when one asks another for a value. Not for simple data binding or navigation.
+category: Développement logiciel
+include_in_prompt: true

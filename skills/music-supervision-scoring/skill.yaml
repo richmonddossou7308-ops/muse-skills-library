@@ -1,0 +1,5 @@
+name: music-supervision-scoring
+title: Music Supervision Scoring
+description: "Provider-independent music supervision and scoring direction for AI agents producing generated videos, ads, trailers, explainers, product films, social clips, documentaries, game trailers, and branded content. Use when planning, prompting, selecting, licensing, mixing, repairing, or quality-reviewing music, score, temp tracks, needle drops, AI-generated tracks, cue sheets, stems, loudness, loopability, platform music constraints, and rights-aware audio handoff for visual media. Not for sound effects/Foley (use sound-design-foley) or final loudness mastering (use audio-mixing-mastering)."
+category: Musique et audio
+include_in_prompt: true

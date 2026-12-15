@@ -1,0 +1,5 @@
+name: music-prompt-engineer
+title: Music Prompt Engineer
+description: 'Writes, adapts and fixes prompts for AI music models in each model format: Suno v6, Udio, Flow Music (Lyria 3.5), ACE, Mureka, ElevenLabs, MiniMax, YuE2. Use when the user wants a prompt for an AI song (drill, love song, jingle), says the output is wrong, or wants to move a prompt to another model. Not for a feeling/scene/image brief (mood-to-music) or formatting lyrics (ai-song-formatter).'
+category: Musique et audio
+include_in_prompt: true

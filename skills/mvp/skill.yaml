@@ -1,0 +1,5 @@
+name: mvp
+title: MVP
+description: "Use when defining a minimum viable product with the minimalist approach — manual first, then processized, then productized; do not use for full product roadmaps, technical architecture, or scaling an already validated product."
+category: Business et productivité
+include_in_prompt: true

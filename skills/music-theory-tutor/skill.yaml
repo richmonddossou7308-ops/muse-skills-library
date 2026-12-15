@@ -1,0 +1,5 @@
+name: music-theory-tutor
+title: Music Theory Tutor
+description: 'Teaches music theory at the learner level: scales, intervals, chords, keys, modes, rhythm, harmony and reading notation, with examples, practice questions and checks for understanding. Use when the user asks a theory question, wants to learn theory, or needs a key signature, mode or cadence explained. Not for building a progression to use (chord-progression-builder).'
+category: Musique et audio
+include_in_prompt: true

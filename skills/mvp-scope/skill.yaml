@@ -1,0 +1,5 @@
+name: "mvp-scope"
+title: "Mvp Scope"
+description: "Cut a feature wishlist down to the smallest MVP that delivers value."
+category: Business et productivité
+include_in_prompt: true
