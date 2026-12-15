@@ -1,0 +1,7 @@
+name: weekly-update
+title: Weekly Update
+description: 'OpenDesign''s weekly metrics standup: this week''s numbers, the one
+  anomaly, and the single decision it forces. Built as a decision-grade data & finance
+  deck for ops & growth team.'
+category: Marketing et vente
+include_in_prompt: true

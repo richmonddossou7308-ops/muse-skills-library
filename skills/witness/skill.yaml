@@ -1,0 +1,8 @@
+name: witness
+title: Witness
+description: Proves that a coding task is actually complete instead of only claimed.
+  Use at the start of a coding task to fix acceptance criteria with a human and capture
+  a baseline, and before claiming the task is done to run deterministic checks. Also
+  use when the user asks to verify an agent's work.
+category: IA et agents
+include_in_prompt: true

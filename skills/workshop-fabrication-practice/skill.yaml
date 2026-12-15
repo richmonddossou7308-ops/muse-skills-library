@@ -1,0 +1,5 @@
+name: workshop-fabrication-practice
+title: Workshop Fabrication Practice
+description: '"Evergreen practice of making things by hand and machine: measuring, templates and jigs, tolerances and test pieces; woodworking, sheet goods, joinery, drawers, made-to-measure furniture; FDM 3D printing (design for the process, clearances, test coupons, modular organisers), CNC router and laser basics; moulds, casting and forming; glues, finishes, surface materials and tool restoration; light renovation sequencing (plasterboard, partitions, floors, bathrooms); workshop layout, dust, noise, tools and safety. Use when the user plans, builds, fits, prints, casts, finishes or restores something, sets up a workshop, or asks what is safe to do themselves. Labels practitioner consensus versus position, contested and unverified figures. Electrical, gas, structural and other hazardous work is handed to licensed professionals; no safety certification or legal advice." allowed-tools: - Read - Grep argument-hint: [project, material, process, fit problem, or chapter number]'
+category: Business et productivité
+include_in_prompt: true

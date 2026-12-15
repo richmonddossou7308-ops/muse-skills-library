@@ -1,0 +1,6 @@
+name: which-skill
+title: Which Skill
+description: Not sure which skill to reach for? Name the situation and get routed
+  to one.
+category: Divers
+include_in_prompt: true

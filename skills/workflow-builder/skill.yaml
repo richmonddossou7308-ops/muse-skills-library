@@ -1,0 +1,8 @@
+name: workflow-builder
+title: Workflow Builder
+description: Use when writing or running a Claude Code Workflow-tool script (.js in
+  .claude/workflows/) for fan-out, pipeline, loop or judge-panel sub-agents. Gathers
+  intent with workflow_intake.py, scaffolds with scaffold_workflow.py and validates
+  with validate_workflow.py.
+category: Business et productivité
+include_in_prompt: true

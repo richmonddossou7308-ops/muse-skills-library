@@ -1,0 +1,5 @@
+name: write-spec
+title: Write Spec
+description: Write a feature spec or PRD from a problem statement or feature idea.
+category: Données et analyse
+include_in_prompt: true

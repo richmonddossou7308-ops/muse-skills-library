@@ -1,0 +1,7 @@
+name: docx-processing-superdoc
+title: Word Editor Superdoc
+description: Edit, query, and transform Word documents with the SuperDoc CLI v1 operation
+  surface. Use when the user asks to read, search, modify, comment, or review changes
+  in .docx files.
+category: Développement logiciel
+include_in_prompt: true

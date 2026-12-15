@@ -1,0 +1,5 @@
+name: website-review
+title: Website Review
+description: Website review — Double-Knuth (correctness + consistency)
+category: Développement logiciel
+include_in_prompt: true

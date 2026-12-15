@@ -1,0 +1,5 @@
+name: weights-and-biases
+title: Weights And Biases
+description: Track ML experiments with automatic logging, visualize training in real-time, optimize hyperparameters with sweeps, and manage model registry with W&B - collaborative MLOps platform
+category: Données et analyse
+include_in_prompt: true

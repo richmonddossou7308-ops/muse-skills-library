@@ -1,0 +1,5 @@
+name: workflow-clonage-vocal-consenti
+title: "Workflow clonage vocal consenti"
+description: "Use when planning any own/consented voice clone end to end: consent, clean sample recording, model choice, quality evaluation, retention and deletion. Not for unconsented cloning or impersonation. Clonage uniquement de la voix propre de l'utilisateur ou avec consentement documenté de la personne — jamais d'usurpation ni de deepfake vocal de tiers."
+category: Musique et audio
+include_in_prompt: true

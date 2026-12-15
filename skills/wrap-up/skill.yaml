@@ -1,0 +1,7 @@
+name: wrap-up
+title: wrap-up
+description: Use when closing out a launched managed agent ('wrap up', 'what do I
+  own now'). Inventories primitives with primitives_inventory.py, regenerates the
+  overview with overview_page.py and suggests next upgrades with upgrade_suggester.py.
+category: IA et agents
+include_in_prompt: true

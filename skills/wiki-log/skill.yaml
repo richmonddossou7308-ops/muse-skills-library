@@ -1,0 +1,5 @@
+name: wiki-log
+title: Wiki Log
+description: Show recent entries from the LLM Wiki log (wiki/log.md). Uses the standardized
+category: IA et agents
+include_in_prompt: true

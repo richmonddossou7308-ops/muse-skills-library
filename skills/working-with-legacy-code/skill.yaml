@@ -1,0 +1,7 @@
+name: working-with-legacy-code
+title: Working With Legacy Code
+description: Safely change and test untested codebases using Feathers'' "Working Effectively
+  with Legacy Code". Use when the user mentions "legacy code", "no tests", "untested
+  codebase", "how do I test this", "seams", "characterizati
+category: Développement logiciel
+include_in_prompt: true

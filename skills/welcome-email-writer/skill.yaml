@@ -1,0 +1,7 @@
+name: welcome-email-writer
+title: Welcome Email Writer
+description: Writes the automated welcome email that new subscribers receive immediately
+  after signing up, establishing the newsletter's voice, making the editorial promise
+  concrete, and setting expectations that reduce early unsubscribes.
+category: Business et productivité
+include_in_prompt: true

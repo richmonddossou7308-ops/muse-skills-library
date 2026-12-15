@@ -1,0 +1,7 @@
+name: whisper-caption-burn
+title: Whisper Caption Burn
+description: Generate word-level Whisper captions as animated TikTok/Reels karaoke subtitles (active word
+  pops + accent), burn in or soft-mux a toggleable track. Use for "add TikTok captions", "burn subtitles
+  into my reel". Not for plain transcripts or reframing.
+category: Vidéo et cinéma
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: wiki-keeper
+title: Wiki Keeper
+description: Query, ingest, reorganize or lint a Markdown wiki/Obsidian vault while
+  preserving its schema, canonical pages and links. Ordinary queries are read-only;
+  index/log/inbox updates follow the actual mutation and vault…
+category: Développement logiciel
+include_in_prompt: true

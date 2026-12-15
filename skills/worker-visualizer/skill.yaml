@@ -1,0 +1,7 @@
+name: worker-visualizer
+title: Worker Visualizer
+description: A real-time data/particle/simulation visualizer whose heavy compute runs
+  in a Web Worker (off the main thread), optionally sharing memory with the UI via
+  SharedArrayBuffer, and renders to a canvas at 60fps. Produced as a
+category: Design et image
+include_in_prompt: true

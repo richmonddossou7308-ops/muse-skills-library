@@ -1,0 +1,7 @@
+name: working-with-dbt-mesh
+title: Working With Dbt Mesh
+description: Use when changing a dbt model in a way that could break its consumers
+  — renaming, removing, or retyping a column, or changing a model that downstream
+  models, exposures, dashboards, or BI tools depend on — to judge whethe
+category: Développement logiciel
+include_in_prompt: true

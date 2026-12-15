@@ -1,0 +1,7 @@
+name: widget-forms
+title: Widget Forms
+description: Use when the agent should ask the user for structured input with an in-chat
+  form, including single-select, multi-select, text fields, style pickers, or voice
+  audition choices.
+category: IA et agents
+include_in_prompt: true

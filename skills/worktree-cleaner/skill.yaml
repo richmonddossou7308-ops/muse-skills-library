@@ -1,0 +1,9 @@
+name: worktree-cleaner
+title: Worktree Cleaner
+description: Inventory the git worktrees of the current repository, classify each
+  one with evidence (merged, PR state, uncommitted or unpushed work, locked, stale,
+  in use by a running session) and remove them one at a time or by group, always asking
+  the user first and verifying every removal. Use when worktrees have piled up (for
+  example one per Claude Code task or thread), when `git worktree list` is long, or
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: webxr-ar-product-preview-fallback
+title: Aperçu AR WebXR fallback produit
+description: 'Proposer WebXR AR ou model-viewer pour placer un meuble/produit, avec fallback 3D/photo selon appareil. Use when customers check size at home. Not for promising AR on every phone.'
+category: Design et image
+include_in_prompt: true

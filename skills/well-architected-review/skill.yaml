@@ -1,0 +1,7 @@
+name: well-architected-review
+title: Well Architected Review
+description: Runs a structured audit against the standard pillars — reliability, security,
+  cost, performance, operational excellence, sustainability — producing prioritized,
+  actionable findings, not a checklist tick. Use this wheneve
+category: Développement logiciel
+include_in_prompt: true

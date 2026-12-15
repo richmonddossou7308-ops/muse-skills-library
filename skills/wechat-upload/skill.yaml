@@ -1,0 +1,5 @@
+name: "wechat-upload"
+title: "Wechat Upload"
+description: "使用 social-auto-upload 的 sau CLI 登录微信公众平台、发布图文文章，支持摘要、作者、独立封面、创作来源声明与群发通知；发表最后一步的管理员扫码验证由账号管理员本人完成。"
+category: Réseaux sociaux
+include_in_prompt: true

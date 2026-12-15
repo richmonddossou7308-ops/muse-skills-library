@@ -1,0 +1,7 @@
+name: websocket-realtime
+title: WebSocket Realtime
+description: Real-time communication patterns with WebSocket, Socket.io, Server-Sent
+  Events, and scaling strategies. Use when working on this backend/API/database/language
+  area; do not use for unrelated frontend, DevOps, or testing-only tasks.
+category: Développement logiciel
+include_in_prompt: true

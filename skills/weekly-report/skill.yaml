@@ -1,0 +1,6 @@
+name: weekly-report
+title: Weekly Report
+description: Create consistent, well-structured weekly status reports that communicate
+  progress, blockers, and plans effectively.
+category: Développement logiciel
+include_in_prompt: true

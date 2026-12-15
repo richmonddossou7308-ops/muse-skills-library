@@ -1,0 +1,8 @@
+name: workflow
+title: Workflow
+description: 'Use when handed a gflow-cli GitHub issue number, a pull request number,
+  or a feature request to carry from start to finish — "work issue #N", "fix #N",
+  "take PR #N", "get PR #N merged", "add option X", "build X" — or when resuming such
+  a run, or unsure which /gflow: skill comes next.'
+category: Business et productivité
+include_in_prompt: true

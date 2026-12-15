@@ -1,0 +1,11 @@
+name: weekly-account-summary
+title: Weekly Account Summary
+description: Writes the internal Monday briefing for the people running Google Ads
+  and Meta accounts, from last week's daily exports compared with the week before
+  and the trailing 4 weeks, listing what broke, what improved and what to do this
+  week. Use when asked for a weekly summary, Monday briefing, team status, account
+  handoff, or what happened across accounts last week. Not for text a client will
+  read (use client-report-narratives), explaining one CPA change in depth (use cpa-diagnostics)
+  or a same-day alert (use anomaly-detection).
+category: Marketing et vente
+include_in_prompt: true

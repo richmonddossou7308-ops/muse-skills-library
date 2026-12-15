@@ -1,0 +1,5 @@
+name: wrangler
+title: Wrangler CLI
+description: Run or troubleshoot Wrangler CLI commands in projects with a wrangler configuration file, including local development, Previews, deployment, and resource management.
+category: Développement logiciel
+include_in_prompt: true

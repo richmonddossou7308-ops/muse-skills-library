@@ -1,0 +1,5 @@
+name: woocommerce-automation
+title: "WooCommerce Automation"
+description: "Automate WooCommerce e-commerce operations including orders, inventory, customers, and marketing"
+category: Marketing et vente
+include_in_prompt: true

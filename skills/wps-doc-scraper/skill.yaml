@@ -1,0 +1,7 @@
+name: wps-doc-scraper
+title: Wps Doc Scraper
+description: Faithfully archive public WPS/KDocs/金山文档 links, especially embedded ProcessOn
+  .pof mind maps and canvases, as raw source data, original SVG/PNG, and Markdown.
+  Use when a user gives a kdocs.cn or wps.processon.com link an
+category: Design et image
+include_in_prompt: true

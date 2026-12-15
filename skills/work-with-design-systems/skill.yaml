@@ -1,0 +1,9 @@
+name: work-with-design-systems
+title: Work With Design Systems
+description: Inspect, build or extend a design system inside Figma, optionally syncing tokens to code.
+  Inspect mode is a read-only audit with WCAG checks, component scoring, detached-instance detection and
+  handoff docs; build mode creates components with variable bindings and slot composition. Use for 'audit
+  my design system' or 'create design system components'. Not for assembling one screen from an existing
+  system.
+category: Design et image
+include_in_prompt: true

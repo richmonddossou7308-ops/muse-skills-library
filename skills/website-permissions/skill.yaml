@@ -1,0 +1,5 @@
+name: website-permissions
+title: Website Permissions
+description: Website permissions — fewer prompts, same guardrails
+category: Développement logiciel
+include_in_prompt: true

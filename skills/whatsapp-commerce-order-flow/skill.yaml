@@ -1,0 +1,5 @@
+name: whatsapp-commerce-order-flow
+title: WhatsApp Commerce Order Flow
+description: 'Use when a small Benin business takes orders through WhatsApp: wa.me click-to-chat links with prefilled structured order messages, catalog links, cart-to-message formatting, fallback when WhatsApp is absent, anti-spam boundaries. Not for WhatsApp Business API automation or bulk messaging.'
+category: Réseaux sociaux
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: workflow-automation
+title: Workflow Automation
+description: Covers automating multi-step operational workflows — event-driven triggers,
+  orchestrating steps across systems, making every step idempotent and safely retryable,
+  and keeping a human in the loop where judgment or blast r
+category: Business et productivité
+include_in_prompt: true

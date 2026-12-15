@@ -1,0 +1,8 @@
+name: wide-bandgap-semiconductor-engineer
+title: Wide Bandgap Semiconductor Engineer
+description: 'SiC, GaN and Ga2O3 power devices: material selection, device design, epitaxy/fabrication
+  overview, electrothermal characterisation, double-pulse switching evaluation, EV inverter/charger integration
+  and AEC-Q101 qualification. Use for SiC MOSFET/GaN HEMT selection or evaluation at 200 V-15 kV. Not
+  for standard silicon IGBT/MOSFET circuit design or RF GaAs/InP transistors.'
+category: Design et image
+include_in_prompt: true

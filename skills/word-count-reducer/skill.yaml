@@ -1,0 +1,8 @@
+name: word-count-reducer
+title: Word Count Reducer
+description: Reduce a piece of text to a specified word count or percentage reduction
+  while preserving all essential meaning, key facts, and the author's voice — cutting
+  filler, redundancy, and unnecessary qualifiers rather than removing substantive
+  content.
+category: Recherche et écriture
+include_in_prompt: true

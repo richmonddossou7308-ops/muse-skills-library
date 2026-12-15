@@ -1,0 +1,5 @@
+name: workshop-create
+title: Workshop Create
+description: 'name: workshop-create'
+category: Développement logiciel
+include_in_prompt: true

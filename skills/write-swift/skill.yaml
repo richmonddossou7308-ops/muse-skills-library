@@ -1,0 +1,7 @@
+name: write-swift
+title: Write Swift
+description: How to write modern Swift well — modeling with value types, Swift 6 data-race
+  safety and approachable concurrency (@concurrent, main-actor-by-default, actors,
+  task groups), protocols and generics (some vs any), API desig
+category: Développement logiciel
+include_in_prompt: true

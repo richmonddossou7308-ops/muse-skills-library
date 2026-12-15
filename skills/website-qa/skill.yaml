@@ -1,0 +1,6 @@
+name: website-qa
+title: Website Qa
+description: The gate every page passes before launch, and the check re-run after
+  any edit.
+category: Développement logiciel
+include_in_prompt: true

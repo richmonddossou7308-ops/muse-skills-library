@@ -1,0 +1,6 @@
+name: windows-server
+title: Windows Server
+description: Administer Windows Server systems. Manage IIS, Active Directory, and
+  PowerShell automation. Use when administering Windows infrastructure.
+category: Développement logiciel
+include_in_prompt: true

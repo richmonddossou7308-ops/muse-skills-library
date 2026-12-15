@@ -1,0 +1,5 @@
+name: win-loss-review
+title: Win Loss Review
+description: Analyze recently closed opportunities to find patterns in what wins and what loses - stage of loss, common objections from transcripts, deal characteristics.
+category: Business et productivité
+include_in_prompt: true

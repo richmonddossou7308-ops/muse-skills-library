@@ -1,0 +1,7 @@
+name: whisperx-diarized-captions
+title: WhisperX Diarized Captions
+description: 'Use when multi-speaker vertical video needs word captions with speaker labels: WhisperX
+  wav2vec2 forced alignment + pyannote diarization for 9:16. Not for single-speaker VO; diarization needs
+  free Hugging Face token + model terms.'
+category: Vidéo et cinéma
+include_in_prompt: true

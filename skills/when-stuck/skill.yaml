@@ -1,0 +1,5 @@
+name: when-stuck
+title: When Stuck
+description: Dispatch to the right problem-solving technique based on how you're stuck
+category: Développement logiciel
+include_in_prompt: true

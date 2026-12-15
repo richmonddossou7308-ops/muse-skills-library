@@ -1,0 +1,7 @@
+name: wiki-init
+title: Wiki Init
+description: Bootstrap a fresh LLM Wiki vault with the three-layer structure, schema
+  files, and starter templates. Usage /wiki-init <path> --topic "<topic>" [--tool
+  all|claude-code|codex|cursor|antigravity]
+category: IA et agents
+include_in_prompt: true

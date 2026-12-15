@@ -1,0 +1,10 @@
+name: wiki-retrieve
+title: wiki-retrieve
+description: Build, benchmark, diagnose, and query a vault-local contextual BM25 retrieval
+  index with optional multilingual Nomic cosine reranking; use for retrieve index
+  setup, hybrid retrieval, BM25, rerank, contextual prefixing, retrieval benchmarks,
+  or chunk-search diagnostics. Route general vault Q&A to wiki-query and Obsidian
+  CLI transport checks to wiki-cli. Derived caches stay under .vault-meta, remote
+  egress requires explicit consent, and unavailable reranking falls back deterministically.
+category: Développement logiciel
+include_in_prompt: true

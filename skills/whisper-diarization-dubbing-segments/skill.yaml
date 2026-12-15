@@ -1,0 +1,5 @@
+name: whisper-diarization-dubbing-segments
+title: "Whisper + diarisation : segments de doublage par locuteur"
+description: "Use when preparing speaker-labelled dubbing segments with WhisperX and pyannote. Not for same-language karaoke captions or identifying people biometrically."
+category: Vidéo et cinéma
+include_in_prompt: true

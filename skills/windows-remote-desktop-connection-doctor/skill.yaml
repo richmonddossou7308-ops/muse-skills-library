@@ -1,0 +1,7 @@
+name: windows-remote-desktop-connection-doctor
+title: Windows Remote Desktop Connection Doctor
+description: 'Diagnoses Windows App (Remote Desktop / AVD / W365 / direct PC) connection
+  problems on macOS: transport selection (UDP Shortpath vs WebSocket), VPN/proxy interference,
+  and stuck "Configuring remote PC..." dialogs. Use wh'
+category: Développement logiciel
+include_in_prompt: true

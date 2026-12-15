@@ -1,0 +1,9 @@
+name: weekly-ops-report
+title: Weekly Ops Report
+description: Turn raw operational data into a weekly management report that answers
+  exactly three questions - what changed, where is it concentrated, what needs a decision.
+  Use when the user mentions weekly report, haftalık rapor, yönetim raporu, ops review,
+  KPI summary, or asks to summarize operational data for managers. Differentiator
+  - contract-first reporting with plain-language findings and driver decompo
+category: Business et productivité
+include_in_prompt: true

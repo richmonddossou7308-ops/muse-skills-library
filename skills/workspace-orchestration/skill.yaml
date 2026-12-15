@@ -1,0 +1,7 @@
+name: workspace-orchestration
+title: Workspace Orchestration
+description: Use when working in a persistent-slot workspace that uses docko. Covers
+  slot claims, delegated teammate inheritance, and the rule that code edits inside
+  slots/ require an active claim.
+category: Développement logiciel
+include_in_prompt: true

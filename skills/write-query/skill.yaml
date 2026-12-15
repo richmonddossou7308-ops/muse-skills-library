@@ -1,0 +1,5 @@
+name: write-query
+title: Write Query
+description: Write optimized SQL for your dialect with best practices.
+category: Développement logiciel
+include_in_prompt: true

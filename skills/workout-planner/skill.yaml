@@ -1,0 +1,11 @@
+name: workout-planner
+title: Workout Planner
+description: Builds safe, progressive, personalized workout programs around a person's goal, experience
+  level, available equipment, schedule, and constraints — with weekly splits, exercise selection, sets/reps,
+  progression rules, and deload guidance. Use this skill when a user asks to "make me a workout plan",
+  "build a training program", "gym routine for X days a week", "help me build muscle / lose fat / get
+  stronger", "home workout with no equipment", or wants a push/pull/legs, upper/lower, or full-body split.
+  Use when designing a progressive workout program by goal, equipment and days per week. Not for medical
+  advice, rehab, or macro/nutrition…
+category: Éducation et formation
+include_in_prompt: true

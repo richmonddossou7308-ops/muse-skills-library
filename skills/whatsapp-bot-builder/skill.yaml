@@ -1,0 +1,5 @@
+name: whatsapp-bot-builder
+title: WhatsApp Bot Builder (Cloud API)
+description: 'Builds WhatsApp bots and integrations using the WhatsApp Business API (Cloud API). Use when the user wants to create a WhatsApp bot, send template messages, handle incoming messages, build interactive lists and buttons, process media, or automate customer communication via WhatsApp. Trigger words: whatsapp bot, whatsapp business api, whatsapp integration, whatsapp cloud api, whatsapp template, whatsapp webhook, whatsapp automation, whatsapp chatbot, meta business, whatsapp flows. Not for unofficial WhatsApp…'
+category: Réseaux sociaux
+include_in_prompt: true
