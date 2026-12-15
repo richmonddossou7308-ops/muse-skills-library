@@ -1,0 +1,5 @@
+name: classement-candidats-video-cpu-lot-d
+title: "Classement candidats vidéo CPU lot D : tableau de décision"
+description: "Use when ranking CPU video candidates (AnimateDiff-Lightning, Wan2.1-1.3B GGUF, LTX 2B distilled GGUF, FramePack, Pyramid Flow, Allegro, Open-Sora, RIFE, LivePortrait) for a 4-core 7.8GB no-GPU machine by function, pack size, license and sourced time. Not for installing weights or hosted pricing alone."
+category: Vidéo et cinéma
+include_in_prompt: true

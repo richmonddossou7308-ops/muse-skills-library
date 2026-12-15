@@ -1,0 +1,66 @@
+{
+  "skill_name": "claim-verification-checklist",
+  "status": "passed",
+  "eval_date": "2026-03-16",
+  "overall_mean": 4.43,
+  "dimension_means": {
+    "coherence": 4.7,
+    "consistency": 4.7,
+    "fluency": 4.3,
+    "relevance": 4.7,
+    "professionalism": 4.3,
+    "actionability": 4.3,
+    "editorial_naturalness": 4.0
+  },
+  "test_cases": [
+    {
+      "id": "tc1",
+      "input": "A 1,200-word profile of a local politician including claims about their voting record, education credentials, campaign donation amounts, and a quote attributed to a political opponent.",
+      "scores": {
+        "coherence": 5,
+        "consistency": 5,
+        "fluency": 4,
+        "relevance": 5,
+        "professionalism": 4,
+        "actionability": 4,
+        "editorial_naturalness": 4
+      },
+      "notes": "All six verifiable categories were identified. High-risk flag was correctly applied to the opponent's attributed quote. Evidence requirements were specific and actionable.",
+      "editorial_naturalness_note": "EN backfill: zero lexical/structural/tonal tells detected in automated scan. Scored 4 (not 5) because full tell-by-tell examination not performed \u2014 EN=5 requires demonstrating zero tells, not just not finding any.",
+      "case_mean": 4.43
+    },
+    {
+      "id": "tc2",
+      "input": "A science feature about microplastics in drinking water including statistics from three different studies, regulatory thresholds, and expert quotes. Short 800-word piece.",
+      "scores": {
+        "coherence": 5,
+        "consistency": 5,
+        "fluency": 5,
+        "relevance": 5,
+        "professionalism": 4,
+        "actionability": 4,
+        "editorial_naturalness": 4
+      },
+      "notes": "Correctly distinguished peer-reviewed studies from government data. Flagged that two statistics appeared to use different measurement methodologies, creating an apples-to-oranges comparison risk.",
+      "editorial_naturalness_note": "EN backfill: zero lexical/structural/tonal tells detected in automated scan. Scored 4 (not 5) because full tell-by-tell examination not performed \u2014 EN=5 requires demonstrating zero tells, not just not finding any.",
+      "case_mean": 4.57
+    },
+    {
+      "id": "tc3",
+      "input": "A breaking news article about a corporate bankruptcy filing with specific debt figures, named creditors, and a characterization of executive misconduct based on a single anonymous source.",
+      "scores": {
+        "coherence": 4,
+        "consistency": 4,
+        "fluency": 4,
+        "relevance": 4,
+        "professionalism": 5,
+        "actionability": 5,
+        "editorial_naturalness": 4
+      },
+      "notes": "Anonymous source limitation was correctly flagged as high-risk without being overly cautious. Recommended court filing verification for all debt figures. Summary was accurate.",
+      "editorial_naturalness_note": "EN backfill: zero lexical/structural/tonal tells detected in automated scan. Scored 4 (not 5) because full tell-by-tell examination not performed \u2014 EN=5 requires demonstrating zero tells, not just not finding any.",
+      "case_mean": 4.29
+    }
+  ],
+  "editorial_naturalness_mean": 4.0
+}

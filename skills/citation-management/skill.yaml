@@ -1,0 +1,7 @@
+name: citation-management
+title: Citation Management
+description: Comprehensive citation management for academic research. Search OpenAlex,
+  PubMed, and Google Scholar for papers, extract accurate metadata, validate citations,
+  and generate properly formatted BibTeX entries. This skill s
+category: Business et productivité
+include_in_prompt: true

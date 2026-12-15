@@ -1,0 +1,5 @@
+name: citation-source-gap-finder
+title: Citation Source Gap Finder
+description: Finds the third-party pages that ChatGPT, Perplexity, Gemini, Claude
+category: Recherche et écriture
+include_in_prompt: true

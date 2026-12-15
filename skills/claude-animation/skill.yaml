@@ -1,0 +1,7 @@
+name: claude-animation
+title: Claude Animation
+description: Make short hand-drawn 2D animations entirely in JavaScript — storybook
+  / textured-editorial illustration (paper grain, hatching, blue construction guides,
+  glossy insect characters, nest cross-sections) and brush-ink...
+category: Motion design et animation
+include_in_prompt: true

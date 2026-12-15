@@ -1,0 +1,7 @@
+name: citable
+title: Citable Cameron Russell
+description: Citable builds an interactive cite-checking table for US court filings
+  (briefs, memoranda, petitions, declarations, etc.). Every citation links to its
+  pinpoint location in the record exhibit, the case (CourtListener), th
+category: Recherche et écriture
+include_in_prompt: true

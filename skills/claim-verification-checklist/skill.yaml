@@ -1,0 +1,7 @@
+name: claim-verification-checklist
+title: Claim Verification Checklist
+description: Generates a point-by-point checklist of every verifiable claim in a draft
+  article, categorized by claim type and accompanied by the specific evidence needed
+  to confirm each one.
+category: Recherche et écriture
+include_in_prompt: true

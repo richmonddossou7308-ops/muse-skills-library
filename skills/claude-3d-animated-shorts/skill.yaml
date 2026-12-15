@@ -1,0 +1,6 @@
+name: claude-3d-animated-shorts
+title: Claude 3D Animated Shorts
+description: Make vertical (9:16) animated story Shorts with real 3D cartoon characters
+  in three.js, in the style of the RicksClips YouTube channel.
+category: Motion design et animation
+include_in_prompt: true

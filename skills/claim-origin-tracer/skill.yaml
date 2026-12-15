@@ -1,0 +1,8 @@
+name: claim-origin-tracer
+title: Claim Origin Tracer
+description: Produces a structured research plan for tracing a widely circulated claim
+  back to its original source — mapping the citation chain, identifying where distortion
+  may have occurred, and listing the databases and techniques needed to find the primary
+  source and assess its reliability.
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: claim-fact-checker
+title: Claim Fact Checker
+description: Produces a structured verification brief for a specific claim — listing
+  the key questions to investigate, the source types to consult, the red flags to
+  watch for, and a framework for reaching a defensible editorial judgment.
+category: Développement logiciel
+include_in_prompt: true
