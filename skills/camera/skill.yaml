@@ -1,0 +1,7 @@
+name: camera
+title: Camera
+description: Camera movement and cinematography animations including pan, tilt, dolly, zoom, shake, orbit,
+  parallax, and tracking shots. Use when creating cinematic sequences, 3D scene navigation, virtual camera
+  effects, or depth-based motion.
+category: Motion design et animation
+include_in_prompt: true

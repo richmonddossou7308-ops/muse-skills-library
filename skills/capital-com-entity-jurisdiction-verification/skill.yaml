@@ -1,0 +1,5 @@
+name: capital-com-entity-jurisdiction-verification
+title: "Vérification entité et juridiction Capital.com"
+description: "Vérifie quelle entité Capital.com tient le compte, quel régulateur s'applique, levier retail, protection solde négatif et disponibilité pays, sans supposer depuis le Bénin. Use when checking which Capital.com entity/regulator applies, whether Benin residents are served and under what protections, or before relying on leverage/negative-balance claims."
+category: Marketing et vente
+include_in_prompt: true

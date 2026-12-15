@@ -1,0 +1,5 @@
+name: capacitor-in-app-purchases
+title: Capacitor In App Purchases
+description: Guides the agent through setting up in-app purchases in Capacitor apps. Covers App Store Connect and Google Play Console product configuration, plugin selection (Capawesome Purchases, a Premium SDK of Capawesome Cloud, vs. RevenueCat), plugin installation and platform setup, purchase flows for subscriptions, consumables and non-consumables, finishing and consuming transactions, pending purchases, subscription upgrades and downgrades, purchase error codes, server-side validation, restore purchases, and testing…
+category: IA et agents
+include_in_prompt: true

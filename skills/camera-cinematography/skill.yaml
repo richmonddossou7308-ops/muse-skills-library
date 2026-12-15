@@ -1,0 +1,5 @@
+name: camera-cinematography
+title: "Camera Cinematography (Blender)"
+description: "Cinematic camera work in Blender: framing, lens/focal-length choice, depth of field, composition, camera animation (dolly, orbit, tracking) and shot language beyond basic rendering, via MCP. Use when setting up cinematic sequences or shot layouts in Blender. Requires Blender (MCP environment). Not for AI video prompt writing (use camera-movements)."
+category: Motion design et animation
+include_in_prompt: true

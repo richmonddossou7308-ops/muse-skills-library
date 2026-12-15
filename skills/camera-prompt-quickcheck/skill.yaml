@@ -1,0 +1,7 @@
+name: camera-prompt-quickcheck
+title: Camera Prompt Quickcheck
+description: Instant pre-flight diagnostic linter for AI video prompts (Runway, Kling,
+  Sora, Veo, Seedance). Detects missing camera mechanisms, dolly-vs-zoom confusion,
+  dual-motion conflicts, vague fluff, and missing end-settle state
+category: Motion design et animation
+include_in_prompt: true

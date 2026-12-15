@@ -1,0 +1,5 @@
+name: capcut-draft
+title: "Capcut Draft"
+description: "Build a CapCut project (draft) programmatically - tracks, clips, transitions, animations, filters, masks, video and audio effects, keyframes, styled text and imported SRT subtitles. Use when the person wants the edit inside CapCut instead of a finished mp4, or wants to tweak an assembled video by hand."
+category: Vidéo et cinéma
+include_in_prompt: true

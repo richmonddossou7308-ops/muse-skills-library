@@ -1,0 +1,5 @@
+name: capacitor-plugins
+title: Capacitor Plugins
+description: 'Guides the agent through installing, configuring, and using Capacitor plugins from six sources: official Capacitor plugins, Capawesome plugins, Capacitor Community plugins, Capacitor Firebase plugins, Capacitor MLKit plugins, and RevenueCat plugins. Covers the plugin version that fits the Capacitor version of the project (Capacitor 6, 7 and 8), installation, access to the Capawesome Premium SDKs (Capawesome Cloud plan, SDK selection, license key, private npm registry), platform-specific configuration (Android,…'
+category: IA et agents
+include_in_prompt: true

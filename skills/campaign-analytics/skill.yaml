@@ -1,0 +1,8 @@
+name: campaign-analytics
+title: Campaign Analytics
+description: 'Analyze campaign performance on the user''s numbers: ROAS, CPA, ROI,
+  multi-touch attribution and funnel drop-off. Use whenever the user asks which channel
+  or ad is working, where spend is wasted, why conversions dropped, or shares campaign
+  results to review.'
+category: Marketing et vente
+include_in_prompt: true

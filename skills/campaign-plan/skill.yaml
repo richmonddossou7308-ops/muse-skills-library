@@ -1,0 +1,5 @@
+name: campaign-plan
+title: Campaign Plan
+description: Generate a full campaign brief with objectives, audience, messaging, channel strategy, content calendar, and success metrics.
+category: Marketing et vente
+include_in_prompt: true

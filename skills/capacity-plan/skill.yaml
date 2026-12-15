@@ -1,0 +1,5 @@
+name: capacity-plan
+title: Capacity Plan
+description: Plan resource capacity — workload analysis and utilization forecasting.
+category: Données et analyse
+include_in_prompt: true

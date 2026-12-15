@@ -1,0 +1,7 @@
+name: ignacio-lerer-capability-admission-check
+title: Capability Admission Check Adrian Lerer
+description: Screens AI Skills, MCP servers, plugins, and agent tools before installation
+  or activation using provenance, static inspection, least privilege, version pinning,
+  and PASS/REVIEW/BLOCK decisions. Use when a user asks whet
+category: IA et agents
+include_in_prompt: true

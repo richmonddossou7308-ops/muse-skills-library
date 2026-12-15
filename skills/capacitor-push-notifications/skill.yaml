@@ -1,0 +1,5 @@
+name: capacitor-push-notifications
+title: Capacitor Push Notifications
+description: Guides the agent through setting up and using push notifications in Capacitor apps using Firebase Cloud Messaging via the @capacitor-firebase/messaging plugin. Covers Firebase project setup, plugin installation for Capacitor 6, 7 and 8, platform-specific configuration (Android, iOS with CocoaPods or Swift Package Manager, Web), APNs key setup, the Push Notifications and Background Modes capabilities, requesting permissions, retrieving FCM tokens, listening for notifications, topic subscriptions, notification…
+category: IA et agents
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: capital-com-margin-effective-leverage
+title: "Marge et levier effectif sur Capital.com"
+description: "Calcule marge requise, niveau de marge et levier effectif réel d'une ou deux positions Capital.com, et la distance jusqu'à l'appel de marge et à la clôture automatique. Use when checking margin level, effective leverage versus account equity, margin call distance, or whether leverage offered by the broker is actually being used."
+category: Divers
+include_in_prompt: true

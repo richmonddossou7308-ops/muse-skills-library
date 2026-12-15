@@ -1,0 +1,8 @@
+name: campaign-visual-coherence-qa
+title: Campagne — cohérence visuelle QA
+description: 'Use when checking that a whole campaign set (site hero, posters, banners, social, video
+  covers) is visually coherent: same tokens, logo variant rules, price/CTA consistency and a contact-sheet
+  review. Not for creating the individual assets, not for brand strategy, not for performance/analytics
+  of the campaign.'
+category: Marketing et vente
+include_in_prompt: true

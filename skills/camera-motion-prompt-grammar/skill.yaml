@@ -1,0 +1,5 @@
+name: camera-motion-prompt-grammar
+title: "Grammaire des mouvements de caméra en prompt vidéo"
+description: "Use when directing camera movement in AI video prompts: dolly, pan, tilt, orbit, tracking, handheld, speed and direction wording that hosted models obey. Not for real camera operation or for stabilizing existing footage."
+category: Motion design et animation
+include_in_prompt: true

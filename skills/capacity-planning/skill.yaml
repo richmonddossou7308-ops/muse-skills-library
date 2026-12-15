@@ -1,0 +1,7 @@
+name: capacity-planning
+title: Capacity Planning
+description: Ensures a system has enough headroom before it needs it, by forecasting
+  growth, modeling load against real saturation signals, and accounting for the lead
+  time it takes to actually add capacity. Use this whenever the use
+category: Business et productivité
+include_in_prompt: true

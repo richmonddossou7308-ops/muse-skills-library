@@ -1,0 +1,7 @@
+name: capacity-planner
+title: Capacity Planner
+description: 'Size an ops or support team and plan headcount: Erlang C queue models,
+  utilization risk, hiring order. Use whenever the user asks how many agents or staff
+  they need, if the team is overloaded, or who to hire first.'
+category: IA et agents
+include_in_prompt: true

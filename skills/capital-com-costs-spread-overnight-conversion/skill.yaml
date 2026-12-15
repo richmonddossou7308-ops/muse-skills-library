@@ -1,0 +1,5 @@
+name: capital-com-costs-spread-overnight-conversion
+title: "Coûts Capital.com : spread, overnight, conversion"
+description: "Estime le coût complet d'un trade CFD Capital.com : spread dynamique, financement overnight sur notionnel, conversion de devise 0,7% retail et prime de stop garanti éventuelle. Use when estimating total trading costs, overnight swap drag, currency conversion markup, or cost as a percentage of the 0.5% risk budget."
+category: Marketing et vente
+include_in_prompt: true

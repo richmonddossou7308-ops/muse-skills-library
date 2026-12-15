@@ -1,0 +1,5 @@
+name: camera-movements
+title: "Camera Movements"
+description: "Reference taxonomy of camera movement types (pan, tilt, dolly, truck, pedestal, zoom, crane, orbit, handheld) and how to phrase them in natural-language prompts for AI video generators, including which moves render cleanly. Use when writing or improving the camera direction in an image-to-video prompt or choosing a move for a shot's mood. Not for model API calls or generation settings."
+category: Vidéo et cinéma
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: capacitor-app-upgrades
+title: Capacitor App Upgrades
+description: Guides the agent through upgrading a Capacitor app project to a newer major version. Supports upgrades from Capacitor 4 through 8, including multi-version jumps. Also covers the Capacitor 8.5 update that moves an iOS app to the UIScene lifecycle, which Xcode 27 requires. Performs all upgrade steps by hand and does not use the `npx cap migrate` command. Do not use for plugin library upgrade or non-Capacitor mobile frameworks. Use when working specifically on capacitor app upgrades.
+category: IA et agents
+include_in_prompt: true

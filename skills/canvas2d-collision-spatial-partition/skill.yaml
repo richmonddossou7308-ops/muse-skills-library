@@ -1,0 +1,5 @@
+name: canvas2d-collision-spatial-partition
+title: "Canvas 2D — collisions et partition spatiale"
+description: "Use when implementing AABB/circle collision, broad-phase spatial hashing or quadtree, and swept tests against tunneling in a 2D web game. Not for full rigid-body physics engines."
+category: Design et image
+include_in_prompt: true

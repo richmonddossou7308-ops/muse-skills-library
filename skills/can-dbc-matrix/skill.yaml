@@ -1,0 +1,7 @@
+name: can-dbc-matrix
+title: CAN DBC Matrix Analysis
+description: Convert CAN .dbc files to canmatrix JSON and analyse messages, signals, ECUs, arbitration
+  IDs and frame decoding from that JSON only. Use when a .dbc/CANdb/CAN matrix, candump or vehicle bus
+  database is mentioned. Not for live bus capture hardware setup or modifying vehicle safety messages.
+category: Développement logiciel
+include_in_prompt: true

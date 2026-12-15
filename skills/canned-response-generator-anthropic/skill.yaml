@@ -1,0 +1,7 @@
+name: canned-responses-anthropic
+title: Canned Response Generator Anthropic
+description: Generate templated responses for common legal inquiries and identify
+  when situations require individualized attention. Use when responding to routine
+  legal questions — data subject requests, vendor inquiries, NDA request
+category: Business et productivité
+include_in_prompt: true

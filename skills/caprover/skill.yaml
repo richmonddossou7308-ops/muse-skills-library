@@ -1,0 +1,9 @@
+name: caprover
+title: Caprover
+description: Expert guidance for CapRover, the open-source self-hosted PaaS that turns any Linux server
+  into a Heroku-like platform with automatic HTTPS, one-click apps and Docker deployment. Use when the
+  user wants to self-host apps on their own VPS with CapRover, deploy via captain-definition, or configure
+  domains/SSL. Not for managed cloud PaaS (use render-deploy, use-railway) or git-push-only single-server
+  setups (use dokku). Free software; you pay only for your server.
+category: Développement logiciel
+include_in_prompt: true

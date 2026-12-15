@@ -1,0 +1,5 @@
+name: capital-com-account-readonly-audit
+title: "Audit lecture seule d'un compte Capital.com"
+description: "Audit en lecture seule d'un compte Capital.com réel : positions ouvertes, exposition, marge, frais, historique, sans aucune action sur le compte. Use when reviewing an existing Capital.com account, checking open positions and exposure, or preparing a risk report before any new trade discussion."
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: capital-apprentissage-demo-trading
+title: "Capital d'apprentissage et passage démo vers réel"
+description: "Dimensionne un capital d'apprentissage trading et un parcours compte démo puis micro-réel : argent perdable, critères de passage mesurables, journal, durée, taille minimale du courtier. Use when the user demande combien déposer, quand passer en réel ou veut augmenter son capital. Not for emprunter, déposer l'argent essentiel ou promettre une rentabilité."
+category: Divers
+include_in_prompt: true

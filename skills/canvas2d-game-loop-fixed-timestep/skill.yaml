@@ -1,0 +1,5 @@
+name: canvas2d-game-loop-fixed-timestep
+title: "Canvas 2D — boucle de jeu à pas fixe"
+description: "Use when writing a vanilla Canvas 2D game loop with fixed-timestep update, interpolation, delta clamping and pause on visibility change. Not for Phaser/PixiJS scenes or WebGL rendering."
+category: Design et image
+include_in_prompt: true

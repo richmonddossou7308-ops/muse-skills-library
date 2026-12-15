@@ -1,0 +1,7 @@
+name: campaign-architect
+title: Campaign Architect
+description: 'Plans the structure of a paid-ads account — campaign types, ad-group/asset-group
+  layout, targeting, match types, and negative/exclusion hygiene — and scores the
+  ROAS A (Audience) dimension plus structure. It designs the '
+category: Marketing et vente
+include_in_prompt: true

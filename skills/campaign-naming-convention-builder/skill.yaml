@@ -1,0 +1,9 @@
+name: campaign-naming-convention-builder
+title: Campaign Naming Convention Builder
+description: Builds a filterable naming convention for campaigns, ad groups or ad
+  sets and ads across Google Ads and Meta from a name export, then maps every live
+  name to the new format. Use when asked to fix messy campaign names, set naming rules
+  for a team, or make names work in cross-platform reports. Not for UTM parameters
+  (use utm-tracking-generator) or campaign structure and consolidation (use account-structure-review).
+category: Marketing et vente
+include_in_prompt: true

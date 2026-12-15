@@ -1,0 +1,7 @@
+name: call-sheet-writer
+title: Call Sheet Writer
+description: Drafts a complete production call sheet for a documentary shoot day,
+  with crew calls, talent schedules, location details, parking, weather notes, and
+  emergency contacts — formatted for immediate distribution.
+category: Recherche et écriture
+include_in_prompt: true
