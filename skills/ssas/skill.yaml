@@ -1,0 +1,7 @@
+name: ssas
+title: SSAS Semantic Models
+description: 'SQL Server Analysis Services tabular and multidimensional models: VertiPaq, DAX/MDX, partitions, processing,
+  calculation groups and RLS. Use when designing or tuning an SSAS/Azure Analysis Services semantic model or cube. Not for
+  report layout (use ssrs or power-bi).'
+category: Développement logiciel
+include_in_prompt: true

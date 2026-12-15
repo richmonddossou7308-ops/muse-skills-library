@@ -1,0 +1,10 @@
+name: source-snapshot
+title: Source Snapshot
+description: Fetch an external page, doc or API/registry result once and keep it in
+  the repo as a pinned, provenance-stamped snapshot that agents re-read instead of
+  fetching live, so facts an agent relies on (docs, API behaviour, registry data,
+  prices, schemas) stay reproducible offline. Also for deciding snapshot versus live
+  fetch, and which extractor to use. A one-off conversion to Markdown with nothing
+  kept is markdown-converter.
+category: IA et agents
+include_in_prompt: true

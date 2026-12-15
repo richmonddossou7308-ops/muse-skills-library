@@ -1,0 +1,5 @@
+name: stableavatar-infinite-length
+title: "StableAvatar — longue durée 1.3B MIT"
+description: "Use when consented image+audio needs infinite-length identity talking head modest resolution low-VRAM offload. Not for native720p, mux included, CPU-only, or real people without documented consent."
+category: Design et image
+include_in_prompt: true

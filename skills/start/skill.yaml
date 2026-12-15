@@ -1,0 +1,5 @@
+name: start
+title: Start
+description: Initialize the productivity system and open the dashboard.
+category: Business et productivité
+include_in_prompt: true

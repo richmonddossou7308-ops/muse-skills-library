@@ -1,0 +1,10 @@
+name: sponsorship-pipeline
+title: sponsorship-pipeline
+description: Turn a creator's audience into brand-deal revenue — a media kit (audience
+  stats, engagement benchmarks, rate card with niche CPM/RPM benchmarks computed by
+  rate-card.mjs), personalized outreach + negotiation scripts (FTC disclosure built
+  in), a deal tracking sheet with follow-up cadence, and an audit harness (audit-sponsor.mjs
+  → a fresh sponsor-auditor subagent scores deal-worthiness /50 and signs PASS / FIX
+  NEEDED before anything is sent).
+category: Marketing et vente
+include_in_prompt: true

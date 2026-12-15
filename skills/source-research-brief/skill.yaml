@@ -1,0 +1,7 @@
+name: source-research-brief
+title: Source Research Brief
+description: Produces a structured pre-interview research brief on a potential source,
+  covering their professional background, public positions, known biases, potential
+  conflicts of interest, and suggested lines of questioning.
+category: Recherche et écriture
+include_in_prompt: true

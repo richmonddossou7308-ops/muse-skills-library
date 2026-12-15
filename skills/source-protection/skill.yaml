@@ -1,0 +1,8 @@
+name: source-protection
+title: Source Protection
+description: Produces a structured source-protection assessment for a specific source
+  in a specific story, covering risk level, communication security guidance, legal
+  protections available, editorial handling recommendations, and a pre-publication
+  checklist.
+category: Développement logiciel
+include_in_prompt: true

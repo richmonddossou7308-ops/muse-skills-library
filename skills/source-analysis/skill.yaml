@@ -1,0 +1,9 @@
+name: source-analysis
+title: Source Analysis
+description: Primary and secondary source analysis for historical reasoning. Covers source classification,
+  sourcing (author/context/purpose), corroboration across multiple sources, contextualization within time
+  and place, and bias detection. Use when evaluating historical evidence, assessing source reliability,
+  or constructing evidence-based historical arguments. Not for genealogy records alone (use genealogy-research-recipes)
+  or unsourced historical claims; assess provenance, corroboration and bias.
+category: Recherche et écriture
+include_in_prompt: true

@@ -1,0 +1,8 @@
+name: source-audit
+title: Source Audit
+description: 'Use before publishing a draft that cites links: verify that each claim
+  is actually supported by the source it points to, link by link. Triggers include
+  审稿、核查信源、发布前检查、fact-check、这篇能不能发、里面说的对不对, or any review of an article, tool roundup,
+  comparison, or review post with citations. Produces per-claim ve'
+category: Recherche et écriture
+include_in_prompt: true

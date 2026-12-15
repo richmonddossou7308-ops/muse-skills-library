@@ -1,0 +1,6 @@
+name: stable-diffusion
+title: Stable Diffusion
+description: State-of-the-art text-to-image generation with Stable Diffusion models via HuggingFace Diffusers. Use when generating images from text prompts, performing image-to-image translation, inpainting,
+  or building custom diffusion pipelines.
+category: Design et image
+include_in_prompt: true

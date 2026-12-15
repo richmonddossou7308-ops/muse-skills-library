@@ -1,0 +1,5 @@
+name: source-management
+title: Source Management
+description: Manages connected MCP sources for enterprise search.
+category: Business et productivité
+include_in_prompt: true

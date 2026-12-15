@@ -1,0 +1,13 @@
+name: spec-ready
+title: Spec Ready
+description: 'Check that a plan is ready to spec before anyone writes one, then write
+  the PRD (why) and the spec (how). A script reads the person''s own turns from the
+  session transcript and has an independent verifier confirm each required item (goal,
+  who it is for, non-goals, anti-goal, success check, verification strategy, boundaries
+  touched); anything missing comes back as one round of questions, least-certain first.
+  Use after an interview or brainstorm and before an implementation plan: "is this
+  ready to spec", "write the PRD", "turn this into a spec", "are we done planning".
+  Not an interviewer from scratch (frontier-rounds, brainstorming) and not the implementation
+  plan (writing-plans).'
+category: Business et productivité
+include_in_prompt: true

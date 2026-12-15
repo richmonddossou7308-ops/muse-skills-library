@@ -1,0 +1,6 @@
+name: spring-boot-3
+title: spring-boot-3
+description: 'Spring Boot 3 patterns for configuration, DI, and web services. Trigger:
+  When building or refactoring Spring Boot 3 applications.'
+category: Développement logiciel
+include_in_prompt: true

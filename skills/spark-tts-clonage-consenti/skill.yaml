@@ -1,0 +1,5 @@
+name: spark-tts-clonage-consenti
+title: "Spark-TTS — clonage consenti"
+description: "Use when testing Spark-TTS zero-shot cloning or voice creation in Chinese/English. Not for commercial use of released weights, not for French, nor unconsented voices. Clonage uniquement de la voix propre de l'utilisateur ou avec consentement documenté de la personne — jamais d'usurpation ni de deepfake vocal de tiers."
+category: Musique et audio
+include_in_prompt: true

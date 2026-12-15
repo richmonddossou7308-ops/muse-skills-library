@@ -1,0 +1,7 @@
+name: sql-database-assistant
+title: Sql Database Assistant
+description: 'Write, fix and speed up SQL: slow queries, EXPLAIN plans, indexes, ORM
+  migrations (Prisma, Drizzle, SQLAlchemy). Load whenever a query is slow or wrong,
+  the user needs SQL written, or an ORM migration.'
+category: Développement logiciel
+include_in_prompt: true

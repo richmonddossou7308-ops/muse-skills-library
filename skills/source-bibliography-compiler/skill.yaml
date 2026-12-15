@@ -1,0 +1,7 @@
+name: source-bibliography-compiler
+title: Source Bibliography Compiler
+description: Compiles a formatted source list or bibliography from raw research notes,
+  organising and standardising entries for publication, editorial records, or compliance
+  documentation.
+category: Développement logiciel
+include_in_prompt: true

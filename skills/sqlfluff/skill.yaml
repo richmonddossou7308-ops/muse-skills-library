@@ -1,0 +1,7 @@
+name: sqlfluff
+title: SQLFluff
+description: 'SQLFluff SQL linter/formatter: .sqlfluff config, dialects (BigQuery/Snowflake/DuckDB/ClickHouse/Trino),
+  Jinja/dbt templating, fix, pre-commit and CI. Use when linting or formatting SQL or adding SQL style
+  gates to CI. Not for query performance tuning (use sql-optimization).'
+category: Développement logiciel
+include_in_prompt: true

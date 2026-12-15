@@ -1,0 +1,7 @@
+name: sre-incident-response
+title: Sre Incident Response
+description: Runs a live incident from first alert to resolution — assigning clear
+  roles, mitigating before diagnosing, setting severity, and communicating in a structured
+  cadence so a system under stress does not also become a commu
+category: Développement logiciel
+include_in_prompt: true

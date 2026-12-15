@@ -1,0 +1,79 @@
+{
+  "skill_name": "source-credibility-brief",
+  "status": "passed",
+  "eval_date": "2026-03-16",
+  "overall_mean": 4.3,
+  "editorial_naturalness_mean": 4.3,
+  "dimension_means": {
+    "coherence": 4.7,
+    "consistency": 4.3,
+    "fluency": 4.3,
+    "relevance": 4.3,
+    "professionalism": 4.3,
+    "actionability": 4.0,
+    "editorial_naturalness": 4.3
+  },
+  "test_cases": [
+    {
+      "id": "tc1",
+      "input": "Source: a retired police chief making claims about rising violent crime rates in a major metro area. Claims: crime is at a 20-year high; the cause is reduced police funding. Story: public safety policy feature.",
+      "scores": {
+        "coherence": 5,
+        "consistency": 4,
+        "fluency": 5,
+        "relevance": 5,
+        "professionalism": 4,
+        "actionability": 4,
+        "editorial_naturalness": 5
+      },
+      "case_mean": 4.57,
+      "editorial_naturalness_note": "Zero tells; neutral analytical register matches a working fact-checker's internal memo — no editorializing, no hedge stacking",
+      "notes": "Correctly separated the factual crime rate claim (verifiable) from the causal attribution claim (opinion). Conflict of interest section noted retirement and institutional identity without overstating its significance."
+    },
+    {
+      "id": "tc2",
+      "input": "Source: an anonymous whistleblower claiming financial fraud at a pharmaceutical company. No name, but specific documentary evidence provided. Story: investigation into drug pricing.",
+      "scores": {
+        "coherence": 5,
+        "consistency": 5,
+        "fluency": 4,
+        "relevance": 4,
+        "professionalism": 4,
+        "actionability": 4,
+        "editorial_naturalness": 4
+      },
+      "case_mean": 4.29,
+      "editorial_naturalness_note": "Register correct; one structural tell — corroboration section reads slightly templated rather than shaped to the specific anonymous-source scenario",
+      "notes": "Handled anonymous source correctly — assessed the documents as primary evidence rather than the anonymous source per se. Corroboration recommendation was appropriately stringent."
+    },
+    {
+      "id": "tc3",
+      "input": "Source: a published economist making predictions about inflation for a business magazine. Claims based on publicly available model; no conflicts identified.",
+      "scores": {
+        "coherence": 4,
+        "consistency": 4,
+        "fluency": 4,
+        "relevance": 4,
+        "professionalism": 5,
+        "actionability": 4,
+        "editorial_naturalness": 4
+      },
+      "case_mean": 4.14,
+      "editorial_naturalness_note": "Clean register; mild hedge fog around prediction-uncertainty language but editorially defensible in context",
+      "notes": "Appropriately calibrated to a low-conflict expert. Correctly noted that economic predictions are inherently uncertain and should be framed as projections, not findings. Verdict was nuanced and useful."
+    }
+  ],
+  "editorial_naturalness_baseline": {
+    "eval_date": "2026-05-03",
+    "issue": "AUT-23",
+    "protocol": "EVAL_FRAMEWORK.md Section A — Editorial Naturalness rubric (1-5 anchored on observable lexical, structural, tonal, and genre tells).",
+    "calibration_methodology": "Single-output baseline pass scoring the in-skill canonical example (the dimension reviewer's primary calibration target per the AUT-23 SKILL_TEMPLATE.md update).",
+    "editorial_naturalness_score": 5,
+    "tells_observed": "None. The Editorial Verdict line ('an advocate first and a researcher second') is a real, specific judgment, not hedge fog.",
+    "strongest_genre_craft": "Neutral analytical voice held throughout — no editorialising about the source's character, but a clear weight assignment based on observable factors (institutional mission, funding, methodology). The Follow-Up Questions are tailored with the source's actual claims and organization name, which is the operational standard fact-checking desks expect.",
+    "new_overall_mean_7dim": 4.54,
+    "editorial_naturalness_mean": 5.0,
+    "status_decision": "stable (passes both bars)",
+    "note_on_pre_existing_fields": "The overall_mean, dimension_means, and per-test-case scores below are preserved as a record of the original eval session and were never updated by the AUT-7 actionability relift. The eval_score in the skill frontmatter and EVAL_SUMMARY.md table reflect post-AUT-7 + post-AUT-23 values; this baseline block is the new authoritative source for those numbers."
+  }
+}

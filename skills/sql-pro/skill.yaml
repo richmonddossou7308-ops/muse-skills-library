@@ -1,0 +1,7 @@
+name: sql-pro
+title: Sql Pro
+description: Master modern SQL with cloud-native databases, OLTP/OLAP optimization,
+  and advanced query techniques. Expert in performance tuning, data modeling, and
+  hybrid analytical systems.
+category: Développement logiciel
+include_in_prompt: true

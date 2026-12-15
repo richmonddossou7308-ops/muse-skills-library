@@ -1,0 +1,7 @@
+name: springboot-verification
+title: Springboot Verification
+description: Run the full Spring Boot verification loop — Maven or Gradle build, SpotBugs,
+  PMD, and Checkstyle static analysis, unit and Testcontainers integration tests with
+  JaCoCo coverage, OWASP dependency and secret scans, and di
+category: Développement logiciel
+include_in_prompt: true

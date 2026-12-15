@@ -1,0 +1,7 @@
+name: speak-summary
+title: Speak Summary
+description: 'description: ''Convert text, markdown, or a summary produced by another
+  skill into a listenable MP3 using local CPU-only neural text-to-speech. Rewrites
+  written prose for the ear before synthesising. Use when the user ask'
+category: Musique et audio
+include_in_prompt: true

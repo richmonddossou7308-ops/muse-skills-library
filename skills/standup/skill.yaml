@@ -1,0 +1,5 @@
+name: standup
+title: Standup
+description: Generate a standup update from recent activity.
+category: Business et productivité
+include_in_prompt: true

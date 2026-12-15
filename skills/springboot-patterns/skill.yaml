@@ -1,0 +1,7 @@
+name: springboot-patterns
+title: Springboot Patterns
+description: Spring Boot architecture patterns, REST API design, layered services,
+  data access, caching, async processing, and logging. Use for Java Spring Boot backend
+  work. Use when building or reviewing a Spring Boot backend — RES
+category: Développement logiciel
+include_in_prompt: true

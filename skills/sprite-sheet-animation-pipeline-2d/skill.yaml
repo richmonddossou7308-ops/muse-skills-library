@@ -1,0 +1,5 @@
+name: sprite-sheet-animation-pipeline-2d
+title: "Sprites 2D — pipeline d'animation et atlas"
+description: "Use when producing 2D sprite sheets and atlases: frame timing, pivots, trimming, naming, export for Phaser/PixiJS/Canvas. Not for 3D rigging or video editing."
+category: Motion design et animation
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: sponsor-finder
+title: Sponsor Finder
+description: 'description: Find which of a GitHub repository''s dependencies are sponsorable
+  via GitHub Sponsors. Uses deps.dev API for dependency resolution across npm, PyPI,
+  Cargo, Go, RubyGems, Maven, and NuGet. Checks npm funding m'
+category: Développement logiciel
+include_in_prompt: true

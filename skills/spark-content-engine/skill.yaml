@@ -1,0 +1,5 @@
+name: spark-content-engine
+title: 📣 Spark Content Engine
+description: A creator content engine skill for Gemini Spark. Uses Search, YouTube, Drive, Docs, Sheets, Photos, and Canva to plan content ideas, hooks, calendars, carousels, guides, and social workflows with approval gates. Triggered by content engine, content calendar, social posts, carousel ideas, creator workflow, marketing content. Not for non-Gemini workflows when make-content/run-organic-social fits better.
+category: Recherche et écriture
+include_in_prompt: true

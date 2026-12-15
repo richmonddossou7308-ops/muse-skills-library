@@ -1,0 +1,8 @@
+name: stage-launch
+title: stage-launch
+description: Use when a managed-agent build sheet is ready to launch ('launch it',
+  'deploy the agent'). Generates and validates API payloads with payload_generator.py
+  and payload_validator.py and writes a resumable curl script with launch_script_writer.py
+  that uses the user's own key.
+category: IA et agents
+include_in_prompt: true

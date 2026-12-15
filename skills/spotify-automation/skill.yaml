@@ -1,0 +1,5 @@
+name: spotify-automation
+title: "Spotify Automation"
+description: "Automate Spotify music playback, playlist management, and audio analysis workflows"
+category: Musique et audio
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: sre-dashboards
+title: Sre Dashboards
+description: Design and operationalize SRE dashboards that surface reliability, latency,
+  error, saturation, and capacity signals across services. Use when building observability
+  views for SLOs, incident response, and executive reliab
+category: Développement logiciel
+include_in_prompt: true

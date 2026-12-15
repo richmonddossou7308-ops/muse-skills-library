@@ -1,0 +1,6 @@
+name: springboot-tdd
+title: Springboot Tdd
+description: Test-driven development for Spring Boot using JUnit 5, Mockito, MockMvc,
+  Testcontainers, and JaCoCo. Use when adding features, fixing bugs, or refactoring.
+category: Développement logiciel
+include_in_prompt: true

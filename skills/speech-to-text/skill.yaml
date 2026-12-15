@@ -1,0 +1,8 @@
+name: speech-to-text
+title: Speech-to-Text
+description: 'Transcribe audio to text with ElevenLabs Scribe and OpenAI GPT Transcribe
+  via inference.sh CLI. Models: ElevenLabs Scribe v2 (98%+ accuracy, diarization,
+  word timestamps), GPT Transcribe (fast, low cost, key-term hints). Capabilities:
+  transcription, multi-language, timestamps, speaker diarization, a'
+category: Musique et audio
+include_in_prompt: true

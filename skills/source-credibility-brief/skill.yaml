@@ -1,0 +1,7 @@
+name: source-credibility-brief
+title: Source Credibility Brief
+description: Assesses the credibility of a source whose claims appear in a draft —
+  expertise, track record, conflicts of interest, and the corroboration needed before
+  publication.
+category: Recherche et écriture
+include_in_prompt: true

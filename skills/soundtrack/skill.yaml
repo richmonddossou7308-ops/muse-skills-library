@@ -1,0 +1,7 @@
+name: soundtrack
+title: Soundtrack
+description: This skill should be used when the user asks to "add music to the animation",
+  "make the music in code", "synthesize a soundtrack", "compose background music that
+  fits the cuts", "sync the music to the video", "check...
+category: Musique et audio
+include_in_prompt: true

@@ -1,0 +1,6 @@
+name: spaced-practice-scheduler
+title: Spaced Practice Scheduler
+description: Design a spaced retrieval schedule for any topic list and timeline. Use when planning units,
+  term sequences, or revision programmes.
+category: Business et productivité
+include_in_prompt: true

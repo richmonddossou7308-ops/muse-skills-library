@@ -1,0 +1,13 @@
+name: spec-to-loop
+title: Spec To Loop
+description: Write a binding, frame-keyed motion-and-sound spec from a one-line brief, then build it as
+  a seamless, deterministic generative 3D loop (three.js, WebGL or raymarched) with a synthesized Web
+  Audio score, GPU-rendered with 4x supersampling and checked by measurement. Use this skill whenever
+  the user wants a seamless loop video, a liquid-chrome or metallic type loop, a logo or wordmark loop,
+  an abstract 3D motion piece or background plate, a motion prompt or motion spec written or built, or
+  a score whose hits land on exact frames, even if they only say make a loop. Covers the spec format,
+  the renderAt(t) page contract, streaming GPU render to MP4, hits on sample (F+1) x (sample rate / fps),
+  measured correction rounds (-14 LUFS, true peak, hits 3 to 6 dB over the bed) and seam QA. For edits
+  of footage, captions or multi-shot ads use motion-pack instead.
+category: Motion design et animation
+include_in_prompt: true

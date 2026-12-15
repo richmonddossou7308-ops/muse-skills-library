@@ -1,0 +1,8 @@
+name: spanish
+title: Spanish Writing
+description: Write and correct Spanish that sounds human and native, with regional
+  variety, pronoun and register calibration. Use when Spanish text sounds translated,
+  stiff or AI-generated. Not for translating from another language (translate, translating-core)
+  or grammar-only checks.
+category: Recherche et écriture
+include_in_prompt: true

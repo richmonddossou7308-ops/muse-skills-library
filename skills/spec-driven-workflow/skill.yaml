@@ -1,0 +1,7 @@
+name: spec-driven-workflow
+title: Spec Driven Workflow
+description: Use when a feature should be specified before coding (acceptance criteria,
+  spec-first, tests from specs). Writes the spec with spec_generator.py, checks it
+  with spec_validator.py and extracts tests with test_extractor.py.
+category: Business et productivité
+include_in_prompt: true

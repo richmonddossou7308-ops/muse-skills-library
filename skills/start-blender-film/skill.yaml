@@ -1,0 +1,9 @@
+name: start-blender-film
+title: start-blender-film
+description: Start a new cinematic Blender short from scratch - interviews the user
+  about the simple story they want (hero, what happens, mood, length), then makes
+  it with the blender-film-making skill. Use when the user types /start-blender-film,
+  says "start a new film", "let's make a new clip", "new blender film", or wants a
+  film but has not said what it is about yet.
+category: Motion design et animation
+include_in_prompt: true

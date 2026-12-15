@@ -1,0 +1,5 @@
+name: sql-queries
+title: Sql Queries
+description: Write correct, performant SQL across all major data warehouse dialects (Snowflake, BigQuery, Databricks, PostgreSQL, etc.).
+category: Développement logiciel
+include_in_prompt: true

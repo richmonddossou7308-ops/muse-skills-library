@@ -1,0 +1,5 @@
+name: spatial-audio-engineering
+title: Spatial Audio Engineering
+description: 'Spatial audio engineering: HRTF binaural rendering, ambisonics (1st–7th order), Web Audio API, real-time DSP, room acoustics. Triggers: spatial audio, 3D audio, binaural, HRTF, ambisonics, Ambix, FOA, HOA, Web Audio, PannerNode, Resonance Audio, Steam Audio, AudioWorklet.'
+category: Musique et audio
+include_in_prompt: true

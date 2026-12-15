@@ -1,0 +1,5 @@
+name: spatial-sql
+title: Spatial Sql
+description: 'Write/review/optimize spatial SQL on a chosen engine (DuckDB Spatial, PostGIS, BigQuery GIS, Snowflake, Sedona): predicates, joins, indexes, CRS/metric correctness. Use for spatial joins/queries. Not for choosing GIS stack/sources (use open-map-stack) or non-spatial SQL.'
+category: Développement logiciel
+include_in_prompt: true

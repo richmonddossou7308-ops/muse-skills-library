@@ -1,0 +1,6 @@
+name: stable-baselines3
+title: Stable Baselines3
+description: Trains and evaluates single-agent reinforcement learning with Stable
+  Baselines3 (PPO, SAC, DQN, TD3, DDPG, A2C).
+category: IA et agents
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: spreadsheet-dashboard
+title: Spreadsheet Dashboard
+description: Cleans a messy sales or operations spreadsheet (mixed date formats, product
+  names typed different ways, prices stored as text, duplicates, blank, test and dummy
+  rows) and builds an Excel dashboard...
+category: Business et productivité
+include_in_prompt: true

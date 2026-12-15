@@ -1,0 +1,6 @@
+name: ssh-configuration
+title: Ssh Configuration
+description: Configure SSH servers and clients securely. Manage keys, tunnels, and
+  config files. Use when setting up secure remote access.
+category: Développement logiciel
+include_in_prompt: true

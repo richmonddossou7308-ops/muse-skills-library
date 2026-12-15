@@ -1,0 +1,6 @@
+name: spawn
+title: Spawn
+description: Launch the competing agents in isolated worktrees. Use when an AgentHub
+  session is set up.
+category: IA et agents
+include_in_prompt: true

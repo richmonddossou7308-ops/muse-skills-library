@@ -1,0 +1,8 @@
+name: source-verification
+title: Source Verification
+description: Walks through structured verification of sources, claims, images, video,
+  and documents across five verification modes — visual media, documents, anonymous
+  sources, expert credentials, and social media content — using the SIFT framework,
+  forensic metadata inspection, deepfake indicators, C2PA Content
+category: Vidéo et cinéma
+include_in_prompt: true

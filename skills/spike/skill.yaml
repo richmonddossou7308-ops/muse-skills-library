@@ -1,0 +1,7 @@
+name: spike
+title: Spike
+description: Gather EVIDENCE from the live Flow surface — DOM, network, HAR — before
+  claiming a feature is broken, missing, or impossible. The first layer of investigation
+  for any "X does not work on Y" question, and the only thing that can settle one.
+category: Développement logiciel
+include_in_prompt: true

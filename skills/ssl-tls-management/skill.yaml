@@ -1,0 +1,7 @@
+name: ssl-tls-management
+title: Ssl Tls Management
+description: Manage SSL/TLS certificates with Let's Encrypt and internal PKI. Configure
+  secure HTTPS, certificate renewal, and cipher suites. Use when implementing secure
+  communications.
+category: Business et productivité
+include_in_prompt: true

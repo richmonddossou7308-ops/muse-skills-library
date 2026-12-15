@@ -1,0 +1,8 @@
+name: spaced-retrieval-learning
+title: Spaced Retrieval Learning
+description: 'Turns any material into retrieval practice: graded recall questions, quizzing without showing
+  answers, grading against the source, re-asks at expanding intervals with interleaving until correct
+  across sessions. Use when material must stick for an exam or the user asks to be quizzed, not lectured.
+  Not for building flashcards decks only (use flashcards-srs).'
+category: Éducation et formation
+include_in_prompt: true

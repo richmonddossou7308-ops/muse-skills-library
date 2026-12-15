@@ -1,0 +1,5 @@
+name: square-pos
+title: Square Pos
+description: Use this skill when an AutoFlow agent needs to read or write data in Square — list payments / orders / catalog / customers across retail, services, and food-and-beverage Square Sellers, push sales into QuickBooks, react to Square webhook events (payment.created, order.fulfillment.updated), create invoices, or manage customer profiles. Covers Square's OAuth 2 + Personal Access Token auth, the Locations-scoped resource model, the Payments / Orders / Catalog / Customers / Invoices / Bookings model, and the workflow shape AutoFlow customers reach for (sale → QBO journal entry, refund → Stripe-style reverse flow, low-stock alert, appointment booked → CRM upsert). Not for online-only subscription billing (use stripe-payments) or restaurant-specific POS (Toast).
+category: Marketing et vente
+include_in_prompt: true

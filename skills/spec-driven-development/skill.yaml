@@ -1,0 +1,5 @@
+name: spec-driven-development
+title: Spec-Driven Development - Écrire la spec avant le code
+description: Creates specs before coding, with a gated workflow from specifying to planning, tasks and implementation.
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: standup-script-writer
+title: Standup Script Writer
+description: Writes a tightly worded, broadcast-ready stand-up script for a reporter
+  to deliver on camera in the field, tailored to a specific location, story angle,
+  and desired position in the package.
+category: Business et productivité
+include_in_prompt: true

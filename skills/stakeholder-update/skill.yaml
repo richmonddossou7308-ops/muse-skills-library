@@ -1,0 +1,5 @@
+name: stakeholder-update
+title: Stakeholder Update
+description: Generate a stakeholder update tailored to audience and cadence.
+category: Marketing et vente
+include_in_prompt: true

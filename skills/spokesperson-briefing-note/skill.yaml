@@ -1,0 +1,7 @@
+name: spokesperson-briefing-note
+title: Spokesperson Briefing Note
+description: Writes a pre-interview briefing note for a spokesperson, covering the
+  interview context, key messages, anticipated journalist questions, approved lines
+  to take, and topics to avoid.
+category: Business et productivité
+include_in_prompt: true

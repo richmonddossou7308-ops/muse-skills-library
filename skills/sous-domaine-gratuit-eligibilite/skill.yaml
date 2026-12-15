@@ -1,0 +1,5 @@
+name: sous-domaine-gratuit-eligibilite
+title: "Sous-domaine gratuit : éligibilité EU.org, is-a.dev, JS.org, DNSHE"
+description: "Use when: choosing a free subdomain (EU.org, is-a.dev, JS.org, DNSHE, DuckDNS) and checking eligibility, commercial-use bans, review delays and revocation risk before promising it to a client. Not for: registering a paid domain or claiming a free name is owned property."
+category: Développement logiciel
+include_in_prompt: true

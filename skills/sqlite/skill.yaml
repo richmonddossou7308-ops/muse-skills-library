@@ -1,0 +1,7 @@
+name: sqlite
+title: Sqlite
+description: Design or repair SQLite transactions, concurrency, schema changes, query
+  plans or backups. Use for SQLite-specific behavior and integrity questions; not
+  a blanket migration recommendation for every web application.
+category: Développement logiciel
+include_in_prompt: true

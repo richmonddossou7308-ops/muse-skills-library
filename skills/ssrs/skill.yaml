@@ -1,0 +1,7 @@
+name: ssrs
+title: SSRS Reporting
+description: 'SQL Server Reporting Services paginated reports: RDL design, parameters, data regions, subscriptions, rendering,
+  security and migration to Power BI Report Server. Use when creating or troubleshooting an SSRS/RDL paginated report. Not
+  for interactive Power BI dashboards (use power-bi).'
+category: Développement logiciel
+include_in_prompt: true

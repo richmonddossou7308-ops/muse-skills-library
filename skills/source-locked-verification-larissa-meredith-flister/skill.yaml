@@ -1,0 +1,7 @@
+name: source-locked-verification
+title: Source Locked Verification Larissa Meredith Flister
+description: No Inference / Source-Locked Verification. Forces Claude to answer ONLY
+  from user-provided materials and/or online sources actually accessed — no inference,
+  no assumptions, no gap-filling. Every factual, legal, numerical
+category: Business et productivité
+include_in_prompt: true

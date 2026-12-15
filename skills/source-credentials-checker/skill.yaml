@@ -1,0 +1,7 @@
+name: source-credentials-checker
+title: Source Credentials Checker
+description: Produces a structured checklist of verification steps and questions a
+  journalist should work through to confirm that a source's claimed professional credentials
+  are genuine before quoting them.
+category: Business et productivité
+include_in_prompt: true

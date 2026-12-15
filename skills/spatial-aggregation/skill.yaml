@@ -1,0 +1,5 @@
+name: spatial-aggregation
+title: Spatial Aggregation
+description: Aggregate vector objects into polygon zones to produce territorial counts, sums, means and explicit-denominator ratios, with audited unmatched and multiple matches. Use for buildings per municipality or object-to-zone indicators; not single-table descriptive summaries, generic overlays or raster zonal statistics. Not for general vector overlay/joins (use geopandas-vector-analysis).
+category: Données et analyse
+include_in_prompt: true

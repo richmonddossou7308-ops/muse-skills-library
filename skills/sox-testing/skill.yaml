@@ -1,0 +1,5 @@
+name: sox-testing
+title: Sox Testing
+description: "Generate SOX sample selections, testing workpapers, and control assessments. Use when planning quarterly or annual SOX 404 testing, pulling a sample for a control (revenue, P2P, ITGC, close), building a testing workpaper"
+category: Business et productivité
+include_in_prompt: true

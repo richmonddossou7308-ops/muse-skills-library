@@ -1,0 +1,5 @@
+name: spline-watermark-free-alternative
+title: Alternative Spline sans filigrane
+description: 'Évaluer Spline honnêtement puis reconstruire l''effet en Three.js/R3F sans filigrane quand le plan gratuit ne suffit pas. Use when a Spline scene must ship watermark-free. Not for paying without explicit approval.'
+category: Développement logiciel
+include_in_prompt: true

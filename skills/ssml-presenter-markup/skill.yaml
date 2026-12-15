@@ -1,0 +1,5 @@
+name: ssml-presenter-markup
+title: "SSML présentateur pauses emphase prononciation"
+description: "W3C SSML 1.1 markup for presenter TTS: speak/break/prosody/emphasis/say-as/phoneme/sub/voice where engine supports it. Use when cloud/engine SSML is documented and pauses/rate/pitch/pronunciation must be explicit. Not for engines ignoring SSML (most open neural models), not portable verbatim across Azure/Google/Polly/eSpeak NG."
+category: Musique et audio
+include_in_prompt: true

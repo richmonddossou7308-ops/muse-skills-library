@@ -1,0 +1,5 @@
+name: specflow-skill
+title: Specflow Skill
+description: Feature File (Features/Login.feature)
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: source-cross-referencer
+title: Source Cross Referencer
+description: Takes a specific claim and a list of sources you have gathered, then
+  maps which sources support, contradict, or are silent on the claim — so you can
+  see at a glance whether your sourcing is solid before publication.
+category: Recherche et écriture
+include_in_prompt: true

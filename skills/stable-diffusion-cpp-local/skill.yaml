@@ -1,0 +1,5 @@
+name: stable-diffusion-cpp-local
+title: "stable-diffusion.cpp (sd.cpp) — moteur image local"
+description: "Use when running diffusion image models locally with stable-diffusion.cpp / sd.cpp (CLI or bundled engine), choosing backends CPU/Metal/CUDA/Vulkan/ROCm and GGUF or safetensors weights. Not for PyTorch Diffusers pipelines or cloud APIs."
+category: Design et image
+include_in_prompt: true

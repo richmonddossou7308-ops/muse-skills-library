@@ -1,0 +1,7 @@
+name: sqlmesh
+title: SQLMesh
+description: 'SQLMesh transformation framework: model kinds (incremental, SCD2, seed), plan/apply workflow,
+  virtual environments, audits, unit tests and dbt migration. Use when building SQLMesh models or migrating
+  a dbt project to SQLMesh. Not for dbt projects staying on dbt (use dbt-macros).'
+category: Développement logiciel
+include_in_prompt: true

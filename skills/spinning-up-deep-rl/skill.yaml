@@ -1,0 +1,7 @@
+name: spinning-up-deep-rl
+title: Spinning Up Deep Rl
+description: 'Learn or apply deep reinforcement learning with OpenAI Spinning Up:
+  policy gradients, VPG, PPO, SAC, TD3, DDPG, TRPO. Use whenever an RL agent will
+  not learn, reward stays flat, or the user asks how PPO or SAC works.'
+category: IA et agents
+include_in_prompt: true
