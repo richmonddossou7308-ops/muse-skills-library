@@ -1,0 +1,5 @@
+name: pr-triage
+title: "PR Triage - quelle PR relire en premier"
+description: "Triage open PRs by how much reviewer attention each needs. Use when asked which PR to review first, what needs attention in the queue, or about review backlog/priority. Judges from what the change does, not size or title; each judgement points at the driving line."
+category: Business et productivité
+include_in_prompt: true

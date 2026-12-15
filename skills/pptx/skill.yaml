@@ -1,0 +1,5 @@
+name: pptx
+title: PPTX - Créer, modifier et analyser des présentations PowerPoint
+description: Create, edit, and analyze PowerPoint presentations (.pptx/.potx) with structured decks, themes, layouts, speaker notes, and validation.
+category: Business et productivité
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: pr-screenshots
+title: Pr Screenshots
+description: 'description: ''Embed before/after screenshots and annotated images in
+  pull request descriptions. Covers PR description patterns, image upload for Azure
+  DevOps and GitHub, and sizing best practices.'''
+category: Design et image
+include_in_prompt: true

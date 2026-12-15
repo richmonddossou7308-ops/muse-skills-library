@@ -1,0 +1,5 @@
+name: ppt-visual
+title: "CLAUDE OFFICE SKILL - PPT Visual"
+description: "Design presentation visuals and slide layouts. Create visual concepts, suggest graphics, and provide design specifications for impactful PowerPoint slides."
+category: Design et image
+include_in_prompt: true

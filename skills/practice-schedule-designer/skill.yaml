@@ -1,0 +1,7 @@
+name: practice-schedule-designer
+title: Practice Schedule Designer
+description: Designs a concrete spaced, interleaved practice schedule for a test, skill or study program,
+  replacing marathon cramming and blocked practice. Use when preparing for an exam or deciding how often
+  to review and how to mix topics. Not for memorization technique itself (use retrieval-practice-study-system).
+category: Éducation et formation
+include_in_prompt: true

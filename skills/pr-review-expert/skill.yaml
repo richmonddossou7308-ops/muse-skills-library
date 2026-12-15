@@ -1,0 +1,7 @@
+name: pr-review-expert
+title: Pr Review Expert
+description: File-by-file pull request review for bugs, security and quality, with
+  a merge verdict. Load whenever the user asks to review, look over or check a PR
+  or diff before merging.
+category: Développement logiciel
+include_in_prompt: true

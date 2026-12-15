@@ -1,0 +1,5 @@
+name: pptx-manipulation
+title: "CLAUDE OFFICE SKILL - Enhanced Metadata v2.0"
+description: "This skill enables programmatic creation, editing, and manipulation of Microsoft PowerPoint (.pptx) presentations using the **python-pptx** library. Create professional slides with text, shapes, images, charts, and tables without manual editing."
+category: Business et productivité
+include_in_prompt: true

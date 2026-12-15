@@ -1,0 +1,6 @@
+name: pptx-slide-specification
+title: Pptx Slide Specification
+description: Use when authoring or repairing a coordinate-explicit JSON specification
+  for an editable PPTX deck.
+category: Business et productivité
+include_in_prompt: true

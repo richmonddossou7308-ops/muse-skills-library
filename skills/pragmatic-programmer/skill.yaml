@@ -1,0 +1,7 @@
+name: pragmatic-programmer
+title: Pragmatic Programmer
+description: 'Apply meta-principles of software craftsmanship: DRY, orthogonality,
+  tracer bullets, and design by contract. Use when the user mentions "best practices",
+  "pragmatic approach", "broken windows", "tracer bullet", "software'
+category: Développement logiciel
+include_in_prompt: true

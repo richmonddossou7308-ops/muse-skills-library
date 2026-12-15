@@ -1,0 +1,5 @@
+name: pr-tour
+title: "PR Tour - relecture guidée d'une pull request"
+description: "Review one PR as a guided tour in a sane reading order. Use when asked to review, walk through, explain or understand a PR or diff, what to read first, or what to worry about. Points attention with checkable claims first; never gives a merge verdict. Not for stacked PR management."
+category: Développement logiciel
+include_in_prompt: true

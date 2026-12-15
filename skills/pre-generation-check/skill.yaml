@@ -1,0 +1,6 @@
+name: pre-generation-check
+title: Pre Generation Check
+description: Run all pre-generation gates on the specified album or track. Block generation
+  if any gate fails.
+category: Musique et audio
+include_in_prompt: true

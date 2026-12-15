@@ -1,0 +1,8 @@
+name: pragmatic-writing
+title: pragmatic-writing
+description: This skill should be used when writing technical content in the style
+  of Hunt/Thomas (The Pragmatic Programmer) and Joel Spolsky (Joel on Software). It
+  applies when creating technical essays, documentation, tutorials, or explanatory
+  content that needs to be clear, engaging, and actionable.
+category: Recherche et écriture
+include_in_prompt: true

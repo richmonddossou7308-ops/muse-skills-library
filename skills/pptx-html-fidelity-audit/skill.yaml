@@ -1,0 +1,7 @@
+name: pptx-html-fidelity-audit
+title: Pptx Html Fidelity Audit
+description: Audit a python-pptx export against its source HTML deck, identify layout/content
+  drift (footer overflow, cropped content, missing italic/em, lost styling, off-rhythm
+  spacing), and re-export with strict footer-rail + curs
+category: Développement logiciel
+include_in_prompt: true

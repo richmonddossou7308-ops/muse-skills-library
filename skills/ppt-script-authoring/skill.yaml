@@ -1,0 +1,5 @@
+name: ppt-script-authoring
+title: "Deck authoring"
+description: "Design and build a deck as a python-pptx program with your own layout system, source figures and drawn charts."
+category: Recherche et écriture
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: pr-link-issue
+title: Pr Link Issue
+description: Append a GitHub issue link and its Linear ticket to the current PR's
+  description. Use when asked to "link issue to pr", "fill in issue and linear in
+  pr", "add issue refs to pr", or when given a GitHub issue URL and asked
+category: Développement logiciel
+include_in_prompt: true

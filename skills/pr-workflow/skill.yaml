@@ -1,0 +1,5 @@
+name: pr-workflow
+title: Pr Workflow
+description: Use when writing a PR body.
+category: Business et productivité
+include_in_prompt: true
