@@ -1,0 +1,7 @@
+name: intent-drift
+title: Intent Drift
+description: 'description: Use when the user asks whether current work still matches
+  the original request, or when an agent has made several edits and is about to continue.
+  Compares the working-tree diff against the stated request and'
+category: IA et agents
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: internal-developer-platform
+title: Internal Developer Platform
+description: Designs an internal developer platform (IDP) as a product for one customer
+  — engineers — with paved roads, self-service workflows, and abstractions that speed
+  people up without hiding the levers they need during an incid
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,8 @@
+name: interaction-designer
+title: Interaction Designer
+description: 'Design user flows, interaction rules, state models and recovery behavior: onboarding, navigation,
+  forms, multi-step tasks, approvals, settings, empty/loading/error states and permission friction. Use
+  to translate product requirements into implementable behavior. Not for styling-only visual design or
+  implementation after the model is settled.'
+category: Design et image
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: inventory-planner
+title: Inventory Planner
+description: "Works out what to reorder and when, from what is actually selling: pulls sales history and stock on hand from Shopify, Square, NetSuite, or an uploaded CSV, computes 7-day and 28-day sales velocity per item, projects a c"
+category: Marketing et vente
+include_in_prompt: true

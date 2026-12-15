@@ -1,0 +1,5 @@
+name: interview-me
+title: Interview Me - Extraire ce que l'utilisateur veut vraiment
+description: Extracts what the user actually wants instead of what they think they should want, through one-question-at-a-time interviews until about 95 percent confidence.
+category: Business et productivité
+include_in_prompt: true

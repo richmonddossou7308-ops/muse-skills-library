@@ -1,0 +1,7 @@
+name: interrupt-ui
+title: Interrupt Ui
+description: Make every animation interruptible — interrupt each one halfway, find
+  the ones that jump, restart, ignore clicks, or block the page, and fix the cause.
+  Use when an animation jumps or restarts when triggered quickly, when
+category: Design et image
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: interview-system-designer
+title: Interview System Designer
+description: Use when designing a hiring loop, competency matrix, scoring rubric or
+  question bank, or checking interviewer calibration. Plans the loop per role with
+  interview_planner.py.
+category: Business et productivité
+include_in_prompt: true

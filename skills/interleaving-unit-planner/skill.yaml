@@ -1,0 +1,7 @@
+name: interleaving-unit-planner
+title: Interleaving Unit Planner
+description: Redesigns a blocked topic sequence into an interleaved plan with mixed practice across related
+  topics, for units, homework or revision programmes. Use when revision is chapter-by-chapter and topics
+  get confused in exams. Not for spacing intervals alone (use spaced-practice-scheduler).
+category: Musique et audio
+include_in_prompt: true

@@ -1,0 +1,8 @@
+name: interview-transcript-editor
+title: Interview Transcript Editor
+description: Edits raw interview transcripts for publication across six modes — verbatim
+  cleanup, print Q&A, broadcast-ready edit, composite edit from multiple interviews,
+  fact-check pass, and pull-quote extraction — with full editorial ethics guidelines
+  and style rules for handling filler, profanity, dialect, o
+category: Business et productivité
+include_in_prompt: true

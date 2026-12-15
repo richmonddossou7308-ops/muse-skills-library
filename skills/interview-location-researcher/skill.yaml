@@ -1,0 +1,7 @@
+name: interview-location-researcher
+title: Interview Location Researcher
+description: Researches and compares potential locations for a filmed or recorded
+  interview, evaluating each against practical criteria — visual suitability, acoustic
+  quality, access, and narrative fit — and producing a ranked shortlist with a recommendation.
+category: Business et productivité
+include_in_prompt: true

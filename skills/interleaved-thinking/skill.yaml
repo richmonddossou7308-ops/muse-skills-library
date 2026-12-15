@@ -1,0 +1,6 @@
+name: interleaved-thinking
+title: Interleaved Thinking
+description: Debug and optimize AI agents by analyzing reasoning traces, context degradation,
+  tool confusion, instruction drift, repeated task failures, and performance regressions.
+category: Business et productivité
+include_in_prompt: true

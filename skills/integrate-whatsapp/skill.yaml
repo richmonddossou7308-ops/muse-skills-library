@@ -1,0 +1,5 @@
+name: integrate-whatsapp
+title: Integrate WhatsApp (Kapso)
+description: Connect WhatsApp via the OFFICIAL Meta WhatsApp Cloud API through Kapso — onboarding, webhooks, messages, templates, Flows (requires Kapso account and API key; official API, not an unofficial client).
+category: Réseaux sociaux
+include_in_prompt: true

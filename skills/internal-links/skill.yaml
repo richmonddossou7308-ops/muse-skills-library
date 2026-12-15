@@ -1,0 +1,15 @@
+name: internal-links
+title: internal-links
+description: 'Le maillage interne d''un site : mesure les liens posés dans le texte
+  entre ses pages (pas ceux du menu ni du pied de page), trouve les pages orphelines
+  ou trop peu liées, les ancres génériques ou ambiguës, les liens cassés, redirigés
+  ou vers une page noindex, la profondeur depuis l''accueil, puis propose des liens
+  précis (quelle page, quelle phrase, quelle ancre, vers quelle page) et les pose
+  dans le code du site si son dépôt est là. À utiliser quand on dit « fais-moi le
+  maillage interne de monsite.com », « quelles pages sont orphelines ? », « où mettre
+  des liens internes ? », « propose-moi des liens internes vers ma page X », « ma
+  page n''est pas indexée, comment la pousser ? », « vérifie mes ancres », « mes liens
+  internes sont-ils cassés ? », « pose les liens dans mes articles », « audit my internal
+  links », « find orphan pages », « internal linking suggestions ».'
+category: Développement logiciel
+include_in_prompt: true

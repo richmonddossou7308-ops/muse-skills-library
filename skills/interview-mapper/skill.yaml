@@ -1,0 +1,8 @@
+name: interview-mapper
+title: interview-mapper
+description: Use when coding or making sense of one interview transcript (customer,
+  JTBD, expert, usability, exit). Extracts verbatim-grounded nuggets with extract_nuggets.py,
+  verifies quotes with verify_quotes.py and checks conclusions hold across reruns
+  with consensus.py.
+category: Business et productivité
+include_in_prompt: true

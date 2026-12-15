@@ -1,0 +1,7 @@
+name: intelligence-collection-disciplines
+title: Intelligence Collection Disciplines
+description: 'Run competitive research like an intelligence agency: eight collection
+  disciplines (OSINT to MASINT), signal-to-inference chains, and fusion. Use when
+  one-source research isn''t enough.'
+category: Recherche et écriture
+include_in_prompt: true

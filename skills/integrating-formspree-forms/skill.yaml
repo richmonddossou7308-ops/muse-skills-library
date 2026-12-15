@@ -1,0 +1,5 @@
+name: integrating-formspree-forms
+title: "Integrating Formspree Forms"
+description: "Use when adding forms to static websites using Formspree - provides contact forms, newsletter signups, validation, and spam protection without backend code. Not for sending email campaigns or transactional email from a server; Formspree receives form submissions and notifies by email."
+category: Marketing et vente
+include_in_prompt: true

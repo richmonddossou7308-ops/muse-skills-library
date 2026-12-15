@@ -1,0 +1,7 @@
+name: integration-e2e-testing
+title: Integration E2E Testing
+description: Defines integration/E2E skeleton annotations, lane and file contracts,
+  and route-parity review criteria. Use when generating or consuming test skeletons
+  or reviewing shared mutation routes.
+category: Développement logiciel
+include_in_prompt: true

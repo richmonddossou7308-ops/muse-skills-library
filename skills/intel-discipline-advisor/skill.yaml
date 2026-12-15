@@ -1,0 +1,7 @@
+name: intel-discipline-advisor
+title: Intel Discipline Advisor
+description: Triage a competitive or market question into the right intelligence disciplines,
+  cadence, and executing skill. Use when you know something needs researching but
+  not which channel to run.
+category: Recherche et écriture
+include_in_prompt: true

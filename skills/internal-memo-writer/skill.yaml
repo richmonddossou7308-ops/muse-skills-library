@@ -1,0 +1,7 @@
+name: internal-memo-writer
+title: Internal Memo Writer
+description: Writes a clear, structured internal memo for staff or leadership, translating
+  a communications situation into a concise document with context, key messages, and
+  recommended actions.
+category: Recherche et écriture
+include_in_prompt: true

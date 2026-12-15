@@ -1,0 +1,7 @@
+name: interview-question-catalogue
+title: Interview Question Catalogue
+description: Generate a structured catalogue of interview questions for a specific
+  subject and topic — organised by theme and sequenced from rapport-building openers
+  to probing follow-ups.
+category: Business et productivité
+include_in_prompt: true

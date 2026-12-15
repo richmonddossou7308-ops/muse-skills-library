@@ -1,0 +1,7 @@
+name: interview-cue-sheet-writer
+title: Interview Cue Sheet Writer
+description: Produces a formatted radio interview cue sheet with scripted intro, key
+  questions, suggested follow-ups, factual reference points, and a clean out-cue for
+  the presenter.
+category: Business et productivité
+include_in_prompt: true

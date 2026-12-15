@@ -1,0 +1,7 @@
+name: interaction-design-board
+title: Interaction Design Board
+description: Generates several distinct, clickable HTML interaction prototypes for
+  one product surface into a Design Board and collects selection/remix feedback before
+  implementation. Use for multiple UI versions, interaction alterna
+category: Design et image
+include_in_prompt: true

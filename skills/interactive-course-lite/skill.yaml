@@ -1,0 +1,13 @@
+name: interactive-course-lite
+title: Interactive Course Lite
+description: Turn a table of contents, topic list, notes or docs into a free, self-paced,
+  interactive single-file HTML course - lessons with live demos beside highlighted
+  code, formula strips, lesson quizzes, a glossary or cheat sheet, a final quiz and
+  a free certificate - planned with the user step by step and checked for quality
+  and clarity. Use this whenever the user wants to create or convert material into
+  an online course, tutorial site or interactive lessons, even if they only say "make
+  a course from this", or wants to add lessons to such a course. Lite version - it
+  plans, builds and checks the course; it does not publish, make slides, READMEs,
+  videos or posts.
+category: Éducation et formation
+include_in_prompt: true

@@ -1,0 +1,6 @@
+name: internal-link-audit
+title: Internal Link Audit
+description: 'Pages rot in the OTHER direction too: not the links that go dead, but
+  the pages that'
+category: Développement logiciel
+include_in_prompt: true

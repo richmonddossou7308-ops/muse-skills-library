@@ -1,0 +1,7 @@
+name: internal-comms
+title: Internal Comms
+description: Use when announcing a reorg, tool rollout, policy change, leadership
+  change, layoff or acquisition internally. Builds the announcement with change_announcement_builder.py
+  and sequences it with comms_calendar_builder.py.
+category: Business et productivité
+include_in_prompt: true

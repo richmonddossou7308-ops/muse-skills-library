@@ -1,0 +1,7 @@
+name: interview-question-builder
+title: Interview Question Builder
+description: Builds a complete, staged interview question set for a podcast guest
+  — organized from opening warm-up through core subject matter to closing reflection
+  — with embedded follow-up prompts for each key question.
+category: Business et productivité
+include_in_prompt: true

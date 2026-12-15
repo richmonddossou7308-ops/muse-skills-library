@@ -1,0 +1,5 @@
+name: inventory-forecasting
+title: Inventory Forecasting
+description: Forecast inventory needs using demand analysis, safety stock calculations, reorder point optimization, and seasonal adjustment
+category: Données et analyse
+include_in_prompt: true

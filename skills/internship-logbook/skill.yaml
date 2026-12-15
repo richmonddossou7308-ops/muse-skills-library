@@ -1,0 +1,7 @@
+name: internship-logbook
+title: Internship Logbook — journal et rapport de stage
+description: Turns short daily notes into a structured university internship/industrial-training logbook,
+  weekly reports and validated copy-ready submission fields. Use for rapport de stage, journal de stage,
+  practicum/OJT logbook, daily logs or weekly internship reports. Not for finding an internship (use apply-for-internships).
+category: Éducation et formation
+include_in_prompt: true

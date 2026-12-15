@@ -1,0 +1,7 @@
+name: interview-question-generator
+title: Interview Question Generator
+description: Generates a targeted, structured interview question set for a specific
+  documentary subject — organized by narrative function, from opening rapport-builders
+  through to the most challenging or revealing questions.
+category: Business et productivité
+include_in_prompt: true
