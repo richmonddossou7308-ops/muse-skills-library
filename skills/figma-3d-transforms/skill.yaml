@@ -1,0 +1,5 @@
+name: figma-3d-transforms
+title: Figma 3D Transforms
+description: Add or edit 3D transforms — depth, perspective, z-axis rotation, tilt, isometric, and parallax looks that flat 2D rotation cannot express. Use whenever a request reaches into the third dimension — "make it 3D", "add depth/perspective", "tilt/rotate it back", "z-plane", "isometric", "flip it like ...
+category: Design et image
+include_in_prompt: true

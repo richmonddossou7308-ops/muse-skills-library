@@ -1,0 +1,5 @@
+name: ffmpeg-speed-time
+title: "Ffmpeg Speed Time"
+description: "Speed ramps, time remapping, and temporal effects with ffmpeg: setpts (variable PTS expressions), asetpts, minterpolate for motion-compensated slow-motion, reverse and areverse, tblend for frame blending, freezeframe, loop, tpad (temporal pad), setrate+atempo combos. Use when the user asks to slow down video, speed up, time-lapse, ramp speed up/down, do a speed ramp, reverse a clip, freeze the last frame, hold on a frame, loop a video, or do frame-blending slow-motion."
+category: Vidéo et cinéma
+include_in_prompt: true

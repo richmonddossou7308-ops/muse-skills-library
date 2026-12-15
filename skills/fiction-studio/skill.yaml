@@ -1,0 +1,6 @@
+name: fiction-studio
+title: Fiction Studio
+description: A complete fiction-writing studio, run as a team of named specialist
+  agents, that guides an author from a bare idea to a polished prose manuscript.
+category: IA et agents
+include_in_prompt: true

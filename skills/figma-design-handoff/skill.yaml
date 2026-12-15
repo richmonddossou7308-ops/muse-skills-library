@@ -1,0 +1,8 @@
+name: figma-design-handoff
+title: Figma Design Handoff
+description: 'Figma-to-code handoff: Figma Variables to DTCG design tokens, component spec extraction,
+  Dev Mode inspection, Auto Layout to CSS Flexbox/Grid mapping and visual regression. Use when converting
+  Figma to code, documenting component specs or comparing production UI with Figma. Not for designing
+  screens inside Figma from scratch.'
+category: Design et image
+include_in_prompt: true

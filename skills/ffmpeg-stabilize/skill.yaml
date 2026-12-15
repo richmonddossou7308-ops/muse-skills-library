@@ -1,0 +1,5 @@
+name: ffmpeg-stabilize
+title: "Ffmpeg Stabilize"
+description: "Video stabilization with ffmpeg: 2-pass vidstabdetect + vidstabtransform (vid.stab library), single-pass deshake, deshake_opencl, and rolling-shutter correction. Use when the user asks to stabilize shaky footage, smooth out handheld video, fix camera shake, de-wobble a GoPro clip, fix rolling shutter, apply optical stabilization in post, or run the vid.stab detect/transform pipeline."
+category: Vidéo et cinéma
+include_in_prompt: true

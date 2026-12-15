@@ -1,0 +1,5 @@
+name: figma-designer
+title: Figma Designer
+description: Design inside Figma with real variables, text styles, auto layout and components, on a fixed visual system.
+category: Design et image
+include_in_prompt: true

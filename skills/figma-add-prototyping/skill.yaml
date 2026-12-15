@@ -1,0 +1,5 @@
+name: figma-add-prototyping
+title: Figma Add Prototyping
+description: Load alongside figma-use whenever creating, editing, or removing native Figma prototype interactions, including wiring click-through flows, navigation, and component states. Inspect broad flows with get_interaction_context in overview mode and focused subtrees in detail mode. Use getInteractionsA...
+category: Design et image
+include_in_prompt: true

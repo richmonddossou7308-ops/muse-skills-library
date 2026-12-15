@@ -1,0 +1,5 @@
+name: figma-create-new-file
+title: Figma Create New File
+description: Always use this skill when the user wants to create a new Figma Design, FigJam, or Slides file. You MUST invoke this skill BEFORE every `create_new_file` tool call.
+category: Design et image
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: figma-code-workflows
+title: Figma Code Workflows
+description: Import existing local projects, HTML files, or GitHub repos into Figma as editable Design layers, runnable Code Layers, or standalone Code/Make files; pull GitHub updates into linked Figma code; fix imported previews. Requires a specified Figma output, by type or intent, or a destination Figma fi...
+category: Design et image
+include_in_prompt: true

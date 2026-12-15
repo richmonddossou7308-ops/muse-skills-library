@@ -1,0 +1,5 @@
+name: ffmpeg-transcode
+title: "Ffmpeg Transcode"
+description: "Transcode video/audio between codecs and containers with ffmpeg (H.264, HEVC, AV1, VP9, ProRes, AAC, Opus; MP4, MKV, WebM, MOV). Use when the user asks to convert a video, change codec, re-encode, reduce file size with CRF, target a bitrate, do 2-pass encoding, change container, or make a file web/mobile/social-media compatible."
+category: Vidéo et cinéma
+include_in_prompt: true

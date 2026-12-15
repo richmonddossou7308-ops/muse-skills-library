@@ -1,0 +1,7 @@
+name: ffmpeg
+title: Ffmpeg
+description: 'FFmpeg command recipes and flag reference for when the deliverable is
+  command text, not a media file - a one-liner to paste into a terminal, a CI/Makefile/shell
+  script snippet, a review of an existing ffmpeg command, or '
+category: Vidéo et cinéma
+include_in_prompt: true

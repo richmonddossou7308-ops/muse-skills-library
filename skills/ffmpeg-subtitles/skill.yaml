@@ -1,0 +1,5 @@
+name: ffmpeg-subtitles
+title: "Ffmpeg Subtitles"
+description: "Work with subtitles in ffmpeg: burn-in (hardcode via subtitles/ass filter), soft-mux (mov_text for MP4, ASS/SRT for MKV, WebVTT for WebM), extract embedded subs, convert formats (SRT, ASS/SSA, VTT, SUB). Use when the user asks to burn subtitles into video, hardcode captions, add soft subtitles, embed SRT/VTT/ASS, extract subs from a file, convert subtitle format, style captions, or sync subtitle timing."
+category: Vidéo et cinéma
+include_in_prompt: true

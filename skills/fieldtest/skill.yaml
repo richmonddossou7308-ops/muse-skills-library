@@ -1,0 +1,8 @@
+name: fieldtest
+title: Fieldtest
+description: QA a running web app in a real browser and report evidence-backed findings.
+  Use for dogfooding, localhost review, console and accessibility checks, persona
+  walkthroughs, or trying to break it. Not for building UI (`chiaroscuro`) or fixing
+  layout (`reflow`).
+category: Développement logiciel
+include_in_prompt: true

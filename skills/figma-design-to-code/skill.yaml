@@ -1,0 +1,8 @@
+name: figma-design-to-code
+title: Figma Design To Code
+description: '**MANDATORY prerequisite** — you MUST invoke this skill BEFORE calling
+  the `get_design_context` Figma MCP tool. You MUST trigger this skill whenever the
+  user wants to implement, build, port, or code up a Figma design as code. Example
+  prompts (not exhaustive) are ''implement this Figma design'', ''bu...'
+category: Design et image
+include_in_prompt: true
