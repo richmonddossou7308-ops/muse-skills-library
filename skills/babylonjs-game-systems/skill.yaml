@@ -1,0 +1,5 @@
+name: babylonjs-game-systems
+title: "Babylon.js Game Systems"
+description: "Use when building gameplay systems in Babylon.js: Havok physics, collisions, GUI, animation groups, particles and scene optimization. Not for generic Babylon scene setup already covered elsewhere."
+category: Motion design et animation
+include_in_prompt: true

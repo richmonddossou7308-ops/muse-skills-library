@@ -1,0 +1,7 @@
+name: baoyu-post-to-weibo
+title: Baoyu Post To Weibo
+description: Posts content to Weibo (微博). Supports regular posts with text, images,
+  and videos, and headline articles (头条文章) with Markdown input via Chrome CDP. Use
+  when user asks to "post to Weibo", "发微博", "发布微博", "publish to…
+category: Vidéo et cinéma
+include_in_prompt: true

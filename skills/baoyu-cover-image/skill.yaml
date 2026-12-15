@@ -1,0 +1,7 @@
+name: baoyu-cover-image
+title: Baoyu Cover Image
+description: Generates article cover images with 5 dimensions (type, palette, rendering,
+  text, mood) combining 11 color palettes and 7 rendering styles. Supports cinematic
+  (2.35:1), widescreen (16:9), and square (1:1) aspects. Use wh
+category: Design et image
+include_in_prompt: true

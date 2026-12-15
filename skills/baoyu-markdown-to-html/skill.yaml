@@ -1,0 +1,7 @@
+name: baoyu-markdown-to-html
+title: Baoyu Markdown To Html
+description: Converts Markdown to styled HTML with WeChat-compatible themes. Supports
+  code highlighting, math, Mermaid (rendered to PNG via headless Chrome), PlantUML,
+  footnotes, alerts, infographics, and optional bottom citations fo
+category: Développement logiciel
+include_in_prompt: true

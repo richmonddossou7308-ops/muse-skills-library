@@ -1,0 +1,5 @@
+name: babylon-virtual-tour-hotspots
+title: Visite virtuelle Babylon hotspots
+description: 'Créer une visite virtuelle Babylon.js avec panoramas ou pièces 3D, hotspots, carte, transitions et mode léger mobile. Use when visiting a hall, shop or property in browser. Not for FPS games.'
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: baoyu-danger-gemini-web
+title: Baoyu Danger Gemini Web
+description: Generates images and text via reverse-engineered Gemini Web API. Supports
+  text generation, image generation from prompts, reference images for vision input,
+  and multi-turn conversations. Use when other skills need image…
+category: Développement logiciel
+include_in_prompt: true

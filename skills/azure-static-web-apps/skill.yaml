@@ -1,0 +1,5 @@
+name: azure-static-web-apps
+title: Azure Static Web Apps
+description: 'name: azure-static-web-apps'
+category: Développement logiciel
+include_in_prompt: true

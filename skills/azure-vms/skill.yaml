@@ -1,0 +1,6 @@
+name: azure-vms
+title: Azure Vms
+description: Manage Azure Virtual Machines and scale sets. Configure availability
+  sets and managed disks. Use when deploying compute resources on Azure.
+category: Développement logiciel
+include_in_prompt: true

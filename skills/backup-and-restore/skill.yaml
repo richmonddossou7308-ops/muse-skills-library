@@ -1,0 +1,7 @@
+name: backup-and-restore
+title: Backup And Restore
+description: Defines the discipline of building backups you can actually restore under
+  pressure — RPO-driven frequency, restores rehearsed on a schedule, offsite immutable
+  copies, encryption, and treating a backup that has never been
+category: Divers
+include_in_prompt: true

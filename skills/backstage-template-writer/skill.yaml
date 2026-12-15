@@ -1,0 +1,8 @@
+name: backstage-template-writer
+title: Backstage Template Writer
+description: Write and maintain Backstage / RHDH software templates (template.yaml). Covers scaffolder
+  v1beta3 parameters, steps, built-in and custom actions, Nunjucks templating, UI field extensions, output
+  links, and RHDH-specific dynamic-plugin actions. Use when creating, editing, reviewing, or debugging
+  any Backstage or RHDH scaffolder template, golden path template, or template.yaml file.
+category: Recherche et écriture
+include_in_prompt: true

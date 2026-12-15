@@ -1,0 +1,6 @@
+name: azure-sql
+title: Azure Sql
+description: Provision Azure SQL Database and Cosmos DB. Configure security, backups,
+  and replication. Use when deploying managed databases on Azure.
+category: Développement logiciel
+include_in_prompt: true

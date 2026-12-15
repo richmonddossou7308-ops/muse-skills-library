@@ -1,0 +1,7 @@
+name: azure-mgmt-mongodbatlas-dotnet
+title: Azure Mgmt Mongodbatlas Dotnet
+description: Manage MongoDB Atlas Organizations as Azure ARM resources using Azure.ResourceManager.MongoDBAtlas
+  SDK. Use when creating, updating, listing, or deleting MongoDB Atlas organizations
+  through Azure Marketplace integration.
+category: Marketing et vente
+include_in_prompt: true

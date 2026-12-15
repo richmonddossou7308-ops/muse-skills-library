@@ -1,0 +1,5 @@
+name: bang-motion
+title: Bang Motion - Génériques, promos et typographie animée
+description: Faire de Claude un motion designer pour génériques, promos, démos et typographie animée à partir de la marque, en HTML/CSS/GSAP dans le navigateur.
+category: Motion design et animation
+include_in_prompt: true

@@ -1,0 +1,6 @@
+name: backup-recovery
+title: Backup Recovery
+description: Implement backup and recovery strategies. Configure rsync, Restic, and
+  cloud backups. Use when designing data protection solutions.
+category: Développement logiciel
+include_in_prompt: true

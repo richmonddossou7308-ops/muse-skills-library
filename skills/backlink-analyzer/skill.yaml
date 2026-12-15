@@ -1,0 +1,6 @@
+name: backlink-analyzer
+title: Backlink Analyzer
+description: Use when the user asks to "analyze backlinks" or "外链分析"; profiles external referring domains, anchor-text distribution, toxic links, and competitor link gaps. Not for internal links — use internal-linking-optimizer.
+  外链分析/反向链接
+category: Marketing et vente
+include_in_prompt: true

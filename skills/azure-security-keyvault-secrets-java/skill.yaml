@@ -1,0 +1,7 @@
+name: azure-security-keyvault-secrets-java
+title: Azure Security Keyvault Secrets Java
+description: Azure Key Vault Secrets Java SDK for secret management. Use when storing,
+  retrieving, or managing passwords, API keys, connection strings, or other sensitive
+  configuration data.
+category: Développement logiciel
+include_in_prompt: true

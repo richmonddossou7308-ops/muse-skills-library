@@ -1,0 +1,7 @@
+name: baoyu-article-illustrator
+title: Baoyu Article Illustrator
+description: Analyzes article structure, identifies positions requiring visual aids,
+  generates illustrations with Type × Style × Palette three-dimension approach. Use
+  when user asks to "illustrate article", "add images", "generate im
+category: Design et image
+include_in_prompt: true

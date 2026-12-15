@@ -1,0 +1,5 @@
+name: azure-storage-queue-rust
+title: Azure Storage Queue Rust
+description: '|'
+category: Développement logiciel
+include_in_prompt: true

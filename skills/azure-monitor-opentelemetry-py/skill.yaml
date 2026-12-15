@@ -1,0 +1,5 @@
+name: azure-monitor-opentelemetry-py
+title: Azure Monitor Opentelemetry Py
+description: '|'
+category: Développement logiciel
+include_in_prompt: true

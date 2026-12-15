@@ -1,0 +1,7 @@
+name: baoyu-image-gen
+title: Baoyu Image Gen
+description: AI image generation with OpenAI GPT Image 2.5, Azure OpenAI, Google,
+  OpenRouter, DashScope, Z.AI GLM-Image, MiniMax, Jimeng, Seedream, Replicate and
+  Agnes APIs. Supports text-to-image, reference images, aspect ratios, an
+category: Design et image
+include_in_prompt: true

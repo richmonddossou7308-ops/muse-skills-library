@@ -1,0 +1,7 @@
+name: azure-monitor-opentelemetry-ts
+title: Azure Monitor Opentelemetry Ts
+description: Instrument applications with Azure Monitor and OpenTelemetry for JavaScript
+  (@azure/monitor-opentelemetry). Use when adding distributed tracing, metrics, and
+  logs to Node.js applications with Application Insights.
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: baoyu-podcast-summary
+title: Baoyu Podcast Summary
+description: Summarizes podcasts, interviews, panels, and other conversation transcripts
+  into an objective, reader-first summary written in the user's preferred language.
+  Leads with the few takeaways worth keeping, retells them…
+category: Musique et audio
+include_in_prompt: true

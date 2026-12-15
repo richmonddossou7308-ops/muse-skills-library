@@ -1,0 +1,6 @@
+name: b-roll-shot-list
+title: B Roll Shot List
+description: Generates a detailed, numbered B-roll shot list from a video script or
+  outline, organized by section, with shot type, subject, and purpose for each shot.
+category: Vidéo et cinéma
+include_in_prompt: true

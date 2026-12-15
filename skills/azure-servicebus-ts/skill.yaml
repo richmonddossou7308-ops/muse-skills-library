@@ -1,0 +1,7 @@
+name: azure-servicebus-ts
+title: Azure Servicebus Ts
+description: Build messaging applications using Azure Service Bus SDK for JavaScript
+  (@azure/service-bus). Use when implementing queues, topics/subscriptions, message
+  sessions, dead-letter handling, or enterprise messaging patterns.
+category: Développement logiciel
+include_in_prompt: true

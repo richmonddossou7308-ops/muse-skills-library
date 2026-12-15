@@ -1,0 +1,7 @@
+name: azure-pricing
+title: Azure Pricing
+description: 'description: ''Fetches real-time Azure retail pricing using the Azure
+  Retail Prices API (prices.azure.com) and estimates Copilot Studio agent credit consumption.
+  Use when the user asks about the cost of any Azure service,'
+category: Marketing et vente
+include_in_prompt: true

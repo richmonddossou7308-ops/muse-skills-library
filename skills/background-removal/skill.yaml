@@ -1,0 +1,5 @@
+name: background-removal
+title: Background Removal
+description: Remove backgrounds from images with BiRefNet via the inference.sh belt CLI — transparent PNGs for product photos.
+category: Design et image
+include_in_prompt: true

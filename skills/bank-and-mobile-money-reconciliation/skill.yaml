@@ -1,0 +1,5 @@
+name: bank-and-mobile-money-reconciliation
+title: Bank And Mobile Money Reconciliation
+description: 'Reconciles bank, Mobile Money (MTN MoMo, Moov Money, Orange Money, Wave) and POS statements against sales and accounting records: staging, matching rules, fees, exceptions and evidence. Use when a wallet or bank balance does not match the books, or for daily/weekly Mobile Money reconciliation in FCFA. Not for payment-API integration or posting policy design (use bookkeeping).'
+category: Marketing et vente
+include_in_prompt: true

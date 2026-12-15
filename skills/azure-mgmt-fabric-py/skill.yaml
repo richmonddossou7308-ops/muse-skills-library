@@ -1,0 +1,5 @@
+name: azure-mgmt-fabric-py
+title: Azure Mgmt Fabric Py
+description: '|-'
+category: Développement logiciel
+include_in_prompt: true

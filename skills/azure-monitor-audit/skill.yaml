@@ -1,0 +1,6 @@
+name: azure-monitor-audit
+title: Azure Monitor Audit
+description: Configure Azure Monitor and Activity Log for auditing. Set up diagnostic
+  settings and log analytics. Use when auditing Azure activity.
+category: Données et analyse
+include_in_prompt: true

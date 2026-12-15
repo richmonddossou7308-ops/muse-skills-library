@@ -1,0 +1,5 @@
+name: azure-servicebus-py
+title: Azure Servicebus Py
+description: '|'
+category: Développement logiciel
+include_in_prompt: true

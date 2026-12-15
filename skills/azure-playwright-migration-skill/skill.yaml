@@ -1,0 +1,5 @@
+name: azure-playwright-migration-skill
+title: Azure Playwright Migration Skill
+description: Azure Playwright Workspaces to TestMu AI migration
+category: Développement logiciel
+include_in_prompt: true

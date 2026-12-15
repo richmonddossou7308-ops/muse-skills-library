@@ -1,0 +1,7 @@
+name: backend-development
+title: Backend Development
+description: Build robust backend systems with modern technologies (Node.js, Python,
+  Go, Rust), frameworks (NestJS, FastAPI, Django), databases (PostgreSQL, MongoDB,
+  Redis), APIs (REST, GraphQL
+category: Développement logiciel
+include_in_prompt: true

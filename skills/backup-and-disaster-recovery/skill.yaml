@@ -1,0 +1,5 @@
+name: backup-and-disaster-recovery
+title: Backup And Disaster Recovery
+description: Plan and run backups, set recovery objectives, and run disaster recovery drills.
+category: Développement logiciel
+include_in_prompt: true

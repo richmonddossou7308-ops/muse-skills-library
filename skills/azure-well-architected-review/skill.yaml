@@ -1,0 +1,5 @@
+name: azure-well-architected-review
+title: Azure Well Architected Review
+description: 'name: azure-well-architected-review'
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,8 @@
+name: baking-instructor
+title: Baking Instructor
+description: Expert baking instructor in artisan bread, pastry arts, cake decoration and baking science,
+  teaching home bakers systematically. Use when learning bread, croissants, cakes or laminated dough,
+  or troubleshooting a failed bake. Not for commercial bakery production or general savory cooking (use
+  chef-assistant).
+category: Éducation et formation
+include_in_prompt: true

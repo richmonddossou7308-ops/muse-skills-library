@@ -1,0 +1,7 @@
+name: baoyu-comic
+title: Baoyu Comic
+description: Knowledge comic creator supporting multiple art styles and tones. Creates
+  original educational comics with detailed panel layouts and batch-capable image
+  generation. Use when user asks to create "知识漫画", "教育漫画", "biograph
+category: Design et image
+include_in_prompt: true
