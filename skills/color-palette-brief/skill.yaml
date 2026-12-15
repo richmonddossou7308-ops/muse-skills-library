@@ -1,0 +1,7 @@
+name: color-palette-brief
+title: Color Palette Brief
+description: Generates a detailed color palette brief with named colors, hex codes,
+  rationale, and usage guidance for a media project's visual identity — show artwork,
+  editorial imagery, website, or social media.
+category: Design et image
+include_in_prompt: true

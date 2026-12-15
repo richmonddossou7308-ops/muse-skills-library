@@ -1,0 +1,5 @@
+name: commentaire-epingle-question-audience-video
+title: "Commentaire épinglé question audience"
+description: "Écrire le premier commentaire à épingler sous une vidéo (question à l'audience, précision utile, rendez-vous partie suivante) et dire honnêtement comment l'épingler selon le réseau. Activer pour « commentaire épinglé », "
+category: Réseaux sociaux
+include_in_prompt: true

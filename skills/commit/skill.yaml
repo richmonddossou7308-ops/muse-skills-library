@@ -1,0 +1,5 @@
+name: commit
+title: "Commit"
+description: "Use when committing changes, staging files, saving work, or making a git commit. Creates clean commits in the repository's own convention (conventional commits, area prefix, tracker ID, or plain) with secret scanning (GitLeaks)."
+category: Développement logiciel
+include_in_prompt: true

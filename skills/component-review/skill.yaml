@@ -1,0 +1,7 @@
+name: component-review
+title: Component Review
+description: Review a Claude Code component (agent, command, skill, hook, MCP server
+  config or setting) before sharing it or sending it to aitmpl.com. Use when the user
+  asks to check, review or validate a component file or folder.
+category: IA et agents
+include_in_prompt: true

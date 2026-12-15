@@ -1,0 +1,5 @@
+name: competitor-content-research
+title: Competitor Content Research
+description: 'Compare the public content of a set of accounts with ScrapeAtlas: retrieve one page of posts or videos per account, rank the top posts by views, likes and comments, and identify recurring formats, topics and hooks. Use when the user asks for competitor research, content benchmarking, top-performing posts for several creators or brands, or what is working for specific accounts on TikTok, Instagram, YouTube, X, Threads, LinkedIn, Facebook or Bluesky. Not for video editing/rendering or publishing posts directly.'
+category: Recherche et écriture
+include_in_prompt: true

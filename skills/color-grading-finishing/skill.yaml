@@ -1,0 +1,9 @@
+name: color-grading-finishing
+title: Color Grading Finishing
+description: Provider-independent color grading and finishing direction for generated video, ads, trailers,
+  product films, social clips, explainers, and mixed-source edits. Use when planning, directing, reviewing,
+  or QAing color correction, shot matching, exposure, contrast, saturation, skin/product color protection,
+  look development, LUT/reference use, SDR/HDR color management, delivery constraints, generated-media
+  artifacts, editor/compositor handoff, and finishing QC.
+category: Vidéo et cinéma
+include_in_prompt: true

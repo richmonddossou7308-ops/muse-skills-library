@@ -1,0 +1,6 @@
+name: component-canvas
+title: Component Canvas
+description: Build a full-screen, interactive canvas to explore existing UI components
+  and their variants with pan and zoom.
+category: Design et image
+include_in_prompt: true

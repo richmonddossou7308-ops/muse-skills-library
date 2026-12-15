@@ -1,0 +1,5 @@
+name: comparative-market-analysis
+title: Comparative Market Analysis
+description: Build a comparative market analysis (CMA) to price a property. Use when asked to do a CMA, a comparative market analysis, price a home, or estimate a property's value from comparables. Produces a structured CMA — the subject property, selected comparables with adjustments, an estimated value range, market context, and a pricing recommendation with rationale — for a real-estate professional to review. Not a formal appraisal. Not for a formal appraisal or guaranteed value; educational pricing aid only, adapt comparables to the local market (e.g. Benin FCFA).
+category: Marketing et vente
+include_in_prompt: true

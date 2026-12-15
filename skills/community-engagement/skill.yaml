@@ -1,0 +1,5 @@
+name: community-engagement
+title: Community Engagement
+description: 'Builds and runs an online community (Discord, Reddit, forums, Slack): lean channel setup, first-100-members problem, onboarding, engagement rituals, AMA/events, fair moderation ladder, and participating in existing communities without spam. Use when launching or reviving a server/group, planning an AMA, or writing community rules. Not for strategy-level superfans (use community-management) or paid/fake engagement.'
+category: Réseaux sociaux
+include_in_prompt: true

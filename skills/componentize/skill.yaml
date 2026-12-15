@@ -1,0 +1,7 @@
+name: componentize
+title: Componentize
+description: Consolidate duplicated UI into shared components, split god files or
+  extract packages. Not for redesign (`chiaroscuro`), typography (`typecase`), structural
+  review (`fettle`) or behaviour-preserving cleanup (`unslop`).
+category: Design et image
+include_in_prompt: true

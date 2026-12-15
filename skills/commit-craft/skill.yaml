@@ -1,0 +1,7 @@
+name: commit-craft
+title: Commit Craft
+description: Turn a mix of changes into clean, reviewable commits with good messages,
+  blocking staged secrets and .env files. Use whenever the user says commit this,
+  wants to split work into commits, write a commit message, or is abo
+category: Développement logiciel
+include_in_prompt: true

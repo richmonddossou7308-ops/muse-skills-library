@@ -1,0 +1,5 @@
+name: comfyui-video-workflow-audit
+title: "Auditer un workflow ComfyUI vidéo avant exécution"
+description: "Use when auditing a ComfyUI video workflow (Wan, LTX, FramePack, AnimateDiff) for VRAM, model files, node dependencies, resolution and licence before running it on available hardware. Not for building ComfyUI image workflows from scratch or installing custom nodes blindly."
+category: Vidéo et cinéma
+include_in_prompt: true

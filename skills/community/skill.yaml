@@ -1,0 +1,7 @@
+name: community
+title: Community
+description: Create or revise Python project contribution, governance, issue/PR templates
+  or maintainer workflows. Use for explicit contributor-experience work; not ordinary
+  code fixes or automatic GitHub messaging.
+category: Développement logiciel
+include_in_prompt: true

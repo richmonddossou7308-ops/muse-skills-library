@@ -1,0 +1,7 @@
+name: competitive-research-snapshot
+title: Competitive Research Snapshot
+description: Research a competitive landscape with cited snapshots, a comparison matrix,
+  and so-what implications. Use when a product decision needs competitive grounding,
+  not a market report.
+category: Recherche et écriture
+include_in_prompt: true

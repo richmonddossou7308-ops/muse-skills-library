@@ -1,0 +1,5 @@
+name: comedy-video-skit
+title: Comedy Video Skit
+description: Write a 10-to-30-second comedy skit prompt for an AI video generation model (Seedance, Veo, Sora, Kling), structured backwards from one visual punchline with timed beats, a deadpan silent beat before the twist, and negative constraints. Use when the user wants a funny sketch/skit clip, meme twist or absurd short. Not for serialized drama episodes (use mira-drama) or punch-up of existing material.
+category: Vidéo et cinéma
+include_in_prompt: true

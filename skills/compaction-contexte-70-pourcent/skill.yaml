@@ -1,0 +1,5 @@
+name: compaction-contexte-70-pourcent
+title: "Compaction à 70 % : résumé structuré qui ne perd rien d'utile"
+description: "Use when a Muse conversation approaches roughly 70 percent of its context or before a long multi-phase task continues: build a structured reusable summary preserving decisions, exact specs, deliverable state and blockers, and drop dead exploration. Complements Muse native compaction; not a generic summarizer."
+category: IA et agents
+include_in_prompt: true

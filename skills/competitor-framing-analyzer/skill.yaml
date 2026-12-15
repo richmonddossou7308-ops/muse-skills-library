@@ -1,0 +1,7 @@
+name: competitor-framing-analyzer
+title: Competitor Framing Analyzer
+description: Identifies the editorial angle, narrative frame, and implicit assumptions
+  a competitor has used on a story, so you can make a deliberate choice about how
+  to frame your own coverage differently or more effectively.
+category: Développement logiciel
+include_in_prompt: true

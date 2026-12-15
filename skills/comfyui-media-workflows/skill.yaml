@@ -1,0 +1,5 @@
+name: comfyui-media-workflows
+title: ComfyUI Media Workflows
+description: Build and run ComfyUI node-graph workflows for image, video and audio generation with reproducible seeds, model/checkpoint management and API submission. Use when ComfyUI is named, when a local/open-weight pipeline (FLUX, Wan, LTX, ControlNet, LoRA) must be wired, or when a workflow JSON must be debugged. Not for one-click hosted generation with no local GPU or model management.
+category: Business et productivité
+include_in_prompt: true

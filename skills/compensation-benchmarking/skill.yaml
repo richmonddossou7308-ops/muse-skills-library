@@ -1,0 +1,8 @@
+name: compensation-benchmarking
+title: Compensation Benchmarking
+description: 'Benchmarks pay against market data the user supplies: base, allowances, bonuses and total
+  cost, with band placement and equity checks. Use when setting a salary range, reviewing an offer, or
+  checking internal pay fairness. Not for inventing market salaries or deciding an individual''s pay on
+  protected characteristics.'
+category: Business et productivité
+include_in_prompt: true

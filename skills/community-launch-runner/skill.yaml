@@ -1,0 +1,7 @@
+name: community-launch-runner
+title: Community Launch Runner
+description: Executes the community and directory lane of a launch — per-platform
+  submission packages (Product Hunt, Show HN, subreddits, tiered directories, regional
+  channels including Chinese communities) built under each platform'
+category: Réseaux sociaux
+include_in_prompt: true

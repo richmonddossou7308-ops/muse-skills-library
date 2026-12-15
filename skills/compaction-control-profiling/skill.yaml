@@ -1,0 +1,7 @@
+name: compaction-control-profiling
+title: Compaction Control Profiling
+description: 'This skill should be used when deciding, for a specific model and workload,
+  whether the harness or the model should control compaction, and when qualifying
+  or calibrating that choice with measurements: context-budget…'
+category: Business et productivité
+include_in_prompt: true

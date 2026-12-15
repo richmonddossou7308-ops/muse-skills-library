@@ -1,0 +1,7 @@
+name: compliance-as-code
+title: Compliance As Code
+description: 'Turns compliance controls into executable, version-controlled checks
+  with automated evidence collection, so audits become a query instead of a fire drill.
+  Use this whenever the user is preparing for SOC 2, ISO 27001, or '
+category: Développement logiciel
+include_in_prompt: true

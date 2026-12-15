@@ -1,0 +1,7 @@
+name: compile-latex
+title: Compile Latex
+description: Compile or troubleshoot an existing LaTeX project and verify its PDF,
+  logs and references. Use for an explicit TeX build task; not creating a new paper
+  template, renaming bibliographies or changing global editor…
+category: Développement logiciel
+include_in_prompt: true

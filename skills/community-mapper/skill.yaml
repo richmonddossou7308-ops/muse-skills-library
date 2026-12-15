@@ -1,0 +1,5 @@
+name: "community-mapper"
+title: "Community Mapper"
+description: "Use when you want to find where your ideal customer hangs out online. Asks 3 questions about your ICA, then maps 5 communities with guidance on how to show up effectively."
+category: Marketing et vente
+include_in_prompt: true

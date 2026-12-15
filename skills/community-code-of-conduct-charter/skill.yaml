@@ -1,0 +1,5 @@
+name: community-code-of-conduct-charter
+title: Community Code of Conduct Charter
+description: 'Writes a community charter and code of conduct: purpose, rules, banned behaviours, dispute process and enforcement ladder. Use when launching or cleaning up a Discord, Facebook, WhatsApp or Telegram community, writing group rules, or handling repeat rule-breakers fairly. Not for day-to-day moderation tooling (use discord-slack-community-moderation) or a live crisis (use crisis-respond).'
+category: Développement logiciel
+include_in_prompt: true

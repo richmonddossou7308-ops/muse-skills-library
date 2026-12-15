@@ -1,0 +1,10 @@
+name: competitor-teardown
+title: Competitor Teardown
+description: Tears down competitor websites (homepage, pricing and paid landing pages)
+  on positioning, offer, proof, objection handling and CTA, side by side with your
+  own page. Use when asked to analyse a competitor's site, compare positioning, find
+  how to differentiate, or see what a rival's landing page promises. Not for competitor
+  ads (use competitor-creative-analysis) or for which competitors AI assistants cite
+  (use citation-source-gap-finder).
+category: Marketing et vente
+include_in_prompt: true

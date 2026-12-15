@@ -1,0 +1,5 @@
+name: company-values
+title: Company Values
+description: "Use when defining company values and culture for a minimalist business before hiring or scaling; do not use for generic HR policy, legal compliance, or performance-review design."
+category: Business et productivité
+include_in_prompt: true

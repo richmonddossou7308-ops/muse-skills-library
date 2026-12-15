@@ -1,0 +1,8 @@
+name: color-palette-accessible-system
+title: Palette accessible — système de couleurs validé
+description: Use when building a brand color system with WCAG-checked text/background pairs, semantic
+  tokens (surface, ink, accent, states) and dark-mode counterparts exported as CSS variables. Not for
+  picking a decorative palette moodboard only (use color-palette-brief), not for full brand identity (use
+  brand-kit-single-source-of-truth).
+category: Design et image
+include_in_prompt: true

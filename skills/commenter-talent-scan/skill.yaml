@@ -1,0 +1,5 @@
+name: commenter-talent-scan
+title: Commenter Talent Scan
+description: 'Find high-signal commenters across social platforms and score them as potential hires, partners, or collaborators.'
+category: Réseaux sociaux
+include_in_prompt: true

@@ -1,0 +1,6 @@
+name: competitor-research
+title: Competitor Research
+description: Runs a competitor deep dive on a company or product and turns it into
+  a claim-safe battlecard.
+category: Recherche et écriture
+include_in_prompt: true

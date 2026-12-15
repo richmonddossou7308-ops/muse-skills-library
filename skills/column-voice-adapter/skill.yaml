@@ -1,0 +1,6 @@
+name: column-voice-adapter
+title: Column Voice Adapter
+description: Rewrites or drafts a column passage in a defined author's established
+  voice and style, given a description of that voice and a sample of existing writing.
+category: Musique et audio
+include_in_prompt: true

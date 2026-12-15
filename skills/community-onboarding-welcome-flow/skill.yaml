@@ -1,0 +1,5 @@
+name: community-onboarding-welcome-flow
+title: Community Onboarding Welcome Flow
+description: 'Designs new-member onboarding: welcome message, introduce-yourself prompt, guided tour, self-serve roles and a first-action nudge within 7 days, measured by the share of joiners who post. Use when new Discord/Telegram/Facebook group members stay silent or leave quickly. Not for writing the code of conduct itself (use community-code-of-conduct-charter) or choosing the platform.'
+category: Business et productivité
+include_in_prompt: true

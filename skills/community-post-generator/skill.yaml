@@ -1,0 +1,6 @@
+name: community-post-generator
+title: Community Post Generator
+description: Writes a YouTube Community tab post to promote a new upload, tease upcoming
+  content, or spark conversation — matched to the channel's voice.
+category: Vidéo et cinéma
+include_in_prompt: true

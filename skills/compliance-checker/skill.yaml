@@ -1,0 +1,8 @@
+name: compliance-checker
+title: Compliance Checker
+description: Check ad copy, landing pages, VSLs, and emails for platform compliance issues — Meta/Facebook,
+  Google, TikTok, YouTube, and ClickBank. Use this skill whenever the user asks to check compliance, run
+  a compliance audit, review copy for platform policy violations, check if copy will get banned or flagged,
+  audit for Meta/Facebook ad policy, or scan for trigger words.
+category: Vidéo et cinéma
+include_in_prompt: true

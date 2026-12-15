@@ -1,0 +1,5 @@
+name: commande-whatsapp-message-structure
+title: "Checkout WhatsApp : message de commande structuré et complet"
+description: "Transformer un panier en message WhatsApp de commande complet et sans ambiguïté : produits, quantités, prix, total, lieu. Use when: « le message WhatsApp de commande est incomplet », bouton commander, format de commande [boulangerie]/ClientPlus. Not for: construire toute la boutique (boutique-whatsapp-fcfa-benin), paiement en ligne SASPay (boutique-saspay-checkout-benin), catalogue natif WhatsApp (catalogue-whatsapp-business-limites)."
+category: Réseaux sociaux
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: community-engagement-comments-dms-at-scale
+title: Community Engagement — Comments and DMs at Scale
+description: Triages comments and DMs across platforms in one queue with SLA, sentiment and escalation rules, drafting substantive human replies. Use when comments/DMs pile up after a viral post, for a daily inbox sweep, or to organise several admins without double replies. Not for writing a single reply (use reply-and-comment-writer), buying engagement or mass cold DMs, which it refuses.
+category: Réseaux sociaux
+include_in_prompt: true

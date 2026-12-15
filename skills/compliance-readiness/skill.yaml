@@ -1,0 +1,6 @@
+name: compliance-readiness
+title: compliance-readiness
+description: Use for /compliance-os:compliance-readiness, or before adding a framework
+  or planning the annual audit calendar.
+category: Développement logiciel
+include_in_prompt: true

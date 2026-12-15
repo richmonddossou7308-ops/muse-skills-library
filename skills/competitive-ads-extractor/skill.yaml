@@ -1,0 +1,5 @@
+name: competitive-ads-extractor
+title: Competitive Ads Extractor
+description: Extract and analyze competitors' ads from ad libraries (Facebook, LinkedIn, etc.) to understand what messaging, problems, and creative approaches are working.
+category: Marketing et vente
+include_in_prompt: true

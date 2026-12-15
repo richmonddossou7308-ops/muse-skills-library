@@ -1,0 +1,7 @@
+name: compliance-os
+title: compliance-os
+description: 'Use when running several compliance frameworks at once: which apply,
+  where controls overlap, a mock audit or one evidence checklist. Runs framework_selector.py,
+  cross_framework_mapper.py, audit_simulator.py and evidence_pool_generator.py.'
+category: Développement logiciel
+include_in_prompt: true

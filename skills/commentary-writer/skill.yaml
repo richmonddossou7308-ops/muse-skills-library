@@ -1,0 +1,6 @@
+name: commentary-writer
+title: Commentary Writer
+description: Writes narration or commentary for a documentary sequence, given a description
+  of the picture and research notes or factual context.
+category: Recherche et écriture
+include_in_prompt: true

@@ -1,0 +1,8 @@
+name: commercial-policy
+title: Commercial Policy
+description: 'Use when writing or revising discount rules: discount matrix, approver
+  thresholds, exception flows and the deal framework sales works under. Builds the
+  matrix with discount_matrix_builder.py, routes exceptions with exception_router.py
+  and checks the policy with policy_linter.py.'
+category: Marketing et vente
+include_in_prompt: true

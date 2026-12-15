@@ -1,0 +1,5 @@
+name: collider-songwriting
+title: Collider Songwriting Theory
+description: "Practical songwriting theory for pattern-based composition: bass-line conventions, breakbeat slicing, chord voicing and voice leading, melody contour and motif development, rhythm/swing/groove, and scales/modes, with register separation and repetition-with-variation principles. Use when a bass line, melody, chord part or groove sounds weak and needs musical fixes, in SuperCollider or any sequencer. Not for lyrics writing, vocal production, or release/distribution. No software required to read it; examples assume SuperCollider patterns."
+category: Recherche et écriture
+include_in_prompt: true

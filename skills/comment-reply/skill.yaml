@@ -1,0 +1,5 @@
+name: comment-reply
+title: "Comment Reply"
+description: "Works through a YouTube channel's comments: pulls new public comments since the last check with the YouTube Data API (commentThreads.list) and the user's API key in Claude Code, or takes pasted comments, labels each, drafts short replies..."
+category: Vidéo et cinéma
+include_in_prompt: true

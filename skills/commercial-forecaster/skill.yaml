@@ -1,0 +1,8 @@
+name: commercial-forecaster
+title: Commercial Forecaster
+description: Use when building a bookings, ARR, pipeline or NRR forecast, or a commit,
+  best-case and pipeline board number. Forecasts with bookings_forecaster.py, projects
+  cohorts with cohort_arr_projector.py and scores stage confidence with funnel_confidence_scorer.py,
+  showing every conversion assumption.
+category: Données et analyse
+include_in_prompt: true

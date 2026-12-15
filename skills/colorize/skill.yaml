@@ -1,0 +1,7 @@
+name: colorize
+title: Colorize
+description: Turn photos, videos, and Live Photos into a black-and-white to color
+  reveal clip (单彩渐变 + 动感模糊 + 丁达尔旋焦). The frame starts monochrome and spun, color sweeps
+  in from the left under a horizontal motion blur, and the spin settles from the cen...
+category: Motion design et animation
+include_in_prompt: true

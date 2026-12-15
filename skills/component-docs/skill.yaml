@@ -1,0 +1,7 @@
+name: component-docs
+title: Component Docs
+description: A draft entry for one component, built only from what its sources say.
+  Gaps are marked, not filled. It does not judge the design and it publishes nothing.
+  The heading order and a worked example are in references/doc-form
+category: Design et image
+include_in_prompt: true

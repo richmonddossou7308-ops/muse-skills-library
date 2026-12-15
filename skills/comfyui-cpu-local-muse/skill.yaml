@@ -1,0 +1,5 @@
+name: comfyui-cpu-local-muse
+title: "ComfyUI local CPU sur la machine Muse (installation, test API, limites)"
+description: "Use when installing, launching or testing the locally installed ComfyUI in CPU-only mode on the Muse machine (no GPU, 7.8 GB RAM), checking its API, or deciding between ComfyUI CPU and stable-diffusion.cpp for local image generation. Not for building GPU video workflows (Wan/LTX) or hosted ComfyUI cloud generation."
+category: Design et image
+include_in_prompt: true

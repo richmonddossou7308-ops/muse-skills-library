@@ -1,0 +1,7 @@
+name: competitors-analysis
+title: Competitors Analysis
+description: Clones and audits competitor repositories into evidence-based intelligence
+  with file:line citations. Use to track competitors, add a competitor repo, review
+  competitor code, compare capabilities, build a competitor lands
+category: Développement logiciel
+include_in_prompt: true

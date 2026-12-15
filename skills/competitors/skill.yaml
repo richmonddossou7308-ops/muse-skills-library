@@ -1,0 +1,5 @@
+name: competitors
+title: Competitors (pages comparatives)
+description: "Créer ou auditer des pages de comparaison et d'alternatives ('X vs Y', 'meilleures alternatives à X') avec des affirmations justes et à jour."
+category: Marketing et vente
+include_in_prompt: true

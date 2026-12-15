@@ -1,0 +1,5 @@
+name: community-discovery
+title: Community Discovery
+description: 'Use this skill to discover and score online communities across Reddit, Slack, Discord, Facebook, LinkedIn, and independent forums. Trigger it when finding where a target audience gathers, planning organic participation, partnerships, or community-led go-to-market.'
+category: Réseaux sociaux
+include_in_prompt: true

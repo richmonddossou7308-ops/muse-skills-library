@@ -1,0 +1,7 @@
+name: collab-proof
+title: Collab Proof
+description: Use for /collab-proof or a session retrospective on what Claude contributed
+  versus what the user drove. Builds an evidence-backed split of the session's decisions
+  and work.
+category: Business et productivité
+include_in_prompt: true

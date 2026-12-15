@@ -1,0 +1,5 @@
+name: comparison-tool-design
+title: Comparison Tool Design
+description: Designing side-by-side comparison tools (plan-compare, product-compare, alternative-compare) that help users decide rather than just listing features.
+category: Design et image
+include_in_prompt: true

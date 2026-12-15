@@ -1,0 +1,7 @@
+name: commercial-skills
+title: Commercial Skills
+description: 'Use when a commercial request needs routing (pricing, deal review, discounts,
+  partners, channels, policy, RFPs, forecasts): ''review this deal'', ''should we
+  discount''. Lists the commercial skills and routes to one.'
+category: Marketing et vente
+include_in_prompt: true

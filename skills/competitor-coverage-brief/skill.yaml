@@ -1,0 +1,7 @@
+name: competitor-coverage-brief
+title: Competitor Coverage Brief
+description: Produces a structured summary of how other outlets have already covered
+  a given topic, so you can enter any story with a clear picture of the existing media
+  landscape.
+category: Développement logiciel
+include_in_prompt: true
