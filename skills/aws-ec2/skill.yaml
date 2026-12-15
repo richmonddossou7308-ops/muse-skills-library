@@ -1,0 +1,6 @@
+name: aws-ec2
+title: Aws Ec2
+description: Manage EC2 instances, AMIs, and auto-scaling groups. Configure security
+  groups, key pairs, and instance types. Use when deploying compute resources on AWS.
+category: Développement logiciel
+include_in_prompt: true

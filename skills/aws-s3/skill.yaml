@@ -1,0 +1,6 @@
+name: aws-s3
+title: Aws S3
+description: Configure S3 buckets, policies, and lifecycle rules. Implement versioning,
+  replication, and security. Use when managing object storage on AWS.
+category: Développement logiciel
+include_in_prompt: true

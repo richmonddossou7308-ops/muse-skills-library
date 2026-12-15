@@ -1,0 +1,5 @@
+name: aws-dynamodb
+title: AWS DynamoDB
+description: Amazon DynamoDB is a fully managed NoSQL key-value and document database with single-digit millisecond reads and writes. Use this skill to design tables with partition and sort keys, add global and local secondary indexes, write and query items with the AWS CLI and boto3, use conditional writes and transactions, enable streams and TTL, and apply single-table design. Use when someone says "create a DynamoDB table", "query by sort key", "add a GSI" or "expire items automatically".
+category: Marketing et vente
+include_in_prompt: true

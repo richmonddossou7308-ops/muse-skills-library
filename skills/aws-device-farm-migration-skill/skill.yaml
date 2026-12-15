@@ -1,0 +1,5 @@
+name: aws-device-farm-migration-skill
+title: Aws Device Farm Migration Skill
+description: AWS Device Farm to TestMu AI migration
+category: Développement logiciel
+include_in_prompt: true

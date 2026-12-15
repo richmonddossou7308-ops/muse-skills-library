@@ -1,0 +1,5 @@
+name: awesome-design-md
+title: Awesome Design MD - Brand Design Systems
+description: Build UI matching a real brand design system by reading its DESIGN.md spec with colors, typography, spacing and components.
+category: Design et image
+include_in_prompt: true

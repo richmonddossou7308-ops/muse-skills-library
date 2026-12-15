@@ -1,0 +1,7 @@
+name: aws-serverless
+title: Aws Serverless
+description: Specialized skill for building production-ready serverless applications
+  on AWS. Covers Lambda functions, API Gateway, DynamoDB, SQS/SNS event-driven patterns,
+  SAM/CDK deployment, and cold start optimization.
+category: Développement logiciel
+include_in_prompt: true

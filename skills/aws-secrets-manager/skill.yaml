@@ -1,0 +1,7 @@
+name: aws-secrets-manager
+title: Aws Secrets Manager
+description: Store and rotate secrets in AWS Secrets Manager. Configure automatic
+  rotation, access policies, and application integration. Use when managing secrets
+  in AWS environments or requiring automatic credential rotation.
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: aws-well-architected-review
+title: Aws Well Architected Review
+description: 'name: aws-well-architected-review'
+category: Développement logiciel
+include_in_prompt: true

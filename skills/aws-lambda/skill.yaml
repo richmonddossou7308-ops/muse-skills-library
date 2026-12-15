@@ -1,0 +1,6 @@
+name: aws-lambda
+title: Aws Lambda
+description: Build and deploy serverless functions on AWS Lambda. Configure triggers,
+  manage permissions, and optimize performance. Use when implementing serverless applications.
+category: Développement logiciel
+include_in_prompt: true

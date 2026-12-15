@@ -1,0 +1,7 @@
+name: azure-ai-translation-ts
+title: Azure Ai Translation Ts
+description: Build translation applications using Azure Translation SDKs for JavaScript
+  (@azure-rest/ai-translation-text, @azure-rest/ai-translation-document). Use when
+  implementing text translation, transliteration, language detecti
+category: Recherche et écriture
+include_in_prompt: true

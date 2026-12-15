@@ -1,0 +1,6 @@
+name: aws-iam
+title: Aws Iam
+description: Manage IAM users, roles, and policies. Implement least-privilege access
+  and security best practices. Use when configuring AWS identity and access management.
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,6 @@
+name: aws-cloudtrail
+title: Aws Cloudtrail
+description: Configure AWS CloudTrail for audit logging. Set up organization trails
+  and event analysis. Use when auditing AWS activity.
+category: Développement logiciel
+include_in_prompt: true

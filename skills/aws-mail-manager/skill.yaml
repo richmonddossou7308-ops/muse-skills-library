@@ -1,0 +1,5 @@
+name: aws-mail-manager
+title: AWS SES Mail Manager
+description: "Process, route, filter, and archive inbound email with Amazon SES Mail Manager: ingress points, traffic policies, rule sets, SMTP relays, archives, and address lists. Use when building inbound email pipelines, spam/IP filtering, compliance archiving, or relay forwarding on AWS. Not for outbound sending (use the SES V2 API / aws-ses skill), SES identity/DKIM setup, or WorkMail provisioning. Requires an AWS account and credentials; paid service."
+category: Marketing et vente
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: azure-ai-language-conversations-py
+title: Azure Ai Language Conversations Py
+description: Implement Conversational Language Understanding (CLU) using the azure-ai-language-conversations
+  Python SDK. Use when working with ConversationAnalysisClient to analyze conversation
+  intent and entities, building NLP featu
+category: Recherche et écriture
+include_in_prompt: true

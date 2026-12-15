@@ -1,0 +1,6 @@
+name: awful-sprite-production
+title: Awful Sprite Production
+description: Design, generate, normalize and review frame-by-frame character sprites and sprite atlases
+  with stable identity, anchors, readable motion and loop continuity.
+category: Motion design et animation
+include_in_prompt: true

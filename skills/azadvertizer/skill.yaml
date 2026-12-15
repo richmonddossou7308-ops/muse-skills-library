@@ -1,0 +1,11 @@
+name: azadvertizer
+title: Azadvertizer
+description: 'Offline lookups over AzAdvertizer''s published Azure data: Policy, policy
+  initiative and RBAC role metadata with cross-references found nowhere else in one
+  place (which roles a policy uses, which initiatives include a policy, which policies
+  use a role), plus Entra ID roles, API permissions (Microsoft Graph and other first-party
+  apps) and resource types with their latest API versions. Use whenever accurate current
+  facts about an Azure built-in policy, initiative, RBAC or Entra role, Graph permission
+  or resource API version are needed for Azure IaC, governance or landing-zone work.'
+category: Développement logiciel
+include_in_prompt: true

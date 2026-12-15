@@ -1,0 +1,6 @@
+name: aws-vpc
+title: Aws Vpc
+description: Design and implement VPCs and networking. Configure subnets, route tables,
+  and security groups. Use when setting up AWS network infrastructure.
+category: Développement logiciel
+include_in_prompt: true

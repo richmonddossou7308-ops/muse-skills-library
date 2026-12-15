@@ -1,0 +1,7 @@
+name: azure-ai-document-intelligence-ts
+title: Azure Ai Document Intelligence Ts
+description: Extract text, tables, and structured data from documents using Azure
+  Document Intelligence (@azure-rest/ai-document-intelligence). Use when processing
+  invoices, receipts, IDs, forms, or building custom document models.
+category: Business et productivité
+include_in_prompt: true

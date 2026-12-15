@@ -1,0 +1,5 @@
+name: awwwards-scroll-skills
+title: Awwwards Scroll Skills
+description: Build Awwwards-level scroll animation websites using GSAP ScrollTrigger, Lenis, Motion for React, React Three Fiber/WebGL, Barba page transitions, kinetic typography, Scrollama scrollytelling, and Codrops-inspired interaction patterns. Use when creating, improving, debugging, or planning premium scroll-driven websites, landing pages, portfolios, editorial pages, product pages, WebGL scenes, animated navigation, or advanced frontend motion systems. Use for Awwwards-level scroll choreography and kinetic type patterns transferable to video. Not for plain UI animation.
+category: Motion design et animation
+include_in_prompt: true

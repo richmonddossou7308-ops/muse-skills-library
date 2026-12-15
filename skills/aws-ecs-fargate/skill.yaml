@@ -1,0 +1,6 @@
+name: aws-ecs-fargate
+title: Aws Ecs Fargate
+description: Deploy containers on ECS and Fargate. Configure task definitions, services,
+  and load balancing. Use when running containerized workloads on AWS.
+category: Développement logiciel
+include_in_prompt: true

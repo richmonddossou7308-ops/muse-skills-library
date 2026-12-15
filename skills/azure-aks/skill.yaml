@@ -1,0 +1,6 @@
+name: azure-aks
+title: Azure Aks
+description: Deploy and manage Azure Kubernetes Service clusters. Configure node pools,
+  networking, and integrations. Use when running Kubernetes workloads on Azure.
+category: Développement logiciel
+include_in_prompt: true

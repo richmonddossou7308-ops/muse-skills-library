@@ -1,0 +1,7 @@
+name: aws-solution-architect
+title: Aws Solution Architect
+description: Use when designing or costing an AWS architecture (serverless, Lambda,
+  API Gateway, DynamoDB, ECS, Aurora, CloudFormation, migration to AWS). Designs it
+  with architecture_designer.py, generates stacks with serverless_sta
+category: Développement logiciel
+include_in_prompt: true

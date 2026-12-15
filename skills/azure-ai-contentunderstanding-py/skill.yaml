@@ -1,0 +1,5 @@
+name: azure-ai-contentunderstanding-py
+title: Azure Ai Contentunderstanding Py
+description: '|'
+category: Recherche et écriture
+include_in_prompt: true

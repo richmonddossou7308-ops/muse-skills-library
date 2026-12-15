@@ -1,0 +1,6 @@
+name: azure-app-onboard-prereq
+title: Azure App Onboard Prereq
+description: 'Assess whether source code is ready to deploy to Azure: build health,
+  app completeness, dependencies, stack compatibility, and deployment blockers.'
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: awesome-free-llm-apis
+title: Awesome Free Llm Apis
+description: Reference guide for permanent free-tier LLM APIs with rate limits, model lists, and OpenAI-compatible integration patterns. Use when the user asks about this provider/service or needs its API integration. Not for other providers (use their dedicated skill).
+category: IA et agents
+include_in_prompt: true

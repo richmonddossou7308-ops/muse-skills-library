@@ -1,0 +1,5 @@
+name: azure-ai-contentsafety-py
+title: Azure Ai Contentsafety Py
+description: Azure AI Content Safety SDK for Python — detect harmful content in text and images with multi-severity classification. Use when the user asks for content moderation, harmful-content detection, or the ContentSafetyClient. Not for transcription or general text analysis.
+category: Recherche et écriture
+include_in_prompt: true

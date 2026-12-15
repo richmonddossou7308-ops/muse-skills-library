@@ -1,0 +1,7 @@
+name: azure-ai-projects-py
+title: Azure Ai Projects Py
+description: Build AI applications using the Azure AI Projects Python SDK (azure-ai-projects).
+  Use when working with Foundry project clients, creating versioned agents with PromptAgentDefinition,
+  running evaluations, managing connect
+category: IA et agents
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: aws-cdk-python-setup
+title: Aws Cdk Python Setup
+description: 'name: aws-cdk-python-setup'
+category: Développement logiciel
+include_in_prompt: true

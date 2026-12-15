@@ -1,0 +1,5 @@
+name: azure-ai-openai-dotnet
+title: Azure Ai Openai Dotnet
+description: '|'
+category: IA et agents
+include_in_prompt: true

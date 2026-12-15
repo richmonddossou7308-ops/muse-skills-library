@@ -1,0 +1,7 @@
+name: aws-cost-optimization
+title: Aws Cost Optimization
+description: Reduce AWS spend with rightsizing, autoscaling, commitment planning,
+  and storage lifecycle policies. Use when running FinOps reviews, lowering cloud
+  bills, or improving cost-per-request metrics.
+category: Business et productivité
+include_in_prompt: true

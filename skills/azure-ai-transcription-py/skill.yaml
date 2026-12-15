@@ -1,0 +1,5 @@
+name: azure-ai-transcription-py
+title: Azure Ai Transcription Py
+description: Azure AI Transcription SDK for Python — real-time and batch speech-to-text with timestamps and diarization. Use when the user asks for transcription, speech-to-text, or the TranscriptionClient. Not for text-to-speech or content moderation.
+category: Musique et audio
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: azure-ai-projects-ts
+title: Azure Ai Projects Ts
+description: Build AI applications using Azure AI Projects SDK for JavaScript (@azure/ai-projects).
+  Use when working with Foundry project clients, agents, connections, deployments,
+  datasets, indexes, evaluations, or getting OpenAI cl
+category: IA et agents
+include_in_prompt: true
