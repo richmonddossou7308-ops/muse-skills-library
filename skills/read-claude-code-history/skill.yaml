@@ -1,0 +1,7 @@
+name: read-claude-code-history
+title: Read Claude Code History
+description: 'Reads, searches and exports local Claude Code, Kimi CLI, and Antigravity
+  (agy) history without resuming work: timelines, verbatim user input, keyword or
+  fuzzy recall, file recovery from transcripts, and which session ran'
+category: Développement logiciel
+include_in_prompt: true

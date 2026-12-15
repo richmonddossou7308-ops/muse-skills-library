@@ -1,0 +1,5 @@
+name: react-native-flashlist-large-lists
+title: FlashList — grandes listes fluides en React Native
+description: "Use when: listes longues/catalogues/feeds lents, remplacer FlatList par FlashList, cellules, pagination. Not for: petites listes statiques ni grilles complexes déjà fluides."
+category: Développement logiciel
+include_in_prompt: true

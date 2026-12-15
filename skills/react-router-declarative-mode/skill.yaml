@@ -1,0 +1,7 @@
+name: react-router-declarative-mode
+title: React Router Declarative Mode
+description: Build React applications using React Router's declarative mode with BrowserRouter.
+  Use when configuring routes with JSX, navigating with Link/NavLink, or reading URL
+  params and search params without data loaders or actions.
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: react-native-patterns
+title: React Native Patterns
+description: React Native and Expo app patterns — Expo Router navigation, state separation
+  (server/client/route/form), TanStack Query data fetching with Zod, performant lists,
+  NativeWind/StyleSheet styling, native APIs, and secure st
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: read-claude-web-conversation
+title: Read Claude Web Conversation
+description: Reads or exports the COMPLETE transcript of a Claude.ai web conversation
+  — private /chat/... and public /share/... links — via Claude.ai's internal API in
+  the user's logged-in Chrome, plus its files. Use when the user pa
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: react-native-brownfield-migration
+title: React Native Brownfield Migration
+description: Implements an accepted incremental brownfield migration from native iOS or Android to React Native or Expo using @callstack/react-native-brownfield. Use after the brownfield path has been selected, when setting up the integration, packaging XCFramework or AAR artifacts, or adding React Native surfaces to native hosts. Use when working specifically on react native brownfield migration. Not for unrelated frameworks or generic development tasks.
+category: Développement logiciel
+include_in_prompt: true

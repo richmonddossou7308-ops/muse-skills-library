@@ -1,0 +1,7 @@
+name: react-modernization
+title: React Modernization
+description: Upgrade React applications to latest versions, migrate from class components
+  to hooks, and adopt concurrent features. Use when modernizing React codebases, migrating
+  to React Hooks, or upgrading to latest React versions.
+category: Développement logiciel
+include_in_prompt: true

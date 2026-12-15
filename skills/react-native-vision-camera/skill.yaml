@@ -1,0 +1,5 @@
+name: react-native-vision-camera
+title: React Native Vision Camera
+description: Best-practices guide for React Native VisionCamera v5 setup, migration, capture, controls, outputs, and basic frame processing. Use the separate react-native-vision-camera-realtime skill for production low-latency GPU, ML, CV, Skia or WebGPU pipelines and frame-coupled overlays. Use when working specifically on react native vision camera. Not for unrelated frameworks or generic development tasks.
+category: Développement logiciel
+include_in_prompt: true

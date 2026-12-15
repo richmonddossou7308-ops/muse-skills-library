@@ -1,0 +1,7 @@
+name: react-native
+title: react-native
+description: 'React Native patterns for mobile app development with Expo and bare
+  workflow. Trigger: When building mobile apps, working with React Native components,
+  using Expo, React Navigation, or NativeWind.'
+category: Développement logiciel
+include_in_prompt: true

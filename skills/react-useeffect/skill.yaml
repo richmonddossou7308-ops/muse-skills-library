@@ -1,0 +1,7 @@
+name: react-useeffect
+title: React Useeffect
+description: React useEffect best practices from official docs. Use when writing/reviewing
+  useEffect, useState for derived values, data fetching, or state synchronization.
+  Teaches when NOT to use Effect and better alternatives.
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: react-navigation
+title: React Navigation
+description: Provides React Navigation UI patterns for stacks, tabs, drawers etc. Use when building navigation UIs with React Navigation, configuring headers, bottom sheets or handling safe areas and insets. Not for unrelated frameworks or generic development tasks.
+category: Développement logiciel
+include_in_prompt: true

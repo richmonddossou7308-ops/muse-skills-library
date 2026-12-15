@@ -1,0 +1,5 @@
+name: react-native-executorch
+title: React Native Executorch
+description: 'Build React Native apps with react-native-executorch: use pre-exported AI models and task hooks, integrate custom ExecuTorch .pte models, or build TypeScript inference pipelines from PyTorch model contracts. Use for setup, model selection, inference, export integration and troubleshooting; repository contribution workflows use the library''s internal skills. Use when working specifically on react native executorch. Not for unrelated frameworks or generic development tasks.'
+category: Développement logiciel
+include_in_prompt: true

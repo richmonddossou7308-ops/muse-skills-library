@@ -1,0 +1,7 @@
+name: react-performance
+title: React Performance
+description: React and Next.js performance optimization patterns adapted from Vercel
+  Engineering's React Best Practices (https://github.com/vercel-labs/agent-skills).
+  Organizes 70+ rules across 8 priority categories — waterfalls, bun
+category: Développement logiciel
+include_in_prompt: true

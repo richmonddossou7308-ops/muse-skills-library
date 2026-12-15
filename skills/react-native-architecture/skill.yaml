@@ -1,0 +1,6 @@
+name: react-native-architecture
+title: React Native Architecture
+description: Production-ready patterns for React Native development with Expo, including
+  navigation, state management, native modules, and offline-first architecture.
+category: Développement logiciel
+include_in_prompt: true

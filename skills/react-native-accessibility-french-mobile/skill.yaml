@@ -1,0 +1,5 @@
+name: react-native-accessibility-french-mobile
+title: Accessibilité mobile RN — lecteurs d'écran et français clair
+description: "Use when: rendre une app RN/Expo utilisable avec TalkBack/VoiceOver, cibles tactiles, contrastes, textes français simples. Not for: audit WCAG web complet (a11y-audit)."
+category: Développement logiciel
+include_in_prompt: true

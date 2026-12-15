@@ -1,0 +1,8 @@
+name: react-native-gen
+title: React Native Gen
+description: Generate React Native / Expo UI components from design specs with NativeWind, mapping web
+  primitives (shadcn/Tailwind) to native equivalents (Pressable, Modal, safe-area insets, haptics, keyboard
+  avoidance). Use when building or converting mobile screens/components in React Native or Expo. Do not
+  use for native SwiftUI/Kotlin UI, web React, or backend/API work.
+category: Développement logiciel
+include_in_prompt: true

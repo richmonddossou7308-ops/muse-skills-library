@@ -1,0 +1,5 @@
+name: react-native-app-size-aab-optimization
+title: Taille d'app Android — AAB, splits et budget Mo
+description: "Use when: réduire la taille téléchargée d'une app RN/Expo, AAB vs APK, ressources, librairies natives, analyse du bundle. Not for: optimisation runtime (voir android-go-low-ram)."
+category: Développement logiciel
+include_in_prompt: true

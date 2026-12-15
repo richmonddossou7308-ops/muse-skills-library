@@ -1,0 +1,5 @@
+name: react-email
+title: React Email
+description: "Use when building HTML email templates with React components, adding a visual email editor to an application using the React Email visual editor, rendering emails to HTML, or sending emails with Resend. Covers welcome emails, password resets, notifications, order confirmations, newsletters, transactional emails, and the embeddable email editor component. Templates and rendering are free/open source; sending needs a provider account/API key and a verified domain."
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: react-server-components-data-boundaries
+title: "React Server Components : frontières serveur/client"
+description: "Use when: deciding what runs on the server vs the browser in a React/Next.js app, fixing hydration errors, bundle bloat or secret leaks across the RSC boundary. Not for: React Native, class components, or pure client SPAs without a server framework."
+category: Développement logiciel
+include_in_prompt: true

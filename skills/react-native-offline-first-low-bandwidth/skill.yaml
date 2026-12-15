@@ -1,0 +1,5 @@
+name: react-native-offline-first-low-bandwidth
+title: Offline-first et faible bande passante en React Native
+description: "Use when: concevoir une app RN/Expo qui fonctionne hors ligne, synchronise à la reconnexion, tolère 2G/3G et coupures. Not for: streaming temps réel ni jeux en ligne."
+category: Développement logiciel
+include_in_prompt: true

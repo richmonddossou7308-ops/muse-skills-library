@@ -1,0 +1,5 @@
+name: react-view-transitions
+title: React View Transitions
+description: Guide for implementing smooth, native-feeling animations using React's View Transition API (`<ViewTransition>` component, `addTransitionType`, and CSS view transition pseudo-elements). Use this skill whenever the user wants to add page transitions, animate route changes, create shared element ani...
+category: Développement logiciel
+include_in_prompt: true
