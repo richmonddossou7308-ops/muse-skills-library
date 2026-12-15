@@ -1,0 +1,7 @@
+name: scientific-coding-governance
+title: Scientific Coding Governance
+description: Preserve scientific intent and meaningful results while implementing
+  or debugging research analyses within an agreed scope. Use when code can affect
+  methods, data, evaluation, or interpretation; not as an approval…
+category: Développement logiciel
+include_in_prompt: true

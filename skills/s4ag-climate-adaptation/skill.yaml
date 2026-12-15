@@ -1,0 +1,8 @@
+name: s4ag-climate-adaptation
+title: S4ag Climate Adaptation
+description: 'Farm climate vulnerability and adaptation: drought, flood, heat stress, shifting seasons,
+  variety selection and biological resilience. Use when the user asks about climate risk on a farm, extreme
+  weather, drought/flood planning or adapting crops to a changing climate. Not for producing local climate
+  projections (use climate-model-downscaling) or insurance-code audits.'
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: runpod
+title: RunPod cloud GPU
+description: "Cloud GPU processing via RunPod serverless: endpoints, Docker images, GPU resources, troubleshooting and costs."
+category: Développement logiciel
+include_in_prompt: true

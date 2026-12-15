@@ -1,0 +1,7 @@
+name: sbom-supply-chain
+title: Sbom Supply Chain
+description: Generate, sign, and verify SBOMs and provenance attestations to secure
+  the software supply chain. Use when implementing SLSA controls, artifact trust policies,
+  or compliance evidence for releases.
+category: Développement logiciel
+include_in_prompt: true

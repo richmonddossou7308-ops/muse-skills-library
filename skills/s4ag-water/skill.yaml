@@ -1,0 +1,8 @@
+name: s4ag-water
+title: S4ag Water
+description: 'Farm water decisions: irrigation system selection, scheduling, drought resilience, drainage,
+  water harvesting and water quality. Use when the user asks about irrigation, watering schedules, drought,
+  drainage, catchment, ponds or water quality on a farm. Not for catchment flood modelling (use hydrological-modeling)
+  or swale/pond earthworks design (use s4ag-earthworks).'
+category: Business et productivité
+include_in_prompt: true

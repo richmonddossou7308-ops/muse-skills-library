@@ -1,0 +1,7 @@
+name: schema-markup
+title: Schema Markup
+description: Use for any JSON-LD, schema.org, rich-result or structured-data request,
+  before writing markup. Validates the markup with schema_validator.py against Google's
+  required properties, which catches errors a hand-written block misses.
+category: Marketing et vente
+include_in_prompt: true

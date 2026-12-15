@@ -1,0 +1,7 @@
+name: sast-scanning
+title: Sast Scanning
+description: Perform static application security testing with tools like Semgrep,
+  CodeQL, and SonarQube. Identify security vulnerabilities in source code before deployment.
+  Use when implementing secure SDLC, code review automation, o
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: salon-beaute-reservation-creneaux
+title: "Salon de beauté réservation de créneaux"
+description: "Use when: construire la réservation en ligne d'un salon de coiffure/beauté au Bénin : prestations, employées, créneaux, acompte optionnel. Not for: une marketplace de salons ou un agenda médical (voir clinique-rendez-vous-patient)."
+category: Marketing et vente
+include_in_prompt: true

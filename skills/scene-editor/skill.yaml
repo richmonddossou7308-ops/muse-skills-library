@@ -1,0 +1,5 @@
+name: scene-editor
+title: "Scene Editor"
+description: "Narrative scene editor for scripted coverage (wide, mediums, overs, close-ups, inserts): builds line strings of every take, picks the best performance per line (emotion over continuity, Murch's Rule of Six), assembles the scene with J/L cuts and real reactions, times cuts to the end of thoughts and before blinks, checks the 180-degree and 30-degree rules, and hands over an EDL/FCPXML/OTIO turnover. Use when the user says: edit this scene, cut my short film scene, assemble my coverage, choose the best takes, dialogue scene edit, rough cut of a scene, cut on action, L-cuts for reactions. Default"
+category: Vidéo et cinéma
+include_in_prompt: true

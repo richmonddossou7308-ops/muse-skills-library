@@ -1,0 +1,7 @@
+name: s4ag-composting
+title: S4ag Composting
+description: 'Making and using compost: hot compost, vermicomposting, bokashi, compost tea and application
+  rates. Use when the user asks about composting methods, worm farms, bokashi, compost tea or building
+  soil biology cheaply. Not for soil test interpretation (use s4ag-soil) or manure management regulation.'
+category: Science et santé
+include_in_prompt: true

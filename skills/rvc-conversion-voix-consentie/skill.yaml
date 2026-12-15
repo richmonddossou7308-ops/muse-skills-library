@@ -1,0 +1,5 @@
+name: rvc-conversion-voix-consentie
+title: "RVC — conversion de voix consentie"
+description: "Use when converting a performance recording into your own/consented target timbre with RVC trained on consented data. Not for impersonating third parties or training on unconsented voices. Clonage uniquement de la voix propre de l'utilisateur ou avec consentement documenté de la personne — jamais d'usurpation ni de deepfake vocal de tiers."
+category: Musique et audio
+include_in_prompt: true

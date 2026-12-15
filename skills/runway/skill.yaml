@@ -1,0 +1,5 @@
+name: runway
+title: Runway
+description: Prompt and direct Runway (Gen-4.5, Aleph) — the control-grade generative video tool for camera moves, character consistency, and edit-grade shots. Use when someone wants "a specific camera move,"...
+category: Vidéo et cinéma
+include_in_prompt: true

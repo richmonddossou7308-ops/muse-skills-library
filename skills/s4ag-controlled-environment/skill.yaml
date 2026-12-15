@@ -1,0 +1,7 @@
+name: s4ag-controlled-environment
+title: S4ag Controlled Environment
+description: 'Controlled-environment agriculture: hydroponics, aquaponics, greenhouses/polytunnels, vertical
+  farming, climate and nutrient control. Use when the user asks about hydroponics, greenhouse growing,
+  vertical farming or CEA. Not for open-field agronomy or aquaponics fish detail alone (use s4ag-aquaculture).'
+category: Business et productivité
+include_in_prompt: true

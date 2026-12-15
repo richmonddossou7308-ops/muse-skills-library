@@ -1,0 +1,7 @@
+name: rust-async-patterns
+title: Rust Async Patterns
+description: Master Rust async programming with Tokio, async traits, error handling,
+  and concurrent patterns. Use when building async Rust applications, implementing
+  concurrent systems, or debugging async code.
+category: Développement logiciel
+include_in_prompt: true

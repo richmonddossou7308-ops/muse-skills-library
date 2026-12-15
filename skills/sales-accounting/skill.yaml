@@ -1,0 +1,5 @@
+name: sales-accounting
+title: Sales Accounting
+description: 'Sales register and receivables control for a small business: customer, invoice, gross amount, discount, tax only when charged, net receivable, credit terms, payments and balance, with aging. Use when setting up sales tracking or answering who owes what. Not for issuing the invoice document (use invoicing), collections law, or tax filing.'
+category: Marketing et vente
+include_in_prompt: true

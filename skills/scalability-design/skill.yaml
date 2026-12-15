@@ -1,0 +1,7 @@
+name: scalability-design
+title: Scalability Design
+description: Designs systems to handle the next order of magnitude of load by removing
+  state, shared contention, and single bottlenecks, and by choosing deliberately between
+  horizontal and vertical scaling for each component. Use thi
+category: Design et image
+include_in_prompt: true

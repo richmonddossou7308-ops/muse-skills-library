@@ -1,0 +1,6 @@
+name: saas-revenue-growth-metrics
+title: Saas Revenue Growth Metrics
+description: Calculate SaaS revenue, retention, and growth metrics. Use when diagnosing
+  momentum, churn, expansion, or product-market-fit signals.
+category: Marketing et vente
+include_in_prompt: true

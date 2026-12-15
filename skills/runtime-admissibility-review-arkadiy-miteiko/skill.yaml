@@ -1,0 +1,7 @@
+name: runtime-admissibility-review
+title: Runtime Admissibility Review Arkadiy Miteiko
+description: 'Determines whether a specific AI-agent action, output, recommendation,
+  or proposed commitment remains admissible for execution or institutional reliance
+  under current authority, delegated scope, evidence, facts, policy, '
+category: IA et agents
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: schedule-meeting
+title: Schedule Meeting
+description: Find a time, draft the invite, and book the meeting on Google Calendar or Outlook - then log it to the CRM as an event on the right account and opportunity.
+category: Business et productivité
+include_in_prompt: true

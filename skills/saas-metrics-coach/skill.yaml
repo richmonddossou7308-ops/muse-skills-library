@@ -1,0 +1,7 @@
+name: saas-metrics-coach
+title: Saas Metrics Coach
+description: Use when someone shares SaaS revenue or customer numbers, or asks about
+  ARR, MRR, churn, LTV, CAC, NRR or how their SaaS is doing. Computes metrics with
+  metrics_calculator.py, quick ratio and unit economics.
+category: Données et analyse
+include_in_prompt: true

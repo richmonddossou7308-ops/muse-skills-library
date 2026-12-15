@@ -1,0 +1,8 @@
+name: s4ag-permaculture
+title: S4ag Permaculture
+description: 'Permaculture design for farms, gardens and land: zones, sectors, guilds, patterns and ethics.
+  Use when the user mentions permaculture design, zones, guilds, sector analysis or asks ''how do I lay
+  out my land''. Not for agroforestry enterprise spacing (use s4ag-agroforestry) or earthworks construction
+  detail (use s4ag-earthworks).'
+category: Design et image
+include_in_prompt: true

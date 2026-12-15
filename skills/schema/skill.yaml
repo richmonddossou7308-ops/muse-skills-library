@@ -1,0 +1,5 @@
+name: schema
+title: Schema Markup
+description: Add, fix, and validate schema markup (JSON-LD) for rich results and Search Console errors.
+category: Marketing et vente
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: sast-configuration
+title: Sast Configuration
+description: Static Application Security Testing (SAST) tool setup, configuration,
+  and custom rule creation for comprehensive security scanning across multiple programming
+  languages.
+category: Développement logiciel
+include_in_prompt: true

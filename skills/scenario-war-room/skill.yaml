@@ -1,0 +1,6 @@
+name: scenario-war-room
+title: Scenario War Room
+description: Use for compound what-if questions ('what if X and Y both happen?') with
+  major downside across functions. Models cascading scenarios with scenario_modeler.py.
+category: Développement logiciel
+include_in_prompt: true

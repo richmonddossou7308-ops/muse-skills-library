@@ -1,0 +1,8 @@
+name: scene-recast-video
+title: 'Scene recast: a reference clip, your cast, the same motion'
+description: 'Remake a known scene with a new cast: give a video model a short reference
+  clip (a film scene, a dance, a fight, a news shot, a meme) plus photos of your own
+  characters and a "replace, keep, never" prompt, and get your version with the motion,
+  timing, camera and cuts of the original. Covers trimming'
+category: Vidéo et cinéma
+include_in_prompt: true

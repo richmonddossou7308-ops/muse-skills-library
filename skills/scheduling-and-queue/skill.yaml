@@ -1,0 +1,5 @@
+name: scheduling-and-queue
+title: Scheduling And Queue
+description: Use to schedule, queue, or publish FINISHED social media posts to the user's connected accounts through WoopSocial. This is a BRIDGE skill — it turns ready content into real scheduled or published...
+category: Réseaux sociaux
+include_in_prompt: true

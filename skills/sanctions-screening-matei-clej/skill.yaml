@@ -1,0 +1,7 @@
+name: sanctions-screening
+title: Sanctions Screening Matei Clej
+description: Screen a client, counterparty, payer or corporate against the sanctions
+  lists published by the designating authorities themselves — the UK Sanctions List
+  (FCDO), OFSI, the UN Security Council, the EU consolidated list an
+category: Développement logiciel
+include_in_prompt: true

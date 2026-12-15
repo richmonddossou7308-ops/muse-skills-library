@@ -1,0 +1,6 @@
+name: rust-pro
+title: Rust Pro
+description: Master Rust 1.75+ with modern async patterns, advanced type system features,
+  and production-ready systems programming.
+category: Développement logiciel
+include_in_prompt: true

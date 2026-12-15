@@ -1,0 +1,8 @@
+name: s4ag-earthworks
+title: S4ag Earthworks
+description: 'Farm earthworks for water: swales, ponds, contour/keyline layout, dams and drainage earth
+  shaping. Use when the user asks about swales, ponds, contour earthworks, keyline design or harvesting
+  runoff. Not for irrigation scheduling (use s4ag-water) or flood modelling (use hydrological-modeling);
+  large dams need licensed engineering.'
+category: Développement logiciel
+include_in_prompt: true

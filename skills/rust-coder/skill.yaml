@@ -1,0 +1,7 @@
+name: rust-coder
+title: Rust Coder
+description: Implement, refactor, and migrate production Rust with repository-grounded
+  ownership, type-driven invariants, explicit errors, safe concurrency, minimal unsafe
+  code, and verified Cargo workflows. Use for Rust features, cr
+category: Développement logiciel
+include_in_prompt: true

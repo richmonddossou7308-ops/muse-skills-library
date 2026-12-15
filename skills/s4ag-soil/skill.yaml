@@ -1,0 +1,8 @@
+name: s4ag-soil
+title: S4ag Soil
+description: 'Soil health decisions: interpret soil tests, plan amendments, choose cover crops, diagnose
+  compaction and build fertility through soil biology. Use when the user mentions soil tests, fertility,
+  amendments, cover crops, compaction, soil biology or asks ''how do I improve my soil''. Not for compost
+  recipes (use s4ag-composting) or whole-farm transition (use s4ag-regenerative).'
+category: Business et productivité
+include_in_prompt: true

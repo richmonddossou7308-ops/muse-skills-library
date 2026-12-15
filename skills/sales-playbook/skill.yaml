@@ -1,0 +1,5 @@
+name: sales-playbook
+title: Sales Playbook
+description: 'Use when preparing sales calls, building tiered pricing proposals, or analyzing deal structure. Value-based pricing framework and call analyzer.'
+category: Marketing et vente
+include_in_prompt: true

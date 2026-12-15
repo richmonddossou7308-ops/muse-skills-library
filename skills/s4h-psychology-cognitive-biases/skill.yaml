@@ -1,0 +1,10 @@
+name: s4h-psychology-cognitive-biases
+title: Psychology Cognitive Biases
+description: 'Diagnose which cognitive biases are actively distorting thinking in a specific situation.
+  Not a laundry list — a targeted diagnostic. Triggers: ''what biases are at play'', ''are we thinking
+  clearly'', ''what am I missing'', ''bias check'', ''cognitive bias'', ''am I being objective'', ''are
+  we rationalizing'', ''what''s distorting this decision''. Not for medical/psychological diagnosis of
+  a person or marketing persuasion (use marketing-psychology); audit reasoning in a specific decision
+  and propose counter-moves.'
+category: Science et santé
+include_in_prompt: true

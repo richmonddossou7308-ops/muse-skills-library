@@ -1,0 +1,7 @@
+name: saas-scaffolder
+title: Saas Scaffolder
+description: Use when starting a new SaaS app with auth, database, Stripe billing
+  and a dashboard (Next.js App Router, TypeScript, Tailwind, shadcn/ui, Drizzle).
+  Bootstraps it with project_bootstrapper.py.
+category: Développement logiciel
+include_in_prompt: true

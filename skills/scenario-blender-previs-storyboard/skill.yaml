@@ -1,0 +1,5 @@
+name: scenario-blender-previs-storyboard
+title: "Scenario Blender Previs Storyboard"
+description: "Turn a script or story into Blender previs, layout, storyboards or an animatic: beats to shot list, camera and lens per shot, staging, camera height, 180-degree rule, screen direction, shot sizes, when to cut, camera moves and timing stills in the Video Sequencer. Use for previsualization/animatics. Requires Blender and the scenario-blender-expert skill. Not for final rendering or AI video generation."
+category: Motion design et animation
+include_in_prompt: true

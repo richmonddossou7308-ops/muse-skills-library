@@ -1,0 +1,7 @@
+name: scene-writer
+title: Scene Writer
+description: Writes a screenplay scene in industry-standard format — slugline, action
+  lines, and dialogue — from a scene brief and character notes, ready to drop into
+  a draft.
+category: Recherche et écriture
+include_in_prompt: true

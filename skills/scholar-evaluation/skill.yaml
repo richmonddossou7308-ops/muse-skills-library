@@ -1,0 +1,6 @@
+name: scholar-evaluation
+title: Scholar Evaluation
+description: Provides qualitative-first, evidence-traceable developmental review of
+  scholarly works.
+category: Recherche et écriture
+include_in_prompt: true

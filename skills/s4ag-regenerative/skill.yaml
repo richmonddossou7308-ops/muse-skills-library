@@ -1,0 +1,8 @@
+name: s4ag-regenerative
+title: S4ag Regenerative
+description: 'Regenerative agriculture: philosophy, practice and transition from conventional farming,
+  soil health, carbon and biodiversity outcomes. Use when the user mentions regenerative farming, transitioning
+  from conventional, stopping chemicals, going organic or asks ''how do I start''. Not for a single soil
+  test (use s4ag-soil) or certification choice alone.'
+category: Science et santé
+include_in_prompt: true

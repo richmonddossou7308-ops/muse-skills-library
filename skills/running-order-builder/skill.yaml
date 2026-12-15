@@ -1,0 +1,7 @@
+name: running-order-builder
+title: Running Order Builder
+description: Builds a complete radio programme running order with timed segments,
+  item slugs, durations, presenter notes, and transition guidance from a list of planned
+  content.
+category: Musique et audio
+include_in_prompt: true

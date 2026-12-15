@@ -1,0 +1,8 @@
+name: s4ag-livestock
+title: S4ag Livestock
+description: 'Livestock grazing decisions: rotational and holistic planned grazing, stocking rate, paddocks,
+  pasture recovery and integrating animals with crops. Use when the user mentions cattle, sheep, rotational
+  grazing, stocking rate, paddocks, mob grazing, overgrazing or pasture recovery. Not for veterinary diagnosis
+  or poultry/pig/goat specialist systems.'
+category: Business et productivité
+include_in_prompt: true

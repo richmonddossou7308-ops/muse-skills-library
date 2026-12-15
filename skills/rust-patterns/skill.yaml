@@ -1,0 +1,7 @@
+name: rust-patterns
+title: Rust Patterns
+description: Idiomatic Rust patterns, ownership, error handling, traits, concurrency,
+  and best practices for building safe, performant applications. Use when writing
+  or reviewing Rust code and ownership, error handling, traits, or co
+category: Développement logiciel
+include_in_prompt: true

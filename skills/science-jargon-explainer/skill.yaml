@@ -1,0 +1,6 @@
+name: science-jargon-explainer
+title: Science Jargon Explainer
+description: Translates dense scientific terminology from academic papers, press releases,
+  or expert interviews into plain English a journalist can quote or paraphrase.
+category: Science et santé
+include_in_prompt: true

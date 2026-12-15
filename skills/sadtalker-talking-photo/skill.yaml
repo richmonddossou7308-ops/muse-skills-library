@@ -1,0 +1,5 @@
+name: "sadtalker-talking-photo"
+title: "SadTalker Talking Photo (Apache-2.0, Low VRAM)"
+description: "SadTalker animates one portrait photo with audio: 256 or 512 face model, still mode, optional GFPGAN enhancer, Apache-2.0. Use when making a presenter from a single consented photo on modest hardware. Not for half-body gestures or state-of-the-art diffusion realism."
+category: Design et image
+include_in_prompt: true

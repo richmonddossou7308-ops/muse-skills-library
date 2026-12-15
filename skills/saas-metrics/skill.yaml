@@ -1,0 +1,6 @@
+name: saas-metrics
+title: SaaS Metrics
+description: SaaS business metrics analysis - MRR, ARR, Churn, LTV, CAC, cohort analysis,
+  and investor reporting.
+category: Données et analyse
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: saspay-checkout-integration
+title: SASPay Checkout Integration
+description: 'Use when integrating SASPay hosted checkout for Benin Mobile Money and card payments: creating checkout sessions server-side, return URL vs session re-read verification, webhook secret, sandbox vs live key separation, XOF amounts. Not for Flutterwave (use flutterwave-integration) or generic payment UX.'
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: sadtalker-baseline
+title: "SadTalker — baseline ancienne génération"
+description: "Use when a simple, well-known photo plus audio talking head is enough as a baseline or fallback, with 256 or 512 beta face model and optional GFPGAN enhancement. Not for premium expressive work: 2023 generation, head motion and expression trail Ditto, JoyVASA and EchoMimicV3. Personnes réelles : consentement documenté uniquement (photo, voix et vidéo de conduite), jamais d'usurpation."
+category: Motion design et animation
+include_in_prompt: true

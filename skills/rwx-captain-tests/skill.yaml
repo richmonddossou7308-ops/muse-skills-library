@@ -1,0 +1,4 @@
+name: "rwx-captain-tests"
+title: "RWX CI et Captain OSS"
+description: "RWX (rwx.com) CI hébergée au compteur avec 100 $ de crédit initial, et Captain CLI open source MIT gratuite sans compte pour partitionner/quarantaine de tests. Captain installée et testée localement en mode OSS."
+category: Développement logiciel

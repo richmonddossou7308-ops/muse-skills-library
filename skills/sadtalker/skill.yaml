@@ -1,0 +1,5 @@
+name: sadtalker
+title: SadTalker — référence légère photo + audio
+description: Use when a lightweight talking head from one photo and audio on modest hardware is needed as a baseline. Not for 2025 diffusion realism, body gestures, or dubbing existing video.
+category: Vidéo et cinéma
+include_in_prompt: true

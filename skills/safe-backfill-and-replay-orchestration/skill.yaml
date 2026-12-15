@@ -1,0 +1,5 @@
+name: safe-backfill-and-replay-orchestration
+title: Safe Backfill And Replay Orchestration
+description: "Forces replay-safe rollout plans, reconciliation gates, and rollback paths before executing any data backfill or historical reprocessing. Use when running /backfill, rerunning pipelines, repairing publish windows, or any work that risks double-counting or downstream corruption. Not for routine incremental runs with no historical window."
+category: Développement logiciel
+include_in_prompt: true

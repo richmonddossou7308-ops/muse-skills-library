@@ -1,0 +1,5 @@
+name: saspay-checkout-webhook-idempotency-benin
+title: "SASPay : checkout, webhook et idempotence (Bénin)"
+description: "Use when: integrating SASPay hosted checkout for XOF payments (MTN/Moov/Celtiis, card) with server-side verification and duplicate-proof order handling. Not for: Stripe/Paystack integrations or manual Mobile Money confirmation by screenshot."
+category: Développement logiciel
+include_in_prompt: true

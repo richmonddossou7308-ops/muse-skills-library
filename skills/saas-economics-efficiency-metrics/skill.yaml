@@ -1,0 +1,6 @@
+name: saas-economics-efficiency-metrics
+title: Saas Economics Efficiency Metrics
+description: Evaluate SaaS unit economics and capital efficiency. Use when deciding
+  whether the business can scale efficiently or needs correction.
+category: Données et analyse
+include_in_prompt: true

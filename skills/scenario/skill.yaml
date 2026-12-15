@@ -1,0 +1,9 @@
+name: scenario
+title: Scenario
+description: Pre-implementation edge-case and scenario explorer for gflow-cli. Decomposes
+  a proposed feature or change across 13 structured dimensions specific to gflow-cli's
+  failure surfaces (WAF/reCAPTCHA, Playwright selectors, auth token lifecycle, batch
+  resume, data layer safety, cross-platform paths). Produces a severity-ranked scenario
+  table to feed into the PLAN spec and the test matrix before EXECUTE begins.
+category: Développement logiciel
+include_in_prompt: true

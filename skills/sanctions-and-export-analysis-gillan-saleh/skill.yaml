@@ -1,0 +1,7 @@
+name: sanctions-screening-legal-analysis-skill-english-gillan-saleh
+title: Sanctions And Export Analysis Gillan Saleh
+description: 'Sanctions and export control analysis tool for Claude Desktop. Real-time
+  individual screening across 30+ official lists (UN, EU, OFAC, OFSI, French DGT...),
+  sectoral analysis, dual-use goods (EU Reg. 2021/821), US/China '
+category: Business et productivité
+include_in_prompt: true

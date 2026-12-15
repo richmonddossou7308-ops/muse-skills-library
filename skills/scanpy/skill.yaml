@@ -1,0 +1,7 @@
+name: scanpy
+title: Scanpy
+description: Performs Scanpy single-cell RNA-seq QC, normalization, HVG selection,
+  PCA/UMAP/t-SNE, clustering, exploratory marker ranking, pseudobulk preparation,
+  visualization, and Seurat or SingleCellExperiment RDS conversion to h5
+category: Développement logiciel
+include_in_prompt: true

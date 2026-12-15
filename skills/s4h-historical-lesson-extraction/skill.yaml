@@ -1,0 +1,9 @@
+name: s4h-historical-lesson-extraction
+title: Historical Lesson Extraction
+description: 'Extracts the transferable principle from a specific historical case — separating the contingent
+  surface details from the underlying rule that applies across contexts. TRIGGERS: ''what''s the lesson'',
+  ''extract the lesson'', ''what should we learn from this'', ''generalise from this case'', ''apply this
+  to our situation''. Not for claiming history repeats exactly or cherry-picking analogies; separate contingent
+  details from transferable principles and state limits.'
+category: Éducation et formation
+include_in_prompt: true

@@ -1,0 +1,8 @@
+name: scientific-consensus-brief
+title: Scientific Consensus Brief
+description: Produces a structured assessment of the current scientific consensus
+  on a specific topic — distinguishing between what is well-established, what is actively
+  debated, and what is fringe — so a journalist can report on the science accurately
+  without false balance or overstatement.
+category: Science et santé
+include_in_prompt: true

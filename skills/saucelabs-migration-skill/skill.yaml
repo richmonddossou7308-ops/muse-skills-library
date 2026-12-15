@@ -1,0 +1,5 @@
+name: saucelabs-migration-skill
+title: Saucelabs Migration Skill
+description: Sauce Labs to TestMu AI migration
+category: Développement logiciel
+include_in_prompt: true

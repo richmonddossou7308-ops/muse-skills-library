@@ -1,0 +1,7 @@
+name: rust-systems
+title: Rust Systems
+description: Rust systems programming patterns including ownership, traits, async
+  runtime, error handling, and unsafe guidelines. Use when working on this backend/API/database/language
+  area; do not use for unrelated frontend, DevOps, or testing-only tasks.
+category: Développement logiciel
+include_in_prompt: true

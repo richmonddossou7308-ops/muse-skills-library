@@ -1,0 +1,8 @@
+name: s4ag-syntropic
+title: S4ag Syntropic
+description: 'Syntropic agroforestry design and management: succession stages, stratification, placenta
+  species and chop-and-drop disturbance. Use when the user asks about Ernst Gotsch, syntropic farming,
+  succession agroforestry or designing a farm that improves without external inputs. Not for conventional
+  alley cropping (use s4ag-agroforestry).'
+category: Design et image
+include_in_prompt: true

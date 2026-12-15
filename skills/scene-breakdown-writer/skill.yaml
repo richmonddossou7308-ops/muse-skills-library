@@ -1,0 +1,6 @@
+name: scene-breakdown-writer
+title: Scene Breakdown Writer
+description: Breaks a documentary sequence into a detailed scene-by-scene breakdown
+  with action descriptions, narration cues, interview placement, and B-roll requirements.
+category: Recherche et écriture
+include_in_prompt: true

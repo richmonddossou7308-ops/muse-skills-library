@@ -1,0 +1,8 @@
+name: s4ag-carbon
+title: S4ag Carbon
+description: 'Carbon farming decisions: building soil carbon, measuring organic matter, sequestration
+  practices and voluntary carbon credits. Use when the user asks about soil carbon, carbon farming, sequestration,
+  carbon credits or measuring organic matter gains. Not for corporate ESG reporting
+  or general soil fertility (use s4ag-soil).'
+category: Business et productivité
+include_in_prompt: true

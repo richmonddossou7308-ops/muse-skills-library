@@ -1,0 +1,5 @@
+name: sandbox-npm-install
+title: Sandbox Npm Install
+description: 'name: sandbox-npm-install'
+category: Développement logiciel
+include_in_prompt: true

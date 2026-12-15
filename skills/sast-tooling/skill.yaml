@@ -1,0 +1,5 @@
+name: sast-tooling
+title: "SAST Tooling - analyse statique défensive de son code"
+description: "Run Static Application Security Testing on your own codebase: bandit (Python), semgrep (multi-language), eslint-security (JS/TS), CodeQL. Standardise on SARIF output, roll out advisory-first, suppress only with justification. Defensive audit of your own code only."
+category: Développement logiciel
+include_in_prompt: true

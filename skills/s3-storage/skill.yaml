@@ -1,0 +1,9 @@
+name: s3-storage
+title: S3 Storage
+description: 'Manages S3-compatible object storage across providers (AWS S3, MinIO, Cloudflare R2, DigitalOcean
+  Spaces, Backblaze B2, Wasabi, Supabase Storage): buckets, upload/download, presigned URLs, multipart
+  uploads, lifecycle, versioning, CORS and access control with AWS SDK v3. Use when the user wants to
+  create buckets, upload files, configure presigned URLs or build file management on an S3-compatible
+  API. Not for media transformations (use cloudinary).'
+category: Développement logiciel
+include_in_prompt: true

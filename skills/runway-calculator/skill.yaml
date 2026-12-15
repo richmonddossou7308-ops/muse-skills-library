@@ -1,0 +1,5 @@
+name: runway-calculator
+title: Runway Calculator
+description: Calculate months of cash runway at current burn rate.
+category: Marketing et vente
+include_in_prompt: true

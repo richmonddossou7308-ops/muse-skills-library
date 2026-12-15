@@ -1,0 +1,8 @@
+name: s4ag-agroforestry
+title: S4ag Agroforestry
+description: 'Designing trees into farming systems: silvopasture, food forests, alley cropping, windbreaks
+  and riparian buffers. Use when the user asks about integrating trees with crops or livestock, food forests,
+  windbreaks or planting trees for shelter/income. Not for syntropic succession design (use s4ag-syntropic)
+  or permaculture whole-site layout (use s4ag-permaculture).'
+category: Design et image
+include_in_prompt: true
