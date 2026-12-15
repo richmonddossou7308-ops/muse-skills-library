@@ -1,0 +1,5 @@
+name: rename
+title: Rename
+description: Rename an album or track using the MCP rename tools.
+category: IA et agents
+include_in_prompt: true

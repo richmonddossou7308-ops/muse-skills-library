@@ -1,0 +1,7 @@
+name: research-lookup
+title: Research Lookup
+description: 'Compiles current scholarly evidence for a scientific manuscript or research
+  brief when the user explicitly asks to gather literature, references, background
+  evidence, competing findings, or a manuscript research packet. '
+category: Recherche et écriture
+include_in_prompt: true

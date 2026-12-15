@@ -1,0 +1,7 @@
+name: remove-technical-debt
+title: Remove Technical Debt
+description: Guided journey from a large aged codebase everyone fears to touch to
+  one that is safe to change, legible, bounded, and resilient - paid down in place
+  without a rewrite. Orchestrates eight skills phase by phase - working-
+category: Développement logiciel
+include_in_prompt: true

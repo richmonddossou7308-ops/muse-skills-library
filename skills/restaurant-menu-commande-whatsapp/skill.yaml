@@ -1,0 +1,5 @@
+name: restaurant-menu-commande-whatsapp
+title: "Restaurant : menu QR + commande WhatsApp"
+description: "Restaurant : menu QR + commande WhatsApp. Use when un restaurant, maquis ou pâtisserie veut un menu mobile accessible par QR code avec panier envoyé en commande WhatsApp, prix FCFA. Not for un brief de design de menu papier (menu-design-brief), une caisse POS complète, ou un paiement en ligne non branché."
+category: Réseaux sociaux
+include_in_prompt: true

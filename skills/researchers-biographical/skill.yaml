@@ -1,0 +1,5 @@
+name: researchers-biographical
+title: Researchers Biographical
+description: Research personal backgrounds, interviews, motivations, and humanizing details about people involved in a subject. Use when research needs biographical context about a person. Not for general topic research or fact-checking without a person at the center.
+category: Recherche et écriture
+include_in_prompt: true

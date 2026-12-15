@@ -1,0 +1,7 @@
+name: research-finance
+title: research-finance
+description: 'Use for R&D program money: multi-period budgets with indirect cost split,
+  burn and runway against milestones, or capitalize vs expense routing. Runs program_budget_planner.py,
+  burn_runway_tracker.py and capex_vs_opex_router.py.'
+category: Business et productivité
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: researchers-journalism
+title: Researchers Journalism
+description: 'Research topic: $ARGUMENTS'
+category: Recherche et écriture
+include_in_prompt: true

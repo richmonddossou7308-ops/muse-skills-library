@@ -1,0 +1,7 @@
+name: repomix-safe-mixer
+title: Repomix Safe Mixer
+description: Safely package codebases with repomix by automatically detecting and
+  removing hardcoded credentials before packing. Use when packaging code for distribution,
+  creating reference packages, or when the user mentions securit
+category: Développement logiciel
+include_in_prompt: true

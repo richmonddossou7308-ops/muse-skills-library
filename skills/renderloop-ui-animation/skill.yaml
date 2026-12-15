@@ -1,0 +1,5 @@
+name: renderloop-ui-animation
+title: RenderLoop UI Animation - Composants React animés qui racontent une histoire
+description: Concevoir un micro-composant d'interface (login, OTP, tableau de bord) dont l'animation illustre littéralement son usage, avec React + Tailwind + Motion/GSAP, puis le présenter en reel court avec hook et CTA code gratuit / DM.
+category: Motion design et animation
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: researchers-gov
+title: Researchers Gov
+description: 'Research topic: $ARGUMENTS'
+category: Recherche et écriture
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: resend-automation
+title: Resend Automation
+description: "Automate Resend tasks via Rube MCP (Composio). Always search tools first for current schemas."
+category: IA et agents
+include_in_prompt: true

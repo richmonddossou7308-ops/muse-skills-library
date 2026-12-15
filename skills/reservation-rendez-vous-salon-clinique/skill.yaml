@@ -1,0 +1,5 @@
+name: reservation-rendez-vous-salon-clinique
+title: "Réservation de rendez-vous salon/clinique"
+description: "Réservation de rendez-vous salon/clinique. Use when un salon, une clinique, un coach ou un garage prend des rendez-vous en ligne avec créneaux réels, rappels WhatsApp et annulation simple. Not for un scheduler de qualification commerciale type Calendly (scheduler-and-booking-design), un dossier médical complet, ou confirmer sans disponibilité réelle."
+category: Réseaux sociaux
+include_in_prompt: true

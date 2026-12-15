@@ -1,0 +1,5 @@
+name: resolve-color-grade
+title: "Resolve Color Grade"
+description: "Apply a consistent color grade across a Resolve timeline — LUT-based, saved-grade (.drx) based, or matched to a reference image. Uses apply_lut (live or paste-able Lua) and guides the user through what scripting cannot reach. Use for \"apply this LUT to all clips\", \"match the look of X\", \"grade this in the style of Y\". Use when the task matches resolve-color-grade in video editing/post-production. Not for unrelated generation or publishing tasks."
+category: Vidéo et cinéma
+include_in_prompt: true

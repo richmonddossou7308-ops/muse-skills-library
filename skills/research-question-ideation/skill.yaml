@@ -1,0 +1,8 @@
+name: research-question-ideation
+title: Research Question Ideation — problématique
+description: Turns a topic or vague interest into three committee-survivable research questions (problématique),
+  each testable, checked against nearest existing papers, with feasibility checks. Use when the user says
+  help me find a research question, is this novel, my topic is too broad, or needs a mémoire problématique.
+  Not for the full proposal document (use research-proposal-and-grant).
+category: Recherche et écriture
+include_in_prompt: true

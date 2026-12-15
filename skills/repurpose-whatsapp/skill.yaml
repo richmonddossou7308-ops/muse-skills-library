@@ -1,0 +1,5 @@
+name: repurpose-whatsapp
+title: Repurpose Whatsapp
+description: 'Generates WhatsApp Channel content from content atoms: concise channel updates, conversational polls, and content teasers. Optimizes for personal tone, mobile-first readability, and permission-based engagement. Sub-skill of the Content Repurposing Engine. Use when user says "whatsapp", "whatsapp channel", "whatsapp broadcast", "whatsapp update", or "repurpose for whatsapp". Not for video editing/rendering or publishing posts directly.'
+category: Réseaux sociaux
+include_in_prompt: true

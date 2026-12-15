@@ -1,0 +1,5 @@
+name: replicate-api-generation
+title: Replicate Api Generation
+description: Generate images and video directly via Replicate REST API — model selection, image-to-image editing, first-frame/last-frame video interpolation, brand-asset iteration workflows. Use when the user asks for AI image/video generation through Replicate (flux, gpt-image, seedance, kling, etc.) or for iterative refinement of brand assets.
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: research-brief-creator
+title: Research Brief Creator
+description: Produces a structured research brief for a reporter starting a new story
+  assignment — covering the key questions to answer, the types of sources to seek,
+  documents to obtain, and potential story angles to investigate.
+category: Recherche et écriture
+include_in_prompt: true

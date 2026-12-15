@@ -1,0 +1,6 @@
+name: repository-cleanup
+title: Repository Cleanup
+description: 'Audit and clean Git repository state: branches, PRs, stashes, worktrees,
+  and the local databases old worktrees left behind.'
+category: Développement logiciel
+include_in_prompt: true

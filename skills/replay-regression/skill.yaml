@@ -1,0 +1,5 @@
+name: replay-regression
+title: Replay Regression
+description: Use when independently verifying a supplied PoC against fresh live before/after deployments.
+category: Développement logiciel
+include_in_prompt: true

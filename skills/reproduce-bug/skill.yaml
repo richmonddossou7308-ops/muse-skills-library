@@ -1,0 +1,5 @@
+name: reproduce-bug
+title: Reproduce Bug
+description: Use when a named runtime or compiler bug in a local repository needs independent reproduction.
+category: Développement logiciel
+include_in_prompt: true

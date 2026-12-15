@@ -1,0 +1,6 @@
+name: requesting-code-review
+title: Requesting Code Review
+description: Use when completing tasks, implementing major features, or before merging
+  to verify work meets requirements
+category: Développement logiciel
+include_in_prompt: true

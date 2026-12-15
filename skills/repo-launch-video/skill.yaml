@@ -1,0 +1,8 @@
+name: repo-launch-video
+title: Repo Launch Video
+description: Make a short launch or release video for a software project from its
+  own repository. Reads the README, package manifest, changelog and examples, collects
+  only facts the repo states, then shows the real thing (its actual code, commands,
+  o...
+category: Vidéo et cinéma
+include_in_prompt: true

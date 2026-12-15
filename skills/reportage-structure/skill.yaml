@@ -1,0 +1,7 @@
+name: reportage-structure
+title: Reportage Structure
+description: Builds a complete narrative structure for a long-form reported piece
+  — including opening scene, sourcing map, section-by-section arc, and closing — given
+  the story's central argument, key findings, and available sources.
+category: Recherche et écriture
+include_in_prompt: true

@@ -1,0 +1,6 @@
+name: repomix
+title: Repomix
+description: Package entire code repositories into single AI-friendly files using
+  Repomix.
+category: Développement logiciel
+include_in_prompt: true

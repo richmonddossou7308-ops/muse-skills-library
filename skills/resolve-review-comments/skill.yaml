@@ -1,0 +1,7 @@
+name: resolve-review-comments
+title: Resolve Review Comments
+description: Fix or rebut every review comment on a pull request, human or AI-review
+  bot (Codex, Copilot, Gemini), then reply and resolve each thread. Use when the user
+  wants a PR's review comments addressed, answered, or cleared.
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: research-synthesis
+title: Research Synthesis
+description: Synthesize user research into themes, insights, and recommendations.
+category: Recherche et écriture
+include_in_prompt: true

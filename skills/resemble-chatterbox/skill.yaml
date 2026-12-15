@@ -1,0 +1,5 @@
+name: resemble-chatterbox
+title: Resemble Chatterbox TTS
+description: Use Resemble AI Chatterbox for text-to-speech and voice-cloning workflows, including local open-weight Chatterbox, Chatterbox Multilingual, Chatterbox Turbo and Resemble-hosted API routes. Use when choosing a Chatterbox variant, preparing reference-voice inputs or controlling emotion and paralinguistic delivery. Not for cloning any voice without that person's explicit consent - own voice or consented voices only.
+category: Musique et audio
+include_in_prompt: true

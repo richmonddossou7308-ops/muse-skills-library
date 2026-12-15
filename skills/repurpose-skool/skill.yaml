@@ -1,0 +1,5 @@
+name: repurpose-skool
+title: Repurpose Skool
+description: 'Generates Skool community content from content atoms: discussion posts framed as open debates, multi-day challenge prompts with action steps, and community polls. Enforces content rotation and teacher/leader tone. Sub-skill of the Content Repurposing Engine. Use when user says "skool", "skool post", "skool challenge", "community post", or "repurpose for skool". Not for video editing/rendering or publishing posts directly.'
+category: Vidéo et cinéma
+include_in_prompt: true

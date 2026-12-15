@@ -1,0 +1,7 @@
+name: resource-tagging
+title: Resource Tagging
+description: 'Builds a tag taxonomy for cost, ownership, and automation, enforces
+  it at provision time so it never depends on discipline after the fact, and uses
+  it to drive cost allocation, showback, and the hunt for untagged waste. '
+category: Business et productivité
+include_in_prompt: true

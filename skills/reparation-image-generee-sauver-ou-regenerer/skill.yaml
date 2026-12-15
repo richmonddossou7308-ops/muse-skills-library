@@ -1,0 +1,5 @@
+name: reparation-image-generee-sauver-ou-regenerer
+title: "Réparer une image générée : crop, inpaint, upscale ou régénérer"
+description: "Use when a generated image has a defect and deciding between cropping, inpainting, upscaling, retouching or full regeneration. Not for initial generation settings."
+category: Design et image
+include_in_prompt: true

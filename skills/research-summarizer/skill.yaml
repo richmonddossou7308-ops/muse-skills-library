@@ -1,0 +1,7 @@
+name: research-summarizer
+title: Research Summarizer
+description: Use when summarizing a research paper, article or report, comparing several
+  sources or extracting citations into a brief. Formats with format_summary.py and
+  pulls citations with extract_citations.py.
+category: Recherche et écriture
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: repurpose-snapchat
+title: Repurpose Snapchat
+description: 'Generates Snapchat content from content atoms: story scripts (3-5 frames at 10s each), Spotlight scripts (up to 60s vertical video), and AR lens concepts. Optimizes for completion rate, shares, and screenshot saves. Sub-skill of the Content Repurposing Engine. Use when user says "snapchat", "snap story", "snapchat spotlight", "snap", or "repurpose for snapchat". Not for video editing/rendering or publishing posts directly.'
+category: Réseaux sociaux
+include_in_prompt: true

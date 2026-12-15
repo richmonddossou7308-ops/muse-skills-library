@@ -1,0 +1,5 @@
+name: restoreformer-plusplus-face-restoration
+title: RestoreFormer++ — restauration visage
+description: "Use when: attention croisée multi-têtes, dictionnaire ROHQD 1024x256, checkpoint RestoreFormer++.ckpt, entrée RGB [-1,1] 512, pour soi-même/fictif/consentement documenté. Not for: swap, usurpation."
+category: Divers
+include_in_prompt: true

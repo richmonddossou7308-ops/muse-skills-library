@@ -1,0 +1,6 @@
+name: report
+title: report
+description: Summarize Playwright results. Use whenever the user asks how tests went,
+  for a test report or status.
+category: Développement logiciel
+include_in_prompt: true

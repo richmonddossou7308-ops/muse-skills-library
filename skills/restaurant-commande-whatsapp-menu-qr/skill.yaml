@@ -1,0 +1,5 @@
+name: restaurant-commande-whatsapp-menu-qr
+title: "Restaurant commande WhatsApp et menu QR"
+description: "Use when: construire le site d'un restaurant/maquis béninois : menu QR à table, commande à emporter ou livraison via WhatsApp, prix FCFA. Not for: un système de caisse cuisine complet (voir pos-caisse-stock-boutique) ou une plateforme de livraison multi-restaurants."
+category: Réseaux sociaux
+include_in_prompt: true

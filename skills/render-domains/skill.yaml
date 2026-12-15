@@ -1,0 +1,5 @@
+name: render-domains
+title: Render Domains
+description: Configure custom domains, DNS, apex/wildcard names, and TLS certificates on Render, including onrender.com subdomain troubleshooting. Use when attaching a domain/free subdomain to a Render service. Not for domain registration or other hosts.
+category: Développement logiciel
+include_in_prompt: true

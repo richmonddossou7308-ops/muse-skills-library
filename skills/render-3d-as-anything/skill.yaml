@@ -1,0 +1,6 @@
+name: render-3d-as-anything
+title: Render 3d As Anything
+description: Render any live 3D Crucible scene as typography, sheet music, blueprints, terminal logs,
+  embroidery, circuit traces, or contours using a lit+depth user pass and Split wipe ("3D blueprint").
+category: Musique et audio
+include_in_prompt: true

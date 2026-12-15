@@ -1,0 +1,5 @@
+name: repurpose-discord
+title: Repurpose Discord
+description: 'Generates Discord community content from content atoms: announcement posts for channels, discussion thread prompts designed for reply-generation, and rich embed messages with structured fields. Enforces casual peer tone, reaction prompts, and conversation-first design. Sub-skill of the Content Repurposing Engine. Use when user says "discord", "discord post", "discord announcement", "discord thread", or "repurpose for discord". Not for video editing/rendering or publishing posts directly.'
+category: Réseaux sociaux
+include_in_prompt: true

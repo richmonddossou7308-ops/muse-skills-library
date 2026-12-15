@@ -1,0 +1,8 @@
+name: renewable-resource-assessment
+title: Renewable Resource Assessment
+description: 'Assessing wind, solar and hydro resources: measurement campaigns, long-term correction,
+  energy-yield modelling and bankable uncertainty. Use when evaluating a renewable project site, sizing
+  solar/wind/hydro or judging yield estimates. Not for whole energy-system design (use energy-systems)
+  or market research.'
+category: Marketing et vente
+include_in_prompt: true

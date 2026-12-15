@@ -1,0 +1,5 @@
+name: report-generator
+title: Report Generator
+description: Generate professional data reports with charts, tables, and visualizations.
+category: Données et analyse
+include_in_prompt: true

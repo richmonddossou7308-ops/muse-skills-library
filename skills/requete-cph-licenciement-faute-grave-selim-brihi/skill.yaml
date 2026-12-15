@@ -1,0 +1,7 @@
+name: requete-cph-licenciement-faute-grave-selim-brihi
+title: Requete Cph Licenciement Faute Grave Selim Brihi
+description: Rédaction de requêtes devant le Conseil de prud'hommes pour contester
+  un licenciement pour faute grave. Utiliser ce skill quand l'utilisateur demande
+  de rédiger une requête CPH, contester un licenciement pour faute grave
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: restock
+title: Restock
+description: "Turns what is actually selling into a reorder decision and gets it all the way into the books — computes sales velocity and conservative stockout dates per item, sizes the reorder, drafts the purchase order and the vendo"
+category: Marketing et vente
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: remotion-upgrade
+title: Remotion Upgrade
+description: Upgrade Remotion, and related packages
+category: Motion design et animation
+include_in_prompt: true

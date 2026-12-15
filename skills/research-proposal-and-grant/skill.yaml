@@ -1,0 +1,8 @@
+name: research-proposal-and-grant
+title: Research Proposal and Grant — avant-projet
+description: 'Builds research proposals, grant and fellowship applications outward from the call''s evaluation
+  criteria: question, hypotheses, design, data plan, timeline, budget, compliance checklist. Use for a
+  thesis proposal, avant-projet, grant/fellowship application or scholarship research statement. Not for
+  finding the question itself (use research-question-ideation).'
+category: Recherche et écriture
+include_in_prompt: true

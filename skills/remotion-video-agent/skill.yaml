@@ -1,0 +1,5 @@
+name: remotion-video-agent
+title: Remotion Video Agent
+description: Use when creating or editing Remotion videos, programmatic explainers, motion graphics, MP4 renders, GIF renders, social cutdowns, or React-authored video templates.
+category: Motion design et animation
+include_in_prompt: true

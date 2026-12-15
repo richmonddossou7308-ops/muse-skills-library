@@ -1,0 +1,6 @@
+name: reqnroll-skill
+title: Reqnroll Skill
+description: This skill guides QA engineers and test architects in writing production-grade
+  Reqnroll
+category: Développement logiciel
+include_in_prompt: true

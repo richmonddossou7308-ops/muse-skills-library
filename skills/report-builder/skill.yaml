@@ -1,0 +1,5 @@
+name: report-builder
+title: Report Builder
+description: "Turns a plain-English description of a recurring report into a real, repeatable report — defines the metrics, pulls them from whatever data sources are connected, delivers a chat summary plus an XLSX workbook, and saves "
+category: Marketing et vente
+include_in_prompt: true

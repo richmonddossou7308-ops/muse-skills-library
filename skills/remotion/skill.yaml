@@ -1,0 +1,7 @@
+name: remotion
+title: Remotion
+description: Best practices and domain knowledge for building videos programmatically
+  with Remotion (videos in React/TypeScript, rendered to MP4). Use whenever writing
+  or editing Remotion code — scaffolding a video project,…
+category: Motion design et animation
+include_in_prompt: true

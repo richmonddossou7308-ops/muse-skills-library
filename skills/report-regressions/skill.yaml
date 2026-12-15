@@ -1,0 +1,5 @@
+name: report-regressions
+title: Report Regressions
+description: Use when assembling or refreshing an evidence-linked regression report from saved campaign decisions.
+category: Marketing et vente
+include_in_prompt: true

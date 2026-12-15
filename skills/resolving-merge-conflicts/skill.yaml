@@ -1,0 +1,7 @@
+name: resolving-merge-conflicts
+title: Resolving Merge Conflicts
+description: Resolve an in-progress git merge or rebase conflict while preserving
+  both sides' intent. Use when a merge/rebase is blocked on conflicts, or the user
+  asks to finish a conflicted merge or rebase.
+category: Développement logiciel
+include_in_prompt: true

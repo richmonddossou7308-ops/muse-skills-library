@@ -1,0 +1,6 @@
+name: responsive-paradigms
+title: Responsive Paradigms
+description: Mobile, tablet and desktop are different paradigms, not one layout scaled. Use when designing
+  responsive layouts or deciding what each breakpoint shows.
+category: Design et image
+include_in_prompt: true

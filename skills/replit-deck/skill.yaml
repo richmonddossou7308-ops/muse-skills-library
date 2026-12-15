@@ -1,0 +1,7 @@
+name: replit-deck
+title: Replit Deck
+description: 'For product and technical management work: turn PRDs, roadmaps, RFCs,
+  architecture reviews, and retros into decision documents. Built around the core
+  query "pm-feature-business-case-deck", with product strategy lead judg'
+category: Business et productivité
+include_in_prompt: true

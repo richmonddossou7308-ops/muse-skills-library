@@ -1,0 +1,7 @@
+name: repo-radar
+title: Repo Radar
+description: 'Keeps a verified, deduplicated list of the GitHub repos you feature
+  in videos, posts or a newsletter: pulls repo links out of a folder of scripts and
+  captions, checks each one live on GitHub...'
+category: Vidéo et cinéma
+include_in_prompt: true

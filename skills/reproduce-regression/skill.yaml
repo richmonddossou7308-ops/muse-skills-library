@@ -1,0 +1,5 @@
+name: reproduce-regression
+title: Reproduce Regression
+description: Use when deploying before/after systems and building a live-system PoC for a regression candidate.
+category: Développement logiciel
+include_in_prompt: true

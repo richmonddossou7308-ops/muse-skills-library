@@ -1,0 +1,5 @@
+name: repurpose-quora
+title: Repurpose Quora
+description: 'Generates Quora content from content atoms: a detailed answer to a relevant question, a Quora Space post for thought leadership, and question suggestions for authority building. Optimizes for expertise signals, SEO value, and upvote-worthy depth. Sub-skill of the Content Repurposing Engine. Use when user says "quora", "quora answer", "quora space", "quora post", or "repurpose for quora". Not for video editing/rendering or publishing posts directly.'
+category: Vidéo et cinéma
+include_in_prompt: true
