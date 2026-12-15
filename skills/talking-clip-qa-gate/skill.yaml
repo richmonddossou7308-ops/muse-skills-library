@@ -1,0 +1,5 @@
+name: talking-clip-qa-gate
+title: "Talking Clip QA Gate"
+description: "Use when accepting or rejecting a generated talking-character clip: lips, teeth, eyes, hands, flicker, resolution, watermark and sync criteria before montage. Not for generating the clip or directing expression. Real people only with documented consent."
+category: Vidéo et cinéma
+include_in_prompt: true

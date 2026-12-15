@@ -1,0 +1,5 @@
+name: talking-hands-body-framing
+title: "Talking Hands Body Framing"
+description: "Use when a talking character needs hands, gestures or half/full body instead of a head shot: framing choice, gesture restraint and hand artefact control. Not for head-only dialogue or dance generation. Real people only with documented consent."
+category: Vidéo et cinéma
+include_in_prompt: true

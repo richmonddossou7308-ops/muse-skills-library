@@ -1,0 +1,5 @@
+name: talking-audio-segmentation-sync
+title: "Talking Audio Segmentation Sync"
+description: "Use when preparing speech audio for a talking character: levels, pauses, splitting dialogue into short clips and keeping voice synced to on-screen action. Not for voice cloning, TTS voice choice, or music mixing. Real voices only with documented consent."
+category: Musique et audio
+include_in_prompt: true

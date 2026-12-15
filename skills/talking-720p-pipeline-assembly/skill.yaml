@@ -1,0 +1,5 @@
+name: talking-720p-pipeline-assembly
+title: "Talking 720p Pipeline Assembly"
+description: "Use when running the full photo-to-talking-clip pipeline at 720p without watermark: segmentation, short image-to-video clips, assembly, optional subtitles and export checks. Not for choosing the model or designing the character. Real people only with documented consent."
+category: Vidéo et cinéma
+include_in_prompt: true

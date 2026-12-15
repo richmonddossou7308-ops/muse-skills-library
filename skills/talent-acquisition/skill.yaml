@@ -1,0 +1,5 @@
+name: talent-acquisition
+title: Talent Acquisition
+description: Audits job descriptions for exclusionary wording, jargon and inflated requirements, computes hiring-funnel conversion from an ATS CSV export, and generates weighted interview scorecards. Use when writing or reviewing a job description, preparing interviewers for a role and level, diagnosing where a hiring funnel loses candidates, or improving offer acceptance. Not for payroll, HR policy drafting, or sales-team org design (use sales-team-building).
+category: Marketing et vente
+include_in_prompt: true

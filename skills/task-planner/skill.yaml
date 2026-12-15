@@ -1,0 +1,5 @@
+name: task-planner
+title: Task Planner
+description: 'Use this skill when breaking down projects, planning a week, or turning vague goals into concrete action steps. Trigger phrases: ''help me plan my week'', ''break this project into tasks'', ''create an action plan for'', ''prioritize my to-do list''. Do NOT use for long-term strategic roadmaps or OKR setting.'
+category: Business et productivité
+include_in_prompt: true

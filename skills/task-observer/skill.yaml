@@ -1,0 +1,7 @@
+name: task-observer
+title: Task Observer
+description: 'Turns corrections, repeated workflows and judgement calls from work
+  sessions into small, evidenced skill updates: logs each observation with its source,
+  stages every change for your approval, and flags repeating work as new skills.'
+category: Business et productivité
+include_in_prompt: true

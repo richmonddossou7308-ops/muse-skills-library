@@ -1,0 +1,7 @@
+name: talking-head-b-roll
+title: Talking Head B Roll
+description: Add b-roll motion graphics to a talking-head video. Transcribes the recording
+  with word timings, decides line by line when the speaker is shown, when a graphic
+  is laid over them and when a full-frame graphic covers them, draws each graph...
+category: Vidéo et cinéma
+include_in_prompt: true

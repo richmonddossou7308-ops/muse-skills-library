@@ -1,0 +1,5 @@
+name: tarification-produit-digital-fcfa
+title: "Tarification d'un produit digital en FCFA"
+description: "Fixer le prix FCFA d'un ebook, d'une formation ou d'un kit : coûts, commissions, ancrage, packs, prix de lancement honnête et calcul du net par vente. Use when « à quel prix vendre mon ebook », « pack ou prix unique ». Not for inventer un prix barré jamais pratiqué ni promettre un revenu."
+category: Divers
+include_in_prompt: true

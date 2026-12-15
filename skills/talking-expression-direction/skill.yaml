@@ -1,0 +1,5 @@
+name: talking-expression-direction
+title: "Talking Expression Direction"
+description: "Use when directing expression and emotion for a talking character: intensity, gaze, head gesture and avoiding the uncanny, across audio-driven models like Memo, FantasyTalking or HunyuanVideo-Avatar. Not for model selection or photo preparation. Real people only with documented consent."
+category: Vidéo et cinéma
+include_in_prompt: true

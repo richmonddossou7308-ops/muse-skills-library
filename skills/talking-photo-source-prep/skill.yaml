@@ -1,0 +1,5 @@
+name: talking-photo-source-prep
+title: "Talking Photo Source Prep"
+description: "Use when preparing the single source photo for a Hedra/AKOOL-style talking character: framing, resolution, light, background, sharpness and artefact prevention before any generation. Not for choosing the model or editing the finished video. Real people only with documented consent."
+category: Design et image
+include_in_prompt: true

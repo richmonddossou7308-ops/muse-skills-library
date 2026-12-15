@@ -1,0 +1,5 @@
+name: talking-gpu-budget-planner
+title: "Talking GPU Budget Planner"
+description: "Use when planning GPU, time and cost for talking-character production: VRAM classes, segment counts, test budgets and when to rent or use an API instead of local generation. Not for model artistic choice or licence checks. Real people only with documented consent."
+category: Business et productivité
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: talking-failure-recovery-retake
+title: "Talking Failure Recovery Retake"
+description: "Use when a talking-character generation fails repeatedly: diagnosing whether photo, audio, expression, framing or model is at fault and changing one variable per retake. Not for first-time generation or final QA sign-off. Real people only with documented consent."
+category: Musique et audio
+include_in_prompt: true

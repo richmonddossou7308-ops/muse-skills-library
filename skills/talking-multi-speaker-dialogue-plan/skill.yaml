@@ -1,0 +1,5 @@
+name: talking-multi-speaker-dialogue-plan
+title: "Talking Multi Speaker Dialogue Plan"
+description: "Use when planning a dialogue scene with two or more talking characters: who speaks when, separate audio tracks, MultiTalk or HunyuanVideo-Avatar style multi-face handling, and reaction shots. Not for single-character clips or voice casting. Real people only with documented consent."
+category: Vidéo et cinéma
+include_in_prompt: true

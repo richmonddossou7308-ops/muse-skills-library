@@ -1,0 +1,5 @@
+name: talking-emotion-reference-transfer
+title: "Talking Emotion Reference Transfer"
+description: "Use when transferring emotion from a reference image, reference audio or performance into a talking character (Memo and HunyuanVideo-Avatar style emotion guidance) without losing identity. Not for general expression intensity or model selection. Real people only with documented consent."
+category: Vidéo et cinéma
+include_in_prompt: true

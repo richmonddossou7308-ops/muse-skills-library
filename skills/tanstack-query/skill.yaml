@@ -1,0 +1,7 @@
+name: tanstack-query
+title: Tanstack Query
+description: TanStack Query (React Query) best practices for data fetching, caching,
+  mutations, and server state management. Activate when building data-driven React
+  applications with server state.
+category: Développement logiciel
+include_in_prompt: true

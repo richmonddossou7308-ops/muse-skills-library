@@ -1,0 +1,7 @@
+name: talking-head-editor
+title: Talking Head Editor
+description: 'Edit raw talking-head footage into a finished video: tight cuts, studio-clean
+  voice at -14 LUFS, reframing and punch-ins, word-timed captions, cinematic motion
+  graphics as code, rendered frame-exact with ffmpeg and HyperFrames.'
+category: Vidéo et cinéma
+include_in_prompt: true

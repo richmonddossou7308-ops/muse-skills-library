@@ -1,0 +1,5 @@
+name: talking-avatar-model-router-vs-wav2lip
+title: "Routeur modèles parlants vs Wav2Lip"
+description: "Use when choosing Hedra/AKOOL/Wav2Lip replacement consented photo/video+audio: long, multi, emotion, body, low VRAM, commercial, French. Not for generating without documented consent, promising perfect sync, or quoting undocumented VRAM/licence."
+category: Design et image
+include_in_prompt: true

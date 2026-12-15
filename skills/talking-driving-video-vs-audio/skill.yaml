@@ -1,0 +1,5 @@
+name: talking-driving-video-vs-audio
+title: "Talking Driving Video Vs Audio"
+description: "Use when deciding between driving-video portrait animation (LivePortrait style) and audio-driven talking models, or combining both: expression transfer, lip retargeting and sync responsibilities. Not for running LivePortrait itself. Real people only with documented consent."
+category: Vidéo et cinéma
+include_in_prompt: true

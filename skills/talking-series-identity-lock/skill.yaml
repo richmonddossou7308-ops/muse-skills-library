@@ -1,0 +1,5 @@
+name: talking-series-identity-lock
+title: "Talking Series Identity Lock"
+description: "Use when keeping one talking character identical across clips and episodes of a series: master photo, character sheet, fixed settings and per-clip identity control. Not for designing a new character from scratch or one-off avatar clips. Real people only with documented consent."
+category: Vidéo et cinéma
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: talking-license-commercial-check
+title: "Talking Licence Commercial Check"
+description: "Use when checking whether a talking-avatar model can be used commercially: code licence versus weights licence, detector dependencies, territory limits and watermark terms. Not for legal advice or choosing artistic quality. Real people only with documented consent."
+category: Design et image
+include_in_prompt: true

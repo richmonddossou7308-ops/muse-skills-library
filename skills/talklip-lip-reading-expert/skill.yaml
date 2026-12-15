@@ -1,0 +1,5 @@
+name: talklip-lip-reading-expert
+title: TalkLip Lip-Reading Expert
+description: "Use when evaluating or explaining TalkLip-style lip-reading-expert guidance and reading intelligibility of generated lips. Not as a turnkey installable pipeline (no official code found in verification), not for commercial delivery, not when SyncNet scores alone are requested."
+category: Développement logiciel
+include_in_prompt: true

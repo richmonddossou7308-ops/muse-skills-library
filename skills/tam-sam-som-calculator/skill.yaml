@@ -1,0 +1,6 @@
+name: tam-sam-som-calculator
+title: Tam Sam Som Calculator
+description: Calculate TAM, SAM, and SOM with explicit assumptions, methods, and caveats.
+  Use when sizing a market for a product idea, business case, or executive review.
+category: Business et productivité
+include_in_prompt: true

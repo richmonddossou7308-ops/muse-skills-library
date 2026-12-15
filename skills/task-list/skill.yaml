@@ -1,0 +1,8 @@
+name: task-list
+title: Task List
+description: Run a conversational task list with Inbox, Today, Upcoming, recurring
+  tasks, waiting items, projects and review loops. Use when capturing, clarifying
+  or reviewing personal tasks in chat. Not for team project management or calendar
+  automation.
+category: Business et productivité
+include_in_prompt: true

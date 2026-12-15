@@ -1,0 +1,5 @@
+name: talking-consent-provenance-record
+title: "Talking Consent Provenance Record"
+description: "Use when documenting consent and provenance for a talking character based on a real person or voice: scope, territory, duration, revocation and asset traceability. Not for legal drafting or fictional characters with no real likeness."
+category: Business et productivité
+include_in_prompt: true

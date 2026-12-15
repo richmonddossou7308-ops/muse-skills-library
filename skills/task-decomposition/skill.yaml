@@ -1,0 +1,10 @@
+name: task-decomposition
+title: Task Decomposition
+description: Breaks down complex software, writing, or research tasks into small,
+  atomic, independently completable units with dependency graphs and milestone breakdowns.
+  Use when the user asks to plan a project, decompose a feature, create subtasks,
+  split up work, or needs help organizing a large piece of work into a step-by-step
+  plan. Triggered by phrases like "break down", "decompose", "where do I start", "too
+  big", "split into tasks", "work breakdown", or "task list".
+category: Développement logiciel
+include_in_prompt: true

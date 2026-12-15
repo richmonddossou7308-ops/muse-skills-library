@@ -1,0 +1,5 @@
+name: talking-cpu-faible-choix
+title: "Talking CPU Faible Choix"
+description: "Use when choosing a talking-character model that can actually run on this weak CPU machine (4 shared cores, 7.8 GB RAM, about 2.1 GB available, no GPU): honest ranking of DH_live_mini, Ultralight Digital Human, SadTalker, LivePortrait and Wav2Lip, and why Hallo, Sonic, InfiniteTalk and EchoMimic are GPU-only here. Not for running a named model or GPU production. Real people only with documented consent."
+category: Design et image
+include_in_prompt: true

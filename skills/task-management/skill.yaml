@@ -1,0 +1,5 @@
+name: task-management
+title: Task Management
+description: Simple task management using a shared TASKS.md file.
+category: Business et productivité
+include_in_prompt: true

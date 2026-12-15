@@ -1,0 +1,7 @@
+name: tanstack-query-expert
+title: Tanstack Query Expert
+description: Expert in TanStack Query (React Query) — asynchronous state management.
+  Covers data fetching, stale time configuration, mutations, optimistic updates, and
+  Next.js App Router (SSR) integration.
+category: Développement logiciel
+include_in_prompt: true

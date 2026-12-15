@@ -1,0 +1,5 @@
+name: talking-model-router-photo-audio
+title: "Talking Model Router Photo Audio"
+description: "Use when choosing between Hallo2/3, EchoMimicV2/V3, Sonic, InfiniteTalk, MultiTalk, HunyuanVideo-Avatar, FantasyTalking, OmniAvatar, Memo, LivePortrait or Wav2Lip for a photo-plus-audio talking character, by input type, framing, emotion, duration, GPU and licence. Not for running one named model (use that model's own skill) or generic avatar production. Real people only with documented consent."
+category: Musique et audio
+include_in_prompt: true
