@@ -1,0 +1,7 @@
+name: case-management
+title: Case Management
+description: Create, search, update, and manage SOC cases via the Kibana Cases API.
+  Use when tracking incidents, linking alerts to cases, adding investigation notes,
+  or managing triage output.
+category: Business et productivité
+include_in_prompt: true

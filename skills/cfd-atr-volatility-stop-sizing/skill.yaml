@@ -1,0 +1,5 @@
+name: cfd-atr-volatility-stop-sizing
+title: "CFD — ATR, volatilité et taille de position"
+description: "Convertir l'ATR en distance de stop réaliste et en taille de position respectant 0,5 % de risque, comparer la volatilité entre instruments CFD et détecter les régimes anormaux."
+category: Divers
+include_in_prompt: true

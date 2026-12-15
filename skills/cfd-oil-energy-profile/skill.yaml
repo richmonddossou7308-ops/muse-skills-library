@@ -1,0 +1,5 @@
+name: cfd-oil-energy-profile
+title: "CFD — Pétrole (WTI/Brent) et énergie : profil"
+description: "Profiler le pétrole CFD (WTI, Brent) : stocks EIA/API, OPEP, géopolitique, écarts WTI-Brent, volatilité et risques de gap du week-end."
+category: Développement logiciel
+include_in_prompt: true

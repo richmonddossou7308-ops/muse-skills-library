@@ -1,0 +1,6 @@
+name: cc-skill-clickhouse-io
+title: Cc Skill Clickhouse Io
+description: ClickHouse database patterns, query optimization, analytics, and data
+  engineering best practices for high-performance analytical workloads.
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: chaos-engineering
+title: Chaos Engineering
+description: Use before running a chaos experiment, gameday or fault injection, or
+  after one to write it up. Designs it with steady state and abort criteria in experiment_designer.py,
+  sizes the blast radius with blast_radius_calculat
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: cfd-post-trade-review-journal
+title: "Revue post-trade et journal CFD"
+description: "Revue post-trade CFD structurée : respect du plan, exécution, frais réels, erreurs de processus versus résultat, statistiques honnêtes. Use after closing a CFD trade, for weekly review, journaling entries/exits, or analysing whether losses come from strategy, sizing, costs or discipline."
+category: Business et productivité
+include_in_prompt: true

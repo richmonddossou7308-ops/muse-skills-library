@@ -1,0 +1,5 @@
+name: cfd-metriques-expectancy-drawdown
+title: "CFD — Métriques honnêtes : expectancy, profit factor, drawdown, Sharpe"
+description: "Lire les métriques d'un backtest ou d'un journal CFD sans se mentir : expectancy en R, profit factor, drawdown maximal, limites du Sharpe, taille d'échantillon et intervalles de confiance. À utiliser pour juger une stratégie ou un historique."
+category: Divers
+include_in_prompt: true

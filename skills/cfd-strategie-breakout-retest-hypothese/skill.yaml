@@ -1,0 +1,5 @@
+name: cfd-strategie-breakout-retest-hypothese
+title: "CFD — Hypothèse breakout + retest (à tester, jamais un signal)"
+description: "Cadrer l'hypothèse « cassure de niveau puis retest » en règles testables : niveau objectif, critère de cassure, fenêtre de retest, faux breakouts, SL/TP. À utiliser en backtest/paper uniquement avant validation."
+category: Recherche et écriture
+include_in_prompt: true

@@ -1,0 +1,6 @@
+name: caveman-commit
+title: Caveman Commit
+description: Write commit messages terse and exact. Conventional Commits format. No
+  fluff. Why over what.
+category: Développement logiciel
+include_in_prompt: true

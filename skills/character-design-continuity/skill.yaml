@@ -1,0 +1,5 @@
+name: character-design-continuity
+title: Character Design Continuity
+description: "Provider-independent character design and continuity direction for generated media. Use when an agent must create, preserve, revise, or QA a recurring character across AI-generated images, video clips, avatars, animation, comics, ads, product mascots, serialized social posts, or multi-shot campaigns; especially when building character bibles, reference packs, prompts, expression/pose ranges, costume/hair/makeup/prop continuity, identity and likeness safeguards, iteration plans, handoff notes, or continuity reviews. Not for one-shot images with no recurring character, or for camera/storyboard direction."
+category: Design et image
+include_in_prompt: true

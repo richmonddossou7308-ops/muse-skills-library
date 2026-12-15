@@ -1,0 +1,7 @@
+name: cdc-debezium
+title: CDC Debezium
+description: 'Change Data Capture with Debezium: Postgres/MySQL/Oracle connectors, change events (before/after/op),
+  snapshot modes, Kafka Connect, outbox pattern and Iceberg/Delta sinks. Use when streaming database changes
+  into a lakehouse or warehouse. Not for batch ELT syncs or Kafka app development.'
+category: Développement logiciel
+include_in_prompt: true

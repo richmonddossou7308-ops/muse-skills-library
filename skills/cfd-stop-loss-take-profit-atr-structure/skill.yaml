@@ -1,0 +1,5 @@
+name: cfd-stop-loss-take-profit-atr-structure
+title: "Stop-loss et take-profit CFD : ATR et structure"
+description: "Place stop-loss et take-profit CFD à partir de la structure de prix (supports, résistances, invalidation) et de la volatilité ATR, sans stop arbitraire en pips fixes. Use when deciding where a stop-loss/take-profit belongs, checking if a stop is inside normal noise, or validating SL/TP against ATR and market structure."
+category: Divers
+include_in_prompt: true

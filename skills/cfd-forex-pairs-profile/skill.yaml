@@ -1,0 +1,5 @@
+name: cfd-forex-pairs-profile
+title: "CFD — Paires de devises : profil et pièges"
+description: "Profiler une paire forex en CFD (majeures, croisés, exotiques) : spread, pip, sessions actives, sensibilité aux taux et aux publications des deux devises."
+category: Divers
+include_in_prompt: true

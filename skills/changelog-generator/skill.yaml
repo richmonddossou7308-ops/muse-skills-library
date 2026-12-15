@@ -1,0 +1,5 @@
+name: changelog-generator
+title: Changelog Generator
+description: Automatically creates user-facing changelogs from git commits by analyzing commit history, categorizing changes, and transforming technical commits into clear, customer-friendly release notes.
+category: Développement logiciel
+include_in_prompt: true

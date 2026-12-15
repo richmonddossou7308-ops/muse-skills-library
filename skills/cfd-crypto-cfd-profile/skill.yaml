@@ -1,0 +1,5 @@
+name: cfd-crypto-cfd-profile
+title: "CFD — Crypto en CFD : profil et limites"
+description: "Profiler Bitcoin/Ethereum en CFD : volatilité extrême, cotation quasi continue, week-end, financement, écarts avec le spot et compatibilité avec un risque de 0,5 %."
+category: Business et productivité
+include_in_prompt: true

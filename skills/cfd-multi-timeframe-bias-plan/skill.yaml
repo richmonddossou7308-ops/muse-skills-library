@@ -1,0 +1,5 @@
+name: cfd-multi-timeframe-bias-plan
+title: "CFD — Plan multi-timeframe (biais, zone, déclencheur)"
+description: "Construire un plan CFD prudent en trois écrans : biais directionnel sur l'unité supérieure, zone d'intérêt sur l'unité intermédiaire, déclencheur et invalidation sur l'unité d'exécution, sans jamais laisser la petite unité renverser le biais."
+category: Divers
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: channel-registry
+title: Channel Registry
+description: The canonical authority for brand-owned channel, UGC-permission, advocate,
+  cadence, and per-platform voice-adaptation facts. It records state; ECHO auditors
+  judge it.
+category: Marketing et vente
+include_in_prompt: true

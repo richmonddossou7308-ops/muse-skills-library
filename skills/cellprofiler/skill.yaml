@@ -1,0 +1,7 @@
+name: cellprofiler
+title: CellProfiler
+description: Runs headless CellProfiler pipelines to segment nuclei/cells and measure fluorescence, morphology
+  and intensity per object in 2D microscopy images such as grayscale TIFF fields. Use for repeatable image
+  quantification; not for whole-slide pathology diagnosis.
+category: Design et image
+include_in_prompt: true

@@ -1,0 +1,8 @@
+name: cert-manager
+title: cert-manager
+description: cert-manager issues and renews TLS certificates automatically inside Kubernetes, from Let's
+  Encrypt (ACME) or a private CA. Use when someone asks to "get HTTPS on my Kubernetes ingress", "set
+  up Let's Encrypt in a cluster", "create a ClusterIssuer", "issue a wildcard certificate", "renew a certificate"
+  or "debug a certificate stuck in pending".
+category: Développement logiciel
+include_in_prompt: true

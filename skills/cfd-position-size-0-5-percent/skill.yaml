@@ -1,0 +1,5 @@
+name: cfd-position-size-0-5-percent
+title: "Taille de position CFD à 0,5 % de risque"
+description: "Calcule la taille d'une position CFD pour risquer au maximum 0,5% du capital selon la distance au stop-loss et la valeur du pip, du point ou du contrat, frais inclus. Use when sizing a CFD/forex/gold/index trade, converting stop distance to lots/units/contracts, or checking that a proposed size respects a 0.5% risk cap."
+category: Divers
+include_in_prompt: true

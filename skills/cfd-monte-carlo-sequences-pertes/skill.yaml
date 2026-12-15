@@ -1,0 +1,5 @@
+name: cfd-monte-carlo-sequences-pertes
+title: "CFD — Monte-Carlo : séquences de pertes et survie du capital"
+description: "Utiliser la simulation Monte-Carlo sur un historique de trades CFD pour estimer drawdowns plausibles, séries de pertes et risque de ruine au risque de 0,5 %. À utiliser avant d'augmenter la taille ou de juger une stratégie."
+category: Divers
+include_in_prompt: true

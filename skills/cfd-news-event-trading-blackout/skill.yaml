@@ -1,0 +1,5 @@
+name: cfd-news-event-trading-blackout
+title: "Blackout CFD autour des annonces économiques"
+description: "Évite le trading CFD pendant les annonces majeures : spreads élargis, slippage, gaps et stops traversés. Use when checking economic calendar events before a trade, deciding a no-trade window around central bank, inflation or employment releases, or reviewing event risk on open positions."
+category: Business et productivité
+include_in_prompt: true

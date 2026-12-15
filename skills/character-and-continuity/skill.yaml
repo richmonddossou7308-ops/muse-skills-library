@@ -1,0 +1,5 @@
+name: character-and-continuity
+title: Character and Continuity
+description: "Casting, costume and script-supervisor continuity for narrative AI film: locked master portrait and reference pack per character, wardrobe per scene, and a continuity record covering props, hair, screen direction, the 180-degree line, eyelines and light. Use when casting recurring characters before generating frames with people, when wardrobe/props change between scenes, or when checking identity at episode joins. Not for one-shot frames or storyboard/camera direction. References Qwen image models/Cinefoundry; adapt records to free image-to-video tools."
+category: Vidéo et cinéma
+include_in_prompt: true

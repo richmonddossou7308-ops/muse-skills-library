@@ -1,0 +1,5 @@
+name: cfd-strategie-tendance-pullback-hypothese
+title: "CFD — Hypothèse tendance + pullback (à tester, jamais un signal)"
+description: "Cadrer l'hypothèse « tendance puis repli » en règles testables : définition de tendance, zone de pullback, déclencheur, invalidation, SL/TP, conditions d'abandon. À utiliser pour backtester/paper-trader, jamais comme signal garanti."
+category: Recherche et écriture
+include_in_prompt: true

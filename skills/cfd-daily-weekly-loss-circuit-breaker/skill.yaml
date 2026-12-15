@@ -1,0 +1,5 @@
+name: cfd-daily-weekly-loss-circuit-breaker
+title: "Coupe-circuit perte jour 1 % et semaine CFD"
+description: "Applique un coupe-circuit de pertes CFD : arrêt à 1% de perte sur la journée et plafond hebdomadaire, calculé sur pertes réalisées et latentes. Use when checking whether trading must stop for the day/week, computing remaining loss budget, or after consecutive losing trades."
+category: Business et productivité
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: cfd-revue-hebdomadaire-stats
+title: "CFD — Revue hebdomadaire : statistiques et décisions"
+description: "Faire la revue hebdomadaire d'un journal CFD : statistiques par stratégie/session/émotion, respect du plan, erreurs récurrentes, une seule correction à la fois. À utiliser chaque semaine, marché fermé, à froid."
+category: Divers
+include_in_prompt: true

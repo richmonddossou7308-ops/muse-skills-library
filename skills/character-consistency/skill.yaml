@@ -1,0 +1,5 @@
+name: character-consistency
+title: Character Consistency
+description: "Keep one character identical across every generated shot. Expand a short Character Brief into ultra-detailed generation prompts, build a three-panel character sheet (bust-up, full body front, full body rear) from a single close-up, and attach it as an identity reference on every generation. Use when the user wants the same character to stay consistent across multiple shots, scenes, or takes. Not for wardrobe/prop continuity records across a series (use character-and-continuity) or one-shot portraits."
+category: Vidéo et cinéma
+include_in_prompt: true

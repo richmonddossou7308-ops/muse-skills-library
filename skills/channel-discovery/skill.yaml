@@ -1,0 +1,5 @@
+name: channel-discovery
+title: Channel Discovery
+description: 'Use this skill to identify and score acquisition channels by audience fit, speed, cost, effort, and learning value, then recommend the top three. Trigger it when choosing where to reach a defined audience, planning go-to-market, or replacing an underperforming channel.'
+category: Business et productivité
+include_in_prompt: true

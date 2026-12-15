@@ -1,0 +1,5 @@
+name: cfd-gold-silver-profile
+title: "CFD — Or et argent : profil d'instrument"
+description: "Profiler l'or (XAU/USD) et l'argent en CFD : moteurs (USD, taux réels, refuge), volatilité, sessions, pièges de taille et de spread en publication."
+category: Divers
+include_in_prompt: true

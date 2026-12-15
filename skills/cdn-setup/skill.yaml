@@ -1,0 +1,6 @@
+name: cdn-setup
+title: Cdn Setup
+description: Configure CDNs for content delivery. Set up CloudFront, Cloudflare, and
+  Fastly. Use when optimizing global content delivery.
+category: Design et image
+include_in_prompt: true

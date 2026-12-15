@@ -1,0 +1,6 @@
+name: cc-skill-coding-standards
+title: Cc Skill Coding Standards
+description: Universal coding standards, best practices, and patterns for TypeScript,
+  JavaScript, React, and Node.js development.
+category: Développement logiciel
+include_in_prompt: true

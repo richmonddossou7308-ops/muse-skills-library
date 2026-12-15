@@ -1,0 +1,7 @@
+name: channel-economics
+title: Channel Economics
+description: 'Use for a direct vs partner channel review: fully loaded cost to serve,
+  channel ROI and the best channel mix under constraints. Runs cost_to_serve_calculator.py,
+  channel_roi_analyzer.py and channel_mix_optimizer.py.'
+category: Développement logiciel
+include_in_prompt: true

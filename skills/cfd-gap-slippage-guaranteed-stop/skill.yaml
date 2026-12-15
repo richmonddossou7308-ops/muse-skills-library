@@ -1,0 +1,5 @@
+name: cfd-gap-slippage-guaranteed-stop
+title: "Gap, slippage et stop garanti CFD"
+description: "Évalue le risque de gap et de slippage sur stop-loss CFD standard, et quand un stop-loss garanti Capital.com vaut sa prime. Use when a position is held over news/weekends, estimating worst-case loss beyond the stop, or comparing standard versus guaranteed stop-loss."
+category: Divers
+include_in_prompt: true

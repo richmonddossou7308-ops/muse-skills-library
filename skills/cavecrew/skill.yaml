@@ -1,0 +1,7 @@
+name: cavecrew
+title: Cavecrew
+description: Cavecrew = three subagent presets that emit caveman output. Same job
+  as Anthropic defaults (Explore, edit-style agents, reviewer); difference is the
+  tool-result they return is compressed, so main context shrinks per dele
+category: IA et agents
+include_in_prompt: true

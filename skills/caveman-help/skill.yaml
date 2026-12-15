@@ -1,0 +1,6 @@
+name: caveman-help
+title: Caveman Help
+description: Display this reference card when invoked. One-shot — do NOT change mode,
+  write flag files, or persist anything. Output in caveman style.
+category: Vidéo et cinéma
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: cassandra
+title: Cassandra
+description: Apache Cassandra is a distributed NoSQL database designed for high availability and linear scalability. Learn CQL (Cassandra Query Language), data modeling with partition keys, replication strategies, and integration with Node.js using the DataStax driver.
+category: Développement logiciel
+include_in_prompt: true

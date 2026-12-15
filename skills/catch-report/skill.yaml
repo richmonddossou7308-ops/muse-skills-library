@@ -1,0 +1,7 @@
+name: catch-report
+title: Catch Report
+description: 'Report how many problems the two brains found: mutual review (the other
+  model checks the work, from the peer-review records) and self-check (an agent finds
+  its own error in its own conversation, judged by that agent''s ow'
+category: IA et agents
+include_in_prompt: true

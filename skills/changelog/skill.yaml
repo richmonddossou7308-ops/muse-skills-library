@@ -1,0 +1,6 @@
+name: changelog
+title: Changelog
+description: Show unreleased changes and last tagged version — insight into recent
+  work.
+category: Développement logiciel
+include_in_prompt: true

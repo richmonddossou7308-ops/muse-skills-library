@@ -1,0 +1,5 @@
+name: cfd-candlestick-patterns-invalidation
+title: "CFD — Figures en chandeliers avec invalidation"
+description: "Lire les principales figures en chandeliers (engulfing, pin bar/marteau, étoile filante, doji, inside bar) uniquement en contexte de niveau et de structure, chacune avec invalidation chiffrée."
+category: Divers
+include_in_prompt: true

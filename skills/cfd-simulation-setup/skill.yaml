@@ -1,0 +1,8 @@
+name: cfd-simulation-setup
+title: CFD Simulation Setup
+description: Set up, run, diagnose and report OpenFOAM CFD from a plain-language request using registered
+  flow families, acceptance contracts and deterministic validators that decide ACCEPT/CORRECT_AND_RERUN/REJECT/INCONCLUSIVE.
+  Use for CFD case building, convergence, mesh-independence or trustworthiness questions (nozzle, step,
+  bluff body, pipe, airfoil). Not for accepting results by eyeballing residuals alone.
+category: Recherche et écriture
+include_in_prompt: true

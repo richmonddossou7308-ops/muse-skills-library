@@ -1,0 +1,5 @@
+name: cfd-walk-forward-out-of-sample
+title: "CFD — Walk-forward et out-of-sample honnêtes"
+description: "Concevoir une validation walk-forward / out-of-sample pour une hypothèse CFD sans tricher : fenêtres figées d'avance, purge aux frontières, comptage des essais, lecture de l'efficacité. À utiliser avant tout passage en démo puis en réel."
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: cfd-journal-trading-structure
+title: "CFD — Journal de trading structuré (avant / après, émotions, plan)"
+description: "Tenir un journal de trading CFD exploitable : capture du plan avant l'entrée, exécution réelle, émotions, respect du plan, capture après sortie. À utiliser après chaque trade, réel ou démo, sans exception."
+category: Divers
+include_in_prompt: true

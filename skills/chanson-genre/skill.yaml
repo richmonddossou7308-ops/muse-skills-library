@@ -1,0 +1,5 @@
+name: chanson-genre
+title: Chanson Genre Guide
+description: "French chanson: storytelling, prosody, piano/guitar arrangements and love-song structure for Suno prompts. Use when writing a chanson française or ballade d'amour. Not for rap/drill or pop chorus alone (chorus-builder)."
+category: Musique et audio
+include_in_prompt: true

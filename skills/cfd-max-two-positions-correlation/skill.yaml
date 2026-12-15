@@ -1,0 +1,5 @@
+name: cfd-max-two-positions-correlation
+title: "Maximum deux positions CFD et corrélation"
+description: "Contrôle la limite de deux positions CFD ouvertes et l'exposition corrélée qui transforme deux trades en un seul pari doublé. Use when a second position is considered, checking correlated exposure across forex pairs, gold, indices or crypto, or aggregating total risk at stops."
+category: Développement logiciel
+include_in_prompt: true

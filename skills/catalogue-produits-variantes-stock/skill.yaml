@@ -1,0 +1,5 @@
+name: catalogue-produits-variantes-stock
+title: "Catalogue produits variantes et stock"
+description: "Use when: structurer un catalogue e-commerce avec variantes (taille, couleur, pointure), stock par variante, photos et import en masse. Not for: la commande WhatsApp elle-même (voir boutique-whatsapp-fcfa-benin) ou la caisse POS."
+category: Design et image
+include_in_prompt: true

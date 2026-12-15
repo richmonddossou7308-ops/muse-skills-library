@@ -1,0 +1,5 @@
+name: cash-flow-forecast
+title: Cash Flow Forecast
+description: Build a 13-week rolling cash flow projection from revenue and expense inputs, flag burn risk, and show when the business runs out of money under different scenarios. Use when the user says 'cash flow forecast', '13-week forecast', 'will I make payroll', 'when do I run out of cash', or 'plan my cash'.
+category: Données et analyse
+include_in_prompt: true

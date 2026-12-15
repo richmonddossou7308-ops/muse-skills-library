@@ -1,0 +1,5 @@
+name: cfd-correlation-exposure-map
+title: "CFD — Corrélations et exposition réelle du portefeuille"
+description: "Cartographier les corrélations entre positions CFD (indices, forex, or, pétrole, crypto) pour éviter de doubler la même exposition sous deux noms différents."
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: cfd-index-instruments-profile
+title: "CFD — Indices (US, Europe) : profil d'instrument"
+description: "Profiler un CFD indice (S&P 500, Nasdaq 100, Dow, DAX, CAC) : moteur, volatilité typique, horaires, gaps d'ouverture, résultats d'entreprises et coûts, avant tout plan."
+category: Divers
+include_in_prompt: true

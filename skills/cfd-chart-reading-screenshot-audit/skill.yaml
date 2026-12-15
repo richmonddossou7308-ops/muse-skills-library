@@ -1,0 +1,5 @@
+name: cfd-chart-reading-screenshot-audit
+title: "CFD — Lecture de graphique / capture : audit structuré"
+description: "Auditer une capture de graphique CFD envoyée par l'utilisateur : identifier ce qui est visible, ce qui manque, structure, niveaux, indicateurs, et conclure par un plan conditionnel ou un refus motivé."
+category: Divers
+include_in_prompt: true

@@ -1,0 +1,6 @@
+name: caveman-review
+title: Caveman Review
+description: Write code review comments terse and actionable. One line per finding.
+  Location, problem, fix. No throat-clearing.
+category: Développement logiciel
+include_in_prompt: true

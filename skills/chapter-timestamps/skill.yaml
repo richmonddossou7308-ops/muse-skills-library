@@ -1,0 +1,6 @@
+name: chapter-timestamps
+title: Chapter Timestamps
+description: Generates a clean, correctly formatted YouTube chapter timestamp list
+  from a video script, outline, or finished transcript.
+category: Vidéo et cinéma
+include_in_prompt: true

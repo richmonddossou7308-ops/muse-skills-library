@@ -1,0 +1,5 @@
+name: catalogue-pdf-whatsapp-local
+title: "Catalogue produits PDF pour WhatsApp (génération locale)"
+description: "Use when: générer le fichier catalogue PDF partageable sur WhatsApp depuis un CSV/JSON produits (nom, prix FCFA, photo, lien wa.me par produit). Not for: la stratégie de demande de devis (catalogue-produits-demande-devis-whatsapp) ni les visuels réseaux sociaux."
+category: Réseaux sociaux
+include_in_prompt: true

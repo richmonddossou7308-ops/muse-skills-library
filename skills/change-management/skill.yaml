@@ -1,0 +1,6 @@
+name: change-management
+title: Change Management
+description: Implement change management processes. Configure CAB reviews, change
+  windows, and rollback procedures. Use when managing production changes.
+category: Business et productivité
+include_in_prompt: true

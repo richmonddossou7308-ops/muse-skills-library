@@ -1,0 +1,5 @@
+name: cfd-alertes-prix-locales
+title: "CFD — Alertes de prix locales sans surveillance permanente"
+description: "Mettre en place des alertes de prix locales et sobres pour CFD : seuils liés au plan, anti-bruit, journal des déclenchements, aucune exécution automatique. À utiliser pour ne pas rester collé aux graphiques."
+category: Divers
+include_in_prompt: true

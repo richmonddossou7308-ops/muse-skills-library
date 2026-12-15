@@ -1,0 +1,5 @@
+name: cfd-checklist-pre-post-session
+title: "CFD — Checklists pré-session et post-session"
+description: "Checklists courtes et obligatoires avant et après chaque session CFD : calendrier économique, limites du jour, positions, journal, clôture propre. À utiliser à chaque session, même sans trade."
+category: Divers
+include_in_prompt: true

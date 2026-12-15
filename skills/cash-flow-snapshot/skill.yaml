@@ -1,0 +1,5 @@
+name: cash-flow-snapshot
+title: Cash Flow Snapshot
+description: Produce a 30/60/90-day cash flow forecast with confidence bands and named risk flags, plus an XLSX workbook.
+category: Données et analyse
+include_in_prompt: true

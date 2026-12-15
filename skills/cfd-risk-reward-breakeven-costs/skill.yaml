@@ -1,0 +1,5 @@
+name: cfd-risk-reward-breakeven-costs
+title: "Ratio risque/récompense et seuil de rentabilité CFD"
+description: "Évalue le ratio risque/récompense net de frais d'un trade CFD et le taux de réussite minimal pour être à l'équilibre, avant toute validation humaine. Use when checking reward-to-risk, break-even win rate, expectancy after spread/overnight costs, or whether a target justifies the stop distance."
+category: Divers
+include_in_prompt: true

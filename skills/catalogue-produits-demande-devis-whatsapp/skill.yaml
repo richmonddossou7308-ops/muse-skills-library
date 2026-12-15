@@ -1,0 +1,5 @@
+name: catalogue-produits-demande-devis-whatsapp
+title: "Catalogue produits + demande de devis WhatsApp"
+description: "Catalogue produits + demande de devis WhatsApp. Use when un vendeur ou grossiste montre son catalogue avec prix FCFA et reçoit des demandes de devis structurées sur WhatsApp, sans paiement en ligne. Not for un e-commerce avec panier et checkout payant, un catalogue sans prix alors que les prix sont connus, ou des stocks inventés."
+category: Réseaux sociaux
+include_in_prompt: true

@@ -1,0 +1,6 @@
+name: character-effects-language
+title: Character Effects Language
+description: Use when a character, mascot or pet has recurring sparkles, glints, dust, impact marks, trails,
+  glow, smears or other signature effects that must be causally triggered and consistent across animations.
+category: Recherche et écriture
+include_in_prompt: true

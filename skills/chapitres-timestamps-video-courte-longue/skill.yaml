@@ -1,0 +1,5 @@
+name: chapitres-timestamps-video-courte-longue
+title: "Chapitres et timestamps vidéo"
+description: "Produire des chapitres horodatés corrects pour YouTube (règle 0:00, minimum trois chapitres, dix secondes minimum) et des repères de scènes pour vidéos courtes où les chapitres natifs n'existent pas, sans spoiler le clif"
+category: Réseaux sociaux
+include_in_prompt: true

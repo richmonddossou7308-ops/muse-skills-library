@@ -1,0 +1,5 @@
+name: cfd-indicators-ema-rsi-macd-filter
+title: "CFD — EMA, RSI, MACD en filtres (sans sur-optimisation)"
+description: "Utiliser EMA 20/50/200, RSI 14 et MACD comme filtres de contexte et de momentum sur CFD, avec paramètres standards figés et interdiction de les optimiser sur le passé récent."
+category: Divers
+include_in_prompt: true

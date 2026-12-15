@@ -1,0 +1,5 @@
+name: cfd-backtest-biais-lookahead-survie
+title: "CFD — Biais de backtest : lookahead, survie, sélection"
+description: "Détecter et éliminer les biais qui rendent un backtest CFD mensonger : lookahead (information future), biais de survie, sélection d'instruments et de périodes, repeinture d'indicateurs. À utiliser pour auditer tout backtest avant de le croire."
+category: Divers
+include_in_prompt: true

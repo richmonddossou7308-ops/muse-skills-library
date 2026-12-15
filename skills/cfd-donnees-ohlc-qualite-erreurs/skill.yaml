@@ -1,0 +1,5 @@
+name: cfd-donnees-ohlc-qualite-erreurs
+title: "CFD — Qualité des données OHLC et gestion des erreurs"
+description: "Contrôler des données de prix CFD avant backtest : trous, doublons, fuseaux horaires, prix aberrants, changements d'instrument, bid/ask vs mid. À utiliser avant tout calcul sur historique."
+category: Divers
+include_in_prompt: true

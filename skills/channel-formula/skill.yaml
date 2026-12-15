@@ -1,0 +1,5 @@
+name: channel-formula
+title: Channel Formula
+description: "Extract a channel's winning formula by comparing its top videos against its flops: core promise, packaging rules, retention and saves/sends benchmarks, never-list. Use when winners and flops are unexplained or before scripting a new episode. Not for one video's retention graph (use retention-audit)."
+category: Vidéo et cinéma
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: cfd-forbidden-martingale-averaging-down
+title: "Interdictions CFD : martingale et renforcement perdant"
+description: "Détecte et refuse les schémas interdits en CFD : martingale, doublement après perte, renforcement d'une position perdante, moyenne à la baisse en levier. Use when a plan involves increasing size after losses, averaging down, doubling down, or recovering losses with bigger trades."
+category: Divers
+include_in_prompt: true

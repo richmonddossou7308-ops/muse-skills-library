@@ -1,0 +1,5 @@
+name: change-request
+title: Change Request
+description: Create a change management request with impact analysis and rollback plan.
+category: Développement logiciel
+include_in_prompt: true

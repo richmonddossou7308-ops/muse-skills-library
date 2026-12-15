@@ -1,0 +1,5 @@
+name: cfd-registre-essais-anti-overfitting
+title: "CFD — Registre des essais et anti-overfitting"
+description: "Tenir un registre de tous les essais de stratégies/paramètres CFD pour mesurer le surajustement : pré-enregistrement, comptage, plateaux de paramètres, critères d'abandon. À utiliser dès la première idée testée."
+category: Divers
+include_in_prompt: true

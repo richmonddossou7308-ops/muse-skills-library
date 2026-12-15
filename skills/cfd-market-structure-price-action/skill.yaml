@@ -1,0 +1,5 @@
+name: cfd-market-structure-price-action
+title: "CFD — Structure de marché et price action"
+description: "Lire la structure d'un CFD (sommets/creux, cassure de structure, changement de caractère, impulsions et corrections) pour situer le prix et définir une invalidation, sans indicateurs."
+category: Divers
+include_in_prompt: true

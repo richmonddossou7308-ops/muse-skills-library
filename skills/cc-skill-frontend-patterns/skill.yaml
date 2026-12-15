@@ -1,0 +1,6 @@
+name: cc-skill-frontend-patterns
+title: Cc Skill Frontend Patterns
+description: Frontend development patterns for React, Next.js, state management, performance
+  optimization, and UI best practices.
+category: Développement logiciel
+include_in_prompt: true

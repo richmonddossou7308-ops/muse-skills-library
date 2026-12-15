@@ -1,0 +1,7 @@
+name: character-arc-planner
+title: Character Arc Planner
+description: Maps the narrative arc of a key documentary subject across the full film
+  or series structure, identifying their entry state, dramatic turning points, and
+  end state, and recommending what footage is needed at each stage.
+category: Vidéo et cinéma
+include_in_prompt: true

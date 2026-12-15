@@ -1,0 +1,5 @@
+name: catalogue-fcfa-categories-packs
+title: "Catalogue FCFA structuré : catégories, packs, ordre de présentation"
+description: "Structurer un catalogue boutique FCFA en catégories et packs qui guident vers l'achat, sans noyer le client. Use when: « organise mon catalogue », trop de produits, création des packs [boulangerie], catalogue ClientPlus. Not for: variantes/stock technique (catalogue-produits-variantes-stock), catalogue natif WhatsApp (catalogue-whatsapp-business-limites), devis B2B (catalogue-produits-demande-devis-whatsapp)."
+category: Réseaux sociaux
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: cavalry
+title: Cavalry
+description: 'Build motion graphics in Cavalry (the 2D motion design app) from the
+  shell with the cav CLI: logo stings, kinetic type, lower thirds, charts, UI walkthroughs,
+  transitions, and animations synced to music beats.'
+category: Motion design et animation
+include_in_prompt: true

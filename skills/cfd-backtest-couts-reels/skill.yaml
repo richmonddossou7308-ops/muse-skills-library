@@ -1,0 +1,5 @@
+name: cfd-backtest-couts-reels
+title: "CFD — Backtest avec coûts réels (spread, slippage, swap)"
+description: "Modéliser honnêtement les coûts d'un backtest CFD Capital.com : spread dynamique, slippage, financement overnight sur le notionnel, conversion de devise et stop garanti. À utiliser avant de croire le moindre résultat de backtest."
+category: Vidéo et cinéma
+include_in_prompt: true

@@ -1,0 +1,6 @@
+name: cdo-review
+title: cdo-review
+description: Use for /c-level-agents:cdo-review, or to challenge a plan touching training-data
+  rights, data architecture or data monetization.
+category: IA et agents
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: cfd-economic-calendar-event-blackout
+title: "CFD — Calendrier économique et blackout d'événements"
+description: "Utiliser le calendrier économique pour imposer des fenêtres d'interdiction autour des publications majeures (CPI, NFP, FOMC, BCE, stocks pétrole) et protéger les positions ouvertes."
+category: Business et productivité
+include_in_prompt: true

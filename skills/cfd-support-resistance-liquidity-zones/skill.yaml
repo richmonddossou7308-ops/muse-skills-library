@@ -1,0 +1,5 @@
+name: cfd-support-resistance-liquidity-zones
+title: "CFD — Supports, résistances et zones de liquidité"
+description: "Tracer des zones (pas des lignes) de support/résistance et de liquidité probable sur CFD, les classer par force, et s'en servir pour placer stop et objectif avec une marge anti-mèche."
+category: Divers
+include_in_prompt: true

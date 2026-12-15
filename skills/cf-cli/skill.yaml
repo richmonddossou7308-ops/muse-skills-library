@@ -1,0 +1,7 @@
+name: cf-cli
+title: Cf Cli
+description: Cloudflare's official cf CLI (beta) for the public Cloudflare API and
+  Workers projects. Use for finding and running Cloudflare commands from the terminal
+  — sign-in and profiles, cf cli search, cf schema, cf deploy/dev/bu
+category: Développement logiciel
+include_in_prompt: true

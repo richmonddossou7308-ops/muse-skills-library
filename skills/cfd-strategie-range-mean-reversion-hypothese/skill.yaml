@@ -1,0 +1,5 @@
+name: cfd-strategie-range-mean-reversion-hypothese
+title: "CFD — Hypothèse range / retour à la moyenne (à tester, jamais un signal)"
+description: "Cadrer l'hypothèse « range et retour à la moyenne » en règles testables : détection de range, bornes, déclencheur aux extrêmes, risque de cassure, SL/TP. À utiliser en backtest/paper avant tout réel."
+category: Recherche et écriture
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: caveman
+title: Caveman
+description: 'Terse mode: drop filler, articles and pleasantries, keep technical accuracy,
+  about 75% fewer tokens, and stay in it. Load whenever the user asks for fewer words,
+  shorter answers, less tokens, caveman mode or /caveman.'
+category: Musique et audio
+include_in_prompt: true

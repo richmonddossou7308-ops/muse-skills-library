@@ -1,0 +1,7 @@
+name: character-consistency-prompt
+title: Character Consistency Prompt
+description: Writes a set of Midjourney prompts designed to maintain consistent character
+  appearance — face, build, clothing, and presence — across multiple generated images
+  for use in editorial series, podcast artwork, YouTube thumbnails, or visual narratives.
+category: Vidéo et cinéma
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: cfd-trading-sessions-hours-wat
+title: "CFD — Sessions, horaires et liquidité (heure du Bénin, WAT)"
+description: "Planifier les fenêtres de trading CFD selon les sessions Asie/Londres/New York converties en heure WAT (UTC+1), repérer les heures creuses, spreads élargis et risques de gap."
+category: Divers
+include_in_prompt: true

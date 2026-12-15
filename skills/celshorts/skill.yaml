@@ -1,0 +1,7 @@
+name: celshorts
+title: Celshorts
+description: Write, design and render original 10 to 120 second animated shorts that
+  look like old hand-inked cartoon cels, drawn entirely in code with no AI image or
+  video generators and no stock art.
+category: Motion design et animation
+include_in_prompt: true

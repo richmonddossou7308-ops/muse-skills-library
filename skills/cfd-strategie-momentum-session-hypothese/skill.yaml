@@ -1,0 +1,5 @@
+name: cfd-strategie-momentum-session-hypothese
+title: "CFD — Hypothèse momentum de session (à tester, jamais un signal)"
+description: "Cadrer l'hypothèse « momentum d'ouverture de session » en règles testables : session et fuseau, fenêtre d'observation, déclencheur, gestion du spread d'ouverture et des annonces. À utiliser en backtest/paper avant réel."
+category: Recherche et écriture
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: character-lora-identity-dataset
+title: Character LoRA Identity Dataset
+description: "Build a consented or fictional character LoRA dataset with controlled variation, captions that teach identity not wardrobe, checkpoint evaluation and drift tests for series production. Use when a recurring character needs stronger lock than reference prompting. Not for cloning a real person without documented consent or scraping their photos."
+category: Données et analyse
+include_in_prompt: true

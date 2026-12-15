@@ -1,0 +1,5 @@
+name: cfd-paper-trading-demo-avant-reel
+title: "CFD — Paper trading / démo avant réel : protocole de passage"
+description: "Protocole de paper trading CFD avant tout argent réel : échantillon fixé d'avance, règles identiques au réel, critères de passage/échec écrits, limites de la démo. À utiliser pour valider une hypothèse après le backtest."
+category: Vidéo et cinéma
+include_in_prompt: true

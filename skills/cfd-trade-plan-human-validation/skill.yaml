@@ -1,0 +1,5 @@
+name: cfd-trade-plan-human-validation
+title: "Plan de trade CFD à validation humaine"
+description: "Présente un plan de trade CFD complet dans un format fixe pour validation humaine explicite : trade, taille, stop-loss, take-profit, raison, invalidation, coûts et risques. Use when proposing any CFD trade for approval, formatting a trade plan, or checking that an approval covers the exact trade, size, stop and target."
+category: Divers
+include_in_prompt: true

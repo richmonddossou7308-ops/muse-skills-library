@@ -1,0 +1,7 @@
+name: character-design
+title: Character design with genmedia
+description: Build consistent character designs and character media with genmedia.
+  Use this for original characters, reference sheets, expression sheets, outfit variations,
+  identity-preserving edits, and character-to-video workflows.
+category: Design et image
+include_in_prompt: true

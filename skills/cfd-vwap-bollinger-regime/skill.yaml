@@ -1,0 +1,5 @@
+name: cfd-vwap-bollinger-regime
+title: "CFD — VWAP et bandes de Bollinger : régime et excès"
+description: "Lire le VWAP de session et les bandes de Bollinger (20, 2σ) pour distinguer tendance, range et excès statistique sur CFD intraday, sans en faire des signaux automatiques."
+category: Divers
+include_in_prompt: true

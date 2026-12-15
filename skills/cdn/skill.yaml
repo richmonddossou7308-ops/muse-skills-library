@@ -1,0 +1,7 @@
+name: cdn
+title: Cdn
+description: Covers caching and serving content at the edge — cache keys and TTL design,
+  invalidation strategies, origin shielding, deciding what is safely cacheable, and
+  moving static and dynamic content closer to users. Use this wh
+category: Design et image
+include_in_prompt: true

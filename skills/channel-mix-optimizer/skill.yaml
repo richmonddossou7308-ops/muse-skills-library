@@ -1,0 +1,11 @@
+name: channel-mix-optimizer
+title: Channel Mix Optimizer
+description: Recommends how to split a fixed total budget across channels (Google
+  Search, Performance Max, Meta prospecting, Meta retargeting, TikTok, Microsoft and
+  others) by equalising marginal ROAS from each channel's own spend-response curve,
+  measured on one deduplicated source of truth. Use when asked how to split budget
+  between Google and Meta, which channel should get the next dollar, or how to plan
+  a media mix. Not for moving budget between campaigns inside one platform (use ad-spend-allocator)
+  or deciding one channel's total budget level (use budget-scenario-planner).
+category: Vidéo et cinéma
+include_in_prompt: true
