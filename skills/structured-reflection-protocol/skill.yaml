@@ -1,0 +1,8 @@
+name: structured-reflection-protocol
+title: Structured Reflection Protocol
+description: Runs a structured reflection or after-action debrief after a lesson, TP, project or performance
+  to turn experience into durable skill. Use for a learning journal, post-mortem or 'what went well /
+  what to improve' debrief. Not for spaced quizzing (use retrieval-practice-study-system) or analyzing
+  an external document.
+category: Éducation et formation
+include_in_prompt: true

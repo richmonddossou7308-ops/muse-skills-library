@@ -1,0 +1,7 @@
+name: style-guide-formatter
+title: Style Guide Formatter
+description: Applies a named style guide — AP, Chicago, or a custom house style —
+  to a manuscript, flagging and correcting capitalisation, punctuation, number formatting,
+  abbreviations, and usage inconsistencies throughout.
+category: Divers
+include_in_prompt: true

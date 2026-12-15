@@ -1,0 +1,5 @@
+name: styletts2-english
+title: "StyleTTS2 anglais style diffusion"
+description: "StyleTTS2 research TTS (style diffusion + adversarial/SLM) for high-naturalness English, LJSpeech/LibriTTS checkpoints. Use when English presenter quality is priority and GPU/research setup acceptable, with reference style. Not for French/African languages out of box, not turnkey product, and not ignoring phonemizer/weights conditions."
+category: Musique et audio
+include_in_prompt: true

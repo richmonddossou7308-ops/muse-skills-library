@@ -1,0 +1,8 @@
+name: super-ux-ui-audit
+title: Super UX UI Audit
+description: Run an evidence-based UX and UI audit of a SaaS product, web app, website or mobile app from
+  screenshots, URLs, PDFs or Figma links, with a designer review gate before final Markdown and Excel
+  deliverables. Use to audit, critique, score or find what is wrong with an interface or flow. Not for
+  building the redesign or for unsupported taste opinions.
+category: Design et image
+include_in_prompt: true

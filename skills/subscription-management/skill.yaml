@@ -1,0 +1,6 @@
+name: subscription-management
+title: Subscription Management
+description: SaaS subscription lifecycle management - billing, upgrades, downgrades,
+  churn prevention, and revenue optimization.
+category: Business et productivité
+include_in_prompt: true

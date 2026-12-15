@@ -1,0 +1,7 @@
+name: style-reference-prompt
+title: Style Reference Prompt
+description: Builds a Midjourney prompt that precisely captures a defined visual style
+  or artistic reference — translating a style description, reference image context,
+  or artistic period into the specific prompt language Midjourney responds to.
+category: Design et image
+include_in_prompt: true

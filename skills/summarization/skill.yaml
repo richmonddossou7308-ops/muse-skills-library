@@ -1,0 +1,5 @@
+name: summarization
+title: Summarization
+description: 'Create effective summaries by matching summarization type to purpose, audience, and context. Use when asked to summarize, create TLDR, condense content, or create executive summaries. Keywords: summary, TLDR, condense, executive summary, abstract.'
+category: Développement logiciel
+include_in_prompt: true

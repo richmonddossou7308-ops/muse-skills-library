@@ -1,0 +1,5 @@
+name: stripe-implementation-planner
+title: Stripe Implementation Planner
+description: Plan Stripe product selection and integration architecture for an initial setup or a major expansion, based on business model, payments, channels, and geography. Use before writing Stripe integration code. Not for API-version upgrades, debugging an existing integration, webhook troubleshooting, or narrow code changes.
+category: Développement logiciel
+include_in_prompt: true

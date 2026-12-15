@@ -1,0 +1,5 @@
+name: storyboard-sequence
+title: Storyboards and continuity
+description: Design a storyboard in viewing order with numbered panels, start and end frames, action continuity, screen direction, audio cues and optional still prompts for a creator video or short animation. Use when someone asks for a storyboard, panel breakdown or frame-by-frame plan of a scene. Not for a shoot-day list grouped by setup (shoot-plan) or a voiceover script (scriptcraft).
+category: Vidéo et cinéma
+include_in_prompt: true

@@ -1,0 +1,6 @@
+name: subtitles-rewriter
+title: Subtitles Rewriter
+description: Reformats and rewrites subtitle text for timing, readability, and on-screen
+  clarity, following broadcast subtitle standards.
+category: Vidéo et cinéma
+include_in_prompt: true

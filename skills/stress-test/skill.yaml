@@ -1,0 +1,6 @@
+name: stress-test
+title: Stress Test
+description: Stress-test a plan built on untested assumptions. Use whenever the user
+  bets on a hockey-stick model or long pilot.
+category: Marketing et vente
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: supabase-auth-rls-storage-production-checklist
+title: "Supabase : Auth + RLS + Storage sans trou de sécurité"
+description: "Use when: using Supabase Postgres with Auth, Row Level Security and Storage buckets in a real app, and auditing that anon keys cannot read private data. Not for: plain Postgres without Supabase, or bypassing RLS with service-role keys in the browser."
+category: Développement logiciel
+include_in_prompt: true

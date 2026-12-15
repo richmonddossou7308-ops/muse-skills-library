@@ -1,0 +1,7 @@
+name: streamlit-dashboards
+title: Streamlit Dashboards
+description: 'Build production-feeling Streamlit dashboards: rerun model, st.cache_data/cache_resource, session state, layout,
+  Plotly charts, forms and performance pitfalls. Use when creating or fixing a Streamlit data app/dashboard, its caching or
+  state. Not for choosing between Evidence/Streamlit/marimo (use evidence-streamlit-marimo-reports) or pixel-perfect web apps.'
+category: Données et analyse
+include_in_prompt: true

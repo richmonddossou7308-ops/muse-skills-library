@@ -1,0 +1,5 @@
+name: stripe-connect
+title: Stripe Connect
+description: "Build marketplace and platform payment flows with Stripe Connect. Use when: building two-sided marketplaces, splitting payments between buyers and sellers, onboarding sellers/providers to accept payments, handling platform fees and payouts, or managing connected accounts for a platform."
+category: Marketing et vente
+include_in_prompt: true

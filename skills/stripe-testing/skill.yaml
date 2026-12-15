@@ -1,0 +1,5 @@
+name: stripe-testing
+title: Stripe Testing
+description: "Test and debug Stripe payment integrations from the terminal with the Stripe CLI. Use when someone needs to verify webhook handling, simulate payment flows, debug failed charges, validate subscription lifecycle with test clocks, or troubleshoot Stripe API errors. Trigger words: stripe, payment testing, webhook debugging, stripe listen, stripe trigger, charge failed, subscription error, payment intent, checkout session, test clock."
+category: Développement logiciel
+include_in_prompt: true

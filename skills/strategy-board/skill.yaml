@@ -1,0 +1,7 @@
+name: strategy-board
+title: Strategy Board
+description: A C-level strategy advisory board, run as a team of named specialist
+  agents, that takes an executive from a raw strategic question to a defended, board-ready
+  recommendation.
+category: Business et productivité
+include_in_prompt: true

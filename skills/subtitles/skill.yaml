@@ -1,0 +1,9 @@
+name: subtitles
+title: Subtitles
+description: 'Use when subtitles or the spoken text of a YouTube video is needed:
+  pasted video links or IDs, requests to translate a video, read along, follow foreign-language
+  content, or extract what was said. Also use for language learning or accessibility.
+  Fetches timestamped subtitles from any YouTube video. Not for uploading subtitles
+  or account management.'
+category: Vidéo et cinéma
+include_in_prompt: true

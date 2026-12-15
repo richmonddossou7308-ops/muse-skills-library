@@ -1,0 +1,5 @@
+name: supabase
+title: Supabase Guide
+description: Use when doing any task involving Supabase — Database, Auth, Edge Functions, Realtime, Storage, Vectors, Cron, Queues, client libraries, RLS, migrations, and debugging.
+category: Développement logiciel
+include_in_prompt: true

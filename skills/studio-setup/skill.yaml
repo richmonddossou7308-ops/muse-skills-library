@@ -1,0 +1,5 @@
+name: studio-setup
+title: "Studio Setup"
+description: "Sets up the creator's video editing studio, for shorts and YouTube videos, on their computer and in their project - tools, the video-agent/ folder, the render engine, the creator's voice.md, their default editing style (an onboarding on..."
+category: Vidéo et cinéma
+include_in_prompt: true

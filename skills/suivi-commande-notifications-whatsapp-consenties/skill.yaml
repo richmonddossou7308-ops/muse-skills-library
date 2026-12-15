@@ -1,0 +1,5 @@
+name: suivi-commande-notifications-whatsapp-consenties
+title: "Suivi de commande et notifications WhatsApp consenties"
+description: "Informer le client de l'avancement de sa commande sur WhatsApp sans spam : statuts utiles, consentement, fréquence maîtrisée. Utiliser quand les clients demandent « ma commande est où ? » ou quand les relances agacent. Ne pas utiliser pour la diffusion marketing de masse ni l'API WhatsApp Business (voir whatsapp-automation)."
+category: Réseaux sociaux
+include_in_prompt: true

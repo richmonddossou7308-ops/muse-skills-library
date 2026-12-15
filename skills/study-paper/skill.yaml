@@ -1,0 +1,8 @@
+name: study-paper
+title: Study Paper — lecture critique d'article
+description: 'Studies and critically appraises research papers: skim triage, deep reading, claim-to-evidence
+  checks, red flags, comparison and teach-back, separating what a paper claims from what it demonstrates.
+  Use to understand, summarize, appraise or compare a paper/PDF/arXiv/DOI. Not for reviewing the student''s
+  own draft (use thesis-chapter-review).'
+category: Recherche et écriture
+include_in_prompt: true

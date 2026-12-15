@@ -1,0 +1,8 @@
+name: subtitle-translator
+title: Subtitle Translator
+description: 'Translates subtitle blocks from one language to another while respecting
+  broadcast subtitle constraints: a maximum of 42 characters per line, no more than
+  two lines per block, and a reading speed that allows viewers to watch the screen
+  at the same time.'
+category: Vidéo et cinéma
+include_in_prompt: true

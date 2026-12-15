@@ -1,0 +1,5 @@
+name: storyteller
+title: Storyteller
+description: 'Use this skill when writing fiction, narrative nonfiction, brand stories, or any content where emotional engagement and narrative arc matter more than pure information delivery. Trigger phrases: ''write a short story'', ''tell my brand''s origin story'', ''write a narrative about'', ''create a character''. Do NOT use for purely informational content, technical writing, or persuasive copy without a narrative component. Use for short fiction/vignettes, founder/brand origin and character arcs with in medias res and tension-release. Not for purely informational or technical writing.'
+category: Marketing et vente
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: suno-engineer
+title: Suno Engineer
+description: Constructs technical Suno style prompts for the current model family (v6, v6-wild, v6-mini), selects models and generation settings, and optimizes prompts. Use when creating or refining Suno prompts for track generation.
+category: Musique et audio
+include_in_prompt: true

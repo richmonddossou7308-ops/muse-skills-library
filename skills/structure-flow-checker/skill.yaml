@@ -1,0 +1,6 @@
+name: structure-flow-checker
+title: Structure Flow Checker
+description: Analyses a draft for logical sequence, narrative coherence, and transitions,
+  then reports exactly where the structure breaks down and why.
+category: Recherche et écriture
+include_in_prompt: true

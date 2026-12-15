@@ -1,0 +1,7 @@
+name: subscription-quota-check
+title: Subscription Quota Check
+description: 'Read remaining Claude Code and Codex subscription quota without spending
+  it. Use when the user asks or after a vendor rejects work for quota; a caller such
+  as rotate-agent may also arm a scheduled read on purpose. Never '
+category: IA et agents
+include_in_prompt: true

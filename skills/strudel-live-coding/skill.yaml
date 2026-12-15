@@ -1,0 +1,5 @@
+name: strudel-live-coding
+title: Strudel Live Coding
+description: "Algorithmic live-coding music with Strudel (JavaScript port of Tidal Cycles): mini-notation patterns, drums, notes, samples, effects, filters and pattern transformations, played through a local Strudel page/REPL. Use when making beats, loops, techno/house/ambient patterns or teaching pattern-based composition in code. Not for traditional notation, vocal songs, or DAW mixing. Requires Node.js and a browser running the strudel-claude app (not installed here); no account or key."
+category: Développement logiciel
+include_in_prompt: true

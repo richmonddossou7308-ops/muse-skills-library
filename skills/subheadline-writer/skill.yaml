@@ -1,0 +1,7 @@
+name: subheadline-writer
+title: Subheadline Writer
+description: Write a subheadline (deck, standfirst, or dek) that sits below the main
+  headline — providing the essential context or secondary hook that completes the
+  headline's promise without repeating it.
+category: Recherche et écriture
+include_in_prompt: true

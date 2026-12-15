@@ -1,0 +1,7 @@
+name: storyboard-html-preview
+title: Storyboard Html Preview
+description: Render a shotkit storyboard (shots.json, text-overlays.json, brand-lock.snapshot.md)
+  into one self-contained HTML preview that a reviewer can open, share or print. Use
+  when the user asks to preview, share, export or print a storyboard or...
+category: Vidéo et cinéma
+include_in_prompt: true

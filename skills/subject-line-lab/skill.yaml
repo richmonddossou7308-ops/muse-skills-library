@@ -1,0 +1,7 @@
+name: subject-line-lab
+title: Subject Line Lab
+description: Generates a labeled subject-line + preheader variant set and heuristically
+  pre-scores each variant — spam-trigger flags, desktop + mobile length/truncation,
+  emoji count, and the rendered inbox preview (from-name + subjec
+category: Science et santé
+include_in_prompt: true

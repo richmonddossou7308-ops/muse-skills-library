@@ -1,0 +1,5 @@
+name: stripe-webhooks
+title: Stripe Webhooks
+description: "Receive and verify Stripe webhooks. Use when setting up Stripe webhook handlers, debugging signature verification, or handling payment events like payment_intent.succeeded, customer.subscription.created, or invoice.paid."
+category: Marketing et vente
+include_in_prompt: true

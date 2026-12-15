@@ -1,0 +1,10 @@
+name: street-interview-skill
+title: Street Interview Ad (Seedance)
+description: Builds a street-interview video ad for Seedance 2.0 — the format where somebody gets stopped
+  on the sidewalk, gets asked an uncomfortable question, and ends up trying the product on camera. Hand
+  it a product and it returns the question ladder, image prompts to generate the person being interviewed,
+  and every Seedance prompt in order with the reference chain worked out. Fires on "street interview ad",
+  "man on the street", "vox pop ad", "stop strangers on the street", "sidewalk interview". Not for compliant
+  alternatives to generated vox pops (use ugc-street-interview-format).
+category: Business et productivité
+include_in_prompt: true

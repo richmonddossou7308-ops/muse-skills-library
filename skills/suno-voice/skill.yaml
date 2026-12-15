@@ -1,0 +1,5 @@
+name: suno-voice
+title: Suno Voice
+description: "Assign, list or remove the user's saved Suno Voices on a track/album via Suno MCP, without generating. Use when the user wants their saved Suno voice on a song or asks which voices they have. Not for cloning another person's voice: own voice or documented consent only; generation itself is suno/generate."
+category: Musique et audio
+include_in_prompt: true

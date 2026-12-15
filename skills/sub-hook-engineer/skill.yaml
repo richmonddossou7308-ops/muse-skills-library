@@ -1,0 +1,7 @@
+name: sub-hook-engineer
+title: Sub-Hook Engineer — generate and score
+description: Generate and score 5+ opening hooks against the 3-second rule, curiosity-gap and pattern-interrupt
+  theory, ranked for a short-form script workflow. Use when comparing hook options before production.
+  Not for writing the whole script alone.
+category: Vidéo et cinéma
+include_in_prompt: true

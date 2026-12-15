@@ -1,0 +1,5 @@
+name: storyboard-md
+title: Storyboard Sheets (print-ready)
+description: Turn a shot list, script beats or scene description into print-ready storyboard sheets (A4/Letter landscape, 16:9/2.39:1/9:16/1:1/4:3 frames, shot sizes, camera-move arrows, durations, dialogue, sound, running time) as one HTML file to print/PDF. Use for storyboard sheets, animatic boards, frame boards for film/ad/music video/vertical video. Not for planning the shot list itself (use storyboard-architect) or AI video prompts.
+category: Vidéo et cinéma
+include_in_prompt: true

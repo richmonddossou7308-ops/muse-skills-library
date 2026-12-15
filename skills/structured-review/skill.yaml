@@ -1,0 +1,8 @@
+name: structured-review
+title: Structured Review
+description: Performs a structured five-stage code review covering requirements compliance,
+  correctness, code quality, testing, and security/performance. Each stage uses targeted
+  checklists and categorized feedback (Blocker/Major/Minor/Nit) with actionable suggestions
+  and rationale.
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: stripe-billing
+title: Stripe Billing
+description: "Stripe Billing is Stripe's subscription and invoicing product for SaaS: recurring plans, free trials, usage-based pricing with billing meters, proration, the hosted customer portal and webhook-driven lifecycle handling. Use when someone asks to \"add subscriptions with Stripe\", \"bill per API call\", \"set up metered or usage-based billing\", \"add a free trial\", \"let customers manage their plan\", or \"fix createUsageRecord no longer working\"."
+category: Marketing et vente
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: structured-output-llm
+title: "Structured Output from LLMs"
+description: "Get machine-parseable JSON out of an LLM reliably: provider-enforced grammar over 'respond in JSON' prompts, one typed Pydantic/Zod contract validated every call, constrained decoding for open weights, shallow schemas with enums, and repair-retry for refusals/truncation. Use when a program consumes model output. Not for writing the instruction prose itself."
+category: IA et agents
+include_in_prompt: true

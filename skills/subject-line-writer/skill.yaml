@@ -1,0 +1,7 @@
+name: subject-line-writer
+title: Subject Line Writer
+description: Generates five distinct subject line options for a newsletter edition,
+  each using a different psychological approach proven to improve open rates, matched
+  to the publication's voice and the edition's content.
+category: Recherche et écriture
+include_in_prompt: true

@@ -1,0 +1,8 @@
+name: stripe-projects
+title: Stripe Projects
+description: 'Use when the user wants to provision infrastructure or third-party services
+  through Stripe MCP or the Stripe CLI. Triggers: "I need a database", "set up auth",
+  "add caching", "give me a Postgres", "provision Redis", "I need hosting", "add a
+  vector DB", "get me an API key for X", "get credentials for'
+category: IA et agents
+include_in_prompt: true

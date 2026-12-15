@@ -1,0 +1,6 @@
+name: stripe-payments
+title: Stripe Payments
+description: Automate Stripe payment processing, subscription management, invoicing,
+  and financial reporting.
+category: Business et productivité
+include_in_prompt: true

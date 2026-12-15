@@ -1,0 +1,5 @@
+name: subagent-dag-orchestration
+title: "Subagent DAG Orchestration"
+description: "Orchestrate delegated work as a DAG of sub-agents when tasks are independent, chained or need different specialists."
+category: IA et agents
+include_in_prompt: true

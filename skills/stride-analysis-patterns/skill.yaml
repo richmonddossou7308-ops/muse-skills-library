@@ -1,0 +1,7 @@
+name: stride-analysis-patterns
+title: Stride Analysis Patterns
+description: Apply STRIDE methodology to systematically identify threats. Use when
+  analyzing system security, conducting threat modeling sessions, or creating security
+  documentation.
+category: Développement logiciel
+include_in_prompt: true

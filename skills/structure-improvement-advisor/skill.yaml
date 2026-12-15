@@ -1,0 +1,7 @@
+name: structure-improvement-advisor
+title: Structure Improvement Advisor
+description: Takes a draft with identified or suspected structural weaknesses and
+  produces a concrete restructuring plan — including a recommended section order and
+  the reasoning behind each change.
+category: Recherche et écriture
+include_in_prompt: true

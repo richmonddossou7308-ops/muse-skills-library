@@ -1,0 +1,5 @@
+name: subagent-driven-development
+title: Subagent-Driven Development - Un agent frais par tâche, relecture après chaque tâche
+description: Exécuter un plan en confiant chaque tâche à un nouvel agent avec un contexte précis, avec relecture après chaque tâche et relecture globale à la fin.
+category: IA et agents
+include_in_prompt: true

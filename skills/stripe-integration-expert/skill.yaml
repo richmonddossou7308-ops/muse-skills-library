@@ -1,0 +1,7 @@
+name: stripe-integration-expert
+title: stripe-integration-expert
+description: 'Use for any Stripe integration: subscriptions, trials, proration, checkout,
+  usage billing, webhooks, customer portal or invoicing in Next.js, Express or Django.
+  Writes idempotent webhook handlers and debugs delivery failures.'
+category: Marketing et vente
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: supabase-postgres-best-practices
+title: Postgres Best Practices (Supabase)
+description: Postgres best practices maintained by Supabase, for Postgres running anywhere — schema design, migrations, RLS policies, indexes, query performance, and security.
+category: Développement logiciel
+include_in_prompt: true

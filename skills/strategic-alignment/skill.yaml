@@ -1,0 +1,7 @@
+name: strategic-alignment
+title: Strategic Alignment
+description: Use when teams pull in different directions, OKRs don't connect or departments
+  optimize locally. Maps the strategy cascade and finds orphan goals and silos with
+  alignment_checker.py.
+category: Business et productivité
+include_in_prompt: true

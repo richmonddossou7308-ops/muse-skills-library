@@ -1,0 +1,8 @@
+name: subject-research-brief
+title: Subject Research Brief
+description: Generates a structured research brief on a documentary subject before
+  the first filming session, covering their background, their relationship to the
+  film's subject, their on-camera track record, and the areas most likely to yield
+  compelling material.
+category: Recherche et écriture
+include_in_prompt: true

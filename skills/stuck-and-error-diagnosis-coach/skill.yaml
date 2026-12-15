@@ -1,0 +1,7 @@
+name: stuck-and-error-diagnosis-coach
+title: Stuck and Error Diagnosis Coach
+description: When a learner is wrong or stuck, requires them to diagnose the actual cognitive breakdown
+  before receiving help, so help targets the cause, not the surface error. Use after a failed exercise,
+  TP or mock exam. Not for analysing a teacher's written feedback (use feedback-quality-analyser).
+category: Éducation et formation
+include_in_prompt: true

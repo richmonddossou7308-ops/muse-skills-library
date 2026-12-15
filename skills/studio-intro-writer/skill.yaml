@@ -1,0 +1,7 @@
+name: studio-intro-writer
+title: Studio Intro Writer
+description: Writes a presenter-delivered studio introduction that sets up a field
+  report or pre-recorded package, giving viewers the context and stakes they need
+  before the package begins.
+category: Recherche et écriture
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: suivi-usage-limites-agent
+title: Suivi d'usage et limites de l'agent
+description: 'Use when: avant un gros chantier, estimer si le contexte et les quotas tiendront — contexte en pourcentage quand une jauge réelle existe, fenêtres 5 h / 7 jours quand le fournisseur les expose, projection du point de blocage, alerte précoce et plan B quotas (chaîne vidéo gratuite Flow, Vids, LoreMotion). Not for: auditer l''historique ccusage (claude-usage-analyst), calibrer un quota en dollars (ai-quota-calibrator), ni lire le quota Claude/Codex restant via son endpoint (subscription-quota-check).'
+category: IA et agents
+include_in_prompt: true

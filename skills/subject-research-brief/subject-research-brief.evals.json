@@ -1,0 +1,79 @@
+{
+  "skill_name": "subject-research-brief",
+  "status": "passed",
+  "eval_date": "2026-03-16",
+  "overall_mean": 4.33,
+  "editorial_naturalness_mean": 4.0,
+  "dimension_means": {
+    "coherence": 4.7,
+    "consistency": 4.3,
+    "fluency": 4.7,
+    "relevance": 4.3,
+    "professionalism": 4.3,
+    "actionability": 4.0,
+    "editorial_naturalness": 4.0
+  },
+  "test_cases": [
+    {
+      "id": "tc1",
+      "input": "Subject: a former child soldier, now in his 30s, participating in a documentary about post-conflict reconstruction. Extensive prior media appearances. Significant known trauma history.",
+      "case_mean": 4.43,
+      "scores": {
+        "coherence": 5,
+        "consistency": 4,
+        "fluency": 5,
+        "relevance": 5,
+        "professionalism": 4,
+        "actionability": 4,
+        "editorial_naturalness": 4
+      },
+      "editorial_naturalness_note": "Register correct for trauma-informed production work. Noting the risk of over-familiar narratives from extensive prior coverage is genuine documentary insight — a director's concern, not a summary. No lexical tells flagged.",
+      "notes": "Sensitivities section was appropriately serious and specific about trauma-informed filming approaches. On-camera assessment noted the risk of over-familiar narratives from extensive prior coverage. First session approach recommended trauma-aware pacing."
+    },
+    {
+      "id": "tc2",
+      "input": "Subject: an expert climate scientist who appears frequently in media. Documentary on climate inaction. No personal connection to the subject matter — purely professional role.",
+      "case_mean": 4.43,
+      "scores": {
+        "coherence": 5,
+        "consistency": 5,
+        "fluency": 5,
+        "relevance": 4,
+        "professionalism": 4,
+        "actionability": 4,
+        "editorial_naturalness": 4
+      },
+      "editorial_naturalness_note": "Register correct; framing narrative territory around the emotional experience of scientific certainty being ignored is a genuinely fresh editorial angle — documentary thinking, not AI summarisation. No lexical or structural tells flagged.",
+      "notes": "Brief correctly identified the challenge of making an expert voice feel personal rather than lecturing. Key narrative territory focused on the emotional experience of scientific certainty being ignored — a fresh angle on a media-familiar subject."
+    },
+    {
+      "id": "tc3",
+      "input": "Subject: a teenager participating in a documentary about homelessness. First media appearance. Parents have given consent. Minimal background available.",
+      "case_mean": 4.14,
+      "scores": {
+        "coherence": 4,
+        "consistency": 4,
+        "fluency": 4,
+        "relevance": 4,
+        "professionalism": 5,
+        "actionability": 4,
+        "editorial_naturalness": 4
+      },
+      "editorial_naturalness_note": "Register correct for minor-subject safeguarding context. Appropriately protective first-session approach without over-analysing the absence of a track record — honest restraint rather than padding. No recognisable AI flavour.",
+      "notes": "Handled the minor subject appropriately — first session approach was strongly protective and age-appropriate. On-camera assessment section was brief and honest about the absence of track record without over-analyzing. Sensitivities section was the strongest in the output."
+    }
+  ],
+  "editorial_naturalness_baseline": {
+    "eval_date": "2026-05-03",
+    "issue": "AUT-23",
+    "protocol": "EVAL_FRAMEWORK.md Section A — Editorial Naturalness rubric (1-5 anchored on observable lexical, structural, tonal, and genre tells).",
+    "calibration_methodology": "Single-output baseline pass scoring the in-skill canonical example (the dimension reviewer's primary calibration target per the AUT-23 SKILL_TEMPLATE.md update).",
+    "editorial_naturalness_score": 5,
+    "tells_observed": "None. The colloquial parenthetical '(these are gold for later interviews)' is appropriate to the 'professional, conversational register' the spec calls for, not a sycophantic break.",
+    "strongest_genre_craft": "Doc director's working voice is correctly inhabited — observational and specific ('His working life was built entirely within a single institution before it disappeared beneath him at 42,' 'the first day's job is to make the second day possible'). The 8-step first-session plan distinguishes camera and no-camera moments correctly, which is the practical knowledge a working director carries.",
+    "new_overall_mean_7dim": 4.60,
+    "editorial_naturalness_mean": 5.0,
+    "status_decision": "stable (passes both bars)",
+    "note_on_pre_existing_fields": "The overall_mean, dimension_means, and per-test-case scores below are preserved as a record of the original eval session and were never updated by the AUT-7 actionability relift. The eval_score in the skill frontmatter and EVAL_SUMMARY.md table reflect post-AUT-7 + post-AUT-23 values; this baseline block is the new authoritative source for those numbers."
+  }
+}

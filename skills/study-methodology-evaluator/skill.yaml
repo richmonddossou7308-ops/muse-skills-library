@@ -1,0 +1,8 @@
+name: study-methodology-evaluator
+title: Study Methodology Evaluator
+description: Evaluates the methodology of a published study in plain language — identifying
+  its strengths, weaknesses, and the specific claims the study design can and cannot
+  support — so a journalist can report on the research without overstating or understating
+  its significance.
+category: Recherche et écriture
+include_in_prompt: true

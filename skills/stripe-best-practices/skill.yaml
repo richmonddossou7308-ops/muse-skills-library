@@ -1,0 +1,5 @@
+name: stripe-best-practices
+title: Stripe Best Practices
+description: Guides Stripe integration decisions — API selection (Checkout Sessions vs PaymentIntents), Connect platform setup, billing and subscriptions, tax, Treasury, and secure key handling.
+category: Développement logiciel
+include_in_prompt: true

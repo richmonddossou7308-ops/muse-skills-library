@@ -1,0 +1,7 @@
+name: storyboard-shot-breakdown
+title: Storyboard Shot Breakdown
+description: Break down each shot and turn the analysis into a storyboard reference.
+  Use when the user wants shot-by-shot film analysis, director logic, cinematography
+  breakdown, or a storyboard-style reference from a video.
+category: Vidéo et cinéma
+include_in_prompt: true

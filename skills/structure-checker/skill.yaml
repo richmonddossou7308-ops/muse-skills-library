@@ -1,0 +1,7 @@
+name: structure-checker
+title: Structure Checker
+description: Analyses a draft article's structural architecture — paragraph order,
+  logical flow, redundancies, and pacing — and returns a diagnostic report with specific
+  reordering, cutting, or restructuring recommendations.
+category: Recherche et écriture
+include_in_prompt: true

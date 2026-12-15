@@ -1,0 +1,5 @@
+name: supabase-rls-audit-generated-apps
+title: "Audit RLS Supabase d'une app générée"
+description: "Use when: vérifier que les tables Supabase d'une app générée par IA ne sont pas lisibles ou modifiables par n'importe qui, et que les politiques RLS correspondent aux rôles réels. Not for: l'écriture de politiques RLS génériques de zéro (voir supabase-rls-policies) ni l'auth Supabase seule (voir nextjs-supabase-auth)."
+category: Divers
+include_in_prompt: true

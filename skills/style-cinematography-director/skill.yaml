@@ -1,0 +1,5 @@
+name: style-cinematography-director
+title: "Style Cinematography Director — visual language bible"
+description: "Translate genre, tone and cinematic references into reusable visual direction: lens language, lighting rules, framing, blocking, texture and realism, as a compact style bible with shot-level tags. Use when a story needs a consistent look across scenes before shot lists or prompts. Not for model-specific parameter conversion."
+category: Vidéo et cinéma
+include_in_prompt: true
