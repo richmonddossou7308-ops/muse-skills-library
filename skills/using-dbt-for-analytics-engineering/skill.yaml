@@ -1,0 +1,7 @@
+name: using-dbt-for-analytics-engineering
+title: Using Dbt For Analytics Engineering
+description: Builds and modifies dbt models, writes SQL transformations using ref()
+  and source(), creates tests, and validates results with dbt show. Use when doing
+  any dbt work - building or modifying models, debugging errors, explo
+category: Développement logiciel
+include_in_prompt: true

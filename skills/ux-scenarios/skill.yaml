@@ -1,0 +1,7 @@
+name: ux-scenarios
+title: UX Scenarios
+description: 'Write traced UX scenarios for a new feature or user-facing behavior change: actor, goal,
+  preconditions, action-response steps, alternative and error paths, and acceptance evidence. Use to move
+  to scenario-driven development. Not for an empty project without a product vision, or for visual styling.'
+category: Design et image
+include_in_prompt: true

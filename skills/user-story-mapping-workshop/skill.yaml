@@ -1,0 +1,7 @@
+name: user-story-mapping-workshop
+title: User Story Mapping Workshop
+description: Run a user story mapping workshop with adaptive questions and a structured
+  map output. Use when you need backbone activities, tasks, and release slices for
+  a workflow.
+category: Recherche et écriture
+include_in_prompt: true

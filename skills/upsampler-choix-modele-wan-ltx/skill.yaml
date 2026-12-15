@@ -1,0 +1,5 @@
+name: upsampler-choix-modele-wan-ltx
+title: "Upsampler : choisir Wan 2.2 14B/5B vs LTX 2.5/2.3 selon quota"
+description: "Use when: choisir le modèle gratuit Upsampler (LTX 2.5, LTX 2.3, Wan 2.2 14B, Wan 2.2 5B) selon qualité, audio, vitesse, dernière frame, ratio et consommation du quota GPU quotidien. Not for: les modèles premium à crédits Upsampler, ou comparer les poids locaux Wan/LTX sur CPU."
+category: Vidéo et cinéma
+include_in_prompt: true

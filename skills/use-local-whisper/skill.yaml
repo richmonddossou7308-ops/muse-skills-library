@@ -1,0 +1,5 @@
+name: use-local-whisper
+title: "Use Local Whisper"
+description: "Transcribe audio or video on your own machine with Whisper (mlx-whisper, faster-whisper or whisper.cpp) and get word-level timestamps as words.json, a plain .txt and an .srt. No API key, nothing uploaded. This is the transcription step t..."
+category: Vidéo et cinéma
+include_in_prompt: true

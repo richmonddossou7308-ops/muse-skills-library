@@ -1,0 +1,5 @@
+name: "user-interviews"
+title: "User Interviews"
+description: "Write a 25-minute customer discovery interview script that follows The Mom Test, with screening criteria, exact wording, red flags, and a framework for analyzing 5-8 interviews."
+category: Business et productivité
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: upstash
+title: 'Upstash: Serverless Redis, QStash and Workflow'
+description: Upstash is a serverless data platform with HTTP-based Redis, rate limiting, QStash message delivery and Workflow for durable functions. Use when adding caching, sessions, rate limiting, delayed jobs, cron schedules or multi-step background workflows to Vercel, Next.js, Cloudflare Workers or AWS Lambda apps that cannot hold persistent connections.
+category: Développement logiciel
+include_in_prompt: true

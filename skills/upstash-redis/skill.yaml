@@ -1,0 +1,6 @@
+name: upstash-redis
+title: Upstash Redis
+description: Use Redis over HTTP from serverless and edge runtimes with @upstash/redis,
+  and
+category: Développement logiciel
+include_in_prompt: true

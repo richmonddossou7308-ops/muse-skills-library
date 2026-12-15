@@ -1,0 +1,8 @@
+name: uptime-robot
+title: UptimeRobot
+description: 'Monitor website uptime with UptimeRobot: HTTP/keyword/ping/port/heartbeat checks, down alerts
+  and a public status page via the v3 API. Use when asked to monitor website availability, get alerted
+  when a site goes down, or create a status page. Not for self-hosted monitoring (use uptime-kuma) or
+  error tracking (use sentry-get-started).'
+category: Développement logiciel
+include_in_prompt: true

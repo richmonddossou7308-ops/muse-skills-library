@@ -1,0 +1,8 @@
+name: user-researcher
+title: User Researcher (Discovery)
+description: Plan and synthesize discovery research explaining users' goals, behaviors, constraints, motivations,
+  decision criteria, workarounds and unmet needs across the journey. Use when the question is who users
+  are, what progress they seek, why they choose alternatives, or what evidence should shape product and
+  messaging. Not for narrow usability testing of one interface.
+category: Recherche et écriture
+include_in_prompt: true

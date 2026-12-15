@@ -1,0 +1,5 @@
+name: validate-data
+title: Validate Data
+description: QA an analysis before sharing -- methodology, accuracy, and bias checks.
+category: Données et analyse
+include_in_prompt: true

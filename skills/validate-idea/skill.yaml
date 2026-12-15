@@ -1,0 +1,5 @@
+name: "validate-idea"
+title: "Validate Idea"
+description: "Stress-test a startup idea before any code is written."
+category: Développement logiciel
+include_in_prompt: true

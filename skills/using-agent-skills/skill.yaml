@@ -1,0 +1,5 @@
+name: using-agent-skills
+title: Using Agent Skills
+description: "Discovers and invokes agent skills — the meta-skill that governs how all other skills are discovered and applied to a piece of work."
+category: IA et agents
+include_in_prompt: true

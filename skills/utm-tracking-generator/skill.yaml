@@ -1,0 +1,10 @@
+name: utm-tracking-generator
+title: Utm Tracking Generator
+description: Generates UTM-tagged URLs and platform tracking templates that land in
+  the right GA4 default channel group, and audits existing source/medium values for
+  unassigned and inconsistent traffic. Use when asked for UTM links, a tracking template
+  for Google or Meta ads, why traffic shows as Unassigned or (not set) in GA4, or
+  to standardise UTMs across channels. Not for naming campaigns themselves (use campaign-naming-convention-builder)
+  or judging attribution models (use attribution-model-comparison).
+category: Marketing et vente
+include_in_prompt: true

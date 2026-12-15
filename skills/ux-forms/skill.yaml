@@ -1,0 +1,7 @@
+name: ux-forms
+title: Ux Forms
+description: 'Form design UX: input types, inline validation, keyboard behavior, autofill, password fields,
+  auto-formatting, and multi-step flows. Use when designing or reviewing any form, sign-up flow, checkout,
+  or data-entry screen.'
+category: Design et image
+include_in_prompt: true

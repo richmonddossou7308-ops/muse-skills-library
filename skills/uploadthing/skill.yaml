@@ -1,0 +1,8 @@
+name: uploadthing
+title: UploadThing
+description: Adds type-safe file uploads to TypeScript apps with UploadThing, a hosted file upload and
+  storage service. Use when a user asks to implement file uploads, handle image uploads in Next.js, add
+  drag and drop file upload, or integrate S3-backed file storage without managing infrastructure. Not
+  for media transformations (use cloudinary) or self-hosted storage (use minio).
+category: Design et image
+include_in_prompt: true

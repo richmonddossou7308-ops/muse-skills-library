@@ -1,0 +1,5 @@
+name: upsampler-upscale-video-gratuit-720p
+title: "Upsampler upscale vidéo gratuit : RelayVSR, GAN, Real-ESRGAN navigateur"
+description: "Use when: upscaler gratuitement un clip 480-512p (Upsampler, Movoa, CogVideoX…) vers 720p/1080p sans compte ni filigrane via l'upscaler vidéo gratuit Upsampler, ou choisir RelayVSR vs GAN vs Real-ESRGAN local navigateur. Not for: upscale payant à crédits, clips longs, ou promettre un détail inventé fidèle."
+category: Vidéo et cinéma
+include_in_prompt: true

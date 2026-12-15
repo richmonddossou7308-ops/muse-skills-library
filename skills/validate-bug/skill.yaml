@@ -1,0 +1,5 @@
+name: validate-bug
+title: Validate Bug
+description: Use when a bug PoC package needs an independent rerun and judgment before patching.
+category: Divers
+include_in_prompt: true

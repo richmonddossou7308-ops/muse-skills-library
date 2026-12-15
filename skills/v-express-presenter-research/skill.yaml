@@ -1,0 +1,5 @@
+name: v-express-presenter-research
+title: V-Express présentateur recherche
+description: "Use when evaluating V-Express portrait generation with head-pose control from a reference video for non-commercial research or prototyping. Not for commercial presenter delivery with the released checkpoints, which are research-only."
+category: Recherche et écriture
+include_in_prompt: true

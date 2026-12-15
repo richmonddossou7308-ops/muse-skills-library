@@ -1,0 +1,7 @@
+name: v-development
+title: V Development
+description: 'description: ''Guide GitHub Copilot through V language development:
+  installing the toolchain, project layout with v.mod, building, testing, formatting,
+  and writing idiomatic V including Option/Result error handling. Use w'
+category: Développement logiciel
+include_in_prompt: true

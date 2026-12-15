@@ -1,0 +1,8 @@
+name: uptime-kuma
+title: Uptime Kuma
+description: 'Self-host Uptime Kuma for free service uptime monitoring: HTTP/TCP/DNS/Docker/keyword checks,
+  multi-channel alerts, status pages and maintenance windows via Docker. Use when asked to self-host uptime
+  monitoring or track availability without a SaaS subscription. Not for hosted checks (use uptime-robot)
+  or error tracking (use glitchtip).'
+category: Développement logiciel
+include_in_prompt: true

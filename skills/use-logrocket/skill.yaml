@@ -1,0 +1,8 @@
+name: use-logrocket
+title: Use LogRocket
+description: Query LogRocket session replays, metrics, issues and user behavior in natural language via
+  its MCP tools. Use when debugging a user-reported issue, triaging frontend errors or rage clicks, or
+  analyzing how a feature is used. Not for installing the LogRocket SDK (use logrocket) or uptime checks
+  (use uptime-robot).
+category: IA et agents
+include_in_prompt: true

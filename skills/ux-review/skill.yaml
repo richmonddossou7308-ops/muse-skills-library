@@ -1,0 +1,8 @@
+name: ux-review
+title: UX Review (Evidence Modes)
+description: Review an existing UI for design consistency, category gaps or usability failures, or build
+  a redesign baseline, using Audit, Evaluate or Heuristic modes with explicit evidence. Use when judgments
+  must be supported by captured screens or dated category observations. Not for conversion/pricing negotiation
+  or unsupported opinion.
+category: Design et image
+include_in_prompt: true

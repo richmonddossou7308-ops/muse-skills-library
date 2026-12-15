@@ -1,0 +1,9 @@
+name: use-linearis
+title: Use Linearis
+description: 'Run Linear.app operations from the terminal with the `linearis` CLI
+  (binaries `linear` and `linearis`, JSON output) instead of an MCP or the web UI:
+  create, update, archive, list or filter issues, set project milestones, wire blocked-by
+  relations. Covers install and auth, the CLI''s sharp edges, and keeping workspace
+  identifiers out of the repo.'
+category: IA et agents
+include_in_prompt: true

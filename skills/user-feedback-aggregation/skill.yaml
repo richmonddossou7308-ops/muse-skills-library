@@ -1,0 +1,5 @@
+name: user-feedback-aggregation
+title: User Feedback Aggregation
+description: Collecting and synthesizing user feedback across channels (support tickets, NPS, in-app feedback, sales calls, social mentions, customer councils) into a continuous signal that informs product decisions.
+category: Réseaux sociaux
+include_in_prompt: true

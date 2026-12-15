@@ -1,0 +1,7 @@
+name: ux-help-onboarding
+title: Ux Help Onboarding
+description: 'Onboarding and help UX: first-run flows, loading states, skeleton screens, tooltips, contextual
+  help, and in-app support. Use when designing or reviewing first-run experiences, feature discovery flows,
+  contextual help, loading indicators, or in-app support.'
+category: Design et image
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: upsampler-clip-vertical-720p-5s
+title: "Upsampler : workflow clip vertical 5 s vers livrable 720x1280"
+description: "Use when: produire un clip vertical 5 s image-to-video sur Upsampler gratuit (Wan 2.2/LTX) puis le conformer en 720x1280 sans filigrane pour pub/série au Bénin, prompts et paramètres compris. Not for: génération 720p native (payante chez Upsampler), clips longs uniques, ou texte/prix générés dans l'image."
+category: Vidéo et cinéma
+include_in_prompt: true

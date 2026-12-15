@@ -1,0 +1,8 @@
+name: use-3d-software
+title: Use 3d Software
+description: 'Exact steps in the 3D tool the job needs: Blender (geometry nodes, shaders, modeling, rigging,
+  animation, bpy), three.js and Crucible, Godot, Unity and Unreal, and moving assets between them (GLB,
+  FBX, USD, scale, axes). Maps Cinema 4D, Houdini, Maya and 3ds Max habits to free tools. Use for any
+  step inside a 3D app or engine, "geometry nodes", "bpy script", "import to Unity", "export GLB to three'
+category: Développement logiciel
+include_in_prompt: true

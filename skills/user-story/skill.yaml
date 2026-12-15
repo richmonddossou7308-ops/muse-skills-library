@@ -1,0 +1,7 @@
+name: user-story
+title: User Story
+description: Create user stories with Mike Cohn format and Gherkin acceptance criteria.
+  Use when turning user needs into development-ready work with clear outcomes and
+  testable conditions.
+category: Recherche et écriture
+include_in_prompt: true

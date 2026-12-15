@@ -1,0 +1,5 @@
+name: validate-album
+title: Validate Album
+description: "Validates album directory structure, file locations and content integrity before release. Use when checking an album project's structural health or pre-release completeness. Not for release distribution itself (release-director) or mastering (mastering-engineer)."
+category: Musique et audio
+include_in_prompt: true

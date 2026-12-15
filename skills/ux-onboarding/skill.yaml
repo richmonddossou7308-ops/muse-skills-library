@@ -1,0 +1,7 @@
+name: ux-onboarding
+title: UX Onboarding
+description: Design or improve first-run onboarding, activation, guided setup and adoption flows, including
+  empty states that help users get started. Use when the task is reaching first value or learning the
+  product. Not for isolated microcopy fixes or general marketing page copy.
+category: Design et image
+include_in_prompt: true

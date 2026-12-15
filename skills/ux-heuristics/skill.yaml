@@ -1,0 +1,7 @@
+name: ux-heuristics
+title: Ux Heuristics
+description: Evaluate and improve interface usability using heuristic analysis. Use
+  when the user mentions "usability audit", "users are confused", "form usability",
+  "navigation problems", "Nielsen heuristics", "cognitive walkthrough
+category: Design et image
+include_in_prompt: true

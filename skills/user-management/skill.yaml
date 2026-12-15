@@ -1,0 +1,6 @@
+name: user-management
+title: User Management
+description: Manage users, groups, and permissions on Linux systems. Configure sudo
+  and access controls. Use when managing system access.
+category: Business et productivité
+include_in_prompt: true

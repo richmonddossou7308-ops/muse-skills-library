@@ -1,0 +1,7 @@
+name: ux-accessibility
+title: Ux Accessibility
+description: 'Accessibility (a11y) audit checklist: WCAG 2.2 compliance, screen reader support (VoiceOver,
+  TalkBack), color contrast, touch targets, motor impairment, reduce-motion, and focus management. Use
+  when auditing accessibility, implementing assistive technology support, or designing for inclusive use.'
+category: Design et image
+include_in_prompt: true

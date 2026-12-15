@@ -1,0 +1,7 @@
+name: ux-flows
+title: UX Flows
+description: 'Design how users move through a product: task analysis, flow diagrams, screen/state registry,
+  wireframes or Figma mockups, funnels and paywalls, traced to scenarios. Use when adding screens or redesigning
+  a journey. Not for the visual design system or brand voice.'
+category: Design et image
+include_in_prompt: true

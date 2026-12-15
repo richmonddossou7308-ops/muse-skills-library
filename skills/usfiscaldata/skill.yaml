@@ -1,0 +1,6 @@
+name: usfiscaldata
+title: US Fiscal Data
+description: Queries the U.S. Treasury Fiscal Data REST API for federal financial
+  data. No API key required.
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,10 @@
+name: ux-audit
+title: Ux Audit
+description: 'Heuristic usability and accessibility audit of existing web pages: render
+  the page and check it against Nielsen''s 10 heuristics, WCAG 2.2 A/AA, responsive
+  behaviour and the page''s own goal, returning prioritised findings each with a fix.
+  Use to review or critique a page, run an a11y check, or answer "what''s wrong with
+  this UI" or "is this page any good" from a URL or screenshot. Not a design debate
+  (design-council) or functional testing.'
+category: Design et image
+include_in_prompt: true

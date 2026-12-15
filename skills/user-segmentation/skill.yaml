@@ -1,0 +1,7 @@
+name: user-segmentation
+title: User Segmentation
+description: Segment users from feedback data based on behavior, JTBD, and needs.
+  Identifies at least 3 distinct user segments. Use when segmenting a user base, analyzing
+  diverse user feedback, or building a segmentation model.
+category: Design et image
+include_in_prompt: true

@@ -1,0 +1,8 @@
+name: varg-ad-localize
+title: Localize a video ad for other markets
+description: 'Turns one video ad into versions for 8+ TikTok Shop and Meta markets
+  on varg: transcreates the script per market (hook, slang, claims, units, local price
+  and currency from an offer card, each line fitted to its time slot), voices it with
+  ElevenLabs v4 in the same voice, lip-syncs only shots where a '
+category: Marketing et vente
+include_in_prompt: true
