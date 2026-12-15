@@ -1,0 +1,5 @@
+name: avatar-talking-video
+title: Avatar Talking Video
+description: Generate a talking-head avatar video from a line of text.
+category: Vidéo et cinéma
+include_in_prompt: true

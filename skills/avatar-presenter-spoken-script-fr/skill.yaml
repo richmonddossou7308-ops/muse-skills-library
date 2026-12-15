@@ -1,0 +1,5 @@
+name: avatar-presenter-spoken-script-fr
+title: Script parlé présentateur français
+description: "Use when writing a spoken French script for an AI presenter: short sentences, pronunciation of names and prices, pauses, emphasis and read-aloud testing before rendering. Not for written articles, teleprompter-only delivery, or inventing claims."
+category: Design et image
+include_in_prompt: true

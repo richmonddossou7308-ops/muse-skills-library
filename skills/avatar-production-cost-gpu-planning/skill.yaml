@@ -1,0 +1,5 @@
+name: avatar-production-cost-gpu-planning
+title: Planification coût GPU production avatar
+description: "Use when planning avatar presenter production cost and hardware: choosing between local GPU, cloud GPU and hosted credits by volume, licence and turnaround. Not for selecting a face reenactment model alone or promising free unlimited rendering."
+category: Design et image
+include_in_prompt: true

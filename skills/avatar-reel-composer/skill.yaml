@@ -1,0 +1,6 @@
+name: avatar-reel-composer
+title: Avatar Reel Composer
+description: Turn a script + an existing avatar into a finished reel — 9:16 vertical
+  (TikTok/Reels) or 16:9 landscape (YouTube), set via the storyboard `format`.
+category: Vidéo et cinéma
+include_in_prompt: true

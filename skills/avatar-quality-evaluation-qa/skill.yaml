@@ -1,0 +1,5 @@
+name: avatar-quality-evaluation-qa
+title: Évaluation qualité avatar QA
+description: "Use when scoring an avatar presenter before delivery: lip sync, identity stability, artefacts, naturalness, audio, captions and disclosure checks with a pass/fail rubric. Not for generating the avatar or judging only from a single still frame."
+category: Design et image
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: avatar-multilingual-series-localization
+title: Localisation série présentateur multilingue
+description: "Use when localizing an avatar presenter series into several languages: glossary, voice choice per language, lip-sync limits, captions and cultural adaptation of examples. Not for one-off dubbing of an existing film or unreviewed machine translation of prices and safety instructions."
+category: Design et image
+include_in_prompt: true

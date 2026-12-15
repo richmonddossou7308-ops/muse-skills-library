@@ -1,0 +1,5 @@
+name: "award-list-submissions-inc-forbes-fast-co"
+title: "Award List Submissions Inc Forbes Fast Co"
+description: "Award submissions via `playwright-mcp` form automation from a Notion criteria DB. Eligibility verification FIRST (revenue / age / category). Application tailored per award's judging criteria (not generic narrative). Quarterly `firecrawl-mcp` scan of award index sites for new deadlines. Use when planning free, worldwide organic promotion in this area. Not for paid ads, fake engagement, spam, black-hat tactics, or guaranteed virality."
+category: Réseaux sociaux
+include_in_prompt: true
