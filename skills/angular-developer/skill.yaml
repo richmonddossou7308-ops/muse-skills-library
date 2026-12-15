@@ -1,0 +1,7 @@
+name: angular-developer
+title: Angular Developer
+description: Generates Angular code and provides architectural guidance. Trigger when
+  creating projects, components, or services, or for best practices on reactivity
+  (signals, linkedSignal, resource), forms, dependency injection, rou
+category: Développement logiciel
+include_in_prompt: true

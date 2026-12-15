@@ -1,0 +1,5 @@
+name: android-go-low-ram-react-native
+title: React Native sur Android entrée de gamme / faible RAM
+description: "Use when: optimiser une app RN/Expo pour Android Go et téléphones 1-3 Go RAM dominants au Bénin : démarrage, mémoire, jank. Not for: optimisation iOS haut de gamme ni micro-benchmarks synthétiques."
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: amazon-seller
+title: "Amazon Seller"
+description: "Automate Amazon seller operations including inventory, orders, pricing, and advertising management"
+category: Marketing et vente
+include_in_prompt: true

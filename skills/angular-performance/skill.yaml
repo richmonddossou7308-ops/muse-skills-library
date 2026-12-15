@@ -1,0 +1,6 @@
+name: angular-performance
+title: angular-performance
+description: 'Angular performance: NgOptimizedImage, @defer, lazy loading, SSR. Trigger:
+  When optimizing Angular app performance, images, or lazy loading.'
+category: Design et image
+include_in_prompt: true

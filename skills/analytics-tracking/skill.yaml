@@ -1,0 +1,5 @@
+name: analytics-tracking
+title: analytics-tracking
+description: Mettre en place / auditer le suivi GA4, GTM, événements et conversions.
+category: Données et analyse
+include_in_prompt: true

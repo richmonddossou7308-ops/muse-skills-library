@@ -1,0 +1,8 @@
+name: analytical-method-validation
+title: Analytical Method Validation
+description: Plans, executes and documents validation, verification and transfer of analytical procedures
+  under ICH Q2(R2)/Q14, USP, CLSI or ISO/IEC 17025 for HPLC, LC-MS/MS, GC, ICP-MS, dissolution, qNMR,
+  qPCR and similar methods. Use to judge fitness for purpose; not as a substitute for the governing standard
+  text.
+category: Science et santé
+include_in_prompt: true

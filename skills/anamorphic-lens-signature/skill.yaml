@@ -1,0 +1,5 @@
+name: anamorphic-lens-signature
+title: "Anamorphic Lens Signature — squeeze, oval bokeh, aspect ratios"
+description: "Prompt and plan anamorphic optics: 1.33x/1.5x/2.0x squeeze ratios, 2.35:1-2.66:1 aspect ratios, oval bokeh, horizontal streak flares and elliptical catchlights, with anamorphic vs spherical comparison. Use when choosing widescreen ratio or an anamorphic look for a shot. Not for general lens choice (use cinematography-director)."
+category: Vidéo et cinéma
+include_in_prompt: true

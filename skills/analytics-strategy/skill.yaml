@@ -1,0 +1,5 @@
+name: analytics-strategy
+title: Analytics Strategy
+description: Design measurement frameworks including event taxonomy, KPI hierarchy, dashboard architecture, attribution models, and analytics implementation strategy.
+category: Business et productivité
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: sanctions-screening
+title: Analyse Sanctions Et Exportations Gillan Saleh
+description: 'Complete sanctions and export control analysis tool — individual designations,
+  sectoral sanctions, dual-use goods, payment systems (SWIFT/USD), and extraterritorial
+  regimes (EAR/ITAR/ FDPR US, ECL China). Triggers: "is X'
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,6 @@
+name: angular-forms
+title: angular-forms
+description: 'Angular forms: Signal Forms (experimental) and Reactive Forms. Trigger:
+  When working with forms, validation, or form state in Angular.'
+category: Données et analyse
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: analytics
+title: Analytics
+description: "Mettre en place ou auditer l'analytics : plans de tracking, GA4, GTM, Mixpanel, PostHog, UTMs et calcul correct des métriques."
+category: Données et analyse
+include_in_prompt: true

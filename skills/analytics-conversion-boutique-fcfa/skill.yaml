@@ -1,0 +1,5 @@
+name: analytics-conversion-boutique-fcfa
+title: "Analytics conversion boutique FCFA (entonnoir, panier moyen)"
+description: "Mesurer la conversion d'une boutique FCFA — visites, clics WhatsApp, conversations, commandes, panier moyen — avec des outils gratuits et un registre simple. Utiliser quand on demande « combien de visiteurs deviennent clients », « mon taux de conversion ». Ne pas utiliser pour un audit d'entonnoir SaaS complexe (conversion-funnel-auditing)."
+category: Données et analyse
+include_in_prompt: true

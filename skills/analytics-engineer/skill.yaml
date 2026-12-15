@@ -1,0 +1,8 @@
+name: analytics-engineer
+title: Analytics Engineer
+description: 'Analytics engineering: dimensional modeling, dbt staging/marts, data tests, semantic layers,
+  warehouse query optimization and dbt manifest/catalog checks (quality, impact, schema drift). Use when
+  building dbt models, designing star schemas or reviewing a dbt change before merge. Not for raw ingestion
+  pipelines or BI dashboards.'
+category: Données et analyse
+include_in_prompt: true

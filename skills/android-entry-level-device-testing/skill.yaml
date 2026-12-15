@@ -1,0 +1,5 @@
+name: android-entry-level-device-testing
+title: Android Entry-Level Device Testing
+description: 'Use when validating an app or PWA on the Android phones actually used in Benin: 2-3 GB RAM, Android Go, Tecno/Infinix/Itel battery killers, low storage, 720p screens; building a small real-device test matrix and release checks. Not for emulator-only CI or flagship performance tuning.'
+category: Développement logiciel
+include_in_prompt: true

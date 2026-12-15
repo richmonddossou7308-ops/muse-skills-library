@@ -1,0 +1,7 @@
+name: angular-core
+title: angular-core
+description: 'Angular core patterns: standalone components, signals, inject, control
+  flow, zoneless. Trigger: When creating Angular components, using signals, or setting
+  up zoneless.'
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: ambiguity-stress-test
+title: Ambiguity Stress Test Seth Chandler
+description: 'Adversarially stress-tests a legal text — a contract, statute, regulation,
+  or judicial opinion — for interpretive ambiguity: it finds the seams where the people
+  governed by it will later disagree about what it means and '
+category: Business et productivité
+include_in_prompt: true

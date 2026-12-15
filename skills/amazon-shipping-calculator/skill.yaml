@@ -1,0 +1,8 @@
+name: amazon-shipping-calculator
+title: Amazon Shipping Calculator
+description: Amazon FBA and FBM shipping cost calculator and fulfillment optimization.
+  Dimensional weight analysis, storage fee calculation, removal cost estimation, and
+  fulfillment method comparison. Use when the user asks about Amazon shipping costs,
+  FBA fees, fulfillment costs, storage fees, or shipping calculations.
+category: Marketing et vente
+include_in_prompt: true
