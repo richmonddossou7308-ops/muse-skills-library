@@ -1,0 +1,7 @@
+name: phylogenetics
+title: Phylogenetics
+description: Builds and analyzes phylogenetic trees with MAFFT alignment, IQ-TREE 2 maximum likelihood
+  with ModelFinder and branch support, and FastTree for large alignments. Use for evolutionary trees from
+  homologous sequences; not for variant calling or single-sequence annotation.
+category: IA et agents
+include_in_prompt: true

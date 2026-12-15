@@ -1,0 +1,7 @@
+name: pick-ui-library
+title: Pick Ui Library
+description: Pick the library for a frontend task from a curated list — primitives,
+  toasts, drawers, command menus, OTP, numbers, charts, virtualization, drag and drop,
+  state, styling.
+category: Design et image
+include_in_prompt: true

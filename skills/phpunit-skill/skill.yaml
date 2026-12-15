@@ -1,0 +1,5 @@
+name: phpunit-skill
+title: Phpunit Skill
+description: use PHPUnit\Framework\TestCase;
+category: Développement logiciel
+include_in_prompt: true

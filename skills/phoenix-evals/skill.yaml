@@ -1,0 +1,6 @@
+name: phoenix-evals
+title: Phoenix Evals
+description: 'description: Build and run evaluators for AI/LLM applications using
+  Phoenix.'
+category: IA et agents
+include_in_prompt: true

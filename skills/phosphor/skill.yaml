@@ -1,0 +1,7 @@
+name: phosphor
+title: phosphor — ContentSkills terminal look
+description: 'Make a video in the PHOSPHOR night-terminal look: near-black, one acid-lime
+  accent, mono readouts, outline line art, typed headline with a block cursor, flicker-in
+  and CRT exits.'
+category: Vidéo et cinéma
+include_in_prompt: true

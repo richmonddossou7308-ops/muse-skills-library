@@ -1,0 +1,5 @@
+name: philosophy-ideas
+title: Philosophy Ideas
+description: '"Philosophical ideas and reasoning: how to build and test an argument (premises, dilemmas, regress, thought experiments, relativism), epistemology (rationalism vs empiricism, testimony, experts, misinformation, epistemic injustice), metaphysics (time, causality, free will, identity, why something rather than nothing), philosophy of mind (dualism, physicalism, consciousness, uploading, AI), ethics (utilitarianism, Kant, virtue, Stoicism, divine command, problem of evil), political philosophy (obligation, democracy, social media), existentialism, phenomenology and language, philosophy and science (emergence, fine-tuning), plus a checklist and a historical map from the Presocratics to Wittgenstein. Use when the user analyses an argument, debates free will, consciousness, morality or God, asks what a philosopher held, wants Stoic or ethical frameworks, or needs to tell established from contested claims. Marks positions." allowed-tools: - Read - Grep argument-hint: [question, philosopher, or chapter number]'
+category: Réseaux sociaux
+include_in_prompt: true

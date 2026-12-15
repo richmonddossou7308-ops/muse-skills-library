@@ -1,0 +1,16 @@
+name: pg-capacity
+title: Pg Capacity
+description: 'Check whether a Postgres database has enough connections, and where
+  they go, with Little''s Law (L = λ × W) applied to queries and to the connections
+  themselves: pool sizing, max_connections, PgBouncer default_pool_size, "too many
+  clients already", connection storms, idle-in-transaction sessions, dead clients
+  kept alive by TCP keepalive. Works with whatever access you have: config only (pool
+  sizes × processes against max_connections), client or pooler metrics (psycopg_pool
+  stats, PgBouncer SHOW STATS, cloud connection metrics), or a read-only login (two
+  reads of pg_stat_database, PostgreSQL 14+) that holds only pg_read_all_stats; admin
+  logins are refused. Covers self-hosted Postgres, Amazon RDS and Aurora, Azure Database
+  for PostgreSQL, AlloyDB and Cloud SQL. Every figure is labelled config, observed,
+  derived or assumed. Use for capacity planning, sizing a pool, or load-test numbers
+  that do not add up. Query tuning and schema design are not this skill.'
+category: Marketing et vente
+include_in_prompt: true

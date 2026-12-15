@@ -1,0 +1,5 @@
+name: phaser3-tilemap-tiled-levels
+title: "Phaser 3 — tilemaps Tiled"
+description: "Use when authoring 2D levels in Tiled and loading them in Phaser 3: tilesets, layers, collision by property, object layers for spawns and triggers. Not for hand-drawing levels in code or 3D level editors."
+category: Design et image
+include_in_prompt: true

@@ -1,0 +1,6 @@
+name: photo-editing
+title: Photo Editing
+description: Apply deterministic image corrections, crops, resizing and composition
+  in Python. Use for pixel edits; semantic scene changes use fal edit models.
+category: Design et image
+include_in_prompt: true

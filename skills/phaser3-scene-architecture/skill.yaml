@@ -1,0 +1,5 @@
+name: phaser3-scene-architecture
+title: "Phaser 3 — architecture de scènes"
+description: "Use when structuring a Phaser 3 web game into Boot, Preload, Menu, Game and HUD scenes with data passing, scene sleep/wake and clean restart. Not for PixiJS rendering, 3D engines, or native mobile builds."
+category: Développement logiciel
+include_in_prompt: true

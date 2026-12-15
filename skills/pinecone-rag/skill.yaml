@@ -1,0 +1,6 @@
+name: pinecone-rag
+title: Pinecone Rag
+description: Build production RAG pipelines and persistent agent memory using Pinecone
+  as
+category: IA et agents
+include_in_prompt: true

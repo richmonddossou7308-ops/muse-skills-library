@@ -1,0 +1,5 @@
+name: "pitch-deck"
+title: "Pitch Deck"
+description: "Outline a 12-slide investor pitch deck with a takeaway headline, content, visual, and speaker notes for every slide, plus appendix slides for Q&A."
+category: Business et productivité
+include_in_prompt: true

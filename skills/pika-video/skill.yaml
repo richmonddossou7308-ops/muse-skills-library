@@ -1,0 +1,5 @@
+name: pika-video
+title: Pika Video Generation
+description: 'Orchestrate short-form AI video generation with Pika: prompt craft for Pikaffects-style transformations, asset swaps, image-to-video and audio/lip-sync workflows. Use when Pika is named or its effect-driven short clips fit the brief. Not for long-form narrative generation or watermarked avatar services.'
+category: Vidéo et cinéma
+include_in_prompt: true

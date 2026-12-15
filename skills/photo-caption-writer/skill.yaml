@@ -1,0 +1,7 @@
+name: photo-caption-writer
+title: Photo Caption Writer
+description: Write a publication-ready photo caption from an image description and
+  story context — following the conventions of news photography captioning (who, what,
+  where, when, plus a context sentence).
+category: Vidéo et cinéma
+include_in_prompt: true

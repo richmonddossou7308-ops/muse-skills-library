@@ -1,0 +1,5 @@
+name: pipeline-basse-resolution-upscale-720p-rife-realesrgan
+title: "Pipeline basse résolution + RIFE + upscale 720p CPU"
+description: "Use when designing a low-resolution generation pipeline (256-512px) then RIFE interpolation and Real-ESRGAN or ffmpeg upscale to 720x1280 on CPU, with tiling, order of operations and quality gates. Not for native 720p GPU generation."
+category: Vidéo et cinéma
+include_in_prompt: true

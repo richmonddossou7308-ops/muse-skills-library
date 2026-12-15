@@ -1,0 +1,5 @@
+name: pirenderer-3dmm-reenactment
+title: PIRenderer 3DMM Reenactment
+description: Control portrait expression and head rotation with PIRenderer disentangled 3DMM parameters for reenactment and editing. Uniquement soi-même, personnages fictifs/IA, ou consentement documenté de la personne; jamais usurpation, contournement de détection, ni suppression de filigrane. Use when explicit 3DMM control is needed and licence is verified first. Not for commercial use without licence clearance or impersonation.
+category: Design et image
+include_in_prompt: true

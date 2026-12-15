@@ -1,0 +1,7 @@
+name: picture-lock-checklist
+title: Picture Lock Checklist
+description: Generates a comprehensive picture lock checklist — confirming that all
+  editorial, legal, and technical requirements are met before the cut is locked and
+  downstream work (music, grade, sound mix, titles) begins.
+category: Musique et audio
+include_in_prompt: true

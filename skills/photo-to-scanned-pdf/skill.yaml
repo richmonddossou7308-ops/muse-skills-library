@@ -1,0 +1,7 @@
+name: photo-to-scanned-pdf
+title: Photo To Scanned Pdf
+description: 'Two pipelines ending at a scanner-look PDF. (1) Phone photos of paper
+  documents (contracts, stamped certificates, receipts, forms, handwritten notes)
+  → clean scanner-quality PDF: perspective rectification + noteshrink wh'
+category: Design et image
+include_in_prompt: true

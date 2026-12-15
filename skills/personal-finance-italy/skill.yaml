@@ -1,0 +1,5 @@
+name: personal-finance-italy
+title: Personal Finance Italy
+description: '"Concepts and tax mechanics of Italian personal finance, not advice: bank products and deposit guarantee, government bonds (BTP, accrued interest, 12.5% versus 26%), corporate and structured bonds, ETF and fund taxation, capital losses, foreign-broker filings (RW, RT, RM, F24), pensions, mortgages and property taxes, inheritance, PIR and flat regimes, scams, how to verify a rule, plus household budget and reserve, credit (TAEG) and credit records, return arithmetic and ETF checklist, late-2026 snapshots, fraud and trading-risk checks, broker criteria, best execution, estate inventory. Use when asked how an Italian instrument or tax works, how to compare products net of tax, or how to check the rule in force. Theory only, dated Italy/EU snapshots; no recommendations or personal tax advice. Allocation and behaviour go to investing-and-financial-history." allowed-tools: - Read - Grep argument-hint: [instrument, tax rule, form, or chapter number]'
+category: Business et productivité
+include_in_prompt: true

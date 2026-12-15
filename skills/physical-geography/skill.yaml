@@ -1,0 +1,10 @@
+name: physical-geography
+title: Physical Geography
+description: Earth systems science covering plate tectonics, landforms, erosion, biomes, hydrosphere,
+  atmospheric circulation, and the interactions among lithosphere, hydrosphere, atmosphere, and biosphere.
+  Provides frameworks for analyzing how physical processes shape landscapes over geological and human
+  timescales. Use when reasoning about landforms, natural hazards, climate patterns, ocean currents, biogeography,
+  or any question about how Earth's physical systems operate and interact. Not for population/cities/migration
+  (use human-geography), GIS production (use cartography-geoviz), or weather forecasts.
+category: Développement logiciel
+include_in_prompt: true

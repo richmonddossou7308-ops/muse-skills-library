@@ -1,0 +1,5 @@
+name: phaser3-arcade-physics-platformer
+title: "Phaser 3 — plateforme Arcade Physics"
+description: "Use when building a 2D platformer with Phaser Arcade Physics: gravity, coyote time, jump buffering, one-way platforms, moving platforms and camera follow. Not for Matter.js rigid-body simulation or 3D physics."
+category: Science et santé
+include_in_prompt: true

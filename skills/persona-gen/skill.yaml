@@ -1,0 +1,5 @@
+name: "persona-gen"
+title: "Persona Gen"
+description: "Create 3 distinct user personas with a day in the life, quotable pain points, current workarounds, buying behavior, and a priority matrix showing who to build for first."
+category: Marketing et vente
+include_in_prompt: true

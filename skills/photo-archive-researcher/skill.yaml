@@ -1,0 +1,7 @@
+name: photo-archive-researcher
+title: Photo Archive Researcher
+description: Identifies the most relevant photo archives, picture libraries, and institutional
+  collections likely to hold historical images for a specific story, topic, or time
+  period — and provides a prioritised research plan for approaching them.
+category: Design et image
+include_in_prompt: true

@@ -1,0 +1,9 @@
+name: perplexity-search
+title: Perplexity Search
+description: Perform AI-powered web searches with real-time information using Perplexity
+  models via LiteLLM and OpenRouter. This skill should be used when conducting web
+  searches for current information, finding recent scientific literature, getting
+  grounded answers with source citations, or accessing information beyond the model's
+  knowledge cutoff. Provides access to multiple Perplexity models including Sonar
+category: IA et agents
+include_in_prompt: true

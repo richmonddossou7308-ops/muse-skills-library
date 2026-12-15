@@ -1,0 +1,5 @@
+name: pi-agent
+title: Pi Agent
+description: Builds with and operates Pi, the minimal terminal coding harness.
+category: IA et agents
+include_in_prompt: true

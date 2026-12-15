@@ -1,0 +1,5 @@
+name: piper-tts-local
+title: "Piper TTS local CPU (ONNX)"
+description: "Piper neural TTS offline on CPU/Raspberry Pi with per-language ONNX VITS voices (fr_FR-siwis-medium etc.). Use when a free presenter voice must run locally fast without GPU, account or watermark, in French/English among 30+ languages. Not for voice cloning, emotional acting, or assuming MIT for current builds: maintained OHF-Voice/piper1-gpl is GPL-3.0-or-later, archived rhasspy/piper was MIT, voices carry own licences."
+category: Musique et audio
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: pitch-narrative-builder
+title: Pitch Narrative Builder
+description: Derives the company pitch/deck narrative from the narrative canon — the
+  problem → the undeniable shift → product-as-hero → proof → the ask arc, rendered
+  as a slide-beat outline (one narrative beat per slide) for both a s
+category: Business et productivité
+include_in_prompt: true

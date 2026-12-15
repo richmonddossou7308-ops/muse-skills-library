@@ -1,0 +1,5 @@
+name: pipeline-review
+title: Pipeline Review
+description: Stage-by-stage pipeline health check - coverage, aging, conversion, and at-risk deals - from CRM opportunity data.
+category: Marketing et vente
+include_in_prompt: true

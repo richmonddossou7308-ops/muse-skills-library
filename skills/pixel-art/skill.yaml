@@ -1,0 +1,14 @@
+name: pixel-art
+title: Pixel Art
+description: Make modern, polished pixel-art animated videos (MP4) with code — indie-game
+  look (Celeste / Eastward / Stardew-level scenes, original), 480×270 art upscaled
+  ×4 with nearest-neighbour, limited palettes (day / dusk / night) with Bayer dithering,
+  parallax skies, hills, forests and towns, dithered light and weather, auto-outlined
+  procedural pixel characters with 16 expressions, walk cycles, jumps and held props,
+  emote bubbles, dither / diamond / iris / block transitions and crisp RPG dialogue-box
+  captions (Latin + CJK). Canvas 2D in headless Chrome, encoded with ffmpeg. Use when
+  a reference video or brief calls for pixel art, 8-bit / 16-bit, retro game, JRPG,
+  cozy-game or 像素風 / 像素動畫 / 點陣 looks, or when the video-clone router picks the pixel-art
+  style.
+category: Motion design et animation
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: photo-retouch-skin-frequency-separation
+title: "Retouche photo — peau et séparation de fréquences"
+description: "Use when retouching portraits and product photos (skin cleanup, blemish removal, frequency separation logic, color correction) while keeping a natural result. Not for identity change, face swap, or body reshaping without consent."
+category: Design et image
+include_in_prompt: true

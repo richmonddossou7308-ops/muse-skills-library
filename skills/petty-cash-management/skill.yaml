@@ -1,0 +1,5 @@
+name: petty-cash-management
+title: Petty Cash Management
+description: 'Imprest petty-cash control for a small business: fixed float, named custodian, voucher and supporting document per payment, running balance, replenishment and physical count reconciliation with variance investigation. Use when setting up a cash box register or explaining a cash shortage. Not for payroll, tax filing, or bank/Mobile Money reconciliation.'
+category: Business et productivité
+include_in_prompt: true

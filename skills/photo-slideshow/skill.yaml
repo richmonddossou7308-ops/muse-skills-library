@@ -1,0 +1,7 @@
+name: photo-slideshow
+title: Photo Slideshow
+description: This skill should be used when the user asks to "make a photo slideshow",
+  "turn photos into a video", "create a photo montage video", "make a picture slideshow
+  with music", "build a memories/recap video from photos", "add Ken Burns pan/z...
+category: Vidéo et cinéma
+include_in_prompt: true

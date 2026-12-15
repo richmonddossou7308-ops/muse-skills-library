@@ -1,0 +1,5 @@
+name: pipedrive-automation
+title: "Pipedrive Automation"
+description: "Automate Pipedrive CRM workflows including deal management, pipeline tracking, and sales reporting"
+category: Marketing et vente
+include_in_prompt: true

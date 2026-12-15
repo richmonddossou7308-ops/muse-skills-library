@@ -1,0 +1,5 @@
+name: personal-finance-beancount
+title: Personal Finance Beancount
+description: 'Plain-text double-entry personal finance with Beancount and Fava: transaction syntax, chart of accounts, BQL queries, Fava reports, net worth and savings-rate analysis from ledger files. Use when the user has or wants a Beancount ledger, asks about Beancount syntax, Fava dashboards, or plain-text accounting. Not for spreadsheet budgets (use personal-finance) or personalized investment advice.'
+category: Business et productivité
+include_in_prompt: true

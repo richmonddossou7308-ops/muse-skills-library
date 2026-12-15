@@ -1,0 +1,6 @@
+name: phoenix
+title: Phoenix
+description: Open-source AI observability platform for LLM tracing, evaluation, and monitoring. Use when debugging LLM applications with detailed traces, running evaluations on datasets, or monitoring production
+  AI systems with real-time insights.
+category: IA et agents
+include_in_prompt: true

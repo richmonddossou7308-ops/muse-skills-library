@@ -1,0 +1,5 @@
+name: photography-and-image-editing
+title: Photography And Image Editing
+description: '"Evergreen theory of photographing and editing images: planning a shoot, exposure and focus, light (natural, window, artificial, backdrops), composition and portraits, colour and tone (white balance, histogram, curves, vibrance, grading, black and white), retouching principles and order, selections, cutouts, composites and checking generative fills, workflow (culling, catalogue, raw, presets, export) and image honesty, consent and rights. Use when the user plans or judges a photo shoot, corrects or retouches photos, builds a consistent photo series, prepares images for delivery, or asks whether an edit is honest. Rights content is a dated Italy/EU snapshot (2026-12-04): verify the current text. Tool clicks and layout design are out of scope: editor app goes to photocraft-expert; layout and type go to graphic-designer." allowed-tools: - Read argument-hint: [shoot, light problem, correction, retouch, cutout, series, export or rights question]'
+category: Design et image
+include_in_prompt: true

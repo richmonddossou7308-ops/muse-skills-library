@@ -1,0 +1,5 @@
+name: personal-budget-planner
+title: Personal Budget Planner
+description: Builds a realistic personal or household monthly budget from income and expenses, choosing 50/30/20, zero-based, envelope or pay-yourself-first, with savings and debt-payoff targets. Use when asked "make me a budget", "where is my money going", "save more" or for a household spending plan in FCFA or any currency. Not for business accounting, tax filing, or personalized investment advice.
+category: Business et productivité
+include_in_prompt: true

@@ -1,0 +1,6 @@
+name: pinterest-ads
+title: Pinterest Ads
+description: This skill tells you how to read and change Pinterest ads through AdKit.
+  It covers the steps, not the strategy.
+category: Réseaux sociaux
+include_in_prompt: true

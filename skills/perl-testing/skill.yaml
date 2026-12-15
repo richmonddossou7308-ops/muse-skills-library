@@ -1,0 +1,7 @@
+name: perl-testing
+title: Perl Testing
+description: Perl testing patterns using Test2::V0, Test::More, prove runner, mocking,
+  coverage with Devel::Cover, and TDD methodology. Use when writing Perl tests with
+  Test2::V0 or Test::More, or measuring coverage.
+category: Développement logiciel
+include_in_prompt: true

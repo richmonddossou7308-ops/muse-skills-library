@@ -1,0 +1,5 @@
+name: personal-finance
+title: Personal Finance
+description: Turns income, spending and goals into a monthly budget and savings plan delivered as an Excel workbook with formula-driven budget, variance and goal sheets. Use when asked for a budget workbook, savings plan spreadsheet, or "how many months until I reach my goal". Not for investment advice, business accounting, or a budget with no spreadsheet deliverable (use personal-budget-planner).
+category: Business et productivité
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: pester-migration
+title: Pester Migration
+description: 'name: pester-migration'
+category: Développement logiciel
+include_in_prompt: true
