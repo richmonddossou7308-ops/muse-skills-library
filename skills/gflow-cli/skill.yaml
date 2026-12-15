@@ -1,0 +1,12 @@
+name: gflow-cli
+title: Gflow Cli
+description: Use when the user wants to drive Google Flow (Veo image-to-video, Veo
+  text-to-video, Imagen / Nano Banana image generation) or create local speech narration
+  from the terminal. The CLI is `gflow` (or `flow`); install with `uv tool install
+  gflow-cli` or run ad-hoc with `uvx --from gflow-cli gflow ...`. Flow commands run
+  in real Chrome; for measured request shapes it starts headless only to mint the
+  reCAPTCHA token and sends the request over direct HTTP, and the other surfaces drive
+  the Flow web UI headed; audio narration uses an external TTS provider and needs
+  no Flow account.
+category: Développement logiciel
+include_in_prompt: true

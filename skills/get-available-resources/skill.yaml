@@ -1,0 +1,6 @@
+name: get-available-resources
+title: Get Available Resources
+description: Detects host inventory and effective CPU, memory, disk, scheduler, container,
+  and accelerator limits.
+category: Développement logiciel
+include_in_prompt: true

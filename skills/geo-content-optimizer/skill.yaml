@@ -1,0 +1,6 @@
+name: geo-content-optimizer
+title: Geo Content Optimizer
+description: Optimizes content for AI-generated answers and citation surfaces such
+  as ChatGPT, Perplexity, Gemini, Claude, and AI Overviews.
+category: Recherche et écriture
+include_in_prompt: true

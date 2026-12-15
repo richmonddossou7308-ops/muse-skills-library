@@ -1,0 +1,5 @@
+name: gfpgan-face-restoration
+title: GFPGAN — restauration visage
+description: "Use when: TencentARC GFP-GAN v1.2/v1.3/v1.4, prior StyleGAN2 CS-SFT, fond Real-ESRGAN, -bg_tile, crop 512, pour soi-même/fictif/consentement documenté. Not for: swap, usurpation, filigrane d'autrui."
+category: Design et image
+include_in_prompt: true

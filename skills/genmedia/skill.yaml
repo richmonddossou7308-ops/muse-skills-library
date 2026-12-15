@@ -1,0 +1,7 @@
+name: genmedia
+title: Genmedia
+description: Run fal models from a terminal with the genmedia CLI. Use for model discovery,
+  schemas, pricing, uploads, execution and request recovery. MCP hosts use fal-media
+  instead.
+category: Marketing et vente
+include_in_prompt: true

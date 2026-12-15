@@ -1,0 +1,5 @@
+name: genre-expert
+title: Genre Expert
+description: 'Answers any question about a music genre or subgenre: what it is, how two genres differ (e.g. drill vs trap, house vs techno), where it came from, defining sound, tempo and instruments, key producers, artists and records, subgenres, and how to make or recognise it. Use for every genre question, comparison or listening request. Not for turning a genre into a model prompt (genre-translator).'
+category: Musique et audio
+include_in_prompt: true

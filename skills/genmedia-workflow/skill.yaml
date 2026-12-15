@@ -1,0 +1,6 @@
+name: genmedia-workflow
+title: Genmedia Workflow
+description: Use the legacy genmedia-workflow entry point for local media pipelines.
+  New workflow requests use fal-workflow; existing references remain available.
+category: Business et productivité
+include_in_prompt: true

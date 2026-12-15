@@ -1,0 +1,5 @@
+name: geo-ai-visibility
+title: Geo Ai Visibility
+description: '"GEO (Generative Engine Optimization) / AI-visibility knowledge base: how to get content cited by ChatGPT Search, Perplexity, Google AI Overviews/AI Mode, Copilot and Gemini. Covers the founding GEO research and technique impact data, how answer engines retrieve, rank and cite (RAG), optimization techniques (quotations, statistics, structured data, entity content, llms.txt), AI-visibility tools (Profound, Peec AI, Otterly, AthenaHQ), GEO vs. SEO, and audit checklists. Use when planning content for AI answer engines, auditing a page for AI citability, explaining GEO/AEO/LLMO, choosing a tracking tool, or diagnosing why an AI recommends a competitor over a local business or agency (entity disambiguation, ''service + city'' coverage, LocalBusiness schema with sameAs, NAP consistency, third-party corroboration). Also: query fan-out, third-party mentions, measuring AI visibility, conversion of AI traffic, risks, platform guidance. Not SEO how-to." allowed-tools: - Read - Grep - WebFetch argument-hint: [topic, technique name, or "audit <url/file>"]'
+category: Marketing et vente
+include_in_prompt: true

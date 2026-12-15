@@ -1,0 +1,7 @@
+name: genomic-coordinates
+title: Genomic Coordinates
+description: Converts genomic coordinates between BED, VCF and GTF conventions, normalizes variant representations
+  and reconciles assembly contigs and indel representations. Use when coordinates disagree between tools;
+  not for liftOver between assemblies without a chain file or for variant effect prediction.
+category: Business et productivité
+include_in_prompt: true

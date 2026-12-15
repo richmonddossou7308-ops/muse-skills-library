@@ -1,0 +1,6 @@
+name: geopandas
+title: Geopandas
+description: Guidance and local audit tools for Python workflows that directly use
+  GeoPandas GeoSeries, GeoDataFrame, spatial operations, or vector-data I/O.
+category: Données et analyse
+include_in_prompt: true

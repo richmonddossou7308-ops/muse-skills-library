@@ -1,0 +1,6 @@
+name: geofeed-tuner
+title: Geofeed Tuner
+description: Use this skill whenever the user mentions IP geolocation feeds, RFC 8805,
+  geofeeds, or wants help creating, tuning, validating, or publishing a
+category: Développement logiciel
+include_in_prompt: true

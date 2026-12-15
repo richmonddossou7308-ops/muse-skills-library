@@ -1,0 +1,11 @@
+name: geo-performance-analysis
+title: Geo Performance Analysis
+description: Ranks the countries, regions, metros or cities in Google Ads and Meta
+  by CPA or ROAS against the account's own average, from location exports, and recommends
+  location bid adjustments, exclusions or separate campaigns. Use when asked which
+  states or cities to cut or scale, where budget is wasted geographically, how a new
+  market is doing, or where to focus spend. Not for time-of-day patterns (use day-hour-performance-breakdown),
+  device splits (use device-performance-split) or cross-channel budget moves (use
+  ad-spend-allocator).
+category: Marketing et vente
+include_in_prompt: true

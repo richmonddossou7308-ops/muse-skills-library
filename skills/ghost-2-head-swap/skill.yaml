@@ -1,0 +1,6 @@
+name: ghost-2-head-swap
+title: GHOST 2.0 head swap
+description: >-
+  Use when: échanger une tête entière (pas seulement le visage interne) sur image, poses extrêmes, fondu avec fond et teinte de peau. Not for: un swap vidéo temps réel ou un pipeline simple: c'est un modèle de recherche image. Consentement obligatoire: uniquement soi-même, personnages fictifs/IA, ou personnes avec consentement documenté; rejeter usurpation, contournement de détection et suppression de filigrane d'autrui.
+category: Vidéo et cinéma
+include_in_prompt: true

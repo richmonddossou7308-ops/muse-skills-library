@@ -1,0 +1,5 @@
+name: geospatial-maps-expert
+title: Geospatial & Maps Expert
+description: "Maps and geospatial data: MapLibre GL JS, Mapbox GL JS, Leaflet, deck.gl, and PostGIS. Use when embedding interactive vector maps, implementing location-based radius search, clustering thousands of markers, writing PostGIS spatial SQL (ST_DWithin, ST_MakePoint, ST_Distance), or visualizing GeoJSON datasets, routes, and heatmaps. Not for static map images or address geocoding alone."
+category: Design et image
+include_in_prompt: true

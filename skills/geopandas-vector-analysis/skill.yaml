@@ -1,0 +1,5 @@
+name: geopandas-vector-analysis
+title: Geopandas Vector Analysis
+description: 'Vector data in Python with GeoPandas: GeoPackage/GeoParquet/Shapefile IO, to_crs, sjoin, overlay, clip, buffer, dissolve, zonal stats. Use to join/intersect layers spatially or work with a GeoDataFrame. Not for raster/DEM (use gdal-raster-processing) or PostGIS SQL (use spatial-sql).'
+category: Données et analyse
+include_in_prompt: true

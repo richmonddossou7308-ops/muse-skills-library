@@ -1,0 +1,5 @@
+name: geospatial-data-discovery
+title: Geospatial Data Discovery
+description: 'Find and assess authoritative geospatial datasets or catalogs against known requirements: coverage, feature meaning, access, license, completeness, versions and reproducible pinning. Use for public sources, STAC/Portolan catalogs and read-only discovery of user data. Route joint source/compute/storage/delivery architecture to open-map-stack; do not turn a bounded lookup into a full analysis project. Not for processing already-chosen data (use geopandas-vector-analysis/gdal-raster-processing).'
+category: Données et analyse
+include_in_prompt: true

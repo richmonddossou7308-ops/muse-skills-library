@@ -1,0 +1,5 @@
+name: genotoxic
+title: Genotoxic
+description: Graph-informed mutation testing triage. Parses codebases with Trailmark, runs mutation testing and necessist, then uses survived mutants, unnecessary test statements, and call graph data to identify false positives, missing test coverage, and fuzzing targets. Use when triaging survived mutants, a...
+category: Développement logiciel
+include_in_prompt: true

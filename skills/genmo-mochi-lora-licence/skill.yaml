@@ -1,0 +1,5 @@
+name: genmo-mochi-lora-licence
+title: "LoRA Mochi 1, licence Apache-2.0 et usage commercial"
+description: "Use when: fine-tuner Mochi 1 Preview en LoRA sur H100 ou A100 80 Go, ou vérifier ce qu'Apache-2.0 autorise pour vendre des vidéos générées localement. Not for: inférence grand public, ComfyUI FP8, ou conseil juridique."
+category: Vidéo et cinéma
+include_in_prompt: true

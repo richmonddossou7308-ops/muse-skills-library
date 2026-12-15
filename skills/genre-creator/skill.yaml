@@ -1,0 +1,5 @@
+name: genre-creator
+title: Genre Creator
+description: Create a new genre README.md for the bitwize-music genre library at ${CLAUDEPLUGINROOT}/genres/.
+category: Musique et audio
+include_in_prompt: true

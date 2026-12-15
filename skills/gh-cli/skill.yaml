@@ -1,0 +1,5 @@
+name: gh-cli
+title: Gh Cli
+description: Enforces authenticated gh CLI workflows over unauthenticated curl, WebFetch, and MCP fetch patterns. Use when working with GitHub URLs, API access, pull requests, or issues.
+category: Développement logiciel
+include_in_prompt: true

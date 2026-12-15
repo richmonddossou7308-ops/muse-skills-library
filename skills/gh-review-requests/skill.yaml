@@ -1,0 +1,7 @@
+name: gh-review-requests
+title: Gh Review Requests
+description: Fetch unread GitHub notifications for open PRs where review is requested
+  from a specified team or opened by a team member. Use when asked to "find PRs I
+  need to review", "show my review requests", "what needs my review",
+category: Développement logiciel
+include_in_prompt: true

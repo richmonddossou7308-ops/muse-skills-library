@@ -1,0 +1,6 @@
+name: geomaster
+title: Geomaster
+description: Supports geospatial research workflows for remote sensing, vector and
+  raster GIS, spatial statistics, and terrain.
+category: Business et productivité
+include_in_prompt: true

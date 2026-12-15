@@ -1,0 +1,7 @@
+name: gha-security-review
+title: Gha Security Review
+description: GitHub Actions security review for workflow exploitation vulnerabilities.
+  Use when asked to "review GitHub Actions", "audit workflows", "check CI security",
+  "GHA security", "workflow security review", or review .github/w
+category: Développement logiciel
+include_in_prompt: true
