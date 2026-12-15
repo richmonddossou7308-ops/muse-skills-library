@@ -1,0 +1,5 @@
+name: make-vox
+title: Make Vox short
+description: "Build a Vox-style layered-collage vertical short end to end: script, scene dissection into image layers, layer production, motion and audio."
+category: Motion design et animation
+include_in_prompt: true

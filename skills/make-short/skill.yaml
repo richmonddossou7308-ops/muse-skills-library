@@ -1,0 +1,5 @@
+name: make-short
+title: Make short
+description: "Build a fully-synthetic vertical short (1080x1920, about 40s) end to end from a topic: script, beats, linked TSX beats, phone-scale QA, render and voiceover."
+category: Musique et audio
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: mapping-arrangements
+title: Mapping Arrangements
+description: "Map a song arrangement bar by bar: which parts play in each bar, section boundaries, what enters and leaves, transitions and in-and-out rows, the longest unchanged stretch, and each part's longest loop, read from a DAW session (monody or another DAW MCP server) or from pasted part ranges. Use when an arrangement map, section breakdown or loop hunt is needed: for an arrangement map, section breakdown, or finding where a track loops or stalls. Not for editing the session, judging whether the arrangement works, or audio analysis of a rendered mix. Read-only: never change the session while mapping."
+category: Musique et audio
+include_in_prompt: true

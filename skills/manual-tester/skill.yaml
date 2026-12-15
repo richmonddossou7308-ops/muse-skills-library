@@ -1,0 +1,7 @@
+name: manual-tester
+title: Manual Tester
+description: 'Plan and run manual tests of the project''s running app. Runs a session
+  in one of five modes: exploratory, verification, smoke, assessment (UX, localization,
+  accessibility, improvem'
+category: Design et image
+include_in_prompt: true

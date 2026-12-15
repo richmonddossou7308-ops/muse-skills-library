@@ -1,0 +1,9 @@
+name: make-pixel-splats
+title: Make Pixel Splats
+description: 'Make pixel art scenes from gaussian splats written by code, with no 3D model, rendered in
+  Crucible: shapes from signed distance functions, light baked into each splat, then glow, haze, a small
+  palette and dither, or the crisp ink look with body-coloured contours. Ships example scenes, motion
+  helpers, a headless frame renderer, film plans and a ''how it''s made'' explainer compositor. Use for
+  pixel ar'
+category: Motion design et animation
+include_in_prompt: true

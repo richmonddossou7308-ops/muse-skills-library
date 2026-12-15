@@ -1,0 +1,5 @@
+name: mariadb-query-optimization
+title: MariaDB Query Optimization
+description: Best practices for query optimization in MariaDB — indexing strategies, EXPLAIN analysis, pagination, histogram statistics, and MariaDB-specific optimizer settings. Use when diagnosing slow queries, designing indexes, reviewing schema or query performance, or when queries involve large tables, pagination, GROUP BY, or ORDER BY. Also use when the user asks about MariaDB query performance, EXPLAIN output, or optimizer behavior.
+category: Développement logiciel
+include_in_prompt: true

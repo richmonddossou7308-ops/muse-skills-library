@@ -1,0 +1,6 @@
+name: manim
+title: Manim
+description: Create and edit programmatic explanatory animations, videos, and GIFs
+  with Manim Community Edition.
+category: Motion design et animation
+include_in_prompt: true

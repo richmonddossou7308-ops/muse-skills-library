@@ -1,0 +1,8 @@
+name: make-tsx
+title: Make Tsx
+description: Step 2 of the AI Video Editor pipeline — build the visual beats (Remotion
+  TSX shots) over a project's master cut and bake a composited preview. Use when the
+  user wants to add/edit overlays or full-screen animation segments, "make a shot
+  ...
+category: Motion design et animation
+include_in_prompt: true

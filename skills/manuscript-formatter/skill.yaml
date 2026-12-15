@@ -1,0 +1,8 @@
+name: manuscript-formatter
+title: Manuscript Formatter
+description: Reformats a manuscript, article, or long-form text to match a specific
+  publication's structural and style requirements — adjusting headings, paragraph
+  spacing, citation format, pull-quote placement, and front matter without altering
+  the content itself.
+category: Recherche et écriture
+include_in_prompt: true

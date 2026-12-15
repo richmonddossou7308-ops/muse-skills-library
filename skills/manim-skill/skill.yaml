@@ -1,0 +1,5 @@
+name: manim-skill
+title: Manim Skill - Schémas et formules animés
+description: Apprendre Manim à Claude pour décrire des scènes en Python — formes, formules, transformations — et rendre des vidéos de schémas animés, en 3 sous-skills.
+category: Motion design et animation
+include_in_prompt: true

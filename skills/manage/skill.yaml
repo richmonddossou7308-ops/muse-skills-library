@@ -1,0 +1,7 @@
+name: manage
+title: Manage
+description: 'Reply in the language the user writes in, not the language of this skill:
+  English if they write English, Chinese if they write Chinese, and switch if they
+  switch. That never changes the language their Brief comes in; onl'
+category: Recherche et écriture
+include_in_prompt: true

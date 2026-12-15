@@ -1,0 +1,7 @@
+name: mandatory-verification
+title: Mandatory Verification Larissa Meredith Flister
+description: Mandatory external verification workflow for ALL non-trivial factual
+  claims before presenting them as true. This skill MUST be used whenever Claude is
+  asked to research any topic, answer factual questions, provide curren
+category: Business et productivité
+include_in_prompt: true
