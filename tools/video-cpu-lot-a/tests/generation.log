@@ -1,0 +1,82 @@
+load_backend: loaded CPU backend from ~/workspace/tools/sd-cpp/bin/libggml-cpu-zen4.so
+[I] Detected model family: Wan 2.x (wan2.1_t2v_1.3B_q4_K.gguf) --- generation.cpp:139
+[I] using mmap for '~/workspace/tools/video-cpu-lot-a/models/wan2.1_t2v_1.3B_q4_K.gguf' --- model_loader.cpp:980
+[I] Wan2.1-T2V-1.3B --- wan.hpp:963
+[I] flash attention auto: CPU -> on (CPU) --- flash_attn.cpp:77
+[I] conv2d direct auto: CPU -> off (no implicit GEMM path) --- conv_direct.cpp:90
+[I] conv3d direct auto: CPU -> off (no implicit GEMM path) --- conv_direct.cpp:90
+[I] Diffusion model weights: 781.10 MiB --- model_runtime.cpp:506
+[I] using mmap for '~/workspace/tools/video-cpu-lot-a/models/umt5-xxl-encoder-Q4_K_S.gguf' --- model_loader.cpp:980
+[I] Conditioner model weights: 3329.50 MiB --- model_runtime.cpp:506
+[I] using mmap for '~/workspace/tools/video-cpu-lot-a/models/wan_2.1_vae.safetensors' --- model_loader.cpp:980
+[I] using VAE for encoding / decoding --- component_builders.cpp:187
+[I] VAE weights: 242.10 MiB --- model_runtime.cpp:506
+[I] memory-mapped 242 tensors in 1 files (3329.50 MB), taking 0.00s --- model_loader.cpp:1125
+[I] loading 242/242 tensors from ~/workspace/tools/video-cpu-lot-a/models/umt5-xxl-encoder-Q4_K_S.gguf --- model_loader.cpp:1226
+
+  |#                                                 |   3/242 -   0.00MB/s[K
+  |##################################################| 242/242 -   0.00MB/s[K
+[I] loading tensors completed, taking 0.20s (read: 0.00s, memcpy: 0.00s, convert: 0.00s, copy_to_backend: 0.00s) --- model_loader.cpp:1490
+[W] host memory precheck estimated 112779264 bytes available for 311431232 host bytes and 0 pending device commit bytes (latest available physical RAM 1186521088 bytes, process commit -1 bytes). Trying allocation --- residency_capacity.cpp:250
+[I] encode_prompt completed in 43.66 s --- executor.cpp:22
+[I] encode_prompt completed in 35.03 s --- executor.cpp:22
+[I] running in FLOW mode --- denoising_parameterization.cpp:67
+[I] get_sigmas with discrete scheduler --- denoiser.hpp:1131
+[I] sampling started: method=euler, steps=12 --- sampling.cpp:59
+[I] memory-mapped 307 tensors in 1 files (776.12 MB), taking 0.00s --- model_loader.cpp:1125
+[I] loading 825/825 tensors from ~/workspace/tools/video-cpu-lot-a/models/wan2.1_t2v_1.3B_q4_K.gguf --- model_loader.cpp:1226
+
+  |#                                                 |   3/825 -   0.00MB/s[K
+  |###                                               |  45/825 -   0.51MB/s[K
+  |######                                            |  98/825 -   0.57MB/s[K
+  |#########                                         | 148/825 -   0.56MB/s[K
+  |##############                                    | 215/825 -   0.59MB/s[K
+  |##################                                | 285/825 -   0.63MB/s[K
+  |#####################                             | 339/825 -   0.63MB/s[K
+  |########################                          | 381/825 -   0.62MB/s[K
+  |#########################                         | 408/825 -   0.59MB/s[K
+  |###########################                       | 435/825 -   0.56MB/s[K
+  |#############################                     | 462/825 -   0.54MB/s[K
+  |###############################                   | 503/825 -   0.53MB/s[K
+  |###################################               | 572/825 -   0.56MB/s[K
+  |########################################          | 651/825 -   0.59MB/s[K
+  |###########################################       | 701/825 -   0.59MB/s[K
+  |##############################################    | 744/825 -   0.58MB/s[K
+  |################################################# | 798/825 -   0.59MB/s[K
+  |##################################################| 825/825 -   0.68MB/s[K
+[I] loading tensors completed, taking 3.49s (read: 3.37s, memcpy: 0.00s, convert: 0.01s, copy_to_backend: 0.00s) --- model_loader.cpp:1490
+
+  |====>                                             |  1/12 - 123.92s/it - ETA 22:43[K
+  |========>                                         |  2/12 -  65.98s/it - ETA 15:49[K
+  |============>                                     |  3/12 -  44.70s/it - ETA 11:43[K
+  |================>                                 |  4/12 -  43.21s/it - ETA 09:15[K
+  |====================>                             |  5/12 -  42.39s/it - ETA 07:28[K
+  |=========================>                        |  6/12 -  42.12s/it - ETA 06:02[K
+  |=============================>                    |  7/12 -  43.10s/it - ETA 04:49[K
+  |=================================>                |  8/12 -  42.69s/it - ETA 03:44[K
+  |=====================================>            |  9/12 -  44.22s/it - ETA 02:44[K
+  |=========================================>        | 10/12 -  45.79s/it - ETA 01:47[K
+  |=============================================>    | 11/12 -  47.13s/it - ETA 00:53[K
+  |==================================================| 12/12 -  44.46s/it[K
+[I] sample completed in 629.75 s --- executor.cpp:22
+[I] memory-mapped 0 tensors in 0 files (0.00 MB), taking 0.00s --- model_loader.cpp:1125
+[I] loading 108/194 tensors from ~/workspace/tools/video-cpu-lot-a/models/wan_2.1_vae.safetensors --- model_loader.cpp:1226
+
+  |#                                                 |   2/108 -   0.00MB/s[K
+  |###############                                   |  31/108 - 121.26MB/s[K
+  |################################                  |  67/108 - 171.36MB/s[K
+  |#############################################     |  97/108 - 202.42MB/s[K
+  |##################################################| 108/108 - 174.53MB/s[K
+[I] loading tensors completed, taking 0.80s (read: 0.50s, memcpy: 0.00s, convert: 0.16s, copy_to_backend: 0.00s) --- model_loader.cpp:1490
+[W] host memory precheck estimated 0 bytes available for 72745520 host bytes and 0 pending device commit bytes (latest available physical RAM 1026134016 bytes, process commit -1 bytes). Trying allocation --- residency_capacity.cpp:250
+[W] host memory precheck estimated 0 bytes available for 2114919232 host bytes and 0 pending device commit bytes (latest available physical RAM 1026134016 bytes, process commit -1 bytes). Trying allocation --- residency_capacity.cpp:250
+[W] host memory precheck estimated 0 bytes available for 53947408 host bytes and 0 pending device commit bytes (latest available physical RAM 118054912 bytes, process commit -1 bytes). Trying allocation --- residency_capacity.cpp:250
+
+  |=========================>                        | 1/2 - 254.42s/it - ETA 04:14[K[W] host memory precheck estimated 0 bytes available for 53947408 host bytes and 0 pending device commit bytes (latest available physical RAM 669081600 bytes, process commit -1 bytes). Trying allocation --- residency_capacity.cpp:250
+
+  |==================================================| 2/2 - 254.54s/it[K
+[I] vae_decode completed in 509.25 s --- executor.cpp:22
+[I] DGL execution completed in 1220.49 s --- executor.cpp:22
+[I] DGL execution completed in 634.56 ms --- executor.cpp:22
+[I] save result video to 'tests/mini-clip-wan21-320x192-17f.mp4' --- main.cpp:531
+MEASURED elapsed_s=1221.7 child_peak_rss_kb=3296280 exit=0

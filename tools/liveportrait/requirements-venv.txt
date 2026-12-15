@@ -1,0 +1,49 @@
+# LivePortrait venv — versions installées
+# Versions épinglées relevées le 13 déc. 2026 depuis les .dist-info du venv local (Python 3.12.3).
+# Code et poids LivePortrait non copiés (voir README.md). torch CPU.
+# Le venv lui-même n'est PAS dans le dépôt : recréer avec python3 -m venv puis pip install -r ce fichier.
+anyio==4.16.0
+click==8.5.1
+docstring_parser==0.18.0
+filelock==4.2.4
+flatbuffers==26.12.11
+fsspec==2026.9.0
+h11==0.16.0
+hf_xet==1.8.2
+httpcore2==2.18.1
+httpx2==2.18.1
+huggingface_hub==2.7.0
+idna==3.22
+imageio==2.38.2
+imageio_ffmpeg==0.8.2
+jinja2==3.1.6
+lazy_loader==0.6
+markdown_it_py==4.3.0
+markupsafe==3.0.3
+mdurl==0.1.2
+mpmath==1.3.0
+networkx==3.7
+numpy==1.26.4
+onnxruntime==1.32.0
+opencv_python_headless==4.10.0.84
+packaging==26.4
+pillow==13.0.0
+pip==26.3.1
+protobuf==7.37.0
+pygments==2.21.0
+pykalman==0.11.2
+pyyaml==6.0.4
+rich==15.0.0
+scikit_base==0.13.2
+scikit_image==0.26.0
+scipy==1.17.1
+setuptools==78.1.0
+sympy==1.13.1
+tifffile==2026.3.3
+torch==2.5.1+cpu
+torchvision==0.20.1+cpu
+tqdm==4.70.1
+truststore==0.10.5
+typeguard==4.7.0
+typing_extensions==4.16.0
+tyro==1.0.17

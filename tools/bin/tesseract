@@ -1,0 +1,5 @@
+#!/bin/sh
+ROOT="$(cd "$(dirname "$0")/.." && pwd)/opt/apt-root-docs"
+export LD_LIBRARY_PATH="$ROOT/usr/lib/x86_64-linux-gnu:$ROOT/lib/x86_64-linux-gnu${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}"
+export TESSDATA_PREFIX="$ROOT/usr/share/tesseract-ocr/5/tessdata"
+exec "$ROOT/usr/bin/tesseract" "$@"

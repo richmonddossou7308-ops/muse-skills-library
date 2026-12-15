@@ -1,0 +1,3 @@
+#!/bin/sh
+# Usage: transcribe-media <audio> [langue=fr] [modele=small]
+exec "$HOME/workspace/tools/venv-media/bin/python" "$HOME/workspace/tools/tests-media/transcribe.py" "$@"

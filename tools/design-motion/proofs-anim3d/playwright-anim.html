@@ -1,0 +1,19 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><style>
+*{margin:0;box-sizing:border-box;font-family:DejaVu Sans,Arial,sans-serif}
+body{width:720px;height:1280px;overflow:hidden;background:linear-gradient(160deg,#0b1026,#3b0764 55%,#0ea5e9);position:relative;color:#fff}
+.orb{position:absolute;border-radius:50%;filter:blur(2px);opacity:.85}
+.o1{width:420px;height:420px;background:radial-gradient(circle at 35% 35%,#fde68a,#f59e0b);top:90px;left:-110px;animation:float1 2s ease-in-out infinite alternate}
+.o2{width:340px;height:340px;background:radial-gradient(circle at 35% 35%,#f9a8d4,#db2777);bottom:120px;right:-90px;animation:float2 2s ease-in-out infinite alternate}
+@keyframes float1{from{transform:translate(0,0) scale(1)}to{transform:translate(70px,90px) scale(1.12)}}
+@keyframes float2{from{transform:translate(0,0)}to{transform:translate(-80px,-110px)}}
+.card{position:absolute;left:60px;right:60px;top:400px;padding:64px 48px;border-radius:36px;background:rgba(255,255,255,.16);border:2px solid rgba(255,255,255,.45);backdrop-filter:blur(18px);box-shadow:0 30px 80px rgba(0,0,0,.35);text-align:center;animation:rise 2s cubic-bezier(.2,.9,.25,1) both}
+@keyframes rise{from{opacity:0;transform:translateY(90px) scale(.94)}to{opacity:1;transform:translateY(0) scale(1)}}
+h1{font-size:76px;line-height:1.05;letter-spacing:-1px}
+h1 span{background:linear-gradient(90deg,#fde68a,#f9a8d4,#7dd3fc);-webkit-background-clip:text;color:transparent}
+p{margin-top:26px;font-size:30px;opacity:.92}
+.bar{height:10px;border-radius:99px;background:rgba(255,255,255,.25);margin-top:44px;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#f59e0b,#ec4899,#38bdf8);animation:fill 2s linear both}
+@keyframes fill{to{width:100%}}
+</style></head><body><div class="orb o1"></div><div class="orb o2"></div>
+<div class="card"><h1>Motion<br><span>Design</span></h1><p>Playwright headless · 720×1280</p><div class="bar"><i></i></div></div>
+</body></html>

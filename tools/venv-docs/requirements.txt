@@ -1,0 +1,22 @@
+# venv-docs — docs/PDF
+# Versions épinglées relevées le 13 déc. 2026 depuis les .dist-info du venv local (Python 3.12.3).
+# WeasyPrint = moteur PDF de pandoc (pas de LaTeX).
+# Le venv lui-même n'est PAS dans le dépôt : recréer avec python3 -m venv puis pip install -r ce fichier.
+brotli==1.2.1
+cffi==2.1.1
+cssselect2==0.10.1
+fonttools==4.69.1
+lxml==6.2.1
+packaging==26.4
+pikepdf==10.18.4
+pillow==13.0.0
+pip==26.3.1
+pycparser==3.12
+pydyf==0.13.0
+pypdf==7.3.1
+pyphen==0.19.0
+tinycss2==1.5.1
+tinyhtml5==2.1.0
+weasyprint==70.0
+webencodings==0.6.1
+zopfli==0.4.3

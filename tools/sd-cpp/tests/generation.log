@@ -1,0 +1,69 @@
+load_backend: loaded CPU backend from ~/workspace/tools/sd-cpp/bin/libggml-cpu-zen4.so
+[I] Detected model family: SD 1.x (DreamShaper8_LCM-q4_0.gguf) --- generation.cpp:139
+[I] using mmap for '~/workspace/tools/sd-cpp/models/DreamShaper8_LCM-q4_0.gguf' --- model_loader.cpp:980
+[I] flash attention auto: CPU -> on (CPU) --- flash_attn.cpp:77
+[I] conv2d direct auto: CPU -> off (no implicit GEMM path) --- conv_direct.cpp:90
+[I] conv3d direct auto: CPU -> off (no implicit GEMM path) --- conv_direct.cpp:90
+[I] Diffusion model weights: 1272.85 MiB --- model_runtime.cpp:506
+[I] using mmap for '~/workspace/tools/sd-cpp/models/DreamShaper8_LCM-q4_0.gguf' --- model_loader.cpp:980
+[I] Conditioner model weights: 118.63 MiB --- model_runtime.cpp:506
+[I] using mmap for '~/workspace/tools/sd-cpp/models/DreamShaper8_LCM-q4_0.gguf' --- model_loader.cpp:980
+[I] using VAE for encoding / decoding --- component_builders.cpp:187
+[I] VAE weights: 159.68 MiB --- model_runtime.cpp:506
+[I] memory-mapped 73 tensors in 1 files (117.94 MB), taking 0.00s --- model_loader.cpp:1125
+[I] loading 196/1132 tensors from ~/workspace/tools/sd-cpp/models/DreamShaper8_LCM-q4_0.gguf --- model_loader.cpp:1226
+
+  |#                                                 |   3/196 -   0.00MB/s[K
+  |##################################################| 196/196 -   1.72MB/s[K
+[I] loading tensors completed, taking 0.20s (read: 0.18s, memcpy: 0.00s, convert: 0.00s, copy_to_backend: 0.00s) --- model_loader.cpp:1490
+[I] encode_prompt completed in 716.26 ms --- executor.cpp:22
+[I] encode_prompt completed in 618.97 ms --- executor.cpp:22
+[I] running in eps-prediction mode --- denoising_parameterization.cpp:55
+[I] get_sigmas with LCM scheduler --- denoiser.hpp:1175
+[I] sampling started: method=lcm, steps=6 --- sampling.cpp:59
+[I] memory-mapped 282 tensors in 1 files (1271.15 MB), taking 0.00s --- model_loader.cpp:1125
+[I] loading 686/1132 tensors from ~/workspace/tools/sd-cpp/models/DreamShaper8_LCM-q4_0.gguf --- model_loader.cpp:1226
+
+  |#                                                 |   3/686 -   0.00MB/s[K
+  |###########                                       | 149/686 -   0.56MB/s[K
+  |###################                               | 259/686 -   0.71MB/s[K
+  |#######################                           | 315/686 -   0.64MB/s[K
+  |#########################                         | 333/686 -   0.52MB/s[K
+  |############################                      | 371/686 -   0.43MB/s[K
+  |##############################                    | 409/686 -   0.39MB/s[K
+  |################################                  | 432/686 -   0.36MB/s[K
+  |#################################                 | 451/686 -   0.33MB/s[K
+  |#####################################             | 502/686 -   0.36MB/s[K
+  |##################################################| 686/686 -   0.42MB/s[K
+[I] loading tensors completed, taking 2.01s (read: 1.94s, memcpy: 0.00s, convert: 0.00s, copy_to_backend: 0.00s) --- model_loader.cpp:1490
+
+  |========>                                         | 1/6 -  54.28s/it - ETA 04:31[K[W] host memory precheck estimated 0 bytes available for 94375856 host bytes and 0 pending device commit bytes (latest available physical RAM 1061494784 bytes, process commit -1 bytes). Trying allocation --- residency_capacity.cpp:250
+
+  |================>                                 | 2/6 -  51.96s/it - ETA 03:32[K
+  |=========================>                        | 3/6 -  51.54s/it - ETA 02:37[K
+  |=================================>                | 4/6 -  53.86s/it - ETA 01:45[K
+  |=========================================>        | 5/6 -  51.73s/it - ETA 00:52[K
+  |==================================================| 6/6 -  50.83s/it[K
+[I] sample completed in 314.35 s --- executor.cpp:22
+[I] memory-mapped 40 tensors in 1 files (94.32 MB), taking 0.00s --- model_loader.cpp:1125
+[I] loading 140/1132 tensors from ~/workspace/tools/sd-cpp/models/DreamShaper8_LCM-q4_0.gguf --- model_loader.cpp:1226
+
+  |#                                                 |   2/140 -   0.00MB/s[K
+  |##################################################| 140/140 -   0.36MB/s[K
+[I] loading tensors completed, taking 0.20s (read: 0.16s, memcpy: 0.00s, convert: 0.00s, copy_to_backend: 0.00s) --- model_loader.cpp:1490
+[W] host memory precheck estimated 433164288 bytes available for 436224064 host bytes and 0 pending device commit bytes (latest available physical RAM 1506906112 bytes, process commit -1 bytes). Trying allocation --- residency_capacity.cpp:250
+
+  |=====>                                            | 1/9 -  19.47s/it - ETA 02:35[K[W] host memory precheck estimated 0 bytes available for 21833648 host bytes and 0 pending device commit bytes (latest available physical RAM 1069502464 bytes, process commit -1 bytes). Trying allocation --- residency_capacity.cpp:250
+
+  |===========>                                      | 2/9 -  19.50s/it - ETA 02:16[K
+  |================>                                 | 3/9 -  18.61s/it - ETA 01:55[K
+  |======================>                           | 4/9 -  19.18s/it - ETA 01:35[K
+  |===========================>                      | 5/9 -  19.72s/it - ETA 01:17[K
+  |=================================>                | 6/9 -  20.30s/it - ETA 00:58[K
+  |======================================>           | 7/9 -  19.29s/it - ETA 00:38[K
+  |============================================>     | 8/9 -  20.14s/it - ETA 00:19[K
+  |==================================================| 9/9 -  22.51s/it[K
+[I] vae_decode completed in 178.80 s --- executor.cpp:22
+[I] DGL execution completed in 494.92 s --- executor.cpp:22
+[I] save result image 0 to 'tests/test-dreamshaper8-lcm-q4-512.png' (success) --- main.cpp:481
+[I] 1/1 images saved --- main.cpp:557

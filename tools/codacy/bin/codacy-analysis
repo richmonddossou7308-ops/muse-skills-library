@@ -1,0 +1,9 @@
+#!/bin/sh
+# Codacy Analysis CLI local (npm @codacy/analysis-cli) — HOME confiné pour que
+# les analyseurs téléchargés (~/.codacy) restent sous tools/codacy/home.
+# TAR_OPTIONS : tar ne doit pas tenter de restaurer l'uid/gid des archives
+# d'outils (Ruff, Trivy) — « Cannot change ownership » sur cette VM.
+BASE="$HOME/workspace/tools/codacy"
+export HOME="$BASE/home"
+export TAR_OPTIONS="--no-same-owner"
+exec "$BASE/node_modules/.bin/codacy-analysis" "$@"

@@ -1,0 +1,16 @@
+# Ne jamais committer l'installation locale lourde (voir README.md)
+venv*/
+node_modules/
+models/*.onnx
+*.gguf
+*.safetensors
+*.zip
+*.AppImage
+*.deb
+__pycache__/
+.cache/
+.env
+*.mp4
+*.wav
+*.png
+*.jpg

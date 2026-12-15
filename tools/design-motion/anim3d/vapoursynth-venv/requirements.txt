@@ -1,0 +1,6 @@
+# VapourSynth venv
+# Versions épinglées relevées le 13 déc. 2026 depuis les .dist-info du venv local (Python 3.12.3).
+# R82.
+# Le venv lui-même n'est PAS dans le dépôt : recréer avec python3 -m venv puis pip install -r ce fichier.
+pip==24.0
+vapoursynth==82

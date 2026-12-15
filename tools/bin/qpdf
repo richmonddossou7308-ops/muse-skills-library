@@ -1,0 +1,2 @@
+#!/bin/sh
+exec "$(dirname "$0")/../opt/qpdf-12.4.3/bin/qpdf" "$@"

@@ -1,0 +1,5 @@
+{
+  "dependencies": {
+    "@codacy/verity-cli": "^0.39.0"
+  }
+}

@@ -1,0 +1,6 @@
+#!/bin/sh
+ROOT="$(cd "$(dirname "$0")/.." && pwd)/opt/apt-root-docs"
+export LD_LIBRARY_PATH="$ROOT/usr/lib/x86_64-linux-gnu:$ROOT/lib/x86_64-linux-gnu${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}"
+export GS_LIB="$ROOT/usr/share/ghostscript/10.02.1/lib:$ROOT/usr/share/ghostscript/10.02.1/Resource/Init:$ROOT/usr/share/ghostscript/fonts"
+export GS_FONTPATH="$ROOT/usr/share/fonts/truetype:$ROOT/usr/share/fonts/opentype:$ROOT/usr/share/fonts/type1"
+exec "$ROOT/usr/bin/gs" "$@"
