@@ -1,0 +1,7 @@
+name: translating-documentation
+title: Translating Documentation
+description: Localize technical documentation while preserving code, commands, identifiers,
+  diagrams, references and terminology. Use when translating guides, READMEs, API
+  references or developer docs. Not for marketing transcreation or UI string catalogs.
+category: Recherche et écriture
+include_in_prompt: true

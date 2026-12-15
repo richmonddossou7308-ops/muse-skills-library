@@ -1,0 +1,10 @@
+name: travel-health-analyzer
+title: Travel Health Analysis Skill
+description: Analyzes travel health data, assesses destination health risks, provides vaccination recommendations,
+  and generates multilingual emergency medical information cards. Supports professional-grade travel health
+  risk assessment with WHO/CDC data integration. Use when the user is planning a trip and wants health
+  risk evaluation or travel medical preparation guidance. Not a substitute for a travel-medicine consultation
+  or official vaccination requirements. Information only, never diagnosis or prescription; refer medical
+  concerns to a qualified professional.
+category: Science et santé
+include_in_prompt: true

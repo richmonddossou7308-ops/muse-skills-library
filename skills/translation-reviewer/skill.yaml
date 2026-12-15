@@ -1,0 +1,7 @@
+name: translation-reviewer
+title: Translation Reviewer
+description: Reviews a translated text against its source original, producing a structured
+  quality report that flags accuracy errors, fluency issues, and cultural mismatches
+  — each with a specific correction and rationale.
+category: Recherche et écriture
+include_in_prompt: true

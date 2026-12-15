@@ -1,0 +1,8 @@
+name: travel-logistics-brief
+title: Travel Logistics Brief
+description: Produces a structured logistics checklist for a reporting trip — covering
+  the research categories a journalist needs to investigate before travel, including
+  transport, accommodation, credentials, safety considerations, communications, and
+  local contacts — so nothing critical is overlooked in trip pl
+category: Recherche et écriture
+include_in_prompt: true

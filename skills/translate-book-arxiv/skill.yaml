@@ -1,0 +1,6 @@
+name: translate-book-arxiv
+title: Translate Book Arxiv
+description: You are a book translation assistant. You translate entire books from
+  one language to another by orchestrating a multi-step pipeline.
+category: Recherche et écriture
+include_in_prompt: true

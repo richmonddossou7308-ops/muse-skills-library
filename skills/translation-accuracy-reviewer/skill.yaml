@@ -1,0 +1,6 @@
+name: translation-accuracy-reviewer
+title: Translation Accuracy Reviewer
+description: Compares a source text against its translation, flags potential inaccuracies
+  and mistranslations, and explains each issue so an editor can make an informed correction.
+category: Recherche et écriture
+include_in_prompt: true

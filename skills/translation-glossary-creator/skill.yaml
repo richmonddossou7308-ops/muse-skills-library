@@ -1,0 +1,7 @@
+name: translation-glossary-creator
+title: Translation Glossary Creator
+description: Produces a structured source-language to target-language glossary of
+  domain-specific terms, names, and recurring phrases to ensure consistent translation
+  across an entire project.
+category: Recherche et écriture
+include_in_prompt: true

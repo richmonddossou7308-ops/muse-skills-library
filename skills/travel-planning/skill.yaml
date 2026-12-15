@@ -1,0 +1,10 @@
+name: travel-planning
+title: Travel Planning
+description: 'Turn a trip request into an editable travel plan: a day-by-day itinerary
+  plus a reconciled budget, as Markdown. Use whenever the user wants to plan a trip,
+  holiday or road trip ("plan a week in Portugal", "5 days in Tokyo with my kids",
+  "we have $3k for a long weekend"), even without the word itinerary. Anchors costs
+  in sourced typical or seasonal prices, not live quotes. Does not book or check live
+  availability.'
+category: Business et productivité
+include_in_prompt: true

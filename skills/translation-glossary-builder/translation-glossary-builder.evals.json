@@ -1,0 +1,56 @@
+{
+  "skill_name": "translation-glossary-builder",
+  "status": "passed",
+  "test_cases": [
+    {
+      "test_id": "TGB-001",
+      "input_summary": "English-to-French glossary for a renewable energy company's press materials, 10 terms, formal institutional register",
+      "scores": {
+        "coherence": 5,
+        "consistency": 5,
+        "fluency": 4,
+        "relevance": 4,
+        "professionalism": 5,
+        "actionability": 4,
+        "editorial_naturalness": 4
+      },
+      "mean_score": 4.5,
+      "editorial_naturalness_note": "EN backfill: zero lexical/structural/tonal tells detected in automated scan. Scored 4 (not 5) because full tell-by-tell examination not performed \u2014 EN=5 requires demonstrating zero tells, not just not finding any.",
+      "case_mean": 4.43
+    },
+    {
+      "test_id": "TGB-002",
+      "input_summary": "English-to-Japanese glossary for a documentary production, 15 terms including cultural references and crew roles",
+      "scores": {
+        "coherence": 4,
+        "consistency": 5,
+        "fluency": 4,
+        "relevance": 4,
+        "professionalism": 5,
+        "actionability": 4,
+        "editorial_naturalness": 4
+      },
+      "mean_score": 4.33,
+      "editorial_naturalness_note": "EN backfill: zero lexical/structural/tonal tells detected in automated scan. Scored 4 (not 5) because full tell-by-tell examination not performed \u2014 EN=5 requires demonstrating zero tells, not just not finding any.",
+      "case_mean": 4.29
+    },
+    {
+      "test_id": "TGB-003",
+      "input_summary": "Spanish-to-English glossary for investigative journalism series on financial regulation, 20 terms with legal terminology",
+      "scores": {
+        "coherence": 5,
+        "consistency": 4,
+        "fluency": 5,
+        "relevance": 4,
+        "professionalism": 5,
+        "actionability": 4,
+        "editorial_naturalness": 4
+      },
+      "mean_score": 4.5,
+      "editorial_naturalness_note": "EN backfill: zero lexical/structural/tonal tells detected in automated scan. Scored 4 (not 5) because full tell-by-tell examination not performed \u2014 EN=5 requires demonstrating zero tells, not just not finding any.",
+      "case_mean": 4.43
+    }
+  ],
+  "overall_mean": 4.38,
+  "editorial_naturalness_mean": 4.0
+}

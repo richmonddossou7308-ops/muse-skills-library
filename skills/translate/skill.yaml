@@ -1,0 +1,9 @@
+name: translate
+title: Translate
+description: Translate and localize text, software strings, documents, subtitles and
+  marketing copy between any language pair, handling ICU plurals, placeholders, RTL,
+  locale variants and glossaries. Use when translating anything or fixing a machine-sounding
+  translation. Not for original native copywriting in one language (french, english)
+  or caption generation from audio.
+category: Vidéo et cinéma
+include_in_prompt: true

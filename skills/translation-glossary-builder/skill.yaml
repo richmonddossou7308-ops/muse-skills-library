@@ -1,0 +1,7 @@
+name: translation-glossary-builder
+title: Translation Glossary Builder
+description: Creates a structured bilingual or multilingual glossary of key terms
+  for a project, organization, or subject area, ensuring consistent translation across
+  all deliverables.
+category: Recherche et écriture
+include_in_prompt: true
