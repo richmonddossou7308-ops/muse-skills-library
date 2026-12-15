@@ -1,0 +1,5 @@
+name: containerize-aspnetcore
+title: Containerize Aspnetcore
+description: 'name: containerize-aspnetcore'
+category: Développement logiciel
+include_in_prompt: true

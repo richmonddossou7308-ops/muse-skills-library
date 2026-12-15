@@ -1,0 +1,7 @@
+name: container-scanning
+title: Container Scanning
+description: Scan container images for vulnerabilities using Trivy, Grype, and cloud-native
+  tools. Identify security issues in base images, packages, and configurations. Use
+  when implementing container security, building secure image
+category: Design et image
+include_in_prompt: true

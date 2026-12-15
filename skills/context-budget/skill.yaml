@@ -1,0 +1,7 @@
+name: context-budget
+title: Context Budget
+description: Routes live context checks to the native Codex or Claude Code meter without
+  scanning files, and performs a bounded static component audit only when explicitly
+  requested. Use for context-budget requests about remaining ca
+category: Business et productivité
+include_in_prompt: true

@@ -1,0 +1,17 @@
+name: content-explainer-slide
+title: Content Explainer Slide
+description: Turn a technical input (an experiment and its results, a paper, a pipeline,
+  an algorithm, a system change, a benchmark) into ONE story-style explainer slide
+  — a 16:9 image of 3–6 numbered cards (discovery → problem → method → where the numbers
+  come from → result + lesson) that a junior engineer understands at first read, with
+  traceable numbers, a visible WHY per method step, and an honest result. Use this
+  whenever the user asks for "one slide", "a slide that explains", "a story image",
+  "an explainer image/figure", "a LinkedIn image for this result/paper/experiment",
+  "a visual summary of how X works and what it achieved", or says "make the steps
+  clear, as a story" — even if they don't say "slide". Also use it to review or fix
+  an existing explainer slide. Do NOT use for plain box-and-arrow architecture or
+  concept diagrams (use content-diagrams or diagram-design), Mermaid diagrams (content-mermaid),
+  multi-slide decks (pptx), a single data chart (dataviz), or animating a finished
+  figure (figure-animator).
+category: Business et productivité
+include_in_prompt: true

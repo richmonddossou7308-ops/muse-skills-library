@@ -1,0 +1,11 @@
+name: content-repurposer
+title: Content Repurposer
+description: Turns one long piece (article, webinar transcript, report, podcast transcript)
+  into a fixed set of channel posts, email teasers, ad hooks and a short video script
+  that use only claims from the source. Use when asked to repurpose, atomise or cut
+  down a blog post or transcript into LinkedIn posts, an X thread, newsletter blurbs
+  or ad hooks. Not for writing a nurture sequence (use email-sequence-writer), producing
+  ad variants for a test (use ad-copy-variant-generator) or rewriting a page to be
+  cited by AI assistants (use content-aeo-optimizer).
+category: Recherche et écriture
+include_in_prompt: true

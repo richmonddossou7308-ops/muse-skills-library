@@ -1,0 +1,7 @@
+name: continuous-delivery
+title: Continuous Delivery
+description: Builds the deployment pipeline that takes an artifact from a merged commit
+  to production automatically and safely — promotion gates between environments, deploy-on-merge,
+  and keeping main always releasable. Use this when
+category: Marketing et vente
+include_in_prompt: true

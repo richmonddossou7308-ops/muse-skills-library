@@ -1,0 +1,7 @@
+name: contributor-credits-writer
+title: Contributor Credits Writer
+description: Drafts the contributor credits block for a multi-author piece, giving
+  each person the correct role label, consistent formatting, and publication-appropriate
+  length.
+category: Recherche et écriture
+include_in_prompt: true

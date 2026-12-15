@@ -1,0 +1,5 @@
+name: content-ops
+title: Content Ops
+description: 'Use when you need expert panel scoring to improve content quality before publishing. Auto-assembled expert panels with iterative feedback loops.'
+category: Recherche et écriture
+include_in_prompt: true

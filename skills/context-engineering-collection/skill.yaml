@@ -1,0 +1,6 @@
+name: context-engineering-collection
+title: Context Engineering Collection
+description: A comprehensive collection of Agent Skills for context engineering, harness
+  engineering, multi-agent architectures, and production agent systems.
+category: Développement logiciel
+include_in_prompt: true

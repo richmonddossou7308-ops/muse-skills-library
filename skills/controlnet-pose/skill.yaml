@@ -1,0 +1,5 @@
+name: controlnet-pose
+title: ControlNet Pose Generation
+description: Pose-conditioned image and video generation on RunComfy via the runcomfy CLI.
+category: Vidéo et cinéma
+include_in_prompt: true

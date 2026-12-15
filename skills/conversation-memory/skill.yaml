@@ -1,0 +1,7 @@
+name: conversation-memory
+title: Conversation Memory
+description: 'Persistent memory systems for LLM conversations including short-term,
+  long-term, and entity-based memory Use when: conversation memory, remember, memory
+  persistence, long-term memory, chat history.'
+category: IA et agents
+include_in_prompt: true

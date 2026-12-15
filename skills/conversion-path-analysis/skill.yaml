@@ -1,0 +1,11 @@
+name: conversion-path-analysis
+title: Conversion Path Analysis
+description: Maps the touchpoint sequences, path length and time to conversion from
+  GA4 conversion path data, and classifies each channel as opener, assister, closer
+  or solo. Use when asked how people find us before buying, which channels start or
+  finish journeys, how long the path to conversion is, or whether a campaign that
+  looks weak is feeding conversions elsewhere. Not for how credit totals change between
+  attribution models (use attribution-model-comparison) or lookback window settings
+  (use retargeting-window-analysis).
+category: Marketing et vente
+include_in_prompt: true

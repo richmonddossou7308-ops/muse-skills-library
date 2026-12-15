@@ -1,0 +1,5 @@
+name: content-writer
+title: "CLAUDE OFFICE SKILL - Enhanced Metadata v2.0"
+description: "Research topics and write content like blog posts, articles, and copy"
+category: Recherche et écriture
+include_in_prompt: true

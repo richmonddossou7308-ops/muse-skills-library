@@ -1,0 +1,5 @@
+name: content-eval
+title: Content Eval
+description: 'Generate and score content ideas using an expert panel. Pull from transcripts, meetings, competitors, and trends to produce a ranked content menu.'
+category: Recherche et écriture
+include_in_prompt: true

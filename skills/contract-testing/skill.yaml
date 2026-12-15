@@ -1,0 +1,5 @@
+name: contract-testing
+title: "Contract Testing - Pact et can-i-deploy"
+description: "Implement consumer-driven contract tests with Pact: provider verification, Pact Broker, can-i-deploy gates, bi-directional contract testing and OpenAPI conformance. Use when services deploy independently and brittle end-to-end suites should shrink. Not a replacement for integration tests of business logic."
+category: Développement logiciel
+include_in_prompt: true

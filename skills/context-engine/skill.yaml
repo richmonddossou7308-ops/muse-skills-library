@@ -1,0 +1,7 @@
+name: context-engine
+title: Context Engine
+description: Use when starting a C-suite advisor session, when company context is
+  missing or older than 90 days, or before company data goes to an external service.
+  Loads and enriches ~/.claude/company-context.md and applies anonymiz
+category: Développement logiciel
+include_in_prompt: true

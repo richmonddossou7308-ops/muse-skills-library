@@ -1,0 +1,7 @@
+name: conversion-signal-qa
+title: Conversion Signal Qa
+description: 'Pre-flight QA of the measurement plumbing behind paid ads — conversion-event
+  firing, UTM hygiene, cross-platform dedup rules, attribution-window alignment, and
+  offline/iOS-ATT modeled-gap flags — delivered as a tracking '
+category: Marketing et vente
+include_in_prompt: true

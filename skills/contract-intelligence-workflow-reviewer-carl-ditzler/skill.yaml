@@ -1,0 +1,7 @@
+name: contract-intelligence-workflow-reviewer-carl-ditzler
+title: Contract Intelligence Workflow Reviewer Carl Ditzler
+description: Contract intelligence and contract operations workflow skill for Claude
+  and Codex. Guides the full contract lifecycle review process from intake and playbook
+  normalization through clause review, deviation scoring, negoti
+category: Business et productivité
+include_in_prompt: true

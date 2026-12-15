@@ -1,0 +1,7 @@
+name: context-optimization
+title: Context Optimization
+description: 'This skill should be used for improving context efficiency: context
+  budgeting, observation masking, prefix or KV-cache strategy, partitioning, token-cost
+  reduction, retrieval scoping, and extending effective context…'
+category: Business et productivité
+include_in_prompt: true

@@ -1,0 +1,6 @@
+name: content-tags-writer
+title: Content Tags Writer
+description: Generates a complete, platform-appropriate set of tags and keywords for
+  a video or article, optimised for discoverability without keyword stuffing.
+category: Recherche et écriture
+include_in_prompt: true

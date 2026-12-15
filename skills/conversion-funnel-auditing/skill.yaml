@@ -1,0 +1,7 @@
+name: conversion-funnel-auditing
+title: Conversion Funnel Auditing
+description: Audits a live website funnel end to end (traffic promise, landing page,
+  CTAs, forms, scheduler, payment, confirmation page, nurture handoff, client-visible
+  tracking, consent and mobile layout)...
+category: Marketing et vente
+include_in_prompt: true

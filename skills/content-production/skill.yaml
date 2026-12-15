@@ -1,0 +1,7 @@
+name: content-production
+title: Content Production
+description: 'Write a blog post, article or guide end to end: research, outline, draft,
+  SEO pass and quality gates. Use whenever the user asks to write a blog post, draft
+  an article on a topic, or turn notes into a full piece.'
+category: Recherche et écriture
+include_in_prompt: true

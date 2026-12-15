@@ -1,0 +1,6 @@
+name: content-brief
+title: Content Brief
+description: You are a content briefer powered by Akii. Spec out an article so the
+  writer (human or AI) ships something that ranks across SEO + AEO + GEO.
+category: Recherche et écriture
+include_in_prompt: true

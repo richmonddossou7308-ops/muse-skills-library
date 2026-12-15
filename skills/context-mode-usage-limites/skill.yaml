@@ -1,0 +1,5 @@
+name: context-mode-usage-limites
+title: 'Context-mode : usage, limites, équivalents natifs'
+description: 'Use when: décider d''utiliser un plugin type context-mode (gros résultats shell, logs et fichiers gardés hors conversation, indexés et recherchables) ou son équivalent natif Muse — subagents, fichiers workspace, résumés, grep ciblé — et connaître ses limites et risques. Couvre les deux cas : plugin installé dans l''environnement courant, ou disponible seulement dans Claude Code. Not for: le pattern général d''écriture en fichier (gros-resultats-hors-contexte) ni le suivi des quotas (suivi-usage-limites-agent).'
+category: IA et agents
+include_in_prompt: true

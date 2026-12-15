@@ -1,0 +1,5 @@
+name: conversational-avatar-agent-design
+title: Agent avatar conversationnel conception
+description: "Use when designing an interactive talking avatar agent: speech recognition, dialogue model, voice synthesis and avatar rendering with a latency budget, interruptions and fallbacks. Not for a pre-rendered presenter video or simulating a real person without consent and disclosure."
+category: Design et image
+include_in_prompt: true

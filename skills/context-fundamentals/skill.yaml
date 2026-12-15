@@ -1,0 +1,7 @@
+name: context-fundamentals
+title: Context Fundamentals
+description: 'This skill should be used to explain or reason about the foundational
+  concepts of context engineering: what context is, the anatomy of a context window,
+  how attention mechanics work, the U-shaped attention curve, why…'
+category: Développement logiciel
+include_in_prompt: true

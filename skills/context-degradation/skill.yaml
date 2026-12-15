@@ -1,0 +1,7 @@
+name: context-degradation
+title: Context Degradation
+description: 'This skill should be used for diagnosing and mitigating context degradation:
+  lost-in-middle failures, context poisoning, context clash, context confusion, attention-pattern
+  issues, and agent performance degradation…'
+category: IA et agents
+include_in_prompt: true

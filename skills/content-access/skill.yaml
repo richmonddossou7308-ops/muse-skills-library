@@ -1,0 +1,8 @@
+name: content-access
+title: Content Access
+description: Locates accessible copies of paywalled, removed, or hard-to-find published
+  material using Unpaywall, CORE, Semantic Scholar, library databases, and equivalent
+  open-access routes — giving journalists and researchers a structured search path
+  that stays within ethical and legal boundaries.
+category: Recherche et écriture
+include_in_prompt: true

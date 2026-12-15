@@ -1,0 +1,6 @@
+name: context-engineering-advisor
+title: Context Engineering Advisor
+description: Diagnose context stuffing vs. context engineering. Use when an AI workflow
+  feels bloated, brittle, or hard to steer reliably.
+category: Développement logiciel
+include_in_prompt: true

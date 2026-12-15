@@ -1,0 +1,7 @@
+name: context-compression
+title: Context Compression
+description: This skill should be used when long-running agent sessions need context
+  compression, structured summarization, compaction, token-per-task optimization,
+  or durable handoff summaries that preserve decisions, files, risks,…
+category: IA et agents
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: content-quality-auditor
+title: Content Quality Auditor
+description: Audit one content artifact with the versioned CORE-EEAT contract. Produce
+  evidence-linked item states, a comparable score only when coverage is complete,
+  and a SHIP/FIX/BLOCK/UNDECIDED verdict. Scores are advisory qualit
+category: Recherche et écriture
+include_in_prompt: true

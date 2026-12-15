@@ -1,0 +1,10 @@
+name: content-setup
+title: content-setup
+description: First-time setup and health check for the seo-builder-skill and video-shorts
+  skills. Installs the third-party software, connects the accounts (Postiz, OpenAI,
+  EvoLink/Seedance, HeyGen, ElevenLabs, DataForSEO, WordPress, Google Search Console),
+  picks the user's HeyGen avatar, and fills in the brand profile. Use for "set up
+  the content skills", "content-setup", "doctor", or when another content skill says
+  setup is incomplete.
+category: Recherche et écriture
+include_in_prompt: true

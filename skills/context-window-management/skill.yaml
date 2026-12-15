@@ -1,0 +1,7 @@
+name: context-window-management
+title: Context Window Management
+description: 'Strategies for managing LLM context windows including summarization,
+  trimming, routing, and avoiding context rot Use when: context window, token limit,
+  context management, context engineering, long context.'
+category: Business et productivité
+include_in_prompt: true

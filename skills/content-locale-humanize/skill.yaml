@@ -1,0 +1,5 @@
+name: "content-locale-humanize"
+title: "Content Locale Humanize"
+description: "Make translated text read as native: pattern-based diagnostic for translationese and AI-slop in any language. Use when polishing localized content."
+category: Recherche et écriture
+include_in_prompt: true

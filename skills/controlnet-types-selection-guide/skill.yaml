@@ -1,0 +1,5 @@
+name: controlnet-types-selection-guide
+title: "ControlNet — choisir le type de contrôle"
+description: "Use when selecting a ControlNet conditioning type (canny, depth, openpose, lineart, scribble, segmentation) and its strength/start-end for a generation. Not for IP-Adapter appearance reference or pose-only workflows already covered elsewhere."
+category: Business et productivité
+include_in_prompt: true

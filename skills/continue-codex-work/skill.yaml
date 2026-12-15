@@ -1,0 +1,7 @@
+name: continue-codex-work
+title: Continue Codex Work
+description: Continues interrupted Codex work only after read-codex-history verifies
+  rollout identity and fork/compaction lineage — restores the original outcome, unfulfilled
+  requests, and the next action. Use when given a Codex Sess
+category: Business et productivité
+include_in_prompt: true

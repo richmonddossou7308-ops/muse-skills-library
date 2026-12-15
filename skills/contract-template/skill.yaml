@@ -1,0 +1,5 @@
+name: contract-template
+title: "CLAUDE OFFICE SKILL - Enhanced Metadata v2.0"
+description: "This skill enables creation of smart contract templates using **Accord Project** - an open-source framework for legally enforceable, machine-readable contracts. Create templates with embedded logic that can automate contract execution."
+category: Développement logiciel
+include_in_prompt: true

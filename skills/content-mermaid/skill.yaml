@@ -1,0 +1,17 @@
+name: content-mermaid
+title: Content Mermaid
+description: Create and style Mermaid diagrams (flowcharts, sequence diagrams, state
+  diagrams, ER diagrams, class diagrams, Gantt charts, mindmaps, timelines) for technical
+  processes, workflows, architectures, and system flows. Use whenever the user asks
+  for a "mermaid diagram," "flowchart," "sequence diagram," "state machine," or wants
+  to visualize a software/technical process (agile workflow, CI/CD pipeline, git workflow,
+  data model, architecture, API flow) as a diagram meant to render natively in a Mermaid-aware
+  surface — chat canvas, GitHub/GitLab README, Notion, Obsidian, docs sites. Also
+  trigger to fix, restyle, recolor, or improve readability of an existing Mermaid
+  diagram. Mermaid computes node sizing, arrow routing, and text wrapping itself,
+  so this skips content-diagrams' hand-coded-SVG verification (render-crop-check,
+  cairosvg, manual geometry). If the deliverable must be a standalone image file for
+  a platform that can't render Mermaid (LinkedIn/X post, raster cover), use content-diagrams
+  instead.
+category: Recherche et écriture
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: context-doctor
+title: Context Doctor
+description: Audit every persistent instruction, memory, and configuration source
+  that shapes the agent in this project, and propose the smallest accurate set. Nothing
+  changes until you approve it.
+category: IA et agents
+include_in_prompt: true

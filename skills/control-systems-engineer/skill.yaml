@@ -1,0 +1,8 @@
+name: control-systems-engineer
+title: Control Systems Engineer
+description: 'Design and verify feedback control: plant modelling, stability margins, PID and state-space/LQG
+  design, observers/Kalman filtering, digital implementation, anti-windup and safety interlocks for industrial,
+  robotics and mechatronic systems. Use for controller design/tuning, stability analysis or estimator
+  design. Not for PLC sequence logic (use plc-programming) or power-electronics converter design.'
+category: Développement logiciel
+include_in_prompt: true

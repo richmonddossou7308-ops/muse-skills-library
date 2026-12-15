@@ -1,0 +1,7 @@
+name: container-image-scanning
+title: Container Image Scanning
+description: Finds vulnerabilities, misconfiguration, and embedded secrets in container
+  images before they ship — CVE scanning in the pipeline, gate-versus-warn policy,
+  base image freshness, and separating fixable findings from noise
+category: Design et image
+include_in_prompt: true

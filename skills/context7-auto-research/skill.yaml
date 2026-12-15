@@ -1,0 +1,6 @@
+name: context7-auto-research
+title: Context7 Auto Research
+description: Automatically fetch latest library/framework documentation for Claude
+  Code via Context7 API
+category: Recherche et écriture
+include_in_prompt: true
