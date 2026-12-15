@@ -1,0 +1,5 @@
+name: "archify-pr"
+title: "Archify Pr"
+description: "Explain git branch changes, diffs, and GitHub pull requests or GitLab merge requests with visual architecture, workflow, sequence, ERD, or lifecycle walkthroughs."
+category: Développement logiciel
+include_in_prompt: true

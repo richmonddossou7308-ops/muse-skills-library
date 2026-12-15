@@ -1,0 +1,6 @@
+name: api-sdk-generator
+title: Api Sdk Generator
+description: Generate production-quality client libraries and SDK code for any API
+  in any language.
+category: Développement logiciel
+include_in_prompt: true

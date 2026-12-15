@@ -1,0 +1,6 @@
+name: ar-resume
+title: Ar Resume
+description: Use for /ar-resume, or to continue a paused autoresearch experiment from
+  its branch and results history.
+category: Business et productivité
+include_in_prompt: true

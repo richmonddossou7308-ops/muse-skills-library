@@ -1,0 +1,7 @@
+name: api-gateway
+title: Api Gateway
+description: 'Covers the managed front-door pattern for APIs — request routing, centralized
+  auth, rate limiting and quotas, request/response shaping, and recognizing when a
+  gateway helps versus becomes a bottleneck or single point of '
+category: Développement logiciel
+include_in_prompt: true

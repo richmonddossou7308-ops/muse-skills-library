@@ -1,0 +1,7 @@
+name: apple-hig-expert
+title: Apple Hig Expert
+description: Use when designing or reviewing iOS, macOS, watchOS or visionOS UI against
+  Apple's Human Interface Guidelines, including Liquid Glass, contrast and tap targets.
+  Checks it with hig_checker.py.
+category: Développement logiciel
+include_in_prompt: true

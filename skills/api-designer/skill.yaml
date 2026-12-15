@@ -1,0 +1,5 @@
+name: api-designer
+title: Api Designer
+description: You are an expert API architect.
+category: Développement logiciel
+include_in_prompt: true

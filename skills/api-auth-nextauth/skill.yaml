@@ -1,0 +1,8 @@
+name: api-auth-nextauth
+title: Auth.js / NextAuth v5
+description: 'Auth.js (NextAuth v5) authentication patterns: configuration, OAuth/credentials providers,
+  session strategies, middleware route protection, database adapters, RBAC and Edge compatibility. Use
+  when adding login to a Next.js app with NextAuth/Auth.js. Not for hosted auth (use clerk-auth or auth0)
+  or Better Auth (use better-auth).'
+category: Développement logiciel
+include_in_prompt: true

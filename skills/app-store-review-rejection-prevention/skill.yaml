@@ -1,0 +1,5 @@
+name: app-store-review-rejection-prevention
+title: App Store Review Rejection Prevention
+description: 'Use when preparing an iOS app for App Review: guideline 4.2 minimum functionality for web-wrapper apps, 3.1.1 in-app purchase vs physical goods, privacy nutrition labels, demo account and review notes, honest Apple costs. Not for Google Play policy or ASO copy.'
+category: Développement logiciel
+include_in_prompt: true

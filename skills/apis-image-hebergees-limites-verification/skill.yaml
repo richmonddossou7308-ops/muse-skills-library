@@ -1,0 +1,5 @@
+name: apis-image-hebergees-limites-verification
+title: "APIs image hébergées : limites à vérifier avant production"
+description: "Use when evaluating a hosted image API or generator service before relying on it: quotas, watermark, output licence, resolution, queue and data use. Not for a specific provider already connected and documented."
+category: Design et image
+include_in_prompt: true

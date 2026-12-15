@@ -1,0 +1,6 @@
+name: ar-run
+title: Ar Run
+description: 'Use for /ar-run, or to run one manual autoresearch iteration: edit,
+  evaluate, keep or discard.'
+category: IA et agents
+include_in_prompt: true

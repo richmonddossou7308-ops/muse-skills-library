@@ -1,0 +1,7 @@
+name: api-inference-from-files
+title: Api Inference From Files
+description: 'Generate a concise list of REST API endpoints inferred from file names
+  or project structures. Output is intentionally minimal: one line per endpoint —
+  the method + path + a single-sentence description. No schemas, no req'
+category: Développement logiciel
+include_in_prompt: true

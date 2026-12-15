@@ -1,0 +1,5 @@
+name: applicant-screening
+title: "CLAUDE OFFICE SKILL - Enhanced Metadata v2.0"
+description: "Screen job applications against requirements and score candidates"
+category: Développement logiciel
+include_in_prompt: true

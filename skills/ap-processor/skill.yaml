@@ -1,0 +1,5 @@
+name: ap-processor
+title: Ap Processor
+description: "Works the bill pile end to end: reads bills and vendor statements out of the AP inbox or from uploaded PDFs and phone photos, pulls out vendor, amount, due date, and line detail, codes each one to the right account and j"
+category: Design et image
+include_in_prompt: true

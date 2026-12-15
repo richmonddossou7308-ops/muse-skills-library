@@ -1,0 +1,5 @@
+name: app-launch
+title: App Launch
+description: 'When the user wants to plan a launch strategy for a new app or major update. Also use when the user mentions "app launch", "launch plan", "launch checklist", "pre-launch", "launch day", or "how to launch my app". For ongoing ASO after launch, see aso-audit. For paid acquisition during launch, see ua-campaign.'
+category: Marketing et vente
+include_in_prompt: true

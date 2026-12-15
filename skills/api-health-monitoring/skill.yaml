@@ -1,0 +1,6 @@
+name: api-health-monitoring
+title: Api Health Monitoring
+description: 'Design complete observability stacks for any API: health checks, metrics,
+  alerting, and dashboards.'
+category: Développement logiciel
+include_in_prompt: true

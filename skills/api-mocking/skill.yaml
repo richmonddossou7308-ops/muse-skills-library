@@ -1,0 +1,6 @@
+name: api-mocking
+title: Api Mocking
+description: Generate mock servers, stubs, fixtures, and sandbox environments for
+  any API.
+category: Développement logiciel
+include_in_prompt: true

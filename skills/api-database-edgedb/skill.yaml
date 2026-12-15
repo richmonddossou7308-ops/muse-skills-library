@@ -1,0 +1,5 @@
+name: api-database-edgedb
+title: Gel (formerly EdgeDB) Patterns
+description: Graph-relational database with EdgeQL query language, code-first schema, link-based relations, computed properties, and fully typed TypeScript query builder
+category: Développement logiciel
+include_in_prompt: true

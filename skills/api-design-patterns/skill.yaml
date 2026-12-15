@@ -1,0 +1,7 @@
+name: api-design-patterns
+title: API Design Patterns
+description: REST API design with resource naming, pagination, versioning, and OpenAPI
+  spec generation. Use when working on this backend/API/database/language area; do
+  not use for unrelated frontend, DevOps, or testing-only tasks.
+category: Design et image
+include_in_prompt: true

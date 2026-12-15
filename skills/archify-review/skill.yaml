@@ -1,0 +1,5 @@
+name: "archify-review"
+title: "Archify Review"
+description: "Review Archify issues, PRs, or code through value, cost, and impact to support evidence-based maintenance decisions."
+category: Développement logiciel
+include_in_prompt: true

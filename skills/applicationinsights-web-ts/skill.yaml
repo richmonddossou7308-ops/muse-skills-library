@@ -1,0 +1,7 @@
+name: applicationinsights-web-ts
+title: Applicationinsights Web Ts
+description: 'Instrument browser/web apps with the Application Insights JavaScript
+  SDK (@microsoft/applicationinsights-web). Use for Real User Monitoring (RUM) — page
+  views, clicks, AJAX/fetch dependencies, exceptions, custom events, '
+category: Développement logiciel
+include_in_prompt: true

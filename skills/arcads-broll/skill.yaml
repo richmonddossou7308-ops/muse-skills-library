@@ -1,0 +1,9 @@
+name: arcads-broll
+title: Arcads Broll
+description: 'GENERATE B-roll and motion-graphic elements for an edit with AI video/image models via the
+  Arcads external API (Seedance, Sora 2, Veo 3.1, Kling, Grok Video, Nano Banana) — product b-roll clips,
+  scene beats, UGC-style inserts, shot-card stills, and screen-blend motion-graphic overlays. Use when
+  an edit needs footage that cannot be captured: "generate b-roll of the product", "make an AI clip for
+  th'
+category: Vidéo et cinéma
+include_in_prompt: true

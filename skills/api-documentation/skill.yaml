@@ -1,0 +1,6 @@
+name: api-documentation
+title: Api Documentation
+description: Generate clear, complete, professional API documentation from any form
+  of API input.
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,6 @@
+name: api-patterns
+title: Api Patterns
+description: API design principles and decision-making. REST vs GraphQL vs tRPC selection,
+  response formats, versioning, pagination.
+category: Développement logiciel
+include_in_prompt: true

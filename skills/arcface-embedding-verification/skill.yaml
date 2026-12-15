@@ -1,0 +1,5 @@
+name: arcface-embedding-verification
+title: ArcFace — embedding et vérification d'identité (consentie)
+description: "Use when: vérifier qu'un visage restauré/généré reste la même personne consentante via embedding ArcFace et similarité cosinus calibrée. Not for: identifier des tiers, contourner une vérification d'identité, surveillance, usurpation."
+category: Divers
+include_in_prompt: true

@@ -1,0 +1,6 @@
+name: api-security-best-practices
+title: Api Security Best Practices
+description: Implement secure API design patterns including authentication, authorization,
+  input validation, rate limiting, and protection against common API vulnerabilities
+category: Développement logiciel
+include_in_prompt: true

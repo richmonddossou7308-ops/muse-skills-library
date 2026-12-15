@@ -1,0 +1,6 @@
+name: ar-status
+title: Ar Status
+description: Show autoresearch results and progress. Use when asked how an experiment
+  runs, or /ar-status.
+category: Recherche et écriture
+include_in_prompt: true

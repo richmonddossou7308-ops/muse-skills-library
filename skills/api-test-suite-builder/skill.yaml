@@ -1,0 +1,7 @@
+name: api-test-suite-builder
+title: Api Test Suite Builder
+description: 'Use when asked to write API, integration or contract tests for REST
+  endpoints. Builds the suite from the routes: happy paths, auth, validation errors
+  and edge cases per endpoint.'
+category: Développement logiciel
+include_in_prompt: true

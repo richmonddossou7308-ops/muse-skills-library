@@ -1,0 +1,6 @@
+name: api-versioning-helper
+title: Api Versioning Helper
+description: Design sustainable versioning strategies and manage API evolution without
+  breaking clients.
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: apple-shortcuts
+title: "Apple Shortcuts Integration"
+description: "Create and trigger Apple Shortcuts for iOS/macOS automation and cross-platform workflows"
+category: Développement logiciel
+include_in_prompt: true

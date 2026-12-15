@@ -1,0 +1,8 @@
+name: app-paywall-pilot
+title: App Paywall Pilot
+description: Design, audit, debug, and implement App Store-compliant mobile paywalls, subscription flows,
+  pricing screens, trials, offers, feature gates, and subscription lifecycle UX. Use when the user asks
+  to audit my paywall, fix App Store 3.1.2 rejection, improve trial-to-paid, choose plans/prices/trials,
+  review RevenueCat/Adapty/Apphud/Superwall setup, calculate LTV/ROAS, or build paywall implementation.
+category: Marketing et vente
+include_in_prompt: true

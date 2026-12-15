@@ -1,0 +1,6 @@
+name: api-integration-helper
+title: Api Integration Helper
+description: Design integration patterns, webhook flows, event pipelines, and API
+  composition strategies.
+category: Développement logiciel
+include_in_prompt: true

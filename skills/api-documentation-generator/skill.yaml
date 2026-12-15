@@ -1,0 +1,6 @@
+name: api-documentation-generator
+title: Api Documentation Generator
+description: Generate comprehensive, developer-friendly API documentation from code,
+  including endpoints, parameters, examples, and best practices
+category: Développement logiciel
+include_in_prompt: true

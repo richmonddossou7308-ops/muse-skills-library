@@ -1,0 +1,8 @@
+name: app-ui-mockups
+title: 'App UI mockups: chats, terminals, code and notifications for launch videos'
+description: 'Ten animated UI mockups for product, launch and dev-tool videos, rebuilt
+  as HTML instead of screen recordings: phone message thread, team chat channel, coding-agent
+  terminal session, terminal command run, desktop terminal window, desktop notification
+  banner, code editor walkthrough, 3D code slab, ex'
+category: Design et image
+include_in_prompt: true

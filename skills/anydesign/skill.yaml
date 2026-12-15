@@ -1,0 +1,5 @@
+name: anydesign
+title: AnyDesign
+description: "Extraire le design d'une capture, d'un site ou d'un fichier Figma en design.md (tokens, composants, mise en page, règles de marque) ou copier un élément en element.md."
+category: Design et image
+include_in_prompt: true

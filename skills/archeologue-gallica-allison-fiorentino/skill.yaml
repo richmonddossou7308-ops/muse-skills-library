@@ -1,0 +1,7 @@
+name: archeologue-gallica
+title: Archeologue Gallica Allison Fiorentino
+description: 'Archéologie des sources juridiques anciennes via Gallica (BNF, API stables,
+  sans clé) : débats parlementaires du JO depuis 1871 (genèse des lois de la IIIe
+  République), notes d''arrêt et doctrine d''origine dans les recuei'
+category: Développement logiciel
+include_in_prompt: true

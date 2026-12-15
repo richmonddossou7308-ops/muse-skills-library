@@ -1,0 +1,8 @@
+name: arcads-video-edit
+title: Arcads Video Edit
+description: 'Turn a creator''s multi-take product-demo recordings (each take = screen recording + camera
+  video + mic WAV, usually the creator walking through Arcads) into a finished 9:16 ad: an EDL-driven
+  base cut rotating three layouts (the speaker full screen / split with the screen on top / full-screen
+  product with the speaker in a circle), every pause cut so they talk over their own pauses, retakes dropped;'
+category: Vidéo et cinéma
+include_in_prompt: true

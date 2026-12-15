@@ -1,0 +1,7 @@
+name: app-store-optimization
+title: App Store Optimization
+description: Use for any App Store or Google Play listing, keyword, ranking or review
+  question, before writing metadata. Scores the listing with aso_scorer.py and checks
+  keywords, competitors, title and subtitle limits and reviews with its 8 ASO scripts.
+category: Vidéo et cinéma
+include_in_prompt: true

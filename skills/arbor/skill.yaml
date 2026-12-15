@@ -1,0 +1,6 @@
+name: arbor
+title: Arbor
+description: Applies Arbor Hypothesis Tree Refinement to research artifacts with repeatable
+  evaluators.
+category: Recherche et écriture
+include_in_prompt: true

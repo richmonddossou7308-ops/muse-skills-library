@@ -1,0 +1,5 @@
+name: api-security-patterns
+title: Api Security Patterns
+description: Design complete authentication and security layers for any API.
+category: Développement logiciel
+include_in_prompt: true

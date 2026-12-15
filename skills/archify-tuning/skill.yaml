@@ -1,0 +1,5 @@
+name: "archify-tuning"
+title: "Archify Tuning"
+description: "Improve Archify diagram accuracy, visual quality and complete authoring speed with fewer repairs."
+category: Design et image
+include_in_prompt: true

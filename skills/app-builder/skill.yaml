@@ -1,0 +1,7 @@
+name: app-builder
+title: App Builder
+description: Main application building orchestrator. Creates full-stack applications
+  from natural language requests. Determines project type, selects tech stack, coordinates
+  agents.
+category: IA et agents
+include_in_prompt: true

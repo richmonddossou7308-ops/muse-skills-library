@@ -1,0 +1,5 @@
+name: appwrite-cli
+title: Appwrite Cli
+description: "How to use the Appwrite CLI well. Covers when to use appwrite.config.json vs `appwrite client`, pull/push vs one-shot service calls, type-safe SDK and model generation, query flags, CI auth, Cloud regional endpoints, no-signup projects with `appwrite zero`, function/site variables, and traps that `--help` will not mention. Does not catalog commands — run `appwrite <command> --help` for flags. Use whenever running `appwrite`, deploying or pulling functions/sites/tables, generating application code from a table schema, initializing or linking a project, scripting Appwrite, or when the user has no Appwrite account or project yet, or mentions the Appwrite CLI, `appwrite zero`, appwrite.config.json, `appwrite generate`, `appwrite types`, or `appwrite client`."
+category: Développement logiciel
+include_in_prompt: true

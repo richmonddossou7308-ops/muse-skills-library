@@ -1,0 +1,6 @@
+name: api-security-testing
+title: Api Security Testing
+description: API security testing workflow for REST and GraphQL APIs covering authentication,
+  authorization, rate limiting, input validation, and security best practices.
+category: Développement logiciel
+include_in_prompt: true
