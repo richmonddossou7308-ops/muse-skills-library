@@ -1,0 +1,7 @@
+name: verification-loop
+title: Verification Loop
+description: Run a six-phase verification of a Claude Code session's work — build,
+  type check, lint, tests with coverage, security grep, and diff review — then produce
+  a PASS/FAIL verification report. Use when verifying work after co
+category: Développement logiciel
+include_in_prompt: true

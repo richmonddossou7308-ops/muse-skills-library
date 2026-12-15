@@ -1,0 +1,8 @@
+name: verify
+title: Verify
+description: Exercise a change end to end in the running application (hit the route,
+  run the command, click through the page) and report what actually happened. Use
+  after tests pass, when a change needs proving in the real app, or when another skill's
+  build step ends.
+category: Divers
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: vertical-720p-delivery-spec
+title: "Spécification de livraison verticale 720p"
+description: "Use when encoding and delivering a vertical AI-video montage at 720x1280 with measured duration, file size, loudness and a direct download link for phone viewing. Not for cinema DCP, broadcast delivery or 4K mastering."
+category: Vidéo et cinéma
+include_in_prompt: true

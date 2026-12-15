@@ -1,0 +1,5 @@
+name: vercel-optimize
+title: Vercel Optimize
+description: Observability-first Vercel cost and performance audit for Next.js, SvelteKit and Nuxt, grounded in real metrics.
+category: Développement logiciel
+include_in_prompt: true

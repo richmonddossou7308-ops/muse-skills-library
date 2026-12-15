@@ -1,0 +1,5 @@
+name: vendor-check
+title: Vendor Check
+description: Check the status of existing agreements with a vendor across all connected systems — CLM, CRM, email, and document storage — with gap analysis and upcoming deadlines.
+category: Marketing et vente
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: version-diff-summariser
+title: Version Diff Summariser
+description: 'Takes two versions of the same text — a before and an after — and produces
+  a plain-English summary of every meaningful change: what was added, cut, reworded,
+  restructured, and why each change is likely to matter editorially.'
+category: Divers
+include_in_prompt: true

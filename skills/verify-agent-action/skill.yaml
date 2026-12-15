@@ -1,0 +1,5 @@
+name: verify-agent-action
+title: Verify Agent Action
+description: 'name: verify-agent-action'
+category: IA et agents
+include_in_prompt: true

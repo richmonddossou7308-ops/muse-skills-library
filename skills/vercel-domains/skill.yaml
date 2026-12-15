@@ -1,0 +1,5 @@
+name: vercel-domains
+title: Vercel Domains
+description: Search, connect, verify, transfer, renew, and configure domains/DNS for Vercel projects. Use for vercel.app projects, custom-domain attachment, DNS records, and registrar pricing. Not for free .com registration; Vercel Hobby is personal/non-commercial, so commercial sites need a compliant plan or another host.
+category: Développement logiciel
+include_in_prompt: true

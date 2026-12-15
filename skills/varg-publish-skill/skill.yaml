@@ -1,0 +1,8 @@
+name: varg-publish-skill
+title: Publish a skill to varg how to
+description: 'Turn your agent skill into a varg how to listing: reads a skill folder
+  or repo, checks it against the varg media skill standard, fills the one card format
+  every listing on varg how to (varg.ai/how-to) uses — name, one-line summary, use-when
+  triggers, category, install command, a real example of the '
+category: IA et agents
+include_in_prompt: true

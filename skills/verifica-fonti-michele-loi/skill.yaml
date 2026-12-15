@@ -1,0 +1,7 @@
+name: verifica-fonti
+title: Verifica Fonti Michele Loi
+description: Controlla coerenza e plausibilità delle citazioni normative italiane
+  ed europee in un testo prodotto da un'altra skill legal-tech (o passato dall'avvocato).
+  Verifica formato, esistenza apparente, coerenza interna, segnal
+category: Business et productivité
+include_in_prompt: true

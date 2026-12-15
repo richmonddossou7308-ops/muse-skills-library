@@ -1,0 +1,7 @@
+name: venue-templates
+title: Venue Templates
+description: 'Prepares journal manuscripts, conference papers, research posters, and
+  grant documents using venue-specific formatting guidance and bundled LaTeX scaffolds.
+  Supports selecting an official template, checking current page '
+category: Design et image
+include_in_prompt: true

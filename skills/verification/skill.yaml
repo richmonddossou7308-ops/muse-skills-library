@@ -1,0 +1,6 @@
+name: verification
+title: Verification
+description: Use when checking whether agent edits are reflected in the OpenChatCut
+  project and editor.
+category: IA et agents
+include_in_prompt: true

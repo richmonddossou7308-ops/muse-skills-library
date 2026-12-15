@@ -1,0 +1,5 @@
+name: vendor-review
+title: Vendor Review
+description: Evaluate a vendor — cost analysis, risk assessment, and recommendation. Use when reviewing a new vendor proposal, deciding whether to renew or replace a contract, or comparing vendors side by side. Not for choosing software to build with or for internal tool reviews.
+category: Développement logiciel
+include_in_prompt: true

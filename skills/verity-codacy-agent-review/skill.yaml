@@ -1,0 +1,5 @@
+name: verity-codacy-agent-review
+title: Verity (Codacy) — revue indépendante des agents de code
+description: "Use when setting up or evaluating Verity by Codacy (verity.md), the independent quality/security/intent gate that reviews a coding agent's work at turn, commit and push inside Claude Code. Not for Codacy platform PR analysis, generic code review without Verity, or Linux machines (unsupported yet)."
+category: IA et agents
+include_in_prompt: true

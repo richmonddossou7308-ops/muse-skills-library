@@ -1,0 +1,5 @@
+name: vector-database-expert
+title: "Vector Database Expert (ANN)"
+description: "Vector databases and dense ANN: Milvus, Weaviate, Qdrant, pgvector, Pinecone and peers; HNSW/IVF-PQ/DiskANN, filtered ANN, quantization, hybrid BM25+RRF, embedding versioning, recall/QPS benchmarking. Use when picking a vector DB, auditing index parameters, or debugging poor RAG retrieval. Not for one vendor's app best practices."
+category: Développement logiciel
+include_in_prompt: true

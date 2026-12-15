@@ -1,0 +1,5 @@
+name: versions-review
+title: "Versions Review"
+description: "Versions and review rounds for Claude: runs client notes rounds like a post house: numbered versions (v001, v002...) that are never overwritten, A/B contact sheets comparing two versions frame by frame, notes grouped by type and traced to the note behind the note, a plan diff of what changed, a CHANGELOG, and QC re-run after every round. Use when the user says 'here are the client notes', 'make v2', 'revision round', 'compare the two versions', 'what changed since last time', 'go back to the version they approved', 'A/B these', 'keep track of versions'. Runs on video-studio-core (plan.json, re"
+category: Vidéo et cinéma
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: veo-video
+title: Veo Video
+description: 'Generate videos using Google''s Veo 3.1 API via the @google/genai SDK (JavaScript/TypeScript). Use when the user wants to: generate video from a text prompt, animate an image into video, interpolate between two frames, extend an existing video, use reference images for style/asset guidance, or build any application involving AI video generation with Veo. Triggers on mentions of: Veo, video generation, text-to-video, image-to-video, AI video.'
+category: Vidéo et cinéma
+include_in_prompt: true

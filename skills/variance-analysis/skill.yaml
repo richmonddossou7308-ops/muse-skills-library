@@ -1,0 +1,5 @@
+name: variance-analysis
+title: Variance Analysis
+description: "Decompose financial variances into drivers with narrative explanations and waterfall analysis. Use when analyzing budget vs. actual, period-over-period changes, revenue or expense variances, or preparing variance comment"
+category: Business et productivité
+include_in_prompt: true

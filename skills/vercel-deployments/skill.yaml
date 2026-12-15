@@ -1,0 +1,7 @@
+name: vercel-deployments
+title: Vercel Deployments
+description: Deploy frontend and full-stack apps on Vercel with previews, edge functions,
+  environment promotion, and production guardrails. Use when shipping Next.js, SvelteKit,
+  or static sites with zero-config CI/CD.
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: vector-database-ops
+title: Vector Database Ops
+description: Deploy, manage, and optimize vector databases for AI applications. Covers
+  Qdrant, Weaviate, pgvector, and Pinecone — collection management, indexing strategies,
+  backup, and performance tuning for production RAG and seman
+category: Développement logiciel
+include_in_prompt: true

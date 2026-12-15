@@ -1,0 +1,7 @@
+name: vendor-management
+title: Vendor Management
+description: 'Use when scoring or auditing vendors: scorecards, SLA compliance and
+  service credits, third-party risk tier or a tier-1 vendor review. Runs vendor_scorer.py,
+  sla_compliance_tracker.py and vendor_risk_classifier.py.'
+category: Business et productivité
+include_in_prompt: true

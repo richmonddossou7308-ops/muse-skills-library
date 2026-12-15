@@ -1,0 +1,8 @@
+name: varg-tryon-video
+title: Flat-lay to try-on video
+description: 'Turns a flat-lay or product photo of clothing into a try-on video on
+  varg: clean the garment photo, dress a model photo in it with Bria Virtual Try-On
+  (or a Nano Banana / GPT Image edit for harder garments), keep the same model across
+  shots, then animate fit-check motions that sell clothes (slow tur'
+category: Vidéo et cinéma
+include_in_prompt: true

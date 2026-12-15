@@ -1,0 +1,5 @@
+name: vector-forge
+title: Vector Forge
+description: Mutation-driven test vector generation. Finds implementations of a cryptographic algorithm or protocol, runs mutation testing to identify escaped mutants, then generates new test vectors that deliberately exercise the uncovered code paths. Compares before/after mutation kill rates to prove vector...
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,8 @@
+name: velero
+title: Velero
+description: Velero is an open-source tool that backs up and restores Kubernetes cluster resources and
+  persistent volumes to object storage. Use this skill when a user needs to install Velero, back up namespaces
+  or whole clusters, schedule automated backups, restore workloads after a failure, back up volumes with
+  file system backup or snapshots, or migrate applications between clusters.
+category: Développement logiciel
+include_in_prompt: true

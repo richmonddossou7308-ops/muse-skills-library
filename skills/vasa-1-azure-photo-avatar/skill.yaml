@@ -1,0 +1,5 @@
+name: vasa-1-azure-photo-avatar
+title: "VASA-1 — pas de code public, voie Azure Photo Avatar"
+description: "Use when evaluating Microsoft VASA-1 for a photo avatar and routing to the official Azure Photo Avatar service with consent verification. Not for local or free use: no public VASA-1 code or weights, unofficial downloads must be refused. Personnes réelles : consentement documenté uniquement (photo, voix et vidéo de conduite), jamais d'usurpation."
+category: Design et image
+include_in_prompt: true

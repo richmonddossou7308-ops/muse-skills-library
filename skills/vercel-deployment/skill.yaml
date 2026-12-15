@@ -1,0 +1,6 @@
+name: vercel-deployment
+title: Vercel Deployment
+description: 'Expert knowledge for deploying to Vercel with Next.js Use when: vercel,
+  deploy, deployment, hosting, production.'
+category: Développement logiciel
+include_in_prompt: true

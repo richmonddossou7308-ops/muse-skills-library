@@ -1,0 +1,5 @@
+name: varg-video-editing
+title: varg-video-editing
+description: Which service to edit an existing video with, and how to edit it without breaking it.
+category: Vidéo et cinéma
+include_in_prompt: true

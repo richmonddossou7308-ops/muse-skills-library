@@ -1,0 +1,8 @@
+name: varg-podcast-video
+title: varg podcast video
+description: 'Makes podcast-style and two-character dialogue videos on varg with AI
+  characters who stay the same in every angle: an empty studio set, one wide master
+  shot built from character references, close-ups and lighting cutaways derived from
+  that master, then 5-second image-to-video scenes in which each ch'
+category: Vidéo et cinéma
+include_in_prompt: true

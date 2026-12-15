@@ -1,0 +1,8 @@
+name: varg-video-prompting
+title: varg video prompting
+description: 'How to prompt varg''s video, image, voice and music models so shots
+  come out right on the first or second take: the working loop (references, look bible,
+  environment master, character sheets, approved stills, audio lock, animate, QA),
+  which model for which shot (Seedance 2.5, Kling 4, Veo 3.1, Wan 3,'
+category: Vidéo et cinéma
+include_in_prompt: true

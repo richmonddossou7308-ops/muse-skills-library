@@ -1,0 +1,5 @@
+name: variant-analysis
+title: Variant Analysis
+description: Hunts for the other instances of a bug already found — the variants of one root cause across a codebase. Use immediately after a vulnerability, logic bug, or bad pattern turns up in a specific file and the question becomes where else it occurs, including the bare conversational form ("are there o...
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,8 @@
+name: vercel-storage
+title: Vercel Storage
+description: 'Vercel storage expert guidance: Blob for file uploads, Edge Config for global configuration,
+  and Marketplace storage (Neon Postgres, Upstash Redis). Use when choosing, configuring, or using data
+  storage with Vercel applications, adding avatar/file uploads to Vercel Blob, or migrating off sunset
+  @vercel/postgres and @vercel/kv. Not for non-Vercel hosting (use s3-storage or cloudflare-r2).'
+category: Design et image
+include_in_prompt: true

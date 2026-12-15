@@ -1,0 +1,5 @@
+name: vectorcraft-expert
+title: Vectorcraft Expert
+description: 'Professional vector-illustration workflow (informed by Adobe''s Illustrator Classroom in a Book 2026) mapped onto the VectorCraft MCP tools (mcp__vectorcraft__*), the ArtCraft Illustrator-class app. Use whenever you work in VectorCraft or are asked for vector graphics: logos, icons, illustrations, social posts and carousels, patterns, packaging, print files (CMYK, bleed, outlined text, PDF/X), SVG/PDF/PNG exports; or when a task is described in Illustrator terms (Pen tool, Pathfinder, Shape Builder, Image Trace, artboards, global swatches, clipping masks, blends, symbols, Recolor Artwork) and must be done in VectorCraft. Keywords - vectorcraft, artcraft, illustrator, vector, svg, logo, icon, pathfinder, shape builder, pen tool, bezier, artboard, swatch, gradient, blend, pattern, brush, image trace, export for screens, pdf/x, bleed, mcp." version: 1.0.0 source: "Workflow informed by Adobe Illustrator Classroom in a Book 2026 Release (Adobe Press); command mapping verified against VectorCraft''s live command catalogue on 2026-11-03'
+category: Design et image
+include_in_prompt: true

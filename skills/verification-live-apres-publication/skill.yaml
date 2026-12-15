@@ -1,0 +1,5 @@
+name: verification-live-apres-publication
+title: "Vérification live après publication"
+description: "Vérifier en direct qu'une publication est bien en ligne, publique, avec la bonne cover, la bonne légende et le bon son, puis journaliser l'URL réelle. Activer juste après chaque envoi et pour « c'est publié ? », « vérifi"
+category: Réseaux sociaux
+include_in_prompt: true

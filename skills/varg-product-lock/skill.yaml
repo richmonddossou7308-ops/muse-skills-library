@@ -1,0 +1,8 @@
+name: varg-product-lock
+title: Keep the product identical in every AI shot
+description: 'Turns product photos into AI video shots that keep the product identical:
+  a lock sheet (fixed geometry, fixed surface, allowed motion), a reference pack of
+  2-4 angles passed as @image roles to Seedance 2.5 or Kling 4, a camera-risk ladder
+  (locked frame → push-in → slide → small orbit), banned motion'
+category: Motion design et animation
+include_in_prompt: true
