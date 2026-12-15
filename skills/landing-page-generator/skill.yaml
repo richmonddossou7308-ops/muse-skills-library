@@ -1,0 +1,7 @@
+name: landing-page-generator
+title: Landing Page Generator
+description: Use when asked for a landing, marketing or campaign page as a Next.js
+  TSX component with Tailwind. Scaffolds it with landing_page_scaffolder.py using
+  PAS, AIDA or BAB copy, SEO meta and Core Web Vitals targets.
+category: Marketing et vente
+include_in_prompt: true

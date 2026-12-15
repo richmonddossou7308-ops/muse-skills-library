@@ -1,0 +1,7 @@
+name: laravel-herd-worktrees
+title: Laravel Herd Worktrees
+description: Create, serve, or remove git worktrees for Laravel projects served by
+  Laravel Herd on macOS. Use when the user needs a branch worktree, a .test URL for
+  one, or per-worktree database isolation.
+category: Développement logiciel
+include_in_prompt: true

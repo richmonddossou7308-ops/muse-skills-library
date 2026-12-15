@@ -1,0 +1,5 @@
+name: kysely
+title: Kysely
+description: Write type-safe SQL with Kysely query builder. Use when a user asks to write raw SQL with TypeScript safety, build queries without an ORM, use a lightweight SQL builder, or migrate from Knex with type safety.
+category: Développement logiciel
+include_in_prompt: true

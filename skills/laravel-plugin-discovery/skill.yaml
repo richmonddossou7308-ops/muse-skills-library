@@ -1,0 +1,6 @@
+name: laravel-plugin-discovery
+title: Laravel Plugin Discovery
+description: Discover and evaluate Laravel packages via LaraPlugins.io MCP. Use when
+  the user wants to find plugins, check package health, or assess Laravel/PHP compatibility.
+category: IA et agents
+include_in_prompt: true

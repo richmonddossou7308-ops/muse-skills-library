@@ -1,0 +1,9 @@
+name: landing-page-audit
+title: Landing Page Audit
+description: Audits a landing page against its ads, from the URL or screenshots, the
+  ad copy, PageSpeed Insights and GA4. Use when asked to audit a landing page, why
+  conversion rate fell while CTR held, or what to fix before launch. Not for writing
+  ad copy (use ad-copy-variant-generator) or for tracing multi-step journeys (use
+  conversion-path-analysis).
+category: Marketing et vente
+include_in_prompt: true

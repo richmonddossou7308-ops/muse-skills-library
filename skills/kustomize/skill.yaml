@@ -1,0 +1,7 @@
+name: kustomize
+title: Kustomize
+description: Customize Kubernetes manifests without templating using Kustomize. Create
+  base configurations with environment overlays, manage configuration variants, and
+  patch resources declaratively. Use when managing Kubernetes conf
+category: Développement logiciel
+include_in_prompt: true

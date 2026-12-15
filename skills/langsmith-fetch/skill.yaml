@@ -1,0 +1,5 @@
+name: langsmith-fetch
+title: Langsmith Fetch
+description: "Fetch LangSmith traces, runs, and evaluation data via the LangSmith API."
+category: Développement logiciel
+include_in_prompt: true

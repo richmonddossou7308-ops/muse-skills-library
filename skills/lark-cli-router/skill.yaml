@@ -1,0 +1,7 @@
+name: lark-cli-router
+title: Lark Cli Router
+description: Routes any Feishu/Lark/Doubao operation, including recording lookup by
+  date (按日期找会议录音), through the version-matched lark-cli domain guide embedded in the
+  installed CLI, then executes and verifies the task. Use for 飞书/Lar
+category: Développement logiciel
+include_in_prompt: true

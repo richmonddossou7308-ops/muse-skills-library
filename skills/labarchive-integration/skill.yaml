@@ -1,0 +1,7 @@
+name: labarchive-integration
+title: Labarchive Integration
+description: Electronic lab notebook API integration. Access notebooks, manage entries/attachments,
+  backup notebooks, integrate with Protocols.io/Jupyter/REDCap, for programmatic ELN
+  workflows.
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: large-scale-refactoring
+title: "Large-Scale Refactoring - changer de forme sans casser"
+description: "Restructure code across many files without breaking it: blast-radius mapping, mechanical codemods over manual edits, expand/contract parallel change, landing in green slices. Use for repo-wide renames, module splits/merges, and cross-cutting abstractions."
+category: Développement logiciel
+include_in_prompt: true

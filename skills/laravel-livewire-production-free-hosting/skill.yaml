@@ -1,0 +1,5 @@
+name: laravel-livewire-production-free-hosting
+title: "Laravel + Livewire en production à petit budget"
+description: "Use when: building a PHP admin, CRM, school or shop back-office with Laravel and Livewire/Inertia, and choosing honest low-cost hosting. Not for: WordPress sites, shared-hosting-only constraints with no SSH, or realtime games."
+category: Marketing et vente
+include_in_prompt: true

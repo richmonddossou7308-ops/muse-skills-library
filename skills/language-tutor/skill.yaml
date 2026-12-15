@@ -1,0 +1,10 @@
+name: language-tutor
+title: Language Tutor
+description: Run a persistent, adaptive language-learning workspace — diagnose the learner's level, teach
+  one high-yield structure per session, correct everything they produce, and log every error to a tagged
+  ledger that drives future sessions. Use this whenever the user wants to learn or improve a foreign language,
+  prepare for a proficiency exam (TÖMER, TYS, DELE, SIELE, DELF/DALF, TCF, JLPT, HSK, TOPIK, Goethe),
+  practice grammar or writing in another language, get their foreign-language writing corrected, or build
+  a study system for a language deadline — even if they don't mention "tutor" or "lessons" an
+category: Recherche et écriture
+include_in_prompt: true

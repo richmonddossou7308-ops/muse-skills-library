@@ -1,0 +1,7 @@
+name: kubernetes-operator
+title: Kubernetes Operator
+description: 'Use when building a Kubernetes operator or CRD (controller-runtime,
+  kubebuilder, operator-sdk, KOPF), before writing the controller. Validates CRDs
+  with crd_validator.py, lints reconcile loops with reconcile_lint.py and '
+category: Développement logiciel
+include_in_prompt: true

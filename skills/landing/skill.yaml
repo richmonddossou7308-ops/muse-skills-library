@@ -1,0 +1,7 @@
+name: landing
+title: Landing
+description: Use when asked for a premium single-file HTML landing page with 3D CSS,
+  GSAP scroll effects and parallax. Locks positioning in a short intake, validates
+  the palette with brand_palette_validator.py and the output with html_validator.py.
+category: Design et image
+include_in_prompt: true

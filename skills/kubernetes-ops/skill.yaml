@@ -1,0 +1,7 @@
+name: kubernetes-ops
+title: Kubernetes Ops
+description: Deploy, scale, and manage Kubernetes workloads. Create deployments, services,
+  and configurations, manage cluster resources, troubleshoot pods, and implement production-ready
+  Kubernetes patterns. Use when working with Kub
+category: Développement logiciel
+include_in_prompt: true

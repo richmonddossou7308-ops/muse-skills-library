@@ -1,0 +1,7 @@
+name: kubernetes-storage
+title: Kubernetes Storage
+description: Covers persistent data in the cluster — PersistentVolumes/Claims, StorageClasses
+  and dynamic provisioning, access modes, StatefulSets, volume lifecycle, and reclaim
+  policy so data survives rescheduling. Use this whenever
+category: Développement logiciel
+include_in_prompt: true

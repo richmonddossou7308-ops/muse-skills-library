@@ -1,0 +1,7 @@
+name: laravel-security
+title: Laravel Security
+description: Laravel security best practices — authentication, authorization, Eloquent
+  safety, CSRF, XSS prevention, API security, and secure deployment configurations.
+  Use when reviewing Laravel auth, Eloquent safety, CSRF, XSS, API
+category: Développement logiciel
+include_in_prompt: true
