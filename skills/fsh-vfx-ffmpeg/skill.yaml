@@ -1,0 +1,5 @@
+name: fsh-vfx-ffmpeg
+title: "Fsh Vfx Ffmpeg"
+description: "VFX patterns achievable with ffmpeg + SAM2 + ImageMagick + PIL — no After Effects / Nuke required. Chroma key (greenscreen), light wrap, lens flares, particle overlays, image-composite VFX, SAM2-driven masks. Use when the strategy calls for visual effects beyond Hyperframes/Remotion overlays — actual compositing of real footage with effects layers."
+category: Vidéo et cinéma
+include_in_prompt: true

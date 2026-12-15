@@ -1,0 +1,7 @@
+name: frontend-ui-engineering
+title: Frontend Ui Engineering
+description: 'Builds production-quality, accessible, responsive user-facing UIs. Use
+  when building or modifying interfaces and pages, creating components, implementing
+  layouts, meeting WCAG accessibility requirements, managing state, '
+category: Design et image
+include_in_prompt: true

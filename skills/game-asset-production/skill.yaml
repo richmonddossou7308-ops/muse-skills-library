@@ -1,0 +1,6 @@
+name: game-asset-production
+title: Game Asset Production
+description: Produce an engine-ready 2D game asset pack with fal. Deliver transparent
+  sprites, sliced animation frames, backgrounds and an atlas with measured frame geometry.
+category: Motion design et animation
+include_in_prompt: true

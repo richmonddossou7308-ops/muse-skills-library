@@ -1,0 +1,7 @@
+name: full-page-screenshot
+title: Full Page Screenshot
+description: Use when asked for a full-page or long screenshot of a web page. Captures
+  SPA scroll containers, lazy images and very tall pages through Chrome DevTools Protocol
+  with no extra dependencies.
+category: Design et image
+include_in_prompt: true

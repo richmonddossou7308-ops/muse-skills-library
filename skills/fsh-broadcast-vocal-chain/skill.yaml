@@ -1,0 +1,5 @@
+name: fsh-broadcast-vocal-chain
+title: "Fsh Broadcast Vocal Chain"
+description: "Six-stage dialogue/voice mastering chain — DeepFilterNet noise reduction → LSP sidechain comp → LSP de-esser → LSP parametric EQ → ZAM brickwall limiter → ffmpeg loudnorm two-pass. Produces broadcast-grade vocal audio (-23 LUFS broadcast, -14 LUFS YouTube, -27 LUFS cinema). Use in the audio-finalized stage on any project with dialogue or voiceover. Replaces the \"I'll just run loudnorm\" reflex with a real mastering chain. Use when the task matches fsh-broadcast-vocal-chain in video editing/post-production. Not for unrelated generation or publishing tasks."
+category: Musique et audio
+include_in_prompt: true

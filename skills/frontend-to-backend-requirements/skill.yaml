@@ -1,0 +1,7 @@
+name: frontend-to-backend-requirements
+title: Frontend To Backend Requirements
+description: Document frontend data needs for backend developers. Use when frontend
+  needs to communicate API requirements to backend, or user says 'backend requirements',
+  'what data do I need', 'API requirements', or is describing data needs for a UI.
+category: Développement logiciel
+include_in_prompt: true

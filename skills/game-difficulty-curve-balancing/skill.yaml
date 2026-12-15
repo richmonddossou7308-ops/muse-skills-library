@@ -1,0 +1,5 @@
+name: game-difficulty-curve-balancing
+title: "Game design — courbe de difficulté et équilibrage"
+description: "Use when tuning difficulty curves, dynamic difficulty, fail states and playtest metrics for a 2D game. Not for monetization tuning or gambling odds."
+category: Design et image
+include_in_prompt: true

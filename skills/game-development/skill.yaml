@@ -1,0 +1,9 @@
+name: game-development
+title: Game Development
+description: Use when building, fixing or tuning any video game. Invoke it before
+  writing or changing game code (game loop, movement, physics, input, enemies, levels),
+  in any engine (Godot, Unity, Unreal, Phaser, PixiJS, Three.js, Babylon.js, raw Canvas/WebGL)
+  or platform (web, mobile, PC/console, VR/AR). Covers the game loop, fixed timestep,
+  input mapping, frame budgets, AI, collision and game feel, and point
+category: Vidéo et cinéma
+include_in_prompt: true

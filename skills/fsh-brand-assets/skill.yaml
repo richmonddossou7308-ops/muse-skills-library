@@ -1,0 +1,5 @@
+name: fsh-brand-assets
+title: "Fsh Brand Assets"
+description: "Pull official brand assets (logos, colors, voice guidelines) from a brand's official press / media page. WebFetch-based, audit-trail preserving. Used during /inventory's automatic-research pass when a brand is identified from the footage. Never uses generic image search. Use when the task matches fsh-brand-assets in video editing/post-production. Not for unrelated generation or publishing tasks."
+category: Marketing et vente
+include_in_prompt: true

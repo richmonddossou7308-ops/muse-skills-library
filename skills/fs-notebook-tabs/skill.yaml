@@ -1,0 +1,7 @@
+name: fs-notebook-tabs
+title: Fs Notebook Tabs
+description: 'A computer-science capstone: an on-device ML keyboard that predicts
+  next words privately — problem, method, evaluation, and defense answers. Built as
+  a decision-grade coursework defense deck for professor, defense commit'
+category: Business et productivité
+include_in_prompt: true

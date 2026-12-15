@@ -1,0 +1,6 @@
+name: full-script-writer
+title: Full Script Writer
+description: Writes a complete, word-for-word YouTube video script — from opening
+  hook through outro — based on a title, content angle, and key talking points.
+category: Recherche et écriture
+include_in_prompt: true

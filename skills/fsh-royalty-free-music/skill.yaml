@@ -1,0 +1,5 @@
+name: fsh-royalty-free-music
+title: "Fsh Royalty Free Music"
+description: "Unified royalty-free music sourcing across FMA, Jamendo, Freesound, ccMixter, Pixabay, Mixkit, NCS. Returns ranked candidate tracks for a query (mood / BPM / duration / license / era). Default search space is royalty-free; the agent ONLY queries copyrighted libraries when the user explicitly authorizes it. Use when the strategy doc calls for music and the project doesn't have a user-supplied track."
+category: Musique et audio
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: fsh-editorial-theory
+title: "Fsh Editorial Theory"
+description: "Editorial craft theory for video cuts. Murch's Rule of Six (Emotion → Story → Rhythm → Eye-trace → 2D → 3D), Pudovkin's five montage modes, cut-type catalog (J-cut, L-cut, match cut, jump cut, smash cut, action cut), pacing-by-content-type matrix. Use when deciding WHERE to cut, WHY a cut feels right or wrong, or HOW to sequence beats. Read this before building the EDL in the edl-built stage."
+category: Vidéo et cinéma
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: game-design-core-loop-retention
+title: "Game design — boucle de base et rétention honnête"
+description: "Use when designing the core loop, session length, goals and honest retention hooks of a casual 2D web or social mini-game. Not for gambling mechanics, dark patterns, or paid loot-box design."
+category: Design et image
+include_in_prompt: true

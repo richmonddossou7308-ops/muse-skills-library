@@ -1,0 +1,8 @@
+name: fuel-injection
+title: Fuel Injection Systems
+description: 'Fuel injection engineering: PFI, gasoline direct injection and diesel common-rail systems,
+  injector nozzle flow, spray SMD/cone/penetration, rail pressure, injection timing/duration and multiple-injection
+  strategy, emissions trade-offs and OBD injector codes. Use for injector sizing, spray or common-rail
+  questions. Not for ECU tuning maps or defeating emissions controls.'
+category: Développement logiciel
+include_in_prompt: true

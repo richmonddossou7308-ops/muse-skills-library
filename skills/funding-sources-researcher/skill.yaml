@@ -1,0 +1,8 @@
+name: funding-sources-researcher
+title: Funding Sources Researcher
+description: Produces a structured research brief on the known and probable funding
+  sources of an NGO, think tank, advocacy group, or foundation — including disclosed
+  donors, funding structures, potential conflicts of interest, and the key questions
+  a journalist should pursue.
+category: Recherche et écriture
+include_in_prompt: true

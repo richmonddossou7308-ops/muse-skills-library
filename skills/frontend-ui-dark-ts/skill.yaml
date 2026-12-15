@@ -1,0 +1,7 @@
+name: frontend-ui-dark-ts
+title: Frontend Ui Dark Ts
+description: Build dark-themed React applications using Tailwind CSS with custom theming,
+  glassmorphism effects, and Framer Motion animations. Use when creating dashboards,
+  admin panels, or data-rich interfaces with a refined dark ae
+category: Design et image
+include_in_prompt: true

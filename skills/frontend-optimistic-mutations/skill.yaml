@@ -1,0 +1,5 @@
+name: frontend-optimistic-mutations
+title: Frontend Optimistic Mutations
+description: A portable, framework-agnostic discipline for the write path of any React or React Native app using a query/cache layer. Codifies the optimistic-update lifecycle (cancel in-flight queries → snapshot every affected cache → patch instantly → roll back verbatim on error → invalidate on settle), idempotency keys generated once at form init so retries replay the original response on money-moving writes, multi-cache coherence so a detail view and every list page update in lock-step, and the rule that server state is…
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: frontend-design
+title: Frontend Design - Design distinctif et intentionnel pour les interfaces
+description: Guidance for distinctive, intentional visual design when building new UI or reshaping an existing one, with aesthetic direction, typography, and choices that don't read as templated defaults.
+category: Design et image
+include_in_prompt: true

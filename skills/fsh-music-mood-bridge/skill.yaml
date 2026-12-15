@@ -1,0 +1,5 @@
+name: fsh-music-mood-bridge
+title: "Fsh Music Mood Bridge"
+description: "Bridge between marketing-defined target audience and concrete music criteria. Demographic → music-mood mapping (YAML personas), editorial judgment (when to add music vs leave silence, when to drop it mid-piece), beat-sync editing patterns (allin1 + beat_this), LAION-CLAP retrieval over a local royalty-free library. Use when the strategy doc calls for music and the agent must decide WHAT KIND, WHEN, and WHY."
+category: Musique et audio
+include_in_prompt: true

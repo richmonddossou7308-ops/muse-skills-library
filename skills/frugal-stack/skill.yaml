@@ -1,0 +1,5 @@
+name: frugal-stack
+title: Frugal Stack
+description: "Keep web app infrastructure costs minimal for solo entrepreneurs and indie hackers. Use when building MVPs, side projects, or bootstrapped startups. Covers free tiers, cost-efficient architecture patterns, service comparisons, and scaling strategies. Helps choose hosting, databases, auth, storage, email, and monitoring services that won't break the bank. Think $0-50/month for most apps."
+category: Développement logiciel
+include_in_prompt: true

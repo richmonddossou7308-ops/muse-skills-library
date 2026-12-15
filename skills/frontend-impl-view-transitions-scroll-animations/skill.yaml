@@ -1,0 +1,46 @@
+name: frontend-impl-view-transitions-scroll-animations
+title: Frontend Impl View Transitions Scroll Animations
+description: 'Use when a single-page-app DOM swap needs a Shared-Element transition (old and new states
+  cross-fade with named elements morphing between them) without rolling a custom FLIP library, when a
+  multi-page-app navigation should animate seamlessly from one document to another via `@view-transition
+  { navigation: auto }`, when a hero element should animate as it enters the viewport (parallax, fade-up,
+  scale-in) without `requestAnimationFrame` or `IntersectionObserver` glue, when a scroll progress indicator
+  at the top of the page must track exactly how far down the user has scrolled, when a horizontal carousel
+  needs `scroll-snap-type: x mandatory` so cards snap into place, when `background-attachment: fixed`
+  parallax is being considered (it is a mobile compositor disaster and must be replaced with scroll-driven
+  animations), or when an animation must respect `prefers-reduced-motion: reduce`. Prevents the cross-document
+  `@view-transition` declared on only one side (the transition silently no-ops; MUST be declared on both
+  source and destination documents), repeating `view-transition-name` across siblings on the same snapshot
+  (spec collision; names MUST be unique per snapshot), `startViewTransition` shipped without a `prefers-reduced-motion`
+  check (motion-sensitive users get sudden animations they cannot disable), large `view-transition-name`
+  snapshots painting the whole page (the snapshot pipeline copies the named element''s pixels each frame),
+  scroll-driven animations shipped without an `@supports (animation-timeline: scroll())` gate (Limited
+  Availability in 2026; absence of the gate means non-supporting engines see no animation at all), `scroll-snap-type`
+  set on a container without `scroll-snap-align` on the children (nothing snaps), and `scroll-snap-type:
+  mandatory` on long-form content (the user cannot scroll between snap points; use `proximity` instead).
+  Covers the same-document View Transition API (`document.startViewTransition(callback)` returning a `ViewTransition`
+  with `.ready` / `.finished` / `.updateCallbackDone` promises and a `.skipTransition()` method), the
+  cross-document opt-in (`@view-transition { navigation: auto }` on BOTH source and destination), the
+  `view-transition-name` CSS property and the four pseudo-elements (`::view-transition`, `::view-transition-group(<name>)`,
+  `::view-transition-image-pair(<name>)`, `::view-transition-old(<name>)` / `::view-transition-new(<name>)`),
+  scroll-driven animations via `animation-timeline: scroll(<axis>? <scroller>?)` (axes `block` / `inline`
+  / `x` / `y`; scrollers `nearest` / `root` / `self`) and `view(<axis>? <inset>?)`, named timelines (`scroll-timeline:
+  --name <axis>;` and `view-timeline: --name <axis> <inset>?;` plus `timeline-scope: --name` for distant
+  ancestors), `scroll-snap-type` (axis + `mandatory` / `proximity`), `scroll-snap-align` (`start` / `center`
+  / `end`), `scroll-snap-stop: always`, scroll-padding / scroll-margin for inset adjustment, the `scrollsnapchange`
+  and `scrollsnapchanging` events, and the universal `@media (prefers-reduced-motion: reduce)` gate that
+  turns animations off or reduces them to opacity-only. Keywords: View Transitions API, startViewTransition,
+  ViewTransition object, ViewTransition ready, ViewTransition finished, ViewTransition updateCallbackDone,
+  ViewTransition skipTransition, view-transition-name, view-transition-class, at-view-transition, navigation
+  auto, view-transition pseudo, view-transition-group, view-transition-image-pair, view-transition-old,
+  view-transition-new, active-view-transition pseudo-class, PageRevealEvent, PageSwapEvent, scroll-driven
+  animations, animation-timeline, scroll function timeline, view function timeline, scroll-timeline, scroll-timeline-name,
+  scroll-timeline-axis, view-timeline, view-timeline-name, view-timeline-axis, view-timeline-inset, timeline-scope,
+  animation-range, scroll-snap-type, scroll-snap-align, scroll-snap-stop, scroll-padding, scroll-margin,
+  scrollsnapchange, scrollsnapchanging, prefers-reduced-motion, FLIP animation, SPA route change, MPA
+  navigation, parallax, page transition jank, view transition only some elements, view transition broken,
+  scroll progress not animating, parallax stutter mobile, scroll-snap not snapping, snap doesnt work,
+  cross-document transition silent, how do I animate page transitions, how to make scroll-driven animation,
+  parallax without JavaScript, how to make snapping scroll, scroll snap CSS, view transitions API explained'
+category: Motion design et animation
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: frontend-component-build
+title: Frontend Component Build
+description: Build production-ready frontend components with accessible markup, sensible props, defined states, and tested behavior.
+category: Développement logiciel
+include_in_prompt: true

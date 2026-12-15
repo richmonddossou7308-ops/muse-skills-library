@@ -1,0 +1,7 @@
+name: frontend-visual-qa
+title: Frontend Visual Qa
+description: Audits rendered UI, whole-site route censuses and task/object-link handoffs
+  in web apps, decks, dashboards, design systems, Markdown/Obsidian and Electron.
+  Uses real-browser journeys and Playwright for typography, overfl
+category: Développement logiciel
+include_in_prompt: true
