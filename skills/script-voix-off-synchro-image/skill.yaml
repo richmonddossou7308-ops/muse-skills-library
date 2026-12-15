@@ -1,0 +1,5 @@
+name: script-voix-off-synchro-image
+title: "Script voix off synchronisé à l'image"
+description: "Écrire une voix off française dont chaque phrase démarre sur l'action ou l'écrit correspondant à l'écran, découpée en segments de clips de 5 secondes, prise vocale gardée entière."
+category: Vidéo et cinéma
+include_in_prompt: true

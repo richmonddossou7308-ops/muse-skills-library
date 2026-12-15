@@ -1,0 +1,5 @@
+name: scrfd-face-detection
+title: SCRFD — détection visage efficace
+description: "Use when: détecter vite des visages + 5 keypoints avec SCRFD (InsightFace) en vidéo ou batch, pour soi-même, un personnage fictif ou une personne avec consentement documenté. Not for: produit commercial avec poids InsightFace sans licence, identification de tiers."
+category: Vidéo et cinéma
+include_in_prompt: true

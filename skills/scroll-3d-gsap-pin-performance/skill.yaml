@@ -1,0 +1,5 @@
+name: scroll-3d-gsap-pin-performance
+title: Scroll 3D GSAP pin performance
+description: 'Épingler une scène 3D pendant un récit scroll GSAP sans jank, sauts mobile ni texte débordant. Use when a pinned canvas tells a product story. Not for simple reveal animations.'
+category: Motion design et animation
+include_in_prompt: true

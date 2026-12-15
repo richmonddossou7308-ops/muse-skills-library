@@ -1,0 +1,5 @@
+name: score-slop-diff
+title: Score de slop d'un diff
+description: Noter petit/moyen/grand le travail évitable de faible confiance ajouté par un diff.
+category: Divers
+include_in_prompt: true

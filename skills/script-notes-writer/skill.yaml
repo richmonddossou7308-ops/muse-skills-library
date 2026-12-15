@@ -1,0 +1,7 @@
+name: script-notes-writer
+title: Script Notes Writer
+description: Writes a detailed set of editorial script notes for a specific draft,
+  identifying structural problems, character issues, and scene-level fixes in the
+  format used by development executives and experienced script editors.
+category: Recherche et écriture
+include_in_prompt: true

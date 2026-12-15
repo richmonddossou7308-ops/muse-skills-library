@@ -1,0 +1,6 @@
+name: script-style-guide-checker
+title: Script Style Guide Checker
+description: Checks a script against a specified style guide and returns a prioritised
+  list of violations with corrections.
+category: Recherche et écriture
+include_in_prompt: true

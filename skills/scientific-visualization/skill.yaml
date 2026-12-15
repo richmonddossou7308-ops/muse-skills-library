@@ -1,0 +1,7 @@
+name: scientific-visualization
+title: Scientific Visualization
+description: Creates and audits truthful, accessible, publication-ready scientific
+  figures with Matplotlib, Seaborn, or Plotly. Use it for figure design, multi-panel
+  layouts, uncertainty and missing-data displays, color/contrast revi
+category: Données et analyse
+include_in_prompt: true

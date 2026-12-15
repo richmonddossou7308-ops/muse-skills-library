@@ -1,0 +1,7 @@
+name: scout-issue
+title: Scout Issue
+description: 'description: "Use when a developer wants to find the best GitHub issues
+  to contribute to in a repository. Invoke with /scout-issue or ask to find good first
+  issues, beginner-friendly issues, or open source work. Asks abo'
+category: Développement logiciel
+include_in_prompt: true

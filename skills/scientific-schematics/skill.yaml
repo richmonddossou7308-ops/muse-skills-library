@@ -1,0 +1,7 @@
+name: scientific-schematics
+title: Scientific Schematics
+description: Generates scientific diagram drafts using Nano Banana 2 AI with smart
+  iterative refinement. Uses Gemini 3.7 Flash for quality review. Refines when the
+  review requests improvement, with at most two generations. Specialize
+category: Science et santé
+include_in_prompt: true

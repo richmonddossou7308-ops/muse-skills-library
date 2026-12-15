@@ -1,0 +1,6 @@
+name: sciwrite-prose
+title: Sciwrite Prose
+description: Edit and tighten scientific or technical prose at the sentence and paragraph
+  level, using the method taught in Stanford's Writing in the Sciences.
+category: Science et santé
+include_in_prompt: true

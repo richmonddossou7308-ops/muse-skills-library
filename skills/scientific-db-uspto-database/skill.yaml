@@ -1,0 +1,8 @@
+name: scientific-db-uspto-database
+title: Scientific Db Uspto Database
+description: USPTO patent and trademark data workflow for official record lookup,
+  PatentSearch queries, TSDR checks, assignment data, and reproducible IP research
+  logs. Use when a task needs official United States patent or trademark records from
+  USPTO systems.
+category: Développement logiciel
+include_in_prompt: true

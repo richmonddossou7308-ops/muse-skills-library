@@ -1,0 +1,8 @@
+name: scope-creep-management
+title: Scope Creep Management
+description: Diagnoses and controls scope creep with a reconstructed baseline, MoSCoW classification,
+  freeze date and a change-request decision process. Use when a project has grown informally, deadlines
+  slip from added features, or additions must be accepted, deferred or rejected. Not for initial scope
+  definition (use scope-and-wbs) or enterprise ITIL change governance.
+category: Business et productivité
+include_in_prompt: true

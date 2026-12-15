@@ -1,0 +1,7 @@
+name: sciwrite-manuscript
+title: Sciwrite Manuscript
+description: Structure a scientific paper section by section — tables and figures,
+  Results, Methods, Introduction, Discussion, Abstract — following Stanford's Writing
+  in the Sciences.
+category: Science et santé
+include_in_prompt: true

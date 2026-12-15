@@ -1,0 +1,7 @@
+name: scientific-literature-brief
+title: Scientific Literature Brief
+description: Produces a structured, plain-language briefing on the state of scientific
+  research for a given topic — summarising what is established, what is contested,
+  and what remains unknown.
+category: Recherche et écriture
+include_in_prompt: true

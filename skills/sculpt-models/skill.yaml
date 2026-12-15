@@ -1,0 +1,7 @@
+name: sculpt-models
+title: Sculpt Models
+description: Sculpt characters, creatures, heads, rocks, cliffs, terrain and worn props in Blender 5.x,
+  by hand or with bpy, or refine a Tripo mesh; multires, remesh, retopo, bake, silhouette check. Use for
+  "sculpt".
+category: Motion design et animation
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: sdk-config
+title: "Sdk Config"
+description: "Use when writing, reviewing, or refactoring code that checks an environment variable before calling an SDK — `if (process.env.X)`, `os.environ.get`, `os.Getenv` around analytics, auth tokens, OIDC, cloud clients, or API clients — or when a call is skipped because a key 'might be missing'. Checks whe"
+category: Développement logiciel
+include_in_prompt: true

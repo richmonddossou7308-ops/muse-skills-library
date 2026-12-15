@@ -1,0 +1,5 @@
+name: script-vente-voix-auteur
+title: "Script de vente en voix d'auteur"
+description: "Écrire un script de vente court dans la voix propre de l'auteur : problème vécu, preuve honnête, offre claire, prix, objection traitée et appel unique, sans pression artificielle."
+category: Marketing et vente
+include_in_prompt: true

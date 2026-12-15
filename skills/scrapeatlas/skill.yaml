@@ -1,0 +1,5 @@
+name: scrapeatlas
+title: Scrapeatlas
+description: Retrieve public social, video, commerce, community and ad-library data with ScrapeAtlas through its hosted MCP server or the scrapeatlas CLI. Use when the user asks for public profiles, posts, videos, comments, transcripts, search results, hashtags, listings or ads from platforms such as TikTok, Instagram, YouTube, X, Threads, Bluesky, LinkedIn, Facebook, Reddit or Pinterest, or mentions ScrapeAtlas. Covers connecting, finding the right tool, reading status, coverage and failure codes, cursor pagination and credit use. Not for video editing/rendering or publishing posts directly.
+category: Vidéo et cinéma
+include_in_prompt: true

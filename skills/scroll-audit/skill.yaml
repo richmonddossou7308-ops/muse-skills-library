@@ -1,0 +1,5 @@
+name: scroll-audit
+title: Scroll Audit
+description: 'Use to audit/review/score a live or local page scroll experience (performance, parallax, pinned sections, scroll-jacking, reduced motion, jank) and return a scored remediation plan across pacing, performance, accessibility, emotional arc. Diagnosis only; not for building or publishing pages.'
+category: Motion design et animation
+include_in_prompt: true

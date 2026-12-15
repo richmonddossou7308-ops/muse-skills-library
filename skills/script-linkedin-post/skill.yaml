@@ -1,0 +1,5 @@
+name: script-linkedin-post
+title: 'Script: LinkedIn Post'
+description: Use when writing LinkedIn feed posts, generating LinkedIn carousel content, writing thought leadership posts, or producing LinkedIn organic content with graphics. Triggers on phrases like "write a LinkedIn post", "LinkedIn carousel", "thought leadership post", "LinkedIn organic content", "LinkedIn post with graphic", or when a brief exists and LinkedIn text-based content is needed (not video). Not for LinkedIn profile/strategy (use linkedin-growth) or paid LinkedIn ads.
+category: Réseaux sociaux
+include_in_prompt: true

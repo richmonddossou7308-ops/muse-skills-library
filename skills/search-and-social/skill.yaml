@@ -1,0 +1,5 @@
+name: search-and-social
+title: Search and social
+description: Connect search demand to social posting using Search Console, Google Business Profile, YouTube search and GA4 social traffic, then map gaps and keywords to posts. Use when deciding what to post from real search evidence. Not for website SEO audits (use seo-audit) or hashtag-only work.
+category: Réseaux sociaux
+include_in_prompt: true

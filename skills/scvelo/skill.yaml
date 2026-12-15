@@ -1,0 +1,7 @@
+name: scvelo
+title: scVelo RNA Velocity
+description: Estimates RNA velocity and latent time from spliced/unspliced single-cell counts with scVelo
+  dynamical or stochastic models, velocity graphs and stream plots. Use for direction-of-change in scRNA-seq;
+  not for clustering alone (scanpy) or bulk RNA-seq.
+category: Développement logiciel
+include_in_prompt: true

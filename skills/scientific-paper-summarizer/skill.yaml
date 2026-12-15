@@ -1,0 +1,8 @@
+name: scientific-paper-summarizer
+title: Scientific Paper Summarizer
+description: Summarises a scientific paper in plain language — covering the research
+  question, methodology, key findings, limitations, and implications — so a journalist
+  can accurately report on the study without misrepresenting it or overstating its
+  conclusions.
+category: Recherche et écriture
+include_in_prompt: true

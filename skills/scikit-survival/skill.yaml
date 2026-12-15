@@ -1,0 +1,7 @@
+name: scikit-survival
+title: Scikit Survival
+description: Builds, evaluates, and audits right-censored or competing-risk survival
+  workflows with scikit-survival, including leakage-safe preprocessing, model selection,
+  probability prediction, and censoring-aware metrics.
+category: Données et analyse
+include_in_prompt: true

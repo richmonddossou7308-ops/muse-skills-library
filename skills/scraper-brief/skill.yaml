@@ -1,0 +1,8 @@
+name: scraper-brief
+title: Scraper Brief
+description: Writes a clear, technical brief describing exactly what data needs to
+  be collected from a website or set of web pages, how it should be structured, and
+  what edge cases and legal/ethical considerations apply — for handoff to a developer
+  or data team.
+category: Développement logiciel
+include_in_prompt: true

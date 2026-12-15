@@ -1,0 +1,7 @@
+name: scrum-master
+title: Scrum Master
+description: 'Use for sprint and team analytics: velocity forecasts, sprint health,
+  retrospectives, burndown or blockers. Forecasts with velocity_analyzer.py (Monte
+  Carlo), scores with sprint_health_scorer.py and tracks retro actions with retrospective_analyzer.py.'
+category: Business et productivité
+include_in_prompt: true

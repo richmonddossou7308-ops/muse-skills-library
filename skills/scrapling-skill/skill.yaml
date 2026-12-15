@@ -1,0 +1,7 @@
+name: scrapling-skill
+title: Scrapling Skill
+description: Install, troubleshoot, and use Scrapling CLI to extract HTML, Markdown,
+  or text from webpages. Use this skill whenever the user mentions Scrapling, `uv
+  tool install scrapling`, `scrapling extract`, WeChat/mp.weixin artic
+category: Développement logiciel
+include_in_prompt: true

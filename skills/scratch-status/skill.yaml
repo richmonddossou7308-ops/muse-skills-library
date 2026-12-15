@@ -1,0 +1,6 @@
+name: scratch-status
+title: Scratch Status
+description: Report what is still open across .scratch/ and the next skill to run
+  for each effort. Read-only.
+category: Recherche et écriture
+include_in_prompt: true

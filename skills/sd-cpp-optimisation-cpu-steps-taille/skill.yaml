@@ -1,0 +1,5 @@
+name: sd-cpp-optimisation-cpu-steps-taille
+title: "Optimiser sd.cpp sur CPU : steps, taille, threads, batch"
+description: "Use when a stable-diffusion.cpp CPU generation is too slow or out of memory and steps, image size, threads, CFG or batch must be tuned. Not for choosing the model or for GPU backends."
+category: Design et image
+include_in_prompt: true

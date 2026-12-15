@@ -1,0 +1,8 @@
+name: scope-and-wbs
+title: Scope and Work Breakdown Structure
+description: Defines and defends project scope with a scope statement, WBS, WBS dictionary and requirements
+  traceability. Use when a project needs its deliverables decomposed, gaps or overlaps reviewed, or scope
+  creep checked against a baseline. Not for scheduling dates (use a planning skill) or prioritising a
+  product backlog alone.
+category: Business et productivité
+include_in_prompt: true

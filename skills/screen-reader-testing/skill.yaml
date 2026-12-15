@@ -1,0 +1,6 @@
+name: screen-reader-testing
+title: Screen Reader Testing
+description: Test web applications with screen readers including VoiceOver, NVDA, and JAWS. Use when validating screen reader compatibility, debugging accessibility issues, or ensuring assistive technology
+  support.
+category: Développement logiciel
+include_in_prompt: true

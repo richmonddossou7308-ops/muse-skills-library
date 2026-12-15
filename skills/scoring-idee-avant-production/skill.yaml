@@ -1,0 +1,5 @@
+name: scoring-idee-avant-production
+title: "Scoring d'idée avant production"
+description: "Noter une idée de vidéo avant de dépenser des clips et du temps : grille chiffrée, seuils de décision, coût de production et risque, pour choisir quoi produire en premier."
+category: Réseaux sociaux
+include_in_prompt: true

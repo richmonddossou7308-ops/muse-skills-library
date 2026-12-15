@@ -1,0 +1,7 @@
+name: screen-recording-demos
+title: Screen Recording Demos
+description: Record clean product and web app demos - scripted browser recording with Playwright, cursor
+  and zoom polish, speed ramps, trimming dead time and syncing to narration. Use when the user wants a
+  walkthrough, tutorial, UI demo or release video of a web app, or a repeatable recording.
+category: Vidéo et cinéma
+include_in_prompt: true

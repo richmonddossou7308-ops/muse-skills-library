@@ -1,0 +1,8 @@
+name: sddesign
+title: sddesign
+description: Full spec-driven pipeline — walks brief → tokens → shape (spec) → craft
+  (build) → converge → ship in one guided run. Writes `.ui-craft/spec.md`. Run when
+  starting a net-new surface from scratch. Invoke when the user asks for sddesign
+  on their UI, or mentions 'sddesign' alongside design / UI / frontend work.
+category: Développement logiciel
+include_in_prompt: true

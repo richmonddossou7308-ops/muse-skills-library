@@ -1,0 +1,5 @@
+name: scorm-xapi
+title: SCORM xAPI
+description: 'Add LMS reporting to an e-learning module: SCORM 1.2/2004, xAPI/Tin Can or cmi5, imsmanifest/tincan packaging, score/completion, suspend_data resume and per-question interactions. Use when packaging a course for Moodle/Canvas/SCORM Cloud or reporting quiz results to an LMS. Not for designing course content or objectives.'
+category: Design et image
+include_in_prompt: true

@@ -1,0 +1,15 @@
+name: script
+title: script
+description: 'Écrit le script d''une vidéo face caméra courte (TikTok, Reels) avec
+  une méthode mesurée sur 100 vidéos publiées et 60 comptes étudiés : 3 hooks tirés
+  de 22 formules nommées (un hook se récupère, il ne s''invente pas), 3 hooks texte
+  pour l''écran, le script oral en beats « mais / donc » avec lock-in, double payoff,
+  relances et CTA aux coutures, les notes visuelles pour le montage, une passe anti-slop
+  (test du comptoir) et le timing au débit, dans script.md. Part de l''audit du compte
+  et des outliers de la niche s''ils sont dans le dossier. À utiliser quand on dit
+  « écris-moi un script », « le script de ma prochaine vidéo », « un hook pour… »,
+  « trouve-moi un hook », « write my script », « script my next video », « hook for
+  this video », « give me hooks », ou qu''on dicte un sujet ou une anecdote à transformer
+  en vidéo.'
+category: Recherche et écriture
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: scribble
+title: Scribble
+description: Investigate or maintain a user-identified Scribble bioinformatics package
+  after its authoritative repository and API are supplied or found. This entry has
+  an unverified tool identity; do not use it to select a generic…
+category: Développement logiciel
+include_in_prompt: true

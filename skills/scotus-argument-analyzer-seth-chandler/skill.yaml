@@ -1,0 +1,7 @@
+name: scotus-argument-analyzer
+title: Scotus Argument Analyzer Seth Chandler
+description: 'Analyze a U.S. Supreme Court oral argument transcript for a lawyer who
+  has not read it: each advocate''s position, authorities discussed, the bench''s
+  concerns, tentative judicial leanings, possible dispositions, and advoc'
+category: Recherche et écriture
+include_in_prompt: true

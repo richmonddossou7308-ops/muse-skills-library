@@ -1,0 +1,5 @@
+name: scientific-thinking
+title: Scientific Thinking
+description: '"Reasoning about evidence and uncertainty: falsifiability, phantom entities, how well a theory is tested; statistics (regression to the mean, p-values, multiple comparisons) and Bayes; cognitive ease, motivated reasoning, post-truth; calibration and real expertise; why research and headlines fail (replication, p-hacking, animal-to-human translation); prediction, chaos, randomness, markets; game theory and voting; limits of mathematics (undecidability, P versus NP, computer-assisted proof); infinity and paradoxes; emergence and complex systems; intuition, illusions, categories; far scenarios (simulation, Great Filter, collapse, automation) with caveats; everyday physics paradoxes; discoveries; wellbeing, IQ, learning; a claim checklist. Use when the user must judge a study, statistic, forecast or headline, reason under uncertainty, or explain a counterintuitive result. Hands off theoretical physics to physics-and-math-ideas." allowed-tools: - Read - Grep argument-hint: [claim, study, statistic, forecast, or chapter number]'
+category: Business et productivité
+include_in_prompt: true

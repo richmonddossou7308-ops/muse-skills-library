@@ -1,0 +1,7 @@
+name: scientific-figure-polish
+title: Scientific Figure Polish
+description: Review and refine multi-panel scientific manuscript figures in the user's
+  compact publication style. Use for consistent font hierarchy, equal comparable plot
+  frames and map viewports, aligned subpanels, clearer legends,…
+category: Science et santé
+include_in_prompt: true
