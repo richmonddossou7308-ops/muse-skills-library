@@ -1,0 +1,5 @@
+name: threejs-animation
+title: Three.js Animation
+description: Keyframe, skeletal and morph-target animation in Three.js r186, WebGL and WebGPU/TSL.
+category: Motion design et animation
+include_in_prompt: true

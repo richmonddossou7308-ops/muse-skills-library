@@ -1,0 +1,5 @@
+name: text-to-video-shot-spec-5s
+title: "Spécifier un plan text-to-video de 5 secondes"
+description: "Use when writing a text-to-video shot specification that a hosted model can actually execute in one 5-second clip: one action, one camera move, explicit invariants. Not for image-to-video from a validated start image or for multi-shot storyboards."
+category: Vidéo et cinéma
+include_in_prompt: true

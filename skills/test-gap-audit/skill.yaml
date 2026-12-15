@@ -1,0 +1,7 @@
+name: test-gap-audit
+title: Test Gap Audit
+description: 'description: Run a read-only audit for missing, weak, stale, or mis-scoped
+  test coverage. If the user does not name a scope, audit the full repository and
+  identify important code paths, routes, features, services, workfl'
+category: Développement logiciel
+include_in_prompt: true

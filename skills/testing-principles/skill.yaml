@@ -1,0 +1,7 @@
+name: testing-principles
+title: Testing Principles
+description: Language-agnostic testing principles for choosing which tests a change
+  needs, test quality, and proof ownership, including frontend and UI E2E tests. Use
+  when writing tests, deciding test scope, or reviewing test quality
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,6 @@
+name: thinking-five-whys-plus
+title: thinking-five-whys-plus
+description: When a fault is localized and the proximate cause is known but the systemic
+  root is not, chain evidence-linked whys with a counterfactual stop and a countermeasure.
+category: Business et productivité
+include_in_prompt: true

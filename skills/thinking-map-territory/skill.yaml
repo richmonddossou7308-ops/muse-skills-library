@@ -1,0 +1,7 @@
+name: thinking-map-territory
+title: thinking-map-territory
+description: When a claim, doc, test, metric, or assumption conflicts with observed
+  behavior, stop theorizing from the map and verify the live code or data; let territory
+  overrule.
+category: Business et productivité
+include_in_prompt: true

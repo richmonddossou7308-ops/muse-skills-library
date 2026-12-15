@@ -1,0 +1,7 @@
+name: text-condenser
+title: Text Condenser
+description: Cuts an article or passage to a target word count by removing redundancies,
+  tightening prose, and eliminating low-value sentences — while preserving the piece's
+  key information, structure, and voice.
+category: Musique et audio
+include_in_prompt: true

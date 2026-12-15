@@ -1,0 +1,5 @@
+name: theme-factory
+title: Theme Factory - 10 thèmes pour habiller tes artefacts
+description: Toolkit for styling artifacts with a theme, with 10 pre-set themes of colors and fonts for slides, docs, reports, and HTML pages, or a new theme generated on the fly.
+category: Développement logiciel
+include_in_prompt: true

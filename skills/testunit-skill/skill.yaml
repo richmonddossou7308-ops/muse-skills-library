@@ -1,0 +1,5 @@
+name: testunit-skill
+title: Testunit Skill
+description: class TestCalculator < Test::Unit::TestCase
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: threat-modeling
+title: Threat Modeling
+description: Conduct threat modeling using STRIDE methodology. Identify threats, assess
+  risks, and design security controls. Use when designing secure systems or assessing
+  application security.
+category: Développement logiciel
+include_in_prompt: true

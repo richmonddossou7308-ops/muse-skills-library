@@ -1,0 +1,7 @@
+name: test-writer
+title: Test Writer
+description: 'Write and improve test-owned code: tests, test scripts, fixtures, evals,
+  and test-only helpers. Use whenever Codex is asked to create or change test code.
+  Its only job is to produce the strongest practical tests in the r'
+category: Recherche et écriture
+include_in_prompt: true

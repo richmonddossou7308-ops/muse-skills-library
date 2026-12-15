@@ -1,0 +1,5 @@
+name: testing-pyramid-vitest-playwright-codacy-local
+title: "Tests : Vitest, Playwright et Codacy local sans payer"
+description: "Use when: setting up a pragmatic test pyramid for a web product (unit, integration, E2E) plus local static analysis with Codacy CLI. Not for: load testing at scale or testing other people's sites."
+category: Développement logiciel
+include_in_prompt: true

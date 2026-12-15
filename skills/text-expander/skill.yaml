@@ -1,0 +1,7 @@
+name: text-expander
+title: Text Expander
+description: Identifies where a short article or passage is thin on detail, context,
+  or evidence, and flags specific expansion opportunities with suggested additions
+  — without fabricating information the writer did not provide.
+category: Business et productivité
+include_in_prompt: true

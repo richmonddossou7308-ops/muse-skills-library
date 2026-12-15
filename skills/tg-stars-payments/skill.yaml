@@ -1,0 +1,5 @@
+name: tg-stars-payments
+title: Telegram Stars Payments
+description: 'Use when a Telegram bot or Mini App sells digital goods for Stars (XTR): invoices and invoice links, openInvoice, pre_checkout_query, crediting on successful_payment without double delivery, refunds and /paysupport, 30-day subscriptions, paid media, testing payments, Star payout figures. Not for physical-goods card payments or general bot building (use telegram-bot-builder).'
+category: Réseaux sociaux
+include_in_prompt: true

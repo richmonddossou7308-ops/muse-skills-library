@@ -1,0 +1,5 @@
+name: thread-writer
+title: "Thread Writer"
+description: "Use to write a thread — a connected sequence of posts on X/Twitter or Threads that tells one story or makes one argument across multiple posts."
+category: Recherche et écriture
+include_in_prompt: true

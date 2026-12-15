@@ -1,0 +1,7 @@
+name: terraform-skill
+title: Terraform Skill
+description: Diagnoses and designs safe Terraform releases, provisioners (remote-exec/local-exec/file,
+  cloud-init, Compose, Caddy), multi-environment isolation, and fresh-host bootstrap.
+  Use when writing or reviewing plan/apply wrapp
+category: Business et productivité
+include_in_prompt: true

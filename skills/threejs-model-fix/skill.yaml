@@ -1,0 +1,7 @@
+name: threejs-model-fix
+title: threejs-model-fix
+description: 'Diagnosis and fixes for a 3D model that loads or renders wrong in three.js or React Three
+  Fiber: black, invisible, huge or tiny, off-center, inside-out, washed out, untextured, or a loader error.
+  Use when a model does not look like it should. Hands off to `threejs-model-optimize`.'
+category: Développement logiciel
+include_in_prompt: true

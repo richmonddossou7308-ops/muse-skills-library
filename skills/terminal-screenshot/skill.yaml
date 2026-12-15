@@ -1,0 +1,7 @@
+name: terminal-screenshot
+title: Terminal Screenshot
+description: MUST be used right after changing any CLI color config (delta/bat/themes/lazygit
+  pager) — renders the terminal's colored output to a PNG so Claude can actually SEE
+  contrast, alignment, and highlighting instead of raw ANS
+category: Développement logiciel
+include_in_prompt: true

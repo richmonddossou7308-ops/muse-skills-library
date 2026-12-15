@@ -1,0 +1,7 @@
+name: thinking-probabilistic
+title: thinking-probabilistic
+description: Use when forecasting, estimating, or sizing risk — anchor on base rates,
+  give ranges, update prior→likelihood→posterior on evidence, and factor unmeasured
+  quantities into order-of-magnitude bounds.
+category: Business et productivité
+include_in_prompt: true

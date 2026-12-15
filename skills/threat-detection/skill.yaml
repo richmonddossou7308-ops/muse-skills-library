@@ -1,0 +1,6 @@
+name: threat-detection
+title: Threat Detection
+description: Use when hunting threats, sweeping IOCs or looking for anomalies in logs
+  and telemetry. Ranks ATT&CK-mapped signals and z-score anomalies with threat_signal_analyzer.py.
+category: Business et productivité
+include_in_prompt: true

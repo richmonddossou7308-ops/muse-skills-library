@@ -1,0 +1,10 @@
+name: terraform-registry
+title: Terraform Registry
+description: 'Search and inspect the Terraform Registry through its JSON API for any
+  provider (AWS, azurerm, google, Kubernetes, GitLab and others): find modules by
+  keyword, read a module''s inputs, outputs and versions, or a resource''s or data
+  source''s attributes and nested blocks, without scraping pages. Use whenever current
+  Terraform module or provider facts are needed for writing or reviewing IaC. OpenTofu
+  Registry lookups are tofu-registry.'
+category: Développement logiciel
+include_in_prompt: true

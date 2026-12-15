@@ -1,0 +1,5 @@
+name: terminology-consistency-checker
+title: Terminology Consistency Checker
+description: Scan a text for inconsistent use of key terms, names, titles, and technical vocabulary, then produce a flagged report with corrections. Use before submitting a long-form article or when multiple writers contributed. Not for grammar checks (use grammar-check) or short texts.
+category: Divers
+include_in_prompt: true

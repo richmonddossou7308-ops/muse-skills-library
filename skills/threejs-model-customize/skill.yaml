@@ -1,0 +1,7 @@
+name: threejs-model-customize
+title: threejs-model-customize
+description: 'Changing parts of a loaded glTF model at runtime in three.js or R3F: per-part colors and
+  materials, texture swaps, hiding parts, material variants, click picking, attaching to named nodes.
+  Use for product configurators and part edits. Hands off to `threejs-model-optimize`.'
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,8 @@
+name: test-case-authoring
+title: Test Case Authoring
+description: 'Write the test plan and test cases for a single work item: every acceptance
+  criterion traced to a case, each case with test data, steps, an observable expected
+  result, a level, and the evidence a pass must leave behind. Use this skill whenever
+  the user wants to write test cases, a test plan, or QA n'
+category: Recherche et écriture
+include_in_prompt: true

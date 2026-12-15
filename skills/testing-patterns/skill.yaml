@@ -1,0 +1,7 @@
+name: testing-patterns
+title: Testing Patterns
+description: Jest testing patterns, factory functions, mocking strategies, and TDD
+  workflow. Use when writing unit tests, creating test factories, or following TDD
+  red-green-refactor cycle.
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: testing
+title: "Testing"
+description: "Use when writing tests, running tests, adding test coverage, debugging test failures, tests fail after a code change, or fixing a bug that needs a regression test. Detects the language and its test runner (JS/TS, Python, Go, Rust) for unit and component testing."
+category: Développement logiciel
+include_in_prompt: true

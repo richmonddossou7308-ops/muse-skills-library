@@ -1,0 +1,5 @@
+name: threejs-game-architecture
+title: "Three.js Game Architecture"
+description: "Use when structuring a complete Three.js browser game: game loop, states, scenes, entities, input, HUD and asset loading. Not for a single decorative 3D hero or React Three Fiber component work."
+category: Développement logiciel
+include_in_prompt: true

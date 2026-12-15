@@ -1,0 +1,6 @@
+name: terraform-azure
+title: Terraform Azure
+description: Provision Azure infrastructure with Terraform. Configure providers, manage
+  state, and deploy resources. Use when implementing IaC for Azure.
+category: Développement logiciel
+include_in_prompt: true

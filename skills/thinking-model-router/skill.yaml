@@ -1,0 +1,6 @@
+name: thinking-model-router
+title: thinking-model-router
+description: When unsure which thinking skill fits, map domain and problem type, then
+  return NONE or one primary skill by default (at most three complementary).
+category: Business et productivité
+include_in_prompt: true

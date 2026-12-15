@@ -1,0 +1,5 @@
+name: threejs-r3f
+title: Threejs R3F
+description: Three.js and React Three Fiber sub-skill - 3D scenes, shaders, postprocessing.
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,8 @@
+name: test-scenarios
+title: Test Scenarios
+description: Create comprehensive test scenarios from user stories with test objectives,
+  starting conditions, user roles, step-by-step actions, and expected outcomes. Use
+  when writing QA test cases, creating test plans, defining acceptance tests, or preparing
+  for feature validation.
+category: Recherche et écriture
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: thin-plate-spline-motion-model
+title: Thin-Plate Spline Motion Model (TPSMM)
+description: Animate a source image with TPSMM thin-plate spline warping from a driving video, stronger on large pose gaps than FOMM. Uniquement soi-même, personnages fictifs/IA, ou consentement documenté de la personne; jamais usurpation, contournement de détection, ni suppression de filigrane. Use when driving pose differs strongly from the source portrait. Not for audio-only speech or impersonation.
+category: Motion design et animation
+include_in_prompt: true

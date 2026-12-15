@@ -1,0 +1,9 @@
+name: threejs-animatic
+title: 'three.js animatic: approve camera and blocking in code, then let Seedance
+  redraw'
+description: 'Build a three.js animatic ("animatronic", 3D previz, blockout) of a
+  multi-shot video: every storyboard shot becomes a schematic 3D scene drawn in code,
+  with jointed mannequins and poses, master sets in real metres and props, a real
+  camera per shot (START/END keys, lens in mm, move and ease), timed t'
+category: Motion design et animation
+include_in_prompt: true

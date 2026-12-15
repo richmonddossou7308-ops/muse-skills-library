@@ -1,0 +1,5 @@
+name: testcafe-skill
+title: Testcafe Skill
+description: import { Selector } from 'testcafe';
+category: Développement logiciel
+include_in_prompt: true

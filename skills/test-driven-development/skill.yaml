@@ -1,0 +1,5 @@
+name: test-driven-development
+title: Test-Driven Development - Le test d'abord, le voir échouer, puis coder
+description: Écrire le test avant le code, le voir échouer, puis écrire le minimum de code pour le faire passer — pour chaque fonctionnalité et chaque correction de bug.
+category: Développement logiciel
+include_in_prompt: true

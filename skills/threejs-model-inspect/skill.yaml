@@ -1,0 +1,7 @@
+name: threejs-model-inspect
+title: threejs-model-inspect
+description: 'Report of what a glTF/GLB model contains and what three.js needs to load it: node and material
+  names, clips, bones, bounds, texture sizes, decoders. Use when handed a 3D model or before writing code
+  that loads it. Hands off to `threejs-model-fix` or `threejs-model-optimize`.'
+category: Développement logiciel
+include_in_prompt: true

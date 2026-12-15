@@ -1,0 +1,5 @@
+name: testng-skill
+title: Testng Skill
+description: import org.testng.annotations.;
+category: Développement logiciel
+include_in_prompt: true

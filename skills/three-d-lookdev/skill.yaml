@@ -1,0 +1,5 @@
+name: three-d-lookdev
+title: Three D Lookdev
+description: Use when developing 3D materials, light and render look.
+category: Motion design et animation
+include_in_prompt: true

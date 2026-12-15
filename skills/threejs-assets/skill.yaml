@@ -1,0 +1,7 @@
+name: threejs-assets
+title: threejs-assets
+description: 'Finding and downloading 3D models, HDRIs and textures with licenses recorded: Poly Haven,
+  Sketchfab, Kenney, Quaternius, Mixamo. Use when a project needs a model, environment map or material
+  it lacks. Hands off to `threejs-model-inspect`.'
+category: Développement logiciel
+include_in_prompt: true

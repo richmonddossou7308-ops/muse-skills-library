@@ -1,0 +1,8 @@
+name: thinking-method-selector
+title: Thinking Method Selector
+description: 'Use when the user describes a problem, decision or stuck situation but
+  names no method: "how should I approach this?", "help me think this through", "we
+  can''t decide", "where do I start?". Picks the best-fit thinking method and runs
+  it. Skip for plain execution tasks or when a method is named.'
+category: Business et productivité
+include_in_prompt: true

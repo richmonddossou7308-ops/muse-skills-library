@@ -1,0 +1,5 @@
+name: text-to-lottie
+title: Text-to-Lottie - Animations Lottie pour ton site ou ton app
+description: Créer des animations Lottie (logos, titres, bandeaux, icônes, graphiques) à partir d'un texte, avec un lecteur local qui montre chaque animation se mettre à jour.
+category: Motion design et animation
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: threads-shadowban
+title: Threads Shadowban
+description: When the user suspects they are shadowbanned, wants to check account health, needs to recover from reduced reach, or wants to avoid algorithmic penalties. Also use when the user says "shadowban," "reach dropped," "no impressions," "account flagged," "posts not showing," "edit or delete," or "am I banned." For algorithm mechanics, see threads-algo-fundamentals.
+category: Réseaux sociaux
+include_in_prompt: true

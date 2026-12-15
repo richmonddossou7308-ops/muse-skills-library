@@ -1,0 +1,6 @@
+name: thinking-margin-of-safety
+title: thinking-margin-of-safety
+description: When provisioning, setting a limit, or committing an estimate under uncertainty,
+  size a buffer to residual error and the cost of breach—not to the optimistic edge.
+category: Business et productivité
+include_in_prompt: true

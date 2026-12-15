@@ -1,0 +1,7 @@
+name: threejs-model-optimize
+title: threejs-model-optimize
+description: Shrinking a glTF/GLB model for the web with use-case presets over gltf-transform, plus a
+  before/after report and the loader wiring the output needs. Use when a model is too big, slow to load,
+  heavy on GPU memory, or about to ship. Hands off to `threejs-model-fix`.
+category: Développement logiciel
+include_in_prompt: true

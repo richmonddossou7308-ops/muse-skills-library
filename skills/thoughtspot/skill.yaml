@@ -1,0 +1,7 @@
+name: thoughtspot
+title: ThoughtSpot
+description: 'ThoughtSpot search-based analytics: Liveboards, Models semantic layer, TML, Spotter/SpotIQ, Visual Embed SDK,
+  REST API and row/column security. Use when designing ThoughtSpot Liveboards, models or embedded analytics. Not for classic
+  dashboard BI tools (use data-bi-tools).'
+category: Développement logiciel
+include_in_prompt: true

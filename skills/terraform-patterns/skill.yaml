@@ -1,0 +1,7 @@
+name: terraform-patterns
+title: Terraform Patterns
+description: Terraform and OpenTofu infrastructure-as-code patterns for project layout,
+  remote state, modules, variables, secrets, safe plan/apply workflows, and CI. Use
+  when writing or reviewing .tf files, structuring modules or env
+category: Développement logiciel
+include_in_prompt: true

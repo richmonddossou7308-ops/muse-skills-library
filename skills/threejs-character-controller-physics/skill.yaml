@@ -1,0 +1,5 @@
+name: threejs-character-controller-physics
+title: "Three.js Character Controller Physics"
+description: "Use when implementing a 3D character controller in Three.js with a physics engine such as Rapier: capsule, ground detection, slopes, jumping and animation sync. Not for 2D platformers."
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: test-data-management
+title: "Test Data Management - synthétique, isolé, sans PII"
+description: "Strategic test data generation and privacy compliance: synthetic data, factories and builders, anonymisation, isolation and volume generation. Use when creating test data, handling PII, ensuring GDPR/CCPA compliance, or scaling realistic test scenarios. Never use production PII directly."
+category: Business et productivité
+include_in_prompt: true

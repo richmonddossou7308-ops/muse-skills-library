@@ -1,0 +1,5 @@
+name: testing-strategy
+title: Testing Strategy
+description: Design test strategies and test plans.
+category: Développement logiciel
+include_in_prompt: true

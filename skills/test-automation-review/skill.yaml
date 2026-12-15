@@ -1,0 +1,5 @@
+name: test-automation-review
+title: "Test Automation Review - qualité du code de test"
+description: "Review test automation code for quality: page objects, test data management, assertion quality, flaky-test detection and maintainability. Use when reviewing test code, auditing test suites, or improving test architecture. Tests are code; they rot like code."
+category: Développement logiciel
+include_in_prompt: true

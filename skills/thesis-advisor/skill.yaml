@@ -1,0 +1,8 @@
+name: thesis-advisor
+title: Thesis Advisor — triage et faisabilité
+description: 'Supervisor-position planning for a thesis/mémoire: is the plan feasible in the time left,
+  triage work into load-bearing/strengthening/cuttable, order of writing, when to stop analysing, supervisor
+  dynamics. Use when the student is behind, stuck, asks what to do next, whether to cut a chapter or submit
+  now. Not for examiner review of text (use thesis-chapter-review).'
+category: Recherche et écriture
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: threejs-physics
+title: threejs-physics
+description: 'Rigid-body physics for three.js and R3F with Rapier: colliders from glTF models, dynamic
+  and kinematic bodies, collision events, character controllers. Use when objects fall, collide, get thrown
+  or walked on. Hands off to `threejs-performance`.'
+category: Développement logiciel
+include_in_prompt: true

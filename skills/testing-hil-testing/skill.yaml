@@ -1,0 +1,8 @@
+name: testing-hil-testing
+title: Automotive HIL Testing
+description: 'Hardware-in-the-loop testing for automotive ECUs: real-time plant models, I/O interfaces
+  (analog, digital, PWM, CAN/Ethernet), fault injection, dSPACE/NI VeriStand/ETAS class platforms and
+  test coverage. Use for HIL bench design, ECU validation strategy or real-time simulation requirements.
+  Not for vehicle road testing or AUTOSAR software architecture.'
+category: Développement logiciel
+include_in_prompt: true

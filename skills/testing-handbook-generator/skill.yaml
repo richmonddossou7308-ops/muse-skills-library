@@ -1,0 +1,5 @@
+name: testing-handbook-generator
+title: Testing Handbook Generator
+description: Generates Claude Code skills from the Trail of Bits Testing Handbook (appsec.guide), analyzing handbook pages and emitting SKILL.md files with the structure each skill type requires. Use when creating or refreshing a skill from handbook content, or when the user names the testing handbook or apps...
+category: Développement logiciel
+include_in_prompt: true

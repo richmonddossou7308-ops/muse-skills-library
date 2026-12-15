@@ -1,0 +1,5 @@
+name: "test-value"
+title: "Test Value"
+description: "Improve test value and feedback cost when auditing slow, flaky, redundant or brittle tests; choosing tests during implementation; or reviewing test changes before a commit or PR."
+category: Développement logiciel
+include_in_prompt: true

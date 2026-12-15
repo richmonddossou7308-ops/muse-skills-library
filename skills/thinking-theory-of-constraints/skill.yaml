@@ -1,0 +1,6 @@
+name: thinking-theory-of-constraints
+title: thinking-theory-of-constraints
+description: When throughput or latency is pipeline-limited, identify the single binding
+  constraint and exploit, subordinate, elevate, then recheck—ignore non-constraints.
+category: Business et productivité
+include_in_prompt: true

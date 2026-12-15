@@ -1,0 +1,9 @@
+name: threat-hunting
+title: Threat Hunting
+description: Hypothesis-driven threat hunting in Elastic Security using iterative
+  ES|QL exploration. Covers IOC search, anomaly identification, baseline comparison,
+  lateral movement tracking, and turning hunt findings into cases and detection rules.
+  Use when running a proactive hunt, investigating suspicious activity patterns, searching
+  for indicators of compromise, or looking for rare events in security telemetry.
+category: Développement logiciel
+include_in_prompt: true

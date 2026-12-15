@@ -1,0 +1,9 @@
+name: thermal-fluids-calc
+title: Thermal Fluids Calc
+description: Thermal-fluids design calculations — pipe and duct pressure drop and
+  pump head, heat exchanger rating and sizing (LMTD / epsilon-NTU), fin design, and
+  fluid properties. Use when the user asks about pressure drop, pump sizing, heat
+  exchanger duty or area, cooling fins, or properties of water, air, refrigerants,
+  or oils. Do not use for two-phase detailed design or safety relief sizing.
+category: Design et image
+include_in_prompt: true

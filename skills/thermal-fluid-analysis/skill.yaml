@@ -1,0 +1,8 @@
+name: thermal-fluid-analysis
+title: Thermal-Fluid Analysis
+description: Analyse thermal-fluid systems, experiments, CFD and correlations with explicit assumptions,
+  validity limits, uncertainty and mechanism-based interpretation. Use for heat transfer, fluid mechanics,
+  phase change, HVAC, energy systems, turbomachinery, piping, thermal management or TP/experiment reports.
+  Not for unvalidated CFD claims or correlation use outside its stated range.
+category: Données et analyse
+include_in_prompt: true

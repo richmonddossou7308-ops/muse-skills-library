@@ -1,0 +1,8 @@
+name: thesis-chapter-review
+title: Thesis Chapter Review — lecture d'examinateur
+description: 'Reads a thesis chapter or full mémoire as an examiner and ranks findings by consequence:
+  fail/major revision, required corrections, mere preferences. Use when asked to review, mark or pressure-test
+  a chapter before submission or supervisor review, or ''would this pass?''. Not for planning remaining
+  work (use thesis-advisor) or viva rehearsal (thesis-defense-prep).'
+category: Recherche et écriture
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: thinking-pre-mortem
+title: thinking-pre-mortem
+description: Before committing to a plan or launch, assume it already failed and reason
+  backward through concrete causes — convert failure paths into mitigations, gates,
+  and stop checks.
+category: Business et productivité
+include_in_prompt: true

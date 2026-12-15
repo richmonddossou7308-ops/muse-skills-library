@@ -1,0 +1,7 @@
+name: three-text-troika-3d
+title: Three Text Troika 3D
+description: Use when rendering high-quality, resolution-independent 3D text in a Three.js or R3F scene
+  using troika-three-text and SDF rendering. Builds a complete text system with layout, styling, custom
+  materials, and performance handling.
+category: Développement logiciel
+include_in_prompt: true

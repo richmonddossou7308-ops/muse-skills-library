@@ -1,0 +1,5 @@
+name: tg-polls
+title: Telegram Polls and Quizzes
+description: 'Use when sending a native Telegram poll or quiz with sendPoll or from a user account (Telethon/MTProto), or reading its results: a post with text plus poll in one message (poll description), media on the poll or on options, up to 12 options, multiple answers, participants adding options, revoting, shuffle, hidden results, members-only and country-limited voting, quiz with several correct answers. Not for general Telegram bot development (use telegram-bot-builder).'
+category: Réseaux sociaux
+include_in_prompt: true

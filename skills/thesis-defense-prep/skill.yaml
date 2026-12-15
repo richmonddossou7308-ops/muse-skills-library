@@ -1,0 +1,8 @@
+name: thesis-defense-prep
+title: Thesis Defense Prep — répétition de soutenance
+description: 'Rehearses the viva/defence: reads the thesis as a committee, marks weak points per chapter,
+  builds a 40-60 question bank and drills short evidence-anchored answers. Use when someone mentions soutenance,
+  defence, viva, proposal hearing, committee questions or wants to practise. Not for fixing the thesis
+  text itself (use thesis-chapter-review).'
+category: Recherche et écriture
+include_in_prompt: true

@@ -1,0 +1,6 @@
+name: testrail
+title: testrail
+description: Use when syncing Playwright tests with TestRail ('testrail', 'sync test
+  cases', 'push results to testrail', 'import from testrail').
+category: IA et agents
+include_in_prompt: true
