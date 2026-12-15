@@ -1,0 +1,10 @@
+name: xs-short-video
+title: xs-short-video — Writes one 9:16 short-video script and adapts it to YouTube Shorts, TikTok, Inst
+description: Writes one 9:16 short-video script and adapts it to YouTube Shorts, TikTok, Instagram Reels
+  and Facebook Reels - per-platform max length, safe zones, caption fold, audio rules, and a beat sheet
+  with seconds (hook in 3 s, re-hook every 5-8 s, payoff, loop ending), checked by beats.py against platforms.json.
+  Music formats - cover/lip-sync snippet hooks and the "song drop". Use when the user says "short video
+  script", "Reel script", "TikTok script", "Shorts", "cover snippet", "song drop", "viết kịch bản video
+  ngắn", "kịch bản Reels", "kịch bản TikTok", "video dọc", "đoạn cover ngắn".
+category: Vidéo et cinéma
+include_in_prompt: true

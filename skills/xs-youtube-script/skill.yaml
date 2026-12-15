@@ -1,0 +1,11 @@
+name: xs-youtube-script
+title: 'xs-youtube-script — Writes a long-form YouTube script from a raw idea - five scored hook options,
+  a '
+description: Writes a long-form YouTube script from a raw idea - five scored hook options, a retention-beat
+  outline, the full spoken script with an on-screen note on every beat, runtime at 150 wpm English / 160
+  wpm Vietnamese, and exactly one CTA. Includes music-channel formats (cover video, lyric video, behind-the-song,
+  reaction-proof, making-of-with-AI). Use when the user says "write a YouTube script", "script for my
+  next video", "video outline", "cover video script", "what should I say on camera", "viết kịch bản YouTube",
+  "kịch bản video", "lên ý tưởng video", or is about to record without the first 15 seconds written.
+category: Vidéo et cinéma
+include_in_prompt: true

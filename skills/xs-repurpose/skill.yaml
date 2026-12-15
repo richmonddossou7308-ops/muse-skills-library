@@ -1,0 +1,11 @@
+name: xs-repurpose
+title: Repurpose one asset into native posts
+description: Turns one source asset (long video transcript, song release, blog post, Short) into native
+  versions for every platform - YouTube community post, Shorts, TikTok, Instagram Reels, Facebook Page
+  post and Reel, X post or thread, Threads, LinkedIn - each with its own hook, length, hashtag and link
+  norms, then lints and humanizes every output. Use when the user says "repurpose this", "turn this into
+  posts for every platform", "cross-post", "announce this release everywhere", "one video many posts".
+  Vietnamese triggers - "tái sử dụng nội dung", "chuyển thành bài cho mọi nền tảng", "đăng lên nhiều kênh",
+  "thông báo bài hát mới", "cắt video dài thành Shorts".
+category: Vidéo et cinéma
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: writing-texts
+title: Writing Texts
+description: "Write, rewrite, or review prose so it reads as written by a person, not a model. Use to make text more human, simplify language, remove formulaic writing, or edit articles, notes, docs, UI copy, presentations, and Figma text. Also use when the user corrects the agent's wording or states how they or their product speak."
+category: Recherche et écriture
+include_in_prompt: true

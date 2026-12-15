@@ -1,0 +1,10 @@
+name: xs-voice
+title: xs-voice — Creates, updates and loads voice profiles so every other xs- skill writes like t
+description: Creates, updates and loads voice profiles so every other xs- skill writes like the real author
+  or brand. Builds a profile from three real posts, videos or transcripts, stores it in ~/.xone-social/voice/<profile>.md,
+  and ships starting profiles for xone-global (English) and xone-media (Vietnamese). Use when the user
+  says "set up my voice", "learn my writing style", "make a voice profile", "write like me", "update my
+  tone", or in Vietnamese "tạo hồ sơ giọng văn", "học giọng của mình", "viết giống mình", "cập nhật giọng
+  thương hiệu".
+category: Musique et audio
+include_in_prompt: true

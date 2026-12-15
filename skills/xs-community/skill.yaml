@@ -1,0 +1,11 @@
+name: xs-community
+title: xs-community — Triages comments and DMs from any platform (CSV, JSON or plain lines) into quest
+description: Triages comments and DMs from any platform (CSV, JSON or plain lines) into question, objection,
+  request, praise, spam, toxic and purchase-intent using English and Vietnamese rules with likes-weighting,
+  suggests what to pin, flags what must go to a human (toxic, legal threats, refunds, copyright claims,
+  scam accusations) and drafts replies in the voice profile without ever sending. Use when the user says
+  "triage these comments", "reply to comments", "which comments should I pin", "handle DMs", "someone
+  wants a price", or in Vietnamese "phân loại bình luận", "trả lời bình luận", "ghim bình luận nào", "xử
+  lý tin nhắn", "khách hỏi giá", "bình luận tiêu cực".
+category: Business et productivité
+include_in_prompt: true

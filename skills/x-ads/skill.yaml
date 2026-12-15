@@ -1,0 +1,6 @@
+name: x-ads
+title: X Ads
+description: This skill tells you how to create, edit, and report on X (Twitter) ads
+  through AdKit. It covers the steps, not the strategy.
+category: Marketing et vente
+include_in_prompt: true

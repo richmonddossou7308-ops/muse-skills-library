@@ -1,0 +1,8 @@
+name: yoga-routine-builder
+title: Yoga Routine Builder
+description: Builds structured yoga sequences for morning, evening, and focus-specific practice (hip-opener,
+  back relief, stress reduction) with pose order, hold times, and level modifications. Use when the user
+  asks for a yoga routine or sequence. Not for meditation-only practice, injury rehabilitation, or advanced
+  inversions. Information only, never diagnosis or prescription.
+category: Divers
+include_in_prompt: true

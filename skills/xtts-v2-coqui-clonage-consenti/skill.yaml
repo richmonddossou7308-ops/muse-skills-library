@@ -1,0 +1,5 @@
+name: xtts-v2-coqui-clonage-consenti
+title: "XTTS-v2 Coqui — clonage consenti"
+description: "Use when cloning your own/consented voice locally in French or cross-language with XTTS-v2 zero-shot from a short reference. Not for commercial ads with the released weights, nor for any unconsented voice. Clonage uniquement de la voix propre de l'utilisateur ou avec consentement documenté de la personne — jamais d'usurpation ni de deepfake vocal de tiers."
+category: Vidéo et cinéma
+include_in_prompt: true

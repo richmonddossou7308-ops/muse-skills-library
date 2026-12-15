@@ -1,0 +1,9 @@
+name: xs-threads-x
+title: X posts, X threads and Threads chains
+description: Writes X posts, X threads and Threads chains that open on the point, carry one idea per post,
+  and fit each platform's counting rules, splitting long drafts at sentence and paragraph boundaries with
+  an optional n/N numbering. Use when the user says "make this a thread", "write a tweet", "X post", "Threads
+  post", "split this into posts", "chain for Threads". Vietnamese triggers - "viết thread", "tách bài
+  thành chuỗi", "đăng lên X", "bài Threads", "chia nhỏ bài đăng", "tweet nhạc mới".
+category: Réseaux sociaux
+include_in_prompt: true

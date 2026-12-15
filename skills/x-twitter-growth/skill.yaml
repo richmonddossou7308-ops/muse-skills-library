@@ -1,0 +1,7 @@
+name: x-twitter-growth
+title: X Twitter Growth
+description: 'Use for growing on X/Twitter: tweets, threads, profile audit, competitors
+  or posting plan. Audits the profile with profile_auditor.py, drafts with tweet_composer.py
+  and plans posts with content_planner.py.'
+category: Réseaux sociaux
+include_in_prompt: true

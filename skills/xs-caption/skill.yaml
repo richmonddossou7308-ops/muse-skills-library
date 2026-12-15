@@ -1,0 +1,10 @@
+name: xs-caption
+title: Caption writer and linter
+description: Writes and lints captions and posts for YouTube, Shorts, TikTok, Instagram, Facebook, X,
+  Threads and LinkedIn - exact length per platform counting (characters, UTF-16, X weighted), what shows
+  before "more", hashtag, mention and link limits, empty first line, all-caps. Use when the user says
+  "write a caption", "check my caption", "will this fit", "lint this post", "too long for X", "hashtags
+  for Instagram". Vietnamese triggers - "viết caption", "kiểm tra caption", "bài này có vừa không", "quá
+  dài", "đếm ký tự", "hashtag cho Instagram/TikTok", "caption nhạc mới".
+category: Vidéo et cinéma
+include_in_prompt: true

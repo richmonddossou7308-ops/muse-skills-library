@@ -1,0 +1,10 @@
+name: xs-transcript
+title: xs-transcript — Converts SRT, WebVTT or YouTube json3 captions into clean timestamped or plain
+  t
+description: Converts SRT, WebVTT or YouTube json3 captions into clean timestamped or plain text (rolling
+  auto-caption lines de-duplicated), and optionally fetches SUBTITLES ONLY for a public YouTube, TikTok,
+  Facebook or X video with yt-dlp if installed - never media, never cookies. Use when the user says "get
+  the transcript", "clean these captions", "convert srt to text", "download subtitles", "transcribe this
+  video", "lấy phụ đề", "chuyển srt sang văn bản", "tải phụ đề", "làm sạch phụ đề tự động".
+category: Vidéo et cinéma
+include_in_prompt: true

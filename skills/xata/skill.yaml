@@ -1,0 +1,5 @@
+name: xata
+title: Xata — Branching PostgreSQL Platform
+description: Xata is a managed PostgreSQL platform with instant copy-on-write database branching, zero-downtime schema migrations (pgroll), data anonymization and scale to zero. Use when the user wants to create a Xata project or branch, get a Postgres connection string, give a coding agent or pull request its own isolated database, run `xata roll` migrations, clone a production database, or asks about the old Xata TypeScript SDK (retired February 2026).
+category: IA et agents
+include_in_prompt: true

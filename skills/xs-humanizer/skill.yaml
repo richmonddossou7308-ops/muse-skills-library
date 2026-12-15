@@ -1,0 +1,10 @@
+name: xs-humanizer
+title: xs-humanizer — Detects and removes the tells that make social copy read as AI-written, in Engli
+description: Detects and removes the tells that make social copy read as AI-written, in English and Vietnamese,
+  with a 0-100 AI-tell score, line/column hits and safe deterministic fixes (invisible characters, em-dash
+  overuse, curly quotes, double spaces). Use when the user says "humanize this", "make it sound human",
+  "remove AI tells", "does this sound like ChatGPT", "check my caption for AI slop", or in Vietnamese
+  "viết lại cho tự nhiên", "bớt giọng AI", "văn máy móc quá", "kiểm tra bài có giống AI viết không", "làm
+  cho giống người viết".
+category: Vidéo et cinéma
+include_in_prompt: true

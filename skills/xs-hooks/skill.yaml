@@ -1,0 +1,12 @@
+name: xs-hooks
+title: 'xs-hooks — Writes and scores opening hooks for YouTube, YouTube Shorts, TikTok, Instagram, '
+description: Writes and scores opening hooks for YouTube, YouTube Shorts, TikTok, Instagram, Facebook,
+  X, Threads and LinkedIn in English or Vietnamese, using a bank of 32 formulas (24 general + 8 for music
+  and story posts) and a scorer with three styles - marketing (stakes, curiosity), emotional (resonance,
+  restraint) and twist (genre flips, recognisable covers). Use when the user says "write a hook", "first
+  line", "opening", "make this intro stronger", "score my hook", "rank these hooks", "why does nobody
+  watch past 3 seconds", "hook for a cover", "song teaser opening", or in Vietnamese "viết hook", "câu
+  mở đầu", "dòng đầu bài đăng", "mở đầu video", "chấm điểm hook", "làm câu mở hấp dẫn hơn", "hook cho
+  bài cover", "câu mở cho video nhạc".
+category: Vidéo et cinéma
+include_in_prompt: true

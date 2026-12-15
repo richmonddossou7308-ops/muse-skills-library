@@ -1,0 +1,5 @@
+name: x-longform-post
+title: X Longform Post
+description: 'Write X articles that sound human with a 24-pattern AI slop detector. Post writer, humanizer checklist, ASCII diagrams.'
+category: Design et image
+include_in_prompt: true

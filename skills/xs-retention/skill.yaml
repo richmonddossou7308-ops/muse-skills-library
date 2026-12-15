@@ -1,0 +1,10 @@
+name: xs-retention
+title: xs-retention — Reads an audience-retention CSV (YouTube Studio export, or a time,percent export
+description: Reads an audience-retention CSV (YouTube Studio export, or a time,percent export from TikTok,
+  Instagram or Facebook, headers in English or Vietnamese) and finds the hook leak in the first 30 s,
+  steepest cliffs, slow slide and rewatch spikes, optionally printing what was said at each cliff from
+  an SRT. Use when the user says "why do people drop off", "analyze retention", "retention graph", "audience
+  retention", "where do viewers leave", "phân tích tỷ lệ giữ chân", "biểu đồ giữ chân", "người xem rời
+  đi ở đâu", "tại sao video ít người xem hết".
+category: Vidéo et cinéma
+include_in_prompt: true

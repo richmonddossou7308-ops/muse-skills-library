@@ -1,0 +1,5 @@
+name: "x-launch-post"
+title: "X Launch Post"
+description: "Write, review and plan product launch posts for X (Twitter), grounded in the open-source For You ranking code. Use when someone is launching a product or feature on X, drafting a launch tweet, planning a quote-post series, or asking why a launch did or did not take off."
+category: Réseaux sociaux
+include_in_prompt: true

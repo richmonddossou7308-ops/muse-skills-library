@@ -1,0 +1,5 @@
+name: youtube-background-music
+title: YouTube Background Music
+description: 'Plans background music for YouTube videos: energy per chapter, nothing fighting the voice, loop points, generation prompts and mix numbers. Use when a creator needs music for vlogs, tutorials, essays, gaming, study or ambient videos, or asks how to avoid music fighting their voice. Not for long compilation mixes (playlist-video-planner).'
+category: Vidéo et cinéma
+include_in_prompt: true

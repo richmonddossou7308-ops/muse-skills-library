@@ -1,0 +1,8 @@
+name: youtube-channel-analyst
+title: Youtube Channel Analyst
+description: Reviews a YouTube channel month over month from YouTube Analytics, covering views, watch
+  time, retention drop-offs, Shorts versus long-form, subscribers and RPM, and ranks thumbnails by CTR
+  from a Studio export. Use when asked for a YouTube channel report, why views dropped or a thumbnail
+  A/B test.
+category: Vidéo et cinéma
+include_in_prompt: true

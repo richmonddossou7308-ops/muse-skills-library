@@ -1,0 +1,14 @@
+name: xs-music-rights
+title: xs-music-rights — Pre-publish compliance check for music content on social platforms, not legal
+  ad
+description: Pre-publish compliance check for music content on social platforms, not legal advice. Checks
+  cover and composition rights, business accounts using popular tracks instead of the Commercial Music
+  Library or Meta Sound Collection, AI disclosure toggles (YouTube altered or synthetic content, TikTok
+  AI-generated content, Meta AI info), and risky claims wording in English and Vietnamese against the
+  licence type (XONE B2B is non-exclusive and time-limited; custom songs can be exclusively owned; marketplace
+  is perpetual; AI Maker is personal non-commercial). Use when the user says "is this safe to post", "copyright
+  check", "can we use this song", "do I need to label AI", "Content ID", "cover song rights", or in Vietnamese
+  "đăng bài này có sao không", "kiểm tra bản quyền", "dùng bài này được không", "gắn nhãn AI", "độc quyền",
+  "không bản quyền".
+category: Musique et audio
+include_in_prompt: true

@@ -1,0 +1,12 @@
+name: xs-viral-research
+title: xs-viral-research — Finds which posts and videos really outperformed on competitor or reference
+  acco
+description: Finds which posts and videos really outperformed on competitor or reference accounts by ranking
+  them as an OUTLIER MULTIPLE (views divided by the median of the same account's recent posts), across
+  YouTube, Shorts, TikTok, Instagram, Facebook, X, Threads and LinkedIn, then names each winner's hook
+  formula and engagement rate. Use when the user says "what's working in my niche", "find viral posts",
+  "outlier videos", "swipe file", "competitor research", "reverse-engineer this channel", "why did this
+  blow up", or in Vietnamese "tìm video viral", "bài nào đang chạy", "phân tích đối thủ", "nghiên cứu
+  kênh cover", "so sánh với kênh khác".
+category: Réseaux sociaux
+include_in_prompt: true

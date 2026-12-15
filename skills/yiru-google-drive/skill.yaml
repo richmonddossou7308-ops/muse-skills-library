@@ -1,0 +1,7 @@
+name: yiru-google-drive
+title: Yiru Google Drive
+description: Transfer local files or folder trees to or from Google Drive using an
+  already configured gws CLI, including native-document export and retry accounting.
+  Use for requested transfers; not account provisioning, sharing…
+category: Développement logiciel
+include_in_prompt: true

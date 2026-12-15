@@ -1,0 +1,11 @@
+name: xs-youtube-package
+title: xs-youtube-package — Builds a YouTube title and thumbnail text as ONE pairing and ranks the options
+  w
+description: Builds a YouTube title and thumbnail text as ONE pairing and ranks the options with a linter
+  - desktop and mobile fold from platforms.json, thumbnail text of 3 words or fewer that never repeats
+  the title, number/name/date bonus, all-caps ceiling, vague-word penalty in English and Vietnamese. Use
+  when the user says "write titles", "title ideas", "thumbnail text", "is this title good", "rank these
+  titles", "YouTube packaging", "đặt tiêu đề", "tiêu đề video", "chữ trên thumbnail", "ảnh bìa video",
+  "chấm điểm tiêu đề".
+category: Vidéo et cinéma
+include_in_prompt: true

@@ -1,0 +1,10 @@
+name: xs-content-plan
+title: xs-content-plan — Builds a weekly multi-platform content calendar sized to the hours the team actu
+description: Builds a weekly multi-platform content calendar sized to the hours the team actually has,
+  with one anchor piece, cheap pieces and repurposed shorts, per-platform cadence defaults, placeholder
+  posting times in the account's timezone, and an overload flag when the plan needs more hours than available.
+  Use when the user says "plan my week", "content calendar", "posting schedule", "what should we post
+  this week", "I only have 5 hours", "repurpose this video", or in Vietnamese "lên lịch đăng tuần này",
+  "kế hoạch nội dung", "lịch đăng bài", "mình chỉ có vài giờ", "tái sử dụng video".
+category: Recherche et écriture
+include_in_prompt: true

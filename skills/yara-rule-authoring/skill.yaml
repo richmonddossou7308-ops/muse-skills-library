@@ -1,0 +1,8 @@
+name: yara-rule-authoring
+title: Yara Rule Authoring
+description: 'Guides authoring of high-quality YARA-X detection rules for malware
+  identification. Use when writing, reviewing, or optimizing YARA rules. Covers naming
+  conventions, string selection, performance optimization, migration from legacy YARA,
+  and false positive reduction. Triggers on: YARA, YARA-X, ma...'
+category: Recherche et écriture
+include_in_prompt: true

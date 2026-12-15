@@ -1,0 +1,6 @@
+name: xlsx-manipulation
+title: XLSX Manipulation
+description: Create, edit, and manipulate Excel spreadsheets programmatically using
+  openpyxl.
+category: Business et productivité
+include_in_prompt: true

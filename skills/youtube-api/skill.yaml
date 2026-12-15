@@ -1,0 +1,10 @@
+name: youtube-api
+title: Youtube Api
+description: 'Use when YouTube data is needed without Google API quotas or OAuth setup:
+  transcripts, video metadata, channel info, search results, playlists. Triggers on
+  pasted YouTube links, creator names, @handles, topic research, video summaries,
+  channel browsing, or any request where YouTube content would help — even if not
+  mentioned explicitly. Not for uploads, account management, or written-source-only
+  research.'
+category: Vidéo et cinéma
+include_in_prompt: true

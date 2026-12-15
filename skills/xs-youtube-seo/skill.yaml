@@ -1,0 +1,9 @@
+name: xs-youtube-seo
+title: xs-youtube-seo — Writes and lints the YouTube description, chapters, hashtags and tags - validate
+description: Writes and lints the YouTube description, chapters, hashtags and tags - validates or generates
+  chapters from an SRT/VTT (first at 0:00, at least 3, each at least 10 s, ascending), checks the first-fold
+  text, link, hashtag (3 shown, 60 max) and tags (500-char) rules. Use when the user says "write the description",
+  "YouTube SEO", "add chapters", "timestamps", "hashtags and tags", "check my description", "viết mô tả
+  video", "mô tả YouTube", "chia chương", "mốc thời gian", "hashtag", "thẻ tag".
+category: Vidéo et cinéma
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: writing-skills
+title: Writing Skills - Créer et vérifier des skills comme du TDD
+description: Créer, modifier et vérifier des skills avant de les déployer — le TDD appliqué à la documentation de processus.
+category: Recherche et écriture
+include_in_prompt: true

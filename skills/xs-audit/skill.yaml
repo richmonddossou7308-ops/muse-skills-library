@@ -1,0 +1,10 @@
+name: xs-audit
+title: xs-audit — Audits a social profile or channel on each platform (name and handle consistency
+description: Audits a social profile or channel on each platform (name and handle consistency, bio promise,
+  link, pinned or featured content, cadence, format mix, hook quality of the last posts, caption quality,
+  community replies, brand consistency across platforms), scores 0-100 with evidence, and ends with ONE
+  top fix. Use when the user says "audit my channel", "audit my profile", "why isn't my account growing",
+  "review our bio", "check our YouTube/TikTok/Instagram", or in Vietnamese "đánh giá kênh", "kiểm tra
+  trang cá nhân", "bio đã ổn chưa", "kênh không lên view", "rà soát tài khoản".
+category: Vidéo et cinéma
+include_in_prompt: true

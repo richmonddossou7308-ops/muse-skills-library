@@ -1,0 +1,10 @@
+name: xs-video-edit
+title: xs-video-edit — Turns an SRT/VTT transcript into an edit decision list (silence gaps, filler wor
+description: Turns an SRT/VTT transcript into an edit decision list (silence gaps, filler words in English
+  and Vietnamese such as "um", "uh", "ừm", "à", "kiểu", "thì là", repeated retakes) and finds 20-60 s
+  self-contained clips in a long transcript, ranked by first-line hook, completeness and length, with
+  a placeholder for a new first line. Use when the user says "cut the dead air", "remove ums", "find the
+  best clips", "cut shorts from this video", "repurpose long video", "edit list", "cắt khoảng lặng", "bỏ
+  chữ ừm à", "tìm đoạn hay để cắt short", "cắt clip ngắn từ video dài".
+category: Vidéo et cinéma
+include_in_prompt: true

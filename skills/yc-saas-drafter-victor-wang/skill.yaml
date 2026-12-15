@@ -1,0 +1,7 @@
+name: yc-saas-drafter
+title: Yc Saas Drafter Victor Wang
+description: Drafts a customized Customer Agreement starting from the Y Combinator
+  standard form SaaS template. Tailors the agreement through structured intake questions
+  covering fee structure, data handling, ML rights, implementatio
+category: Marketing et vente
+include_in_prompt: true

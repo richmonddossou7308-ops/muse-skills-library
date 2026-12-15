@@ -1,0 +1,5 @@
+name: "x-impact-checker"
+title: "X Impact Checker"
+description: "Analyze and optimize X (Twitter) posts for viral potential and reach using heuristics inspired by X's published open-source recommendation architecture. Use when user wants to: (1) Check if a post will go viral, (2) Score a tweet for engagement potential, (3) Optimize or rewrite a tweet for algorithmic reach, (4) Understand why a tweet underperformed, (5) Build audience in a specific niche."
+category: Réseaux sociaux
+include_in_prompt: true

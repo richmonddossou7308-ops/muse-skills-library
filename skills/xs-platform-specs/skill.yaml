@@ -1,0 +1,11 @@
+name: xs-platform-specs
+title: Platform specs
+description: Reference skill holding the single source of truth for social platform limits (character
+  counts, folds, hashtag caps, video lengths, aspect ratios, safe zones, counting rules) for YouTube,
+  Shorts, TikTok, Instagram, Facebook, X, Threads and LinkedIn, each with an official/reported confidence
+  level and a source. Use when another skill or the user asks "what is the limit", "how long can a caption
+  be", "is this still true", "platform specs", "safe zone", or when a platform changes a rule. Vietnamese
+  triggers - "giới hạn ký tự", "độ dài tối đa", "thông số nền tảng", "vùng an toàn", "quy tắc đếm ký tự",
+  "cập nhật giới hạn".
+category: Vidéo et cinéma
+include_in_prompt: true

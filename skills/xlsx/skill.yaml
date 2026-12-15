@@ -1,0 +1,5 @@
+name: xlsx
+title: XLSX - Créer, lire et modifier des tableurs
+description: Create, read, edit, and fix spreadsheets (.xlsx, .xlsm, .csv, .tsv) with formulas, formatting, charts, and data cleaning.
+category: Business et productivité
+include_in_prompt: true
