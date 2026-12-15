@@ -1,0 +1,5 @@
+name: logo-vectorization-svg-cleanup
+title: "Logo — vectorisation SVG et nettoyage"
+description: "Use when converting a raster logo to clean SVG with local vtracer/potrace/Inkscape, simplifying paths and preparing brand exports. Not for designing a new logo from scratch or trademark legal advice."
+category: Design et image
+include_in_prompt: true

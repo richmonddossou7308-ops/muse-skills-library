@@ -1,0 +1,5 @@
+name: local-ai-image-cpu-choix-modele
+title: "Choisir un modèle image local selon CPU/RAM"
+description: "Use when choosing a local image model for a given CPU/RAM/VRAM budget, comparing SD 1.5, SDXL and Z-Image sizes, GGUF quantization levels, steps and target resolution. Not for cloud model pricing or training/fine-tuning choices."
+category: Design et image
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: "localize-campaign"
+title: "Localize Campaign"
+description: "Localize campaigns for multiple markets. Use when: translating assets, adapting references, adjusting compliance."
+category: Marketing et vente
+include_in_prompt: true

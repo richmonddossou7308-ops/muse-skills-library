@@ -1,0 +1,7 @@
+name: local-conversation-history
+title: Local Conversation History
+description: 'Entry point for local AI conversation history across Claude Code, Codex,
+  Kimi CLI, and Antigravity (agy): routes each request to its owning reader or continuation
+  skill and keeps cross-provider scope. Use when the platfo'
+category: Développement logiciel
+include_in_prompt: true

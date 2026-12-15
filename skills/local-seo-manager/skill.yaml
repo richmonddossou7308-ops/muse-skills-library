@@ -1,0 +1,7 @@
+name: local-seo-manager
+title: Local SEO Manager
+description: Use for any local business's Google Business Profile, Maps ranking, service-area
+  pages, citations or review replies, before writing. Checks NAP consistency with
+  nap_checker.py and generates LocalBusiness schema and area pages with its scripts.
+category: Marketing et vente
+include_in_prompt: true

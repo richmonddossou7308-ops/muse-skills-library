@@ -1,0 +1,8 @@
+name: location-visual-brief
+title: Location Visual Brief
+description: Produces a written visual brief describing the architectural character,
+  light conditions, landscape qualities, and cinematic potential of a specific location
+  — giving a director, cinematographer, or art director a working picture of a place
+  before a recce.
+category: Vidéo et cinéma
+include_in_prompt: true

@@ -1,0 +1,8 @@
+name: logo-variant-pack-generator
+title: Logo — Pack de variantes propres
+description: Use when deriving a complete logo variant pack (horizontal, stacked, icon-only, mono, reversed,
+  favicon-safe) from one approved master logo with clearspace and minimum sizes. Not for designing a new
+  logo concept (use logo-design/logo-designer), not for animating a logo (use logo-animation), not for
+  tracing a third-party trademark to imitate it.
+category: Design et image
+include_in_prompt: true

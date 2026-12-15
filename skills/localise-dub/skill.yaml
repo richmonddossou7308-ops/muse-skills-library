@@ -1,0 +1,5 @@
+name: localise-dub
+title: Localise & Dub Video
+description: 'Localisation/dubbing editor (needs video-studio-core): transcript, translation, per-language subtitles (SRT/VTT/TTML) and offline TTS voice-over dub time-fitted to original lines over music/effects; no local lip-sync. Use for dub/translate my video, subtitles in another language, localised version. Not for same-language captions only.'
+category: Vidéo et cinéma
+include_in_prompt: true

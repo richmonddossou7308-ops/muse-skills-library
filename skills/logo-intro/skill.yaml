@@ -1,0 +1,7 @@
+name: logo-intro
+title: Logo Intro
+description: 'Build an animated WebGL logo intro from a brand''s SVG logo: the mark
+  arrives from a lens-warped close-up, the wordmark pulls out, a gradient bloom grows,
+  a lock-in beat sends out a ring, and a shimmer sweeps the logo.'
+category: Design et image
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: local-llm
+title: Local Llm
+description: Local LLM inference — Ollama, GGUF models, quantization, hardware matching, igllama. Use when the user asks about this provider/service or needs its API integration. Not for other providers (use their dedicated skill).
+category: IA et agents
+include_in_prompt: true

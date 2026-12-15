@@ -1,0 +1,5 @@
+name: local-ai-video-gpu-budget
+title: "Budget GPU pour vidéo IA locale"
+description: "Use when deciding if a GPU can run local AI video, comparing VRAM classes for Wan 2.1 1.3B and larger Wan2GP models, or planning 480p generation plus 720p upscale. Not for renting cloud GPUs or buying hardware without current prices."
+category: Vidéo et cinéma
+include_in_prompt: true

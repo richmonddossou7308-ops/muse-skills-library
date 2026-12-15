@@ -1,0 +1,5 @@
+name: local-video-models-cpu-reality
+title: "Modèles vidéo locaux : réalité CPU sans GPU"
+description: "Use when evaluating whether open video models (Wan, LTX, CogVideoX, Stable Video Diffusion, AnimateDiff, FramePack) can run on a CPU-only 7.8 GB RAM machine, with proven VRAM prerequisites and honest fallbacks. Not for hosted model pricing or renting cloud GPUs without approval."
+category: Vidéo et cinéma
+include_in_prompt: true

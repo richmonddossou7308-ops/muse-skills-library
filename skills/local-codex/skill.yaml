@@ -1,0 +1,7 @@
+name: local-codex
+title: Local Codex
+description: Launches and manages the local OpenAI Codex CLI as a non-interactive
+  coding sub-agent via ChatGPT OAuth, never API keys. Use to delegate coding tasks
+  to Codex, run codex exec, generate or refactor code, or get a Codex co
+category: IA et agents
+include_in_prompt: true

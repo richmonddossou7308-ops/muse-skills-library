@@ -1,0 +1,5 @@
+name: logo-designer
+title: Logo Designer
+description: "Design and iterate on logos using SVG, with structured interviews, side-by-side previews and PNG export at standard sizes."
+category: Design et image
+include_in_prompt: true

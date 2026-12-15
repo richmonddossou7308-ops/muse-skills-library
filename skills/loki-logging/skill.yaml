@@ -1,0 +1,7 @@
+name: loki-logging
+title: Loki Logging
+description: Configure Grafana Loki for log aggregation and analysis. Set up Promtail
+  for log collection, write LogQL queries, and integrate with Grafana for visualization.
+  Use when implementing lightweight log aggregation, especiall
+category: Développement logiciel
+include_in_prompt: true

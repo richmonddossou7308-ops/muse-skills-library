@@ -1,0 +1,7 @@
+name: llms-txt
+title: Llms Txt
+description: 'Writes and publishes an llms.txt for a business website: reads the site,
+  pulls out what the business does, who it serves, how it helps and the key pages,
+  writes the file in the llmstxt.org format,...'
+category: IA et agents
+include_in_prompt: true

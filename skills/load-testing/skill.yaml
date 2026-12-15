@@ -1,0 +1,7 @@
+name: load-testing
+title: Load Testing
+description: Tests a system under realistic traffic shapes to find its breaking point
+  before users do — modeling real request mixes and ramp patterns, measuring latency
+  percentiles and error rate together, and exercising the whole sy
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,6 @@
+name: location-permit-brief
+title: Location Permit Brief
+description: Produces a structured brief summarising the permit requirements, access
+  restrictions, and key contacts needed to film or photograph at a specific location.
+category: Vidéo et cinéma
+include_in_prompt: true

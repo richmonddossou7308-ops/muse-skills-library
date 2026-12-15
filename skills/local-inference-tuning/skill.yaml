@@ -1,0 +1,5 @@
+name: local-inference-tuning
+title: "Local Inference Tuning"
+description: "Select and tune a local LLM inference engine for the user's hardware: MLX, llama.cpp, Ollama or vLLM choice, model-fit estimation, cache/storage policy, batching and KV-cache flags, smoke benchmarks, OpenAI-compatible local endpoint. Use when setting up or auditing local/private model serving. Not for production GPU fleet serving."
+category: IA et agents
+include_in_prompt: true

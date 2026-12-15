@@ -1,0 +1,7 @@
+name: llm-wiki
+title: Llm Wiki
+description: Use when building or maintaining an Obsidian second brain that an LLM
+  keeps up to date, or when ingesting a paper, article or book into it. Ingests with
+  ingest_source.py, maintains index and links and checks the vault with lint_wiki.py.
+category: IA et agents
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: logline-writer
+title: Logline Writer
+description: Crafts a precise, irresistible one-sentence logline for a feature film
+  or TV pilot that captures protagonist, inciting incident, central conflict, and
+  stakes in under 40 words.
+category: Recherche et écriture
+include_in_prompt: true

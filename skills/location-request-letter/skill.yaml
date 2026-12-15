@@ -1,0 +1,7 @@
+name: location-request-letter
+title: Location Request Letter
+description: Writes a formal, professional letter requesting permission to film at
+  a specific location, covering the production's purpose, proposed dates, crew size,
+  insurance, and any measures to minimise disruption.
+category: Vidéo et cinéma
+include_in_prompt: true

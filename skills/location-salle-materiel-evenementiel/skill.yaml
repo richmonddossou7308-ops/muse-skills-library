@@ -1,0 +1,5 @@
+name: location-salle-materiel-evenementiel
+title: "Location de salle et matériel événementiel"
+description: "Location de salle et matériel événementiel. Use when une salle des fêtes ou un loueur de matériel (chaises, sono, vaisselle) présente son stock réel, ses tarifs FCFA et prend des réservations datées. Not for une billetterie d'événement public, un e-commerce d'objets neufs, ou promettre un stock non compté."
+category: Marketing et vente
+include_in_prompt: true

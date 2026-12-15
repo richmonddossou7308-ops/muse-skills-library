@@ -1,0 +1,5 @@
+name: log-activity
+title: Log Activity
+description: Log a call, meeting, or email exchange to the CRM after the fact as a completed activity on the right account, opportunity, and contact - drafted from your description or a transcript, shown with its sources and saved when you ask.
+category: Marketing et vente
+include_in_prompt: true

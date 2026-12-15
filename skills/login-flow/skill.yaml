@@ -1,0 +1,5 @@
+name: login-flow
+title: Login Flow
+description: Generate mobile-first login and authentication flow screens (phone + SMS verification, password login, social SSO). Use when the user wants a sign-in experience for a mobile app. Not for web login pages or backend authentication logic.
+category: Réseaux sociaux
+include_in_prompt: true

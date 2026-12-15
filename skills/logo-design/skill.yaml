@@ -1,0 +1,5 @@
+name: logo-design
+title: Logo Design
+description: Generate logo variants for a brand, producing multiple production-grade marks across different architectures (wordmark, lockup, symbol-only, letterform-as-symbol, monogram) with rationale, application specs, and decision-ready presentation.
+category: Design et image
+include_in_prompt: true

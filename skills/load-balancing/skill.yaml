@@ -1,0 +1,7 @@
+name: load-balancing
+title: Load Balancing
+description: Covers distributing traffic across healthy backends — L4 versus L7 balancing,
+  algorithms, health checks that detect real failure, connection draining during deploys,
+  and the real latency and capacity cost of sticky sessi
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,6 @@
+name: llmops-platform-engineering
+title: Llmops Platform Engineering
+description: Build production LLMOps platforms with CI/CD, model promotion workflows,
+  evaluation gates, rollback, and governance across cloud and self-hosted inference.
+category: Développement logiciel
+include_in_prompt: true
