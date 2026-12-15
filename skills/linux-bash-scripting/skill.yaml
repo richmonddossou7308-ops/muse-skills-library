@@ -1,0 +1,7 @@
+name: linux-bash-scripting
+title: Linux Bash Scripting
+description: Use when writing or reviewing portable sk-* Bash scripts for this engine,
+  including common.sh primitives, flags, preview mode, and safety gates; use linux-repo-sync
+  for Git-update behaviour and not for one-off commands.
+category: Développement logiciel
+include_in_prompt: true

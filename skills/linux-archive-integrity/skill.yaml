@@ -1,0 +1,7 @@
+name: linux-archive-integrity
+title: Linux Archive Integrity
+description: Use when creating, signing, encrypting, listing, comparing, or restoring
+  metadata-preserving tar archives on Debian/Ubuntu or RHEL-family hosts. Covers ACLs,
+  xattrs, incrementals, and verification; use linux-rsync-sync f
+category: Développement logiciel
+include_in_prompt: true

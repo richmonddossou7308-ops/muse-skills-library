@@ -1,0 +1,7 @@
+name: linux-disaster-recovery
+title: Linux Disaster Recovery
+description: Use when recovering MySQL data, application files, configuration, boot
+  state, or filesystems from a verified backup after loss or corruption; use linux-troubleshooting
+  first when the fault may be recoverable without rest
+category: Développement logiciel
+include_in_prompt: true

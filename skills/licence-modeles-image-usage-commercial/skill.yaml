@@ -1,0 +1,5 @@
+name: licence-modeles-image-usage-commercial
+title: "Licences modèles image : usage commercial sans piège"
+description: "Use when checking whether an image model's licence allows commercial/client use of outputs, distinguishing weights licence from output rights. Not for legal advice or service terms of a hosted platform."
+category: Design et image
+include_in_prompt: true

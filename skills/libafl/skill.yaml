@@ -1,0 +1,5 @@
+name: libafl
+title: Libafl
+description: Builds custom fuzzers with LibAFL, the modular Rust fuzzing library. Covers composing observers, feedbacks, mutators, schedulers, and executors into a fuzzer for targets the standard tools do not fit. Use when writing a bespoke fuzzer or mutator, fuzzing a non-standard target or architecture, imp...
+category: Développement logiciel
+include_in_prompt: true

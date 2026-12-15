@@ -1,0 +1,7 @@
+name: linux-disk-storage
+title: Linux Disk Storage
+description: Use when diagnosing disk or inode pressure, performing measured cleanup,
+  managing local storage or swap, or mounting NFS and CIFS shares; use linux-filesystem-snapshots
+  for point-in-time snapshots.
+category: Développement logiciel
+include_in_prompt: true

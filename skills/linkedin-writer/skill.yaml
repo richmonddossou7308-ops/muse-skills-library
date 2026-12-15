@@ -1,0 +1,5 @@
+name: linkedin-writer
+title: "Linkedin Writer"
+description: "Writes LinkedIn posts in the user's own voice, learned from 5 to 10 of their best posts, using formats ranked by measured reach and engagement (milestone, short prediction, origin story, lesson-learned, comparison hook, comment-keyword l..."
+category: Réseaux sociaux
+include_in_prompt: true

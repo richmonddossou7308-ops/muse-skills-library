@@ -1,0 +1,7 @@
+name: linkedin-profile
+title: Linkedin Profile
+description: Use when auditing or rewriting a LinkedIn profile (headline, About, experience,
+  Featured). Scores the headline with headline_scorer.py, audits completeness with
+  profile_completeness_auditor.py and drafts About with about_section_builder.py.
+category: Réseaux sociaux
+include_in_prompt: true

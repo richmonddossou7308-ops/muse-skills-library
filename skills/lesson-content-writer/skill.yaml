@@ -1,0 +1,5 @@
+name: lesson-content-writer
+title: Lesson Content Writer
+description: 'Write complete teaching content for ONE lesson: objectives file, one-page lesson plan, instructor script, examples, questions, demos, practice, quiz/rubric, slide outline and handouts (vocational frames). Use when fleshing out a lesson/module from an outline or syllabus. Not for a whole program (use curriculum-designer).'
+category: Recherche et écriture
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: leonardo-image
+title: Leonardo Image Generation
+description: 'Plan and integrate Leonardo AI image generation: model/style selection, prompt craft, canvas/edit workflows and production QA. Use when Leonardo is named or when its style/element controls fit an illustration or game-asset brief. Not for native SVG logo work or video generation.'
+category: Design et image
+include_in_prompt: true

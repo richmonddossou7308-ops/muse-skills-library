@@ -1,0 +1,14 @@
+name: linkedin-english-science-post
+title: Linkedin English Science Post
+description: Turn a scientific paper, technical article, report, blog post, abstract,
+  or research notes into an English LinkedIn post, plus three candidate hooks. Use
+  this whenever the user shares a paper, arXiv link, abstract, PDF, research summary,
+  or technical write-up and asks to "write a LinkedIn post", "post about this paper",
+  "summarize this for LinkedIn", or wants to communicate a research finding to a professional
+  English-speaking audience. Trigger it even when the user just drops a paper or link
+  and says "make a post" without naming LinkedIn, and also when they ask only for
+  hooks. Do not use for non-scientific LinkedIn posts (career updates, anecdotes,
+  product or project announcements), for X/Twitter posts (use tweet-post), or for
+  Arabic posts (use linkedin-arabic-science-post).
+category: Réseaux sociaux
+include_in_prompt: true

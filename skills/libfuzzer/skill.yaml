@@ -1,0 +1,5 @@
+name: libfuzzer
+title: Libfuzzer
+description: Sets up and runs libFuzzer, the coverage-guided fuzzer built into LLVM, on C/C++ code that compiles with Clang. Covers harness structure, -fsanitize=fuzzer builds, corpus and dictionary management, sanitizer integration, and campaign triage. Use when writing or debugging an LLVMFuzzerTestOneInput...
+category: Marketing et vente
+include_in_prompt: true

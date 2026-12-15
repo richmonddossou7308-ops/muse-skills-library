@@ -1,0 +1,9 @@
+name: linkedin-ads-audit
+title: Linkedin Ads Audit
+description: Audits a LinkedIn Ads account from Campaign Manager exports, campaign
+  performance plus the demographics report and lead form metrics. Use when asked to
+  audit LinkedIn ads, why LinkedIn CPL is high, whether LinkedIn leads are the right
+  people, or which LinkedIn campaigns to cut. Not for Meta or Google accounts (use
+  meta-ads-audit or google-ads-audit) or for moving budget between channels (use channel-mix-optimizer).
+category: Réseaux sociaux
+include_in_prompt: true

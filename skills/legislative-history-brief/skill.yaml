@@ -1,0 +1,8 @@
+name: legislative-history-brief
+title: Legislative History Brief
+description: Produces a structured research framework for tracing the full legislative
+  or regulatory history of a specific law, bill, or regulation — identifying the key
+  milestones, political dynamics, and source documents a journalist needs to understand
+  how the policy reached its current state.
+category: Développement logiciel
+include_in_prompt: true

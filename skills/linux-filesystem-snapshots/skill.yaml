@@ -1,0 +1,7 @@
+name: linux-filesystem-snapshots
+title: Linux Filesystem Snapshots
+description: Use when creating, monitoring, replicating, mounting, or rolling back
+  LVM, Btrfs, or ZFS snapshots on Debian/Ubuntu or RHEL-family hosts. Covers consistency,
+  COW, and rollback; use linux-rsync-sync or linux-archive-integ
+category: Développement logiciel
+include_in_prompt: true

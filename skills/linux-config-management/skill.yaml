@@ -1,0 +1,7 @@
+name: linux-config-management
+title: Linux Config Management
+description: Use when managing repeatable server state with Ansible, etckeeper, check
+  mode, or drift remediation across Debian/Ubuntu and RHEL families. Use linux-server-provisioning
+  for one-time bootstrap and linux-cloud-init for fi
+category: Développement logiciel
+include_in_prompt: true

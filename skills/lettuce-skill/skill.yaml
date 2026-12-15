@@ -1,0 +1,5 @@
+name: lettuce-skill
+title: Lettuce Skill
+description: Lettuce BDD Skill (Legacy)
+category: Développement logiciel
+include_in_prompt: true

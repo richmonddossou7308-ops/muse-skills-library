@@ -1,0 +1,6 @@
+name: linux-administration
+title: Linux Administration
+description: System administration for Linux servers. Manage packages, services, and
+  system configuration. Use when administering Linux systems.
+category: Développement logiciel
+include_in_prompt: true

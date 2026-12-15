@@ -1,0 +1,7 @@
+name: linux-auditd-rules
+title: Linux Auditd Rules
+description: Use when inspecting, designing, testing, persisting, or querying auditd
+  rules for forensic attribution on Debian/Ubuntu or RHEL-family hosts. Covers watches,
+  syscalls, loss, and immutable mode; use linux-file-integrity f
+category: Développement logiciel
+include_in_prompt: true

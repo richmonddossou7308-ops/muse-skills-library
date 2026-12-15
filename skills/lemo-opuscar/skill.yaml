@@ -1,0 +1,5 @@
+name: lemo-opuscar
+title: Lemo-Opuscar - 99 styles de film faits entièrement en code
+description: Bibliothèque de 99 styles de film pour Claude Code — choisir un style, donner un sujet, et Claude fait tout le film en code, musique et voix comprises.
+category: Vidéo et cinéma
+include_in_prompt: true

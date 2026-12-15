@@ -1,0 +1,5 @@
+name: li-audit
+title: "Li Audit"
+description: "Post-mortem on what the user has already published - which posts actually worked, why, and what to stop doing. Use when the user pastes their LinkedIn analytics or past posts and asks 'what's working', 'why did this flop', 'read my analytics', 'audit my content', or wants to know what to double down"
+category: Réseaux sociaux
+include_in_prompt: true

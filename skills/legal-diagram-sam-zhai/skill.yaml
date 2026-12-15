@@ -1,0 +1,7 @@
+name: legal-diagram
+title: Legal Diagram Sam Zhai
+description: Use when a user needs a legal or legal-adjacent Mermaid diagram from
+  a document, pasted text, matter description, process, timeline, party map, obligation
+  map, corporate structure, funds flow, or compliance workflow. Tri
+category: Design et image
+include_in_prompt: true

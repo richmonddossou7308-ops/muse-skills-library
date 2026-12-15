@@ -1,0 +1,7 @@
+name: linux-file-integrity
+title: Linux File Integrity
+description: Use when establishing, checking, tuning, or safely updating an AIDE baseline
+  on Debian/Ubuntu or RHEL-family hosts. Covers drift triage, scheduling, and off-box
+  trust; use linux-auditd-rules for attribution and linux-ben
+category: Développement logiciel
+include_in_prompt: true

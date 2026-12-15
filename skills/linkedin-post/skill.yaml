@@ -1,0 +1,5 @@
+name: linkedin-post
+title: "Linkedin Post"
+description: "Use when the user wants to publish or schedule a LinkedIn post through Publora: text, a multi-image grid, a video, a PDF document, or @mentions. Not for analytics, reactions, comments or reshares (use linkedin-analytics), and not for other platforms."
+category: Réseaux sociaux
+include_in_prompt: true

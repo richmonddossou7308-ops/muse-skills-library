@@ -1,0 +1,7 @@
+name: library-curator
+title: Library Curator
+description: Search the OD Library (the global asset registry) and apply matching
+  assets into the current project mid-task. Use when the user asks to reuse an image
+  they captured/uploaded earlier, "pull a logo/screenshot from my libr
+category: Design et image
+include_in_prompt: true

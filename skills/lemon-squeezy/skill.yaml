@@ -1,0 +1,5 @@
+name: lemon-squeezy
+title: Lemon Squeezy
+description: "Lemon Squeezy is a payments platform that acts as Merchant of Record for software, subscriptions and digital products, handling VAT and sales tax, invoices, license keys and a customer portal for you. Use this skill to create checkouts with the @lemonsqueezy/lemonsqueezy.js SDK, verify webhook signatures, track subscription status, or validate and activate license keys for a desktop app or CLI."
+category: Marketing et vente
+include_in_prompt: true

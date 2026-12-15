@@ -1,0 +1,7 @@
+name: linux-codex-backup
+title: Linux Codex Backup
+description: Locate and back up local Codex chat history on Linux, including yiru-linux,
+  or diagnose Linux backup paths, GitHub CLI access, and explicitly requested systemd
+  user jobs. Use with codex-backup; use macos-codex-backup…
+category: Développement logiciel
+include_in_prompt: true

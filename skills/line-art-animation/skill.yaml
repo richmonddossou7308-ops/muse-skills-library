@@ -1,0 +1,7 @@
+name: line-art-animation
+title: Line-art animation
+description: Build animated line-art components in SVG and TypeScript — thin ink lines
+  on paper, people and animals that walk, run, cycle and react, with scenes, wind,
+  lit windows and a day/night cycle, exportable to video.
+category: Motion design et animation
+include_in_prompt: true

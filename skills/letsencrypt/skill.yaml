@@ -1,0 +1,5 @@
+name: letsencrypt
+title: Let’s Encrypt
+description: Issue and renew free Let’s Encrypt TLS certificates with Certbot/ACME, including wildcard DNS-01, Nginx/Apache setup, and renewal troubleshooting. Use for free HTTPS/SSL on a domain or eligible free subdomain. Not for domain registration or DNS hosting.
+category: Développement logiciel
+include_in_prompt: true

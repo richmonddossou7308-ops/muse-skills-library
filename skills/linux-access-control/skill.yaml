@@ -1,0 +1,7 @@
+name: linux-access-control
+title: Linux Access Control
+description: Use when creating, revoking, or auditing Linux users, groups, SSH keys,
+  sudo/wheel access, PAM settings, SELinux user mappings, or file permissions. Use
+  linux-secrets for credential material and linux-server-hardening fo
+category: Développement logiciel
+include_in_prompt: true

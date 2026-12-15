@@ -1,0 +1,6 @@
+name: linkerd-patterns
+title: Linkerd Patterns
+description: Implement Linkerd service mesh patterns for lightweight, security-focused service mesh deployments. Use when setting up Linkerd, configuring traffic policies, or implementing zero-trust networking
+  with minimal overhead.
+category: Développement logiciel
+include_in_prompt: true

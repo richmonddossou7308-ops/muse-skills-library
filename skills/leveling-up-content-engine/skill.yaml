@@ -1,0 +1,5 @@
+name: leveling-up-content-engine
+title: Leveling Up Content Engine
+description: 'Portable workflow for editor notes, moment selection, proof-led edits, and version-bound review. Recording review to release planning.'
+category: Recherche et écriture
+include_in_prompt: true

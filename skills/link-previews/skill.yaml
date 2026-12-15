@@ -1,0 +1,5 @@
+name: link-previews
+title: "Link Previews"
+description: "Use when adding, fixing, or reviewing how a page looks when its link is shared — the link preview, unfurl, or social card in chat apps and social networks. Covers Open Graph and X card tags, the og:image (size, weight, alt text), preview titles and descriptions, animated previews with og:video, and "
+category: Motion design et animation
+include_in_prompt: true

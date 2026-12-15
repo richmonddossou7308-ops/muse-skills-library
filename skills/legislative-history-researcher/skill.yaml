@@ -1,0 +1,8 @@
+name: legislative-history-researcher
+title: Legislative History Researcher
+description: Produces a chronological brief tracing how a law or regulation came to
+  be — the political context, the key amendments and turning points, and what the
+  original intent was compared to how it is applied today — so a journalist understands
+  the story behind the rule they are reporting on.
+category: Recherche et écriture
+include_in_prompt: true

@@ -1,0 +1,8 @@
+name: legal-framework-brief
+title: Legal Framework Brief
+description: Produces a plain-language summary of the legal framework applicable to
+  a story — identifying the relevant statutes, regulations, regulatory bodies, and
+  legal principles — so a journalist can report accurately on legal issues without
+  misrepresenting the law or missing key distinctions.
+category: Développement logiciel
+include_in_prompt: true

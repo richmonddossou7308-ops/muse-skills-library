@@ -1,0 +1,5 @@
+name: lesson-slide-designer
+title: Lesson Slide Designer
+description: Turn one lesson into a pedagogical PowerPoint deck (16:9, one idea per slide, visual every slide, 6x6, >=24pt, speaker notes) plus narrated-video script, with rule checks. Use for lesson/lecture/workshop/training slides or course-video decks. Not for business pitch decks or writing lesson content (use lesson-content-writer).
+category: Business et productivité
+include_in_prompt: true

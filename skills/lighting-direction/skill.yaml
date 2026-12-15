@@ -1,0 +1,5 @@
+name: lighting-direction
+title: "Lighting Direction"
+description: "Provider-independent lighting direction for AI images/video, film scenes, ads, interviews and product shots: motivated lighting, key/fill/back/rim/practical lights, hard vs soft, color temperature, exposure, contrast, time of day, continuity and QA. Use when specifying, translating, maintaining or troubleshooting lighting in generated media. Not for color grading existing footage."
+category: Vidéo et cinéma
+include_in_prompt: true

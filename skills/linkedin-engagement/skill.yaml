@@ -1,0 +1,7 @@
+name: linkedin-engagement
+title: Linkedin Engagement
+description: Use for LinkedIn comments, connection notes, DMs or outreach plans, or
+  checking outreach volume is safe. Plans targets with comment_target_planner.py,
+  drafts notes with outreach_message_builder.py and checks limits with outreach_volume_guard.py.
+category: Réseaux sociaux
+include_in_prompt: true

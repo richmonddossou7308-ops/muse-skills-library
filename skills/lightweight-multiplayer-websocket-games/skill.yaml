@@ -1,0 +1,5 @@
+name: lightweight-multiplayer-websocket-games
+title: "Lightweight Multiplayer WebSocket Games"
+description: "Use when adding light real-time multiplayer to a web game over WebSocket: rooms, state sync, interpolation, reconnection and server costs. Not for turn-based REST games or large MMO architecture."
+category: Développement logiciel
+include_in_prompt: true

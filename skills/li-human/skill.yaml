@@ -1,0 +1,5 @@
+name: li-human
+title: "Li Human"
+description: "Strip the machine fingerprint out of any draft - em dashes, AI slop words, invisible watermark characters - and score it against a five-check detection panel before it goes out. Use whenever text needs to sound human, when the user says humanize, 'does this sound like AI', 'remove the em dashes', 'd"
+category: Musique et audio
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: legal-test-builder-patrick-munro
+title: Legal Test Builder Patrick Munro
+description: Builds a high-fidelity interactive legal assessment as a single self-contained
+  HTML artifact. Output includes a live countdown timer, contract review tasks with
+  hover-annotated problem clauses, candidate answer textareas
+category: Business et productivité
+include_in_prompt: true

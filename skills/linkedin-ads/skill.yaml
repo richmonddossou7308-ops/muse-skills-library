@@ -1,0 +1,6 @@
+name: linkedin-ads
+title: Linkedin Ads
+description: This skill tells you how to create, edit, and report on LinkedIn ads
+  through AdKit. It covers the steps, not the strategy.
+category: Réseaux sociaux
+include_in_prompt: true

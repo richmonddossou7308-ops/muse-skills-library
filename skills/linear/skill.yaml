@@ -1,0 +1,6 @@
+name: linear
+title: Linear
+description: Manage issues, projects & team workflows in Linear. Use when the user
+  wants to read, create or updates tickets in Linear.
+category: Business et productivité
+include_in_prompt: true

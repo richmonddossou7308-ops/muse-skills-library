@@ -1,0 +1,7 @@
+name: library-review
+title: Library Review
+description: Assess a Python package for adoption, maintenance or release readiness
+  and report evidence-backed engineering risks. Use for a requested library audit;
+  not a demand to run arbitrary tests or redesign a package during…
+category: Développement logiciel
+include_in_prompt: true

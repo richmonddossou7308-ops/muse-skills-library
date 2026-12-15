@@ -1,0 +1,5 @@
+name: licences-lip-sync-commercial
+title: "Licences lip-sync : ce qui est vraiment utilisable en commercial"
+description: "Use when: vérifier si un modèle lip-sync peut servir dans une pub vendue (code, poids, dépendances, territoire). Not for: avis juridique formel ni contourner une licence non commerciale. Aucun GPU requis."
+category: Développement logiciel
+include_in_prompt: true

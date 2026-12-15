@@ -1,0 +1,5 @@
+name: lemon-squeezy-webhooks
+title: Lemon Squeezy Webhooks
+description: "Receive and verify Lemon Squeezy webhooks. Use when setting up Lemon Squeezy webhook handlers, debugging X-Signature verification failures, or handling order_created, subscription_created, subscription_payment_success, or license_key_created events."
+category: Développement logiciel
+include_in_prompt: true

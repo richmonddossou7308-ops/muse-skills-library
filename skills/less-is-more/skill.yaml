@@ -1,0 +1,7 @@
+name: less-is-more
+title: Less Is More
+description: 'Write the least code that works, and cut what an AI agent over-built.
+  Use on any coding task: write, fix, refactor, or review a diff. Also when the user
+  says ''less'', ''simplify'', ''too complex'', ''over-engineered'', or ''what'
+category: IA et agents
+include_in_prompt: true

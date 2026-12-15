@@ -1,0 +1,5 @@
+name: linux-file-operations
+title: Linux File Operations
+description: Linux file and directory operations
+category: Développement logiciel
+include_in_prompt: true

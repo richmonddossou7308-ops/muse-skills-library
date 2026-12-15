@@ -1,0 +1,7 @@
+name: linux-cloud-init
+title: Linux Cloud Init
+description: Use when authoring, validating, or debugging cloud-init user-data, Ubuntu
+  autoinstall, or RHEL-family Kickstart for first-boot provisioning. Use linux-server-provisioning
+  for interactive post-boot setup and linux-config-
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: legal-risk-checker
+title: Legal Risk Checker
+description: Reviews a story brief, draft article, or broadcast script and flags potential
+  legal risks — including defamation, privacy, contempt of court, and data protection
+  — so you know what to check before publication.
+category: Business et productivité
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: linux-benchmark-scanning
+title: Linux Benchmark Scanning
+description: Use when running read-only OpenSCAP or Lynis scans, selecting distro-matched
+  profiles, interpreting failures, or drafting remediation on Debian/Ubuntu or RHEL-family
+  hosts. Use linux-auditd-rules for attribution and linu
+category: Développement logiciel
+include_in_prompt: true

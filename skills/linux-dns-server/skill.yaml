@@ -1,0 +1,7 @@
+name: linux-dns-server
+title: Linux Dns Server
+description: Use when operating BIND or Unbound as an authoritative or recursive DNS
+  server, including zone authoring, validation, reloads, reverse zones, transfers,
+  and SELinux contexts. Use linux-network-admin for client-side resol
+category: Développement logiciel
+include_in_prompt: true

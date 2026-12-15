@@ -1,0 +1,5 @@
+name: legal-vibe-coding-checklist
+title: Legal - La checklist pour vibe coder sans amende
+description: Vérifier qu'un site ne rate pas l'évident côté légal (mentions légales, confidentialité, cookies, CGV, accessibilité) en n'appliquant que ce qui correspond au cas, avec une liste « à faire par un humain » pour le reste.
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: linkedin-analytics
+title: Linkedin Analytics
+description: Use when someone asks why their LinkedIn reach dropped, which posts worked,
+  whether a pattern is real or how to test one. Analyzes posts with post_performance_analyzer.py,
+  mines patterns with pattern_miner.py and plans tests with experiment_planner.py.
+category: Réseaux sociaux
+include_in_prompt: true
