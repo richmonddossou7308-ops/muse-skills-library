@@ -1,0 +1,5 @@
+name: update-markdown-file-index
+title: Update Markdown File Index
+description: Update a markdown file with an index/table of the files in a folder. Use when the user asks to list or index files inside a markdown doc. Not for creating new markdown content or editing other sections.
+category: Recherche et écriture
+include_in_prompt: true

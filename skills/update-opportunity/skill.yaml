@@ -1,0 +1,5 @@
+name: update-opportunity
+title: Update Opportunity
+description: Guided updates to an opportunity - push the stage, move the close date, set next steps, fix amount or forecast category.
+category: Business et productivité
+include_in_prompt: true

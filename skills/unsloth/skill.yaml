@@ -1,0 +1,5 @@
+name: unsloth
+title: Unsloth
+description: Expert guidance for fast fine-tuning with Unsloth - 2-5x faster training, 50-80% less memory, LoRA/QLoRA optimization
+category: IA et agents
+include_in_prompt: true

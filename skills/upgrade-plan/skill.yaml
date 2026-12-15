@@ -1,0 +1,7 @@
+name: upgrade-plan
+title: Upgrade Plan
+description: Plan a library or framework upgrade from the installed version to the
+  latest. Finds what breaks, which local patches and workarounds can go, and what
+  to adopt, sorted into must do, should do, and do later.
+category: Développement logiciel
+include_in_prompt: true

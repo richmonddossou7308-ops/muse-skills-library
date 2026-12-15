@@ -1,0 +1,5 @@
+name: update-project
+title: "Update Project"
+description: "Use when updating docs, syncing AGENTS.md, CLAUDE.md, or README.md, fixing stale documentation, or refreshing project rules and skills. Keeps docs aligned with code changes."
+category: IA et agents
+include_in_prompt: true
