@@ -1,0 +1,5 @@
+name: html-to-mp4
+title: HTML to MP4
+description: "Build a pixel-perfect animated video (MP4) by writing HTML + CSS + JS animations and recording them with headless Chromium — precise text, UI mockups, data visualizations and timeline-driven sequences."
+category: Vidéo et cinéma
+include_in_prompt: true

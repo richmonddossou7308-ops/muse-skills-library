@@ -1,0 +1,5 @@
+name: html-to-ppt
+title: "CLAUDE OFFICE SKILL - Enhanced Metadata v2.0"
+description: "Convert HTML/Markdown to PowerPoint presentations using Marp"
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: hps-true-blueprint
+title: Hps True Blueprint
+description: 'OpenDesign''s engineering blueprint: how the sandbox, sidecar, and daemon
+  fit — the system diagram and the invariants. Built as a decision-grade product management
+  deck for engineering org.'
+category: Design et image
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: html-to-pdf
+title: Html To Pdf
+description: Builds polished PDF documents (one-pagers, reports, guides, proposals,
+  briefs) as HTML and CSS with exact page layout, renders them with headless Chromium
+  through Playwright, then checks every...
+category: Développement logiciel
+include_in_prompt: true

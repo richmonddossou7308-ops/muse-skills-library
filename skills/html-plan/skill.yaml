@@ -1,0 +1,5 @@
+name: html-plan
+title: HTML Implementation Plan
+description: Write an implementation plan as one interactive HTML page — a tree of claims (why, what, how, where), each proved by one exhibit, with the decisions the user has to make placed on the claim they change.
+category: Développement logiciel
+include_in_prompt: true

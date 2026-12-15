@@ -1,0 +1,7 @@
+name: html-ppt-knowledge-arch-blueprint
+title: Html Ppt Knowledge Arch Blueprint
+description: 'OpenDesign''s incident retro: the daemon-restart data bug, the root
+  cause, the fix, and the systemic follow-ups. Built as a decision-grade product management
+  deck for engineering, SRE, leadership.'
+category: Développement logiciel
+include_in_prompt: true

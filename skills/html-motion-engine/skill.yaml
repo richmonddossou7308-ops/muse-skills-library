@@ -1,0 +1,5 @@
+name: html-motion-engine
+title: Html Motion Engine
+description: Bridge web-native animation technologies (HTML5, CSS3, GSAP, Canvas, Cursor trails, Web UI mockups) with Adobe After Effects. Covers local browser previewing, transparent PNG sequence / WebM rendering, and automated asset ingestion into AE timelines via ExtendScript. Use when GSAP/Canvas motion must land in After Effects or render transparent. Requires After Effects for the AE leg; web leg is free/local. Adapt to 720p.
+category: Motion design et animation
+include_in_prompt: true

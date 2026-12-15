@@ -1,0 +1,7 @@
+name: html-animation
+title: HTML Animation
+description: Build frame-exact motion graphics (animated logos, kinetic typography,
+  brand videos, animated titles and social clips) as a single HTML file driven by
+  a paused Web Animations timeline, then export them to MP4.
+category: Motion design et animation
+include_in_prompt: true

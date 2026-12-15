@@ -1,0 +1,5 @@
+name: html-slides
+title: "CLAUDE OFFICE SKILL - Enhanced Metadata v2.0"
+description: "This skill enables creation of stunning HTML-based presentations using **reveal.js** - the web's most popular presentation framework. Create interactive, responsive slides with animations, code highlighting, speaker notes, and more."
+category: Développement logiciel
+include_in_prompt: true
