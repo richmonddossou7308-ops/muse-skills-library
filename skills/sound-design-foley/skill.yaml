@@ -1,0 +1,5 @@
+name: sound-design-foley
+title: Sound Design Foley
+description: "Provider-independent sound design and Foley direction for generated media. Use when an agent must plan, prompt, source, generate, edit, mix, hand off, repair, or QA sound effects, Foley, ambience, impacts, transitions, UI/product audio, emotional sound design, or accessibility-safe captions for videos, ads, trailers, animation, avatar clips, explainers, games/trailers, product films, and social edits. Not for music composition/scoring (use music-supervision-scoring) or dialogue repair (use dialogue-editing-adr)."
+category: Musique et audio
+include_in_prompt: true

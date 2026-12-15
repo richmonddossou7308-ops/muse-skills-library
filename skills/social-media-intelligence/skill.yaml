@@ -1,0 +1,7 @@
+name: social-media-intelligence
+title: Social Media Intelligence
+description: Produces a structured open-source intelligence brief on a social media
+  account or set of accounts, covering account authenticity analysis, narrative tracking,
+  and coordination-detection patterns to support investigative reporting.
+category: Réseaux sociaux
+include_in_prompt: true

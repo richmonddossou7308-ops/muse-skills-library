@@ -1,0 +1,8 @@
+name: sound-design
+title: Sound Design
+description: 'Generate and mix the full audio pass for a video edit with ElevenLabs — an SFX kit (whooshes,
+  pops, impacts, count-ups, sub-drops, risers) generated, audited for the ~1/3 near-silent duds, and peak-normalized
+  to −3dB; a music bed prompted by style descriptors (optionally style-matched to a reference track via
+  spectrogram + BPM estimation); and the proven mix levels + ffmpeg verification recipe to '
+category: Musique et audio
+include_in_prompt: true

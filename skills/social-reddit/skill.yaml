@@ -1,0 +1,5 @@
+name: "social-reddit"
+title: "Social Reddit"
+description: "Draft Reddit posts, comments, AMAs and launches that follow subreddit rules, with disclosure and proof. Use when preparing content for a subreddit."
+category: Réseaux sociaux
+include_in_prompt: true

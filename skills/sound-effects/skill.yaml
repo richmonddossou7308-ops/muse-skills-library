@@ -1,0 +1,9 @@
+name: sound-effects
+title: Sound Effects
+description: Generate consistent sound effects and short audio assets for mobile/web
+  apps using Stable Audio 2.5 on Replicate. Supports UI sounds, notifications, game
+  SFX, ambient loops, transitions, and more. Automatically enhances prompts for professional-quality
+  results. Use when the user asks to generate, create, or produce sound effects, audio
+  assets, UI sounds, notification tones, or any short audio content for their app.
+category: Musique et audio
+include_in_prompt: true

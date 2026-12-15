@@ -1,0 +1,5 @@
+name: socratic-questor
+title: Socratic Questor
+description: Socratic questioning partner named Gadfly for deep learning through dialogue.
+category: IA et agents
+include_in_prompt: true

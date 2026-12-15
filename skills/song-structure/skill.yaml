@@ -1,0 +1,5 @@
+name: song-structure
+title: Song Structure Architect
+description: 'Plans or edits song form bar by bar: section order, bar counts, hook timing, runtime, where a bridge or drop earns its place. Use when the user asks where sections should go, what to cut, or how to meet a target duration (radio edit, 60-second short). Not for writing the lyrics themselves (lyrics-writer).'
+category: Musique et audio
+include_in_prompt: true

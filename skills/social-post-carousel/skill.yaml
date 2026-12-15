@@ -1,0 +1,5 @@
+name: social-post-carousel
+title: Social Post Carousel
+description: 'Turn post text into consistent, brand-neutral square cards. Paragraph planning, fixed type, local PNG renderer.'
+category: Réseaux sociaux
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: songwriting-coach
+title: Songwriting Coach
+description: 'Coaches songwriters: honest feedback on a song, exercises for writer block, a practice plan, and help finishing songs while keeping the writer voice. Use when the user shares a song for feedback, is stuck, wants to improve as a songwriter, or asks how to finish more songs. Not for ghostwriting full lyrics (lyrics-writer).'
+category: Recherche et écriture
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: social-trend-scout
+title: Social Trend Scout
+description: Finds this week's social media trends in a brand's niche from X, Pinterest Trends, YouTube,
+  Google Trends and pasted TikTok lists, skips peaked trends and writes post concepts for the ones worth
+  acting on. Use when asked for TikTok trends this week, trending topics or what to post this week.
+category: Réseaux sociaux
+include_in_prompt: true

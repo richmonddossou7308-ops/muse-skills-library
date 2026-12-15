@@ -1,0 +1,8 @@
+name: social-post-ab-variants-writer
+title: Social Post Ab Variants Writer
+description: Generates two or three distinct social media post variants for the same
+  article or piece of content, each testing a different angle, hook, or emotional
+  register, so you can run a controlled comparison and learn what resonates with your
+  audience.
+category: Réseaux sociaux
+include_in_prompt: true

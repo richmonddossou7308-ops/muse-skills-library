@@ -1,0 +1,5 @@
+name: song-edit-analysis
+title: Song Edit Analysis
+description: "Analyze songs and audio files for beat-synced video editing: tempo and beat grids, sections, cut markers and viral window selection."
+category: Musique et audio
+include_in_prompt: true

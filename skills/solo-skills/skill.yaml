@@ -1,0 +1,5 @@
+name: solo-skills
+title: Solo Skills
+description: "Pack de 7 skills pour développeur solo : bugs utilisateurs, changelog, e-mails clients, tweet de lancement, post-mortem, décision de livraison et stand-up."
+category: Développement logiciel
+include_in_prompt: true

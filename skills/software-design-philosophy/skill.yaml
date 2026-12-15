@@ -1,0 +1,7 @@
+name: software-design-philosophy
+title: Software Design Philosophy
+description: Manage software complexity through deep modules, information hiding,
+  and strategic programming. Use when the user mentions "module design", "API too
+  complex", "shallow class", "complexity budget", "strategic vs tactical"
+category: Design et image
+include_in_prompt: true

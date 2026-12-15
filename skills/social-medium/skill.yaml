@@ -1,0 +1,5 @@
+name: "social-medium"
+title: "Social Medium"
+description: "Draft and revise Medium stories in the author's voice: publication submissions, canonical syndication, disclosure, metrics. Use when writing for Medium."
+category: Réseaux sociaux
+include_in_prompt: true

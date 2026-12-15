@@ -1,0 +1,5 @@
+name: sop-writer
+title: Sop Writer
+description: Turn a messy process description into a clean Standard Operating Procedure (SOP) or playbook with numbered steps, owner, success criteria, and exception handling. Use when the user says 'document this process', 'write an SOP', 'create a playbook', 'how do I write this down so my team can do it', or describes a recurring task they want to delegate.
+category: Recherche et écriture
+include_in_prompt: true

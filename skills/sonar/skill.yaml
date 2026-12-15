@@ -1,0 +1,7 @@
+name: sonar
+title: Sonar
+description: Check the SonarCloud quality gate for a PR (or the current branch) and
+  drive it to zero. Reports GREEN, or the exact PR-scoped new issues/hotspots/coverage
+  gaps to fix.
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,8 @@
+name: soda-core
+title: Soda Core
+description: 'Soda Core data quality: SodaCL checks (row_count, missing, duplicate, freshness, schema,
+  reference, custom SQL), soda scan CLI, warehouse config and Airflow/dbt integration. Use when adding
+  data quality checks or freshness monitoring to a pipeline. Not for Python dataframe validation (use
+  data-cleaning) or Great Expectations suites (use great-expectations).'
+category: Développement logiciel
+include_in_prompt: true

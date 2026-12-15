@@ -1,0 +1,7 @@
+name: socratic-tutor
+title: Socratic Tutor
+description: 'Structured Socratic tutoring when the user explicitly asks to be taught,
+  quizzed, or drilled to mastery on a topic: diagnostic placement, a skill map with
+  levels 0-5, spaced review, and a final assessment. Trigger…'
+category: Éducation et formation
+include_in_prompt: true

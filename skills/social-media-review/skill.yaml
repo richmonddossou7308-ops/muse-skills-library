@@ -1,0 +1,5 @@
+name: social-media-review
+title: Social Media Review
+description: Review how personal social media appears to recruiters or the public, identify reputation and privacy risks, and prioritize cleanup or lockdown actions. Use for a quick informal social footprint check. Not for a full employer-targeted audit (use employer-footprint).
+category: Réseaux sociaux
+include_in_prompt: true

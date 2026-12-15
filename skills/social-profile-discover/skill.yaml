@@ -1,0 +1,5 @@
+name: social-profile-discover
+title: Social Profile Discover
+description: Discover social media profiles for a person or company using search engines, platform-specific searches, and website extraction — returns canonical profile URLs across LinkedIn, X, Instagram, Facebook, TikTok, and YouTube. Use when finding the canonical social profile URLs of a person or company across platforms.
+category: Réseaux sociaux
+include_in_prompt: true

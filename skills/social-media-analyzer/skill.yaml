@@ -1,0 +1,7 @@
+name: social-media-analyzer
+title: Social Media Analyzer
+description: 'Score social performance: engagement rate, reach, ROI per platform,
+  benchmarks. Load whenever the user asks which platform performs best, if posts are
+  working, or shares social metrics to compare.'
+category: Réseaux sociaux
+include_in_prompt: true

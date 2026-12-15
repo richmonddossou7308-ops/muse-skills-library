@@ -1,0 +1,6 @@
+name: social-spotify-card
+title: Social Spotify Card
+description: Spotify Now Playing-style card with album art, progress bar, and playback
+  controls, suited to video overlays or personal homepages.
+category: Réseaux sociaux
+include_in_prompt: true

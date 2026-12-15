@@ -1,0 +1,5 @@
+name: social-profile-snapshot
+title: Social Profile Snapshot
+description: 'Build a snapshot of one person''s or brand''s public social accounts with ScrapeAtlas: retrieve the profile and one page of recent posts on each requested platform, then summarize audience size, bio and links, posting frequency and the best-performing recent posts. Use when the user asks for a profile overview, account audit, creator snapshot or ''what is @handle posting'' across TikTok, Instagram, YouTube, X, Threads, Bluesky, LinkedIn, Facebook, Pinterest or Reddit. Not for video editing/rendering or publishing posts directly.'
+category: Réseaux sociaux
+include_in_prompt: true

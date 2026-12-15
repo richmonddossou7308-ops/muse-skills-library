@@ -1,0 +1,5 @@
+name: soukous-genre
+title: Soukous Genre Guide
+description: 'Soukous Congolese rumba guitar, seben section, dance structure and Suno tags. Use when making a soukous/ndombolo-leaning track. Not for coupé-décalé (coupe-decale-genre) or highlife (highlife-genre).'
+category: Musique et audio
+include_in_prompt: true

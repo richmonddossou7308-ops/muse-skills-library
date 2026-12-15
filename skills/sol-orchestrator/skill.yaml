@@ -1,0 +1,7 @@
+name: sol-orchestrator
+title: Sol Orchestrator
+description: 'Coordinates local Codex CLI workers from WorkBuddy, Claude Code, or
+  Antigravity CLI. Use for parallel implementation, independent Git review, resuming
+  workers with feedback, or the Antigravity /swarm bridge. If asked to '
+category: IA et agents
+include_in_prompt: true

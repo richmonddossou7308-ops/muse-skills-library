@@ -1,0 +1,6 @@
+name: solidity-security
+title: Solidity Security
+description: Master smart contract security best practices to prevent common vulnerabilities and implement secure Solidity patterns. Use when writing smart contracts, auditing existing contracts, or implementing
+  security measures for blockchain applications.
+category: Développement logiciel
+include_in_prompt: true

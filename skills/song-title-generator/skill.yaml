@@ -1,0 +1,5 @@
+name: song-title-generator
+title: Song Title Generator
+description: 'Generates song titles that work as hooks: short, singable, true to the song and easy to find, showing the best in the chorus line. Use when the user needs a song title, wants better options, or asks what to call a song or single. Not for writing the chorus itself (chorus-builder).'
+category: Musique et audio
+include_in_prompt: true
