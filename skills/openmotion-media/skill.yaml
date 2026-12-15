@@ -1,0 +1,7 @@
+name: openmotion-media
+title: Openmotion Media
+description: Generate, poll and inspect individual image, video, speech or music assets
+  through openmotion_assets_use after openmotion_media_use discovery (configured Atlas
+  Cloud, fal.ai, WaveSpeedAI or OpenDesign Cloud BYOK provider
+category: Vidéo et cinéma
+include_in_prompt: true

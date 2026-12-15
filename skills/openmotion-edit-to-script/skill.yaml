@@ -1,0 +1,7 @@
+name: openmotion-edit-to-script
+title: Openmotion Edit To Script
+description: OpenMotion — Assemble a rough cut from the creator's takes by following
+  their target script line by line, then play it back for review. Use when someone
+  has a script and a folder of recorded takes.
+category: Recherche et écriture
+include_in_prompt: true

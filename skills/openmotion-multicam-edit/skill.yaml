@@ -1,0 +1,7 @@
+name: openmotion-multicam-edit
+title: Openmotion Multicam Edit
+description: 'OpenMotion — Sync a multi-camera recording and cut a speaker-follow
+  draft: show whoever is talking, go wide for crosstalk and keep reaction shots short.
+  Use for podcasts, interviews and panels shot on several cameras.'
+category: Vidéo et cinéma
+include_in_prompt: true

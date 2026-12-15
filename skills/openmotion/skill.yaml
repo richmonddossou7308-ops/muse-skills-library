@@ -1,0 +1,5 @@
+name: openmotion
+title: OpenMotion - Refaire une vidéo de référence en motion avec ta charte
+description: Studio vidéo local pour refaire une vidéo de référence en motion avec ta charte et ton texte, retoucher le timing dans le Studio et exporter un MP4.
+category: Motion design et animation
+include_in_prompt: true

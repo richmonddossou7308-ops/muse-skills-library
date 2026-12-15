@@ -1,0 +1,7 @@
+name: openmotion-recreate
+title: Openmotion Recreate
+description: 'Recreate a reference video (a link or file) as the user''s own film
+  with OpenMotion: rebuild it as an editable OpenMotion project and hand it over open
+  in the editor, keeping the original content or swapping in the user''s'
+category: Vidéo et cinéma
+include_in_prompt: true

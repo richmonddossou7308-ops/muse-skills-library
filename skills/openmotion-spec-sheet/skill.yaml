@@ -1,0 +1,7 @@
+name: openmotion-spec-sheet
+title: Openmotion Spec Sheet
+description: 'OpenMotion — Add a spec-table overlay to a presenter review: black dot-matrix
+  table, condensed type and a red row for the spec being discussed, with values appearing
+  as they are spoken. Use for gadget, software and prici'
+category: Développement logiciel
+include_in_prompt: true

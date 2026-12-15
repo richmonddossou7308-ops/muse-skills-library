@@ -1,0 +1,7 @@
+name: openmotion-video-to-template
+title: Openmotion Video To Template
+description: 'Rebuild a reference video (pure motion graphics or mixed media with
+  products, people, or audio) into a reusable editable OpenMotion template with source
+  files, assets, preview, editing guide, and folder or ZIP delivery. '
+category: Vidéo et cinéma
+include_in_prompt: true

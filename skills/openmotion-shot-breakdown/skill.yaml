@@ -1,0 +1,7 @@
+name: openmotion-shot-breakdown
+title: Openmotion Shot Breakdown
+description: 'OpenMotion — Break a reference video into a shot-by-shot board: one
+  card per shot with a frame grab, timecode, shot size, lens, movement, why it cuts
+  there and what it adds to the story. Use before recreating a reference'
+category: Vidéo et cinéma
+include_in_prompt: true

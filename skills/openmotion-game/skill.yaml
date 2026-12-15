@@ -1,0 +1,7 @@
+name: openmotion-game
+title: Openmotion Game
+description: Build, remix, validate, and port playable 2D, 3D, and 9:16 browser games
+  (including Playable Ads, WeChat Mini Games, and TapTap H5 packages) across both
+  Stage 1 Cloud MCP local workspaces and Stage 2 cloud-hosted workspa
+category: Vidéo et cinéma
+include_in_prompt: true
