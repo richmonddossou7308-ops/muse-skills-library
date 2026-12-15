@@ -1,0 +1,6 @@
+name: make-font
+title: Make Font
+description: The person names fonts they like. This skill measures them, picks an
+  open-licence (OFL or Apache) font as the
+category: Développement logiciel
+include_in_prompt: true

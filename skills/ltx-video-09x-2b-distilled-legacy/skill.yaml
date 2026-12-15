@@ -1,0 +1,5 @@
+name: ltx-video-09x-2b-distilled-legacy
+title: "LTX-Video 0.9.8 2B distilled — legacy muet, petit GPU"
+description: "Use when running legacy Lightricks LTX-Video 0.9.x 2B or 13B distilled checkpoints, including FP8 variants, for fast silent clips on 8-16GB GPUs. Not for synchronized audio, which starts at LTX-2, or for current LTX-2.5 production."
+category: Vidéo et cinéma
+include_in_prompt: true

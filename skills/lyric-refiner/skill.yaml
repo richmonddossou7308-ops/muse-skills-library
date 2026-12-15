@@ -1,0 +1,5 @@
+name: lyric-refiner
+title: Lyric Refiner
+description: '1. Identify target scope:'
+category: Musique et audio
+include_in_prompt: true

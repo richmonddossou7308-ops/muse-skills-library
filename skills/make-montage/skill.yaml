@@ -1,0 +1,5 @@
+name: make-montage
+title: "Make Montage"
+description: "Build a beat-synced video montage from a video and audio file by orchestrating cadence's MCP tools. Use when the user asks to create a montage, edit action footage to music, or cut video to the beat."
+category: Vidéo et cinéma
+include_in_prompt: true

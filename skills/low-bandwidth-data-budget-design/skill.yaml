@@ -1,0 +1,5 @@
+name: low-bandwidth-data-budget-design
+title: Low-Bandwidth Data Budget Design
+description: 'Use when designing a site, PWA or app for users who pay per megabyte: per-screen data budgets, image sizing and formats, Save-Data and Network Information signals, font subsetting, 2G/3G throttling tests, text-first fallbacks. Not for general performance tuning on fast networks.'
+category: Design et image
+include_in_prompt: true

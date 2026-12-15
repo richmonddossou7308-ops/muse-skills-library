@@ -1,0 +1,5 @@
+name: mailgun-webhooks
+title: Mailgun Webhooks
+description: "Receive and verify Mailgun webhooks. Use when setting up Mailgun webhook handlers, debugging Mailgun signature verification, or handling email events like delivered, failed, opened, clicked, unsubscribed, and complained."
+category: Business et productivité
+include_in_prompt: true

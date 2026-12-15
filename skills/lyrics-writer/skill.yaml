@@ -1,0 +1,5 @@
+name: lyrics-writer
+title: Lyrics Writer
+description: 'Drafts, continues or revises song lyrics in the requested language and genre, keeping fixed lines and saving each reveal for its section. Use when the user asks for full lyrics, wants to finish a section, or asks for a lyric rewrite (drill, love song, any genre). Not for a chorus alone (chorus-builder), a single hook, or rhyme/meter diagnosis (rhyme-checker, prosody-checker).'
+category: Musique et audio
+include_in_prompt: true

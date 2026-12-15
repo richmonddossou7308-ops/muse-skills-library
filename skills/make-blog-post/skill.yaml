@@ -1,0 +1,7 @@
+name: make-blog-post
+title: Make Blog Post
+description: 'description: ''Turn code from the current session into a blog post written
+  in the voice of its author. Covers one function, script, class, or tool as a focused
+  walkthrough with a generalized sample and a usage example, le'
+category: Recherche et écriture
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: mageck
+title: MAGeCK CRISPR Screens
+description: Counts FASTQ reads and guide matrices, validates libraries, runs replicate QC and ranks genes
+  with FDR for pooled CRISPR screens using MAGeCK. Use for pooled screen hit calling; not for designing
+  individual guides or pathogen engineering.
+category: Développement logiciel
+include_in_prompt: true

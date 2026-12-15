@@ -1,0 +1,7 @@
+name: make-interfaces-feel-better
+title: Make Interfaces Feel Better
+description: Apply concrete design-engineering details that make interfaces feel polished.
+  Use when reviewing or improving UI spacing, typography, borders, shadows, motion,
+  hit areas, icons, text wrapping, and interaction states.
+category: Motion design et animation
+include_in_prompt: true

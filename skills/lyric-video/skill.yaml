@@ -1,0 +1,6 @@
+name: lyric-video
+title: Lyric Video
+description: 'Make a lyric video for one track: plan it, give Suno the picture, have
+  Suno render the video, and save it beside the album''s audio.'
+category: Vidéo et cinéma
+include_in_prompt: true

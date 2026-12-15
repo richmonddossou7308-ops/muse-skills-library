@@ -1,0 +1,6 @@
+name: macos-troubleshooting
+title: Macos Troubleshooting
+description: Troubleshoots macOS 系统故障：黑屏、没声音、外设失灵、输入失灵、睡眠唤醒、应用卡住；按症状恢复并保留工作，电源/负载/权限/磁盘/网络转现有专项
+  Skill。
+category: Divers
+include_in_prompt: true

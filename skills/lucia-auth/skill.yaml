@@ -1,0 +1,9 @@
+name: lucia-auth
+title: Lucia Auth
+description: Build production-ready web authentication using Lucia Auth and The Copenhagen Book patterns.
+  Use when users ask to "add auth", "implement authentication", "setup login", "add sessions", "password
+  reset", "verify email", "implement OAuth", "add 2FA/MFA", "add passkeys", "password hashing", or reference
+  "lucia auth" or "the copenhagen book". Default to a production baseline for browser-based web apps,
+  not a demo-only login flow.
+category: Développement logiciel
+include_in_prompt: true

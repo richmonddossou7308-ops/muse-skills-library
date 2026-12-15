@@ -1,0 +1,7 @@
+name: luma-imagegen
+title: Luma Imagegen
+description: Use when the user asks to generate images via the Luma AI API (Dream
+  Machine / Photon); collects a prompt and options interactively, then calls the API
+  using the bundled script. Requires LUMA_API_KEY — will prompt the user if missing.
+category: Design et image
+include_in_prompt: true

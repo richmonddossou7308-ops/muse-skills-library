@@ -1,0 +1,5 @@
+name: longform-edit
+title: "Longform Edit"
+description: "Edits a raw long-form YouTube recording (screen recording export, camera file, or either plus a separate mic) into a publish-ready video automatically, like Descript on autopilot: transcribes with word timestamps, removes retakes and kee..."
+category: Vidéo et cinéma
+include_in_prompt: true

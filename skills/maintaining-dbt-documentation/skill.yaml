@@ -1,0 +1,7 @@
+name: maintaining-dbt-documentation
+title: Maintaining Dbt Documentation
+description: 'Audits dbt documentation coverage and drafts missing model/column descriptions
+  in the project''s own house style, one folder at a time, for human review. Use when
+  documenting undocumented models, backfilling missing YAML '
+category: Recherche et écriture
+include_in_prompt: true

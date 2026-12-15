@@ -1,0 +1,7 @@
+name: macos-cleaner
+title: Macos Cleaner
+description: 'Diagnoses and safely reclaims macOS disk space: caches, logs, app remnants,
+  large/duplicate files, Docker/OrbStack, Chromium code-sign clones, developer caches,
+  and an interactive disk usage tree. Use when a Mac is low o'
+category: Développement logiciel
+include_in_prompt: true

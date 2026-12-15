@@ -1,0 +1,7 @@
+name: macos-codex-backup
+title: Macos Codex Backup
+description: Locate and back up macOS Codex chat history, or diagnose an existing
+  macOS backup job. Use for Mac-specific history locations, GitHub authentication,
+  or LaunchAgent issues.
+category: IA et agents
+include_in_prompt: true

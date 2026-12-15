@@ -1,0 +1,6 @@
+name: make-logo
+title: Make Logo
+description: The person tells you what their product is and shows logos they like.
+  This skill measures those references and a
+category: Design et image
+include_in_prompt: true

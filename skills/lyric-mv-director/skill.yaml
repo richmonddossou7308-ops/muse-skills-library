@@ -1,0 +1,8 @@
+name: lyric-mv-director
+title: lyric-mv-director
+description: 用 HyperFrames 做“代码生成的歌词 MV”——从一首歌（Suno 生成的或自己的）到 4K 成片：先定视觉系统和母题，再把歌词逐字做进画面、所有动作踩在量出来的拍点上，最后逐帧渲染出
+  1080p/4K。用户说“给这首歌做个 MV”“做歌词视频”“做卡拉 OK 字幕的 MV”“代码生成的 MV”“动态歌词”“lyric video”“把 Suno
+  的歌做成视频”“踩拍”“逐字高亮”“用 hyperframes 做 MV/出 4K”，或者丢来一个 WAV/MP3 加一份歌词说“做一下”时，都要用本技能，即使没说
+  MV 两个字。不适用于：实拍素材剪辑、口播字幕。
+category: Musique et audio
+include_in_prompt: true

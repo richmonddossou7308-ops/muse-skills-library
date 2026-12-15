@@ -1,0 +1,5 @@
+name: make-content-source-to-units
+title: Source to units
+description: 'Step of the make-content playbook: mines one finished asset into scored quotable units and maps a different lead unit to each platform. Run make-content instead; not for direct use.'
+category: Recherche et écriture
+include_in_prompt: true

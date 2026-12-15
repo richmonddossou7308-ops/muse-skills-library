@@ -1,0 +1,5 @@
+name: ltx-licences-community-vs-apache
+title: "Licences LTX — code Apache, poids Community sous 10 M$"
+description: "Use when checking whether Lightricks LTX weights can be used commercially for client videos, distinguishing Apache-2.0 code from LTX Community and Open Weights model licenses and gated downloads. Not for Wan Apache-2.0 terms or legal advice."
+category: Vidéo et cinéma
+include_in_prompt: true

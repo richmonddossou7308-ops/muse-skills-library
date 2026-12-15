@@ -1,0 +1,5 @@
+name: lottie-animation
+title: Lottie Animation
+description: 'Use when adding/playing a .lottie or .json animation, integrating Bodymovin/After Effects animation on web or mobile, controlling playback/segments, scroll-driven Lottie, runtime recoloring, or AE export. Not for authoring animation inside After Effects itself.'
+category: Motion design et animation
+include_in_prompt: true

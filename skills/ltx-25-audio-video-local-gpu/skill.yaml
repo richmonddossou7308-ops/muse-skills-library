@@ -1,0 +1,5 @@
+name: ltx-25-audio-video-local-gpu
+title: "LTX-2.5 Lightricks — vidéo+audio synchronisés en local GPU"
+description: "Use when running Lightricks LTX-2.5 22B locally for synchronized audio-video generation, sizing its 66GiB split pack, gated download, fp8-cast and CPU offload. Not for silent LTX-Video 0.9.x, hosted LTX APIs, or CPU-only machines."
+category: Vidéo et cinéma
+include_in_prompt: true

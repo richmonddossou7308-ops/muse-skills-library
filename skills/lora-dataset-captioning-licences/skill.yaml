@@ -1,0 +1,5 @@
+name: lora-dataset-captioning-licences
+title: "LoRA — dataset, captions et licences"
+description: "Use when preparing a LoRA training dataset for a character or product (image selection, captioning, trigger word, licence and consent checks). Not for running training on this CPU-only machine or IP-Adapter one-shot reference."
+category: Vidéo et cinéma
+include_in_prompt: true

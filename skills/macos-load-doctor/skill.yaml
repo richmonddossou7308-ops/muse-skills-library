@@ -1,0 +1,7 @@
+name: macos-load-doctor
+title: Macos Load Doctor
+description: 'Diagnoses macOS system-level slowness, heat and fleet-wide timeouts:
+  high load average, leaked per-session child processes (MCP servers, helpers), fork
+  storms, busy loops. Use when the Mac feels slow or hot, fans spin up'
+category: IA et agents
+include_in_prompt: true

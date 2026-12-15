@@ -1,0 +1,7 @@
+name: ltx-video
+title: Ltx Video
+description: Generate video from text, a source image, or source audio with LTX Video
+  through RunAPI. Use the RunAPI CLI for one-off generation and an SDK for application
+  integration.
+category: Vidéo et cinéma
+include_in_prompt: true

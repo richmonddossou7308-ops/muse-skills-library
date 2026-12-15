@@ -1,0 +1,7 @@
+name: macos-watchdog
+title: Macos Watchdog
+description: 'Designs and audits macOS launchd watchdogs: LaunchAgent/LaunchDaemon
+  setup, plist edits, scheduled self-healing, repeated notifications, apps reopening
+  after quit, crash/repair loops, Script Editor alerts, stop/disable/r'
+category: IA et agents
+include_in_prompt: true

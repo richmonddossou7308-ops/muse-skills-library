@@ -1,0 +1,5 @@
+name: m365-agents-dotnet
+title: M365 Agents Dotnet
+description: '|'
+category: IA et agents
+include_in_prompt: true

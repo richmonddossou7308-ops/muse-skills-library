@@ -1,0 +1,7 @@
+name: macos-permissions
+title: Macos Permissions
+description: 'Diagnoses TCC denials, Local Network access and stuck Keychain dialogs:
+  Full Disk Access, Screen Recording, Microphone, Camera, Accessibility, Automation.
+  Use for repeated prompts, background-only LaunchAgent/uv failures'
+category: Vidéo et cinéma
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: ltx2
+title: LTX-2 video generation
+description: "AI video generation with LTX-2.3 22B: text-to-video and image-to-video clips for video production, b-roll and motion content."
+category: Motion design et animation
+include_in_prompt: true

@@ -1,0 +1,8 @@
+name: mailtrap-email-integration
+title: Mailtrap Email Integration
+description: Guides agents through integrating transactional email sending via Mailtrap's
+  Email API, including sandbox testing, domain verification, and API authentication.
+  Use when implementing email-sending features, debugging delivery issues, or setting
+  up safe dev/staging email testing.
+category: Business et productivité
+include_in_prompt: true

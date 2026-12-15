@@ -1,0 +1,5 @@
+name: longcat-video-avatar
+title: "LongCat-Video-Avatar — MIT longue durée multi-flux"
+description: "Use when consented photo/text+single/dual audio needs long stable avatar permissive licence stylized/anime/animal. Not for small GPU without INT8 test, overlapping dialogue, or real people without documented consent."
+category: Vidéo et cinéma
+include_in_prompt: true

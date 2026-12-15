@@ -1,0 +1,5 @@
+name: make-content-content-brief
+title: Content brief
+description: 'Writes a one-page content brief before any draft: audience, intent, the one arguable point, what top results already say and what this piece adds, an outline, a proof inventory with gaps marked, voice, CTA and banned words, checked against six gates. Use alone when you already have the topic, format, audience and destination and want only the brief; otherwise run make-content. Not for drafting the piece itself (use make-content) or direct use outside its playbook.'
+category: Recherche et écriture
+include_in_prompt: true

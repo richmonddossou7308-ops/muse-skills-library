@@ -1,0 +1,5 @@
+name: lowcode-tools-migration-skill
+title: Lowcode Tools Migration Skill
+description: Low-code and managed test tools to TestMu AI migration
+category: Développement logiciel
+include_in_prompt: true

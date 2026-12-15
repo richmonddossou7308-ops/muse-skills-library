@@ -1,0 +1,8 @@
+name: lower-thirds
+title: Lower Thirds
+description: Make animated lower thirds and other broadcast overlays (name straps,
+  corner bugs, subscribe reminders, scripture or song titles) as transparent video
+  files, drawn frame by frame in JavaScript on a canvas and rendered to WebM with
+  alpha ...
+category: Motion design et animation
+include_in_prompt: true

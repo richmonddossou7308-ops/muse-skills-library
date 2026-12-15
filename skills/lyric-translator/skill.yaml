@@ -1,0 +1,5 @@
+name: lyric-translator
+title: Lyric Translator
+description: 'Translates song lyrics so they can be sung to the same melody: matching syllable counts and stress, rhyme scheme where it can, idioms adapted naturally, literal version alongside. Use when the user wants lyrics translated for singing, a cover in another language, or a multilingual version. Not for plain prose translation.'
+category: Musique et audio
+include_in_prompt: true

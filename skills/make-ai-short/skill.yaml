@@ -1,0 +1,5 @@
+name: make-ai-short
+title: Make AI short
+description: "Build a generative-pixels vertical short (1080x1920, about 35-40s) end to end: a recurring locked character animated by a video model under a philosophical or story script."
+category: Motion design et animation
+include_in_prompt: true

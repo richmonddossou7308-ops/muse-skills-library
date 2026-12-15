@@ -1,0 +1,5 @@
+name: mailgun
+title: Mailgun
+description: "Mailgun is an email API for sending, receiving and tracking transactional and bulk email. Use when a user asks to send email through Mailgun, send batch emails with per-recipient variables, set up inbound routes, validate email addresses, or verify Mailgun webhooks for delivery, open, click and bounce events."
+category: Développement logiciel
+include_in_prompt: true

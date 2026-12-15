@@ -1,0 +1,7 @@
+name: looker
+title: Looker
+description: 'Google Cloud Looker and LookML semantic modeling: views, Explores, measures, derived tables/PDTs, datagroups,
+  dashboards, embedded analytics and governance. Use when building or debugging a LookML model, Explore, Looker dashboard
+  or embed. Not for Looker Studio-only reports or other BI tools (use data-bi-tools to choose).'
+category: Données et analyse
+include_in_prompt: true

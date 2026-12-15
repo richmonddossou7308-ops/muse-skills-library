@@ -1,0 +1,5 @@
+name: make-content
+title: make-content
+description: Write marketing content—articles, single social posts, newsletters, scripts and repurposed cuts—with an edit note and claims check on every piece. Use when asked to write a blog post, LinkedIn/X/Threads/Instagram post, newsletter, script or repurposed version. Not for organic social calendar operations (use run-organic-social) or paid ad copy.
+category: Recherche et écriture
+include_in_prompt: true

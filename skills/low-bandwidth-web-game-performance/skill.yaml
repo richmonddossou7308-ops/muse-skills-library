@@ -1,0 +1,5 @@
+name: low-bandwidth-web-game-performance
+title: "Performance jeu web — faible bande passante"
+description: "Use when optimizing a web game for slow 3G and low-end Android: asset budgets, compression, lazy loading, caching and frame-rate scaling. Not for native app optimization or server scaling."
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: lsp-setup
+title: Lsp Setup
+description: 'description: ''Enable code intelligence (go-to-definition, find-references,
+  hover, type info) for any programming language by installing and configuring an
+  LSP server for Copilot CLI. Detects the OS, installs the right se'
+category: Développement logiciel
+include_in_prompt: true

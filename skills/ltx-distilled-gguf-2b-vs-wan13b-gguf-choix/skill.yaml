@@ -1,0 +1,5 @@
+name: ltx-distilled-gguf-2b-vs-wan13b-gguf-choix
+title: "LTX 2B distilled GGUF vs Wan2.1 1.3B GGUF : choix pack complet"
+description: "Use when comparing LTX-Video 0.9.6 distilled 2B GGUF and Wan2.1 T2V-1.3B GGUF via sd.cpp or ComfyUI-GGUF for low-memory machines, including text encoder, VAE, license and CPU reality. Not for LTX-2.5 audio models."
+category: Vidéo et cinéma
+include_in_prompt: true

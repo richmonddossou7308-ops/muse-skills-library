@@ -1,0 +1,6 @@
+name: lyric-reviewer
+title: Lyric Reviewer
+description: 'When reviewing a track, first check the track''s frontmatter for instrumental:
+  true or the Track Details table for Instrumental | Yes. If the track is instrumental:'
+category: Musique et audio
+include_in_prompt: true
