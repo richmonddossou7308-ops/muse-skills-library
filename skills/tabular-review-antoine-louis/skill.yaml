@@ -1,0 +1,7 @@
+name: tabular-review-lawvable
+title: Tabular Review Antoine Louis
+description: 'Guide to analyze multiple documents (PDF, DOCX) against user-defined
+  columns and produce a structured Excel output with citations. Use when the user
+  wants to: (1) Extract specific information from multiple documents into'
+category: Business et productivité
+include_in_prompt: true

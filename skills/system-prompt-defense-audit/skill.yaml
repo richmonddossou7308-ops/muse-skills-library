@@ -1,0 +1,9 @@
+name: system-prompt-defense-audit
+title: System Prompt Defense Audit
+description: Audit a system prompt, agent instructions file or MCP tool descriptions
+  for missing prompt-injection defenses before they ship, using the open-source UltraProbe
+  CLI (MIT, zero dependencies, no API key; the scan itself makes no network calls).
+  Checks 25 defenses mapped to the OWASP LLM Top 10 2026 and the OWASP Agentic Top
+  10 (ASI01 to ASI09), proposes the missing defensive wording, and rescans. Us
+category: IA et agents
+include_in_prompt: true

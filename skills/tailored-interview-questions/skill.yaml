@@ -1,0 +1,7 @@
+name: tailored-interview-questions
+title: Tailored Interview Questions
+description: Generates a set of interview questions precisely matched to a named subject's
+  known background, public record, and the specific story angle — so every question
+  earns its place and no time is wasted on answers the journalist already has.
+category: Business et productivité
+include_in_prompt: true

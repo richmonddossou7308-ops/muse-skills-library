@@ -1,0 +1,7 @@
+name: tag-team
+title: Tag Team
+description: 'Put two agents on one task: one builds, the other reviews what it built,
+  and they settle the findings between themselves. Use when asked to pair agents,
+  tag-team a task, or have work built and reviewed without the person'
+category: IA et agents
+include_in_prompt: true

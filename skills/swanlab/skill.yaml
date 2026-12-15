@@ -1,0 +1,5 @@
+name: swanlab
+title: Swanlab
+description: Provides guidance for experiment tracking with SwanLab. Use when you need open-source run tracking, local or self-hosted dashboards, and lightweight media logging for ML workflows.
+category: Business et productivité
+include_in_prompt: true

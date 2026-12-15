@@ -1,0 +1,5 @@
+name: systematic-debugging
+title: Systematic Debugging - Find root cause before fixing
+description: Use when encountering any bug, test failure, or unexpected behavior, before proposing fixes — always find root cause first.
+category: Divers
+include_in_prompt: true

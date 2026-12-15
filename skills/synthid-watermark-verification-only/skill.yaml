@@ -1,0 +1,5 @@
+name: synthid-watermark-verification-only
+title: SynthID Watermark Verification Only
+description: "Check whether image, video or audio carries a Google SynthID invisible watermark using official verification surfaces, and interpret positive, negative and uncertain results honestly. Use when verifying suspected Google AI media provenance. Not for removing, weakening, evading or testing removal of any watermark."
+category: Vidéo et cinéma
+include_in_prompt: true

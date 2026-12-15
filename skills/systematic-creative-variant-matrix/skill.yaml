@@ -1,0 +1,8 @@
+name: systematic-creative-variant-matrix
+title: Systematic Creative Variant Matrix
+description: Turns a brief into a hypothesis-indexed matrix of 50+ ad variants (value-prop x avatar x
+  hook x format x style), each differing from a control by one known thing so lift can be attributed.
+  Use to plan a creative test slate instead of random variant dumps. Not for rendering creative or managing
+  live campaigns.
+category: Design et image
+include_in_prompt: true

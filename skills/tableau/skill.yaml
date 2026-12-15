@@ -1,0 +1,7 @@
+name: tableau
+title: Tableau
+description: 'Tableau dashboards and analysis: VizQL, relationships vs joins, LOD and table calculations, extracts, Pulse,
+  embedding, Server/Cloud admin and performance. Use when designing a Tableau workbook/dashboard or fixing LOD, extract or
+  performance issues. Not for Power BI/Looker work or generic chart choice (use chart-type-advisor).'
+category: Données et analyse
+include_in_prompt: true

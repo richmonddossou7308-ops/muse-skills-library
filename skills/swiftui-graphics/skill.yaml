@@ -1,0 +1,5 @@
+name: swiftui-graphics
+title: Swiftui Graphics
+description: Advanced SwiftUI visuals - Metal shaders (.colorEffect, .layerEffect, .distortionEffect), .visualEffect, Liquid Glass (iOS 26), Canvas, holographic and CRT effects.
+category: Design et image
+include_in_prompt: true

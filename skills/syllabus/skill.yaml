@@ -1,0 +1,7 @@
+name: syllabus
+title: syllabus
+description: Use when the user shares a course syllabus or outline and wants supplementary
+  readings. Groups topics with topic_grouper.py, finds recent peer-reviewed papers
+  and writes a .docx with summaries and discussion questions.
+category: Recherche et écriture
+include_in_prompt: true

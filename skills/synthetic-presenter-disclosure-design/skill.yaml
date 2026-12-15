@@ -1,0 +1,5 @@
+name: synthetic-presenter-disclosure-design
+title: Synthetic Presenter Disclosure Design
+description: "Design visible, accessible AI disclosure for synthetic presenters and deepfake-style marketing that satisfies platform labelling and transparency duties without ruining the creative. Use when publishing AI-generated or face-replaced presenter video. Not for hiding synthetic origin or designing labels meant to be missed."
+category: Design et image
+include_in_prompt: true

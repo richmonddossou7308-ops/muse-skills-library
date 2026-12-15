@@ -1,0 +1,5 @@
+name: tableau-bord-production-2-posts-jour
+title: "Tableau de bord production, deux posts par jour"
+description: "Activer pour piloter une cadence de deux publications quotidiennes, matin et soir, avec capacité réelle des outils gratuits et bloqueurs visibles. Ne pas activer pour analyser les statistiques d'audience ni pour programmer une publication sans validation. Voisines : regie-pipeline-episodes-fichiers-etats, social-media-dashboard, short-form-pipeline."
+category: Réseaux sociaux
+include_in_prompt: true

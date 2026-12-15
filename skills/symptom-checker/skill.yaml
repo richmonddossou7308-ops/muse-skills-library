@@ -1,0 +1,8 @@
+name: symptom-checker
+title: Health Symptom Triage Guide
+description: 'Reference-only health symptom triage guide: when to seek emergency, urgent, or routine care,
+  common symptom decision trees, and first-aid awareness. Use when the user asks whether symptoms need
+  urgent care. NOT a diagnostic tool, never diagnosis or prescription; emergencies go to emergency services
+  immediately.'
+category: Business et productivité
+include_in_prompt: true

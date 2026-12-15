@@ -1,0 +1,5 @@
+name: system-commandline-cli
+title: System Commandline Cli
+description: 'name: system-commandline-cli'
+category: Développement logiciel
+include_in_prompt: true

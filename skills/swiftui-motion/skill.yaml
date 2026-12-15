@@ -1,0 +1,5 @@
+name: swiftui-motion
+title: Swiftui Motion
+description: SwiftUI animation foundations - withAnimation, transitions, the zoom navigation transition, matchedGeometryEffect, PhaseAnimator, KeyframeAnimator, springs, gestures.
+category: Motion design et animation
+include_in_prompt: true

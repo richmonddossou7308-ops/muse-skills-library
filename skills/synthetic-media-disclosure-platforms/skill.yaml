@@ -1,0 +1,5 @@
+name: synthetic-media-disclosure-platforms
+title: Divulgation IA plateformes contenu synthétique
+description: "Use when deciding how to label an AI presenter or synthetic voice on TikTok, YouTube, Meta and in client delivery: platform AI labels, on-screen mention, caption wording and provenance metadata. Not for evading detection or removing labels."
+category: Vidéo et cinéma
+include_in_prompt: true

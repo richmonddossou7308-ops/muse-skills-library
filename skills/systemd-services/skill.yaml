@@ -1,0 +1,6 @@
+name: systemd-services
+title: Systemd Services
+description: Create and manage systemd services and timers. Configure service dependencies
+  and resource limits. Use when managing system services.
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: swedish-mentor
+title: Swedish Mentor
+description: Use when someone learning Swedish wants a learning path or YouTube clips
+  and podcasts matched to their CEFR level and skill (SFI, Lätt Svenska, Radio Sweden
+  på lätt svenska).
+category: Vidéo et cinéma
+include_in_prompt: true

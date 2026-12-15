@@ -1,0 +1,5 @@
+name: syncnet-lse-evaluation
+title: SyncNet LSE-C LSE-D Evaluation
+description: "Use when measuring lip-sync quality objectively with SyncNet LSE-C, LSE-D and AV offset on a finished video. Not for judging visual beauty, identity or teeth, not as sole acceptance criterion, not on cartoon faces SyncNet was not trained for."
+category: Motion design et animation
+include_in_prompt: true

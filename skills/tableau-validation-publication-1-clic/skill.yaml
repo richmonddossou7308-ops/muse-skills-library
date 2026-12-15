@@ -1,0 +1,5 @@
+name: tableau-validation-publication-1-clic
+title: "Tableau de validation publication 1 clic"
+description: "Préparer le tableau de validation humaine avant publication : une ligne par réseau avec compte exact, fichier, légende, cover, heure WAT et risques, pour que [nom] valide, modifie ou reporte en un choix. Activer avant"
+category: Réseaux sociaux
+include_in_prompt: true

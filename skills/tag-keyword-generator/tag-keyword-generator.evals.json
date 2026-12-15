@@ -1,0 +1,53 @@
+{
+  "skill_name": "tag-keyword-generator",
+  "status": "passed",
+  "overall_mean": 4.38,
+  "test_cases": [
+    {
+      "id": 1,
+      "input_summary": "YouTube tutorial on interview lighting with household items, aimed at beginner filmmakers",
+      "scores": {
+        "coherence": 5,
+        "consistency": 5,
+        "fluency": 4,
+        "relevance": 5,
+        "professionalism": 4,
+        "actionability": 5,
+        "editorial_naturalness": 4
+      },
+      "case_mean": 4.57,
+      "editorial_naturalness_note": "EN backfill: zero lexical/structural/tonal tells detected in automated scan. Scored 4 (not 5) because full tell-by-tell examination not performed \u2014 EN=5 requires demonstrating zero tells, not just not finding any."
+    },
+    {
+      "id": 2,
+      "input_summary": "Podcast episode on freelance journalism financial survival strategies, Spotify and Apple Podcasts platform",
+      "scores": {
+        "coherence": 4,
+        "consistency": 4,
+        "fluency": 5,
+        "relevance": 4,
+        "professionalism": 5,
+        "actionability": 4,
+        "editorial_naturalness": 4
+      },
+      "case_mean": 4.29,
+      "editorial_naturalness_note": "EN backfill: zero lexical/structural/tonal tells detected in automated scan. Scored 4 (not 5) because full tell-by-tell examination not performed \u2014 EN=5 requires demonstrating zero tells, not just not finding any."
+    },
+    {
+      "id": 3,
+      "input_summary": "WordPress blog post on documentary pre-production checklists for independent filmmakers",
+      "scores": {
+        "coherence": 4,
+        "consistency": 5,
+        "fluency": 4,
+        "relevance": 5,
+        "professionalism": 4,
+        "actionability": 4,
+        "editorial_naturalness": 4
+      },
+      "case_mean": 4.29,
+      "editorial_naturalness_note": "EN backfill: zero lexical/structural/tonal tells detected in automated scan. Scored 4 (not 5) because full tell-by-tell examination not performed \u2014 EN=5 requires demonstrating zero tells, not just not finding any."
+    }
+  ],
+  "editorial_naturalness_mean": 4.0
+}

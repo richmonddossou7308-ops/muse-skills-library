@@ -1,0 +1,6 @@
+name: swift-concurrency-expert
+title: Swift Concurrency Expert
+description: Review and fix Swift concurrency issues such as actor isolation and Sendable
+  violations.
+category: Développement logiciel
+include_in_prompt: true

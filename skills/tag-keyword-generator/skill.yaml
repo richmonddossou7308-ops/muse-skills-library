@@ -1,0 +1,7 @@
+name: tag-keyword-generator
+title: Tag Keyword Generator
+description: Generates a structured set of tags and keywords for an article, video,
+  or podcast episode — organized by priority tier and optimized for the target platform's
+  discovery algorithm.
+category: Vidéo et cinéma
+include_in_prompt: true

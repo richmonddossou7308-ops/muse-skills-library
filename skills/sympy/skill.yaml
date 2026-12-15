@@ -1,0 +1,7 @@
+name: sympy
+title: Sympy
+description: Performs exact symbolic mathematics with SymPy for algebra, calculus,
+  equation solving, symbolic linear algebra, physics, and lambdify or LaTeX code generation.
+  Use when a task needs symbolic results, explicit assumption
+category: Développement logiciel
+include_in_prompt: true

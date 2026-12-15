@@ -1,0 +1,5 @@
+name: taille-position-risque-trading
+title: "Taille de position selon le risque (0,5 %)"
+description: "Calcule la taille d'une position CFD forex indices ou matières premières pour risquer au maximum 0,5 % du capital selon la distance au stop-loss, la valeur du point et la devise. Use when the user demande quelle taille, combien de lots ou d'unités, ou vérifie qu'un trade respecte son risque. Not for choisir le sens du trade."
+category: Divers
+include_in_prompt: true

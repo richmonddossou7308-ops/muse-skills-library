@@ -1,0 +1,7 @@
+name: tabellion
+title: Tabellion Christophe Quezel Ambrunaz
+description: 'Transforme un modèle juridique (.docx ou .odt : contrat, conclusions,
+  assignation, courrier type, procès-verbal…) en formulaire HTML autonome, exécuté
+  hors ligne, qui produit sans IA le document complété, fidèle au modèl'
+category: Développement logiciel
+include_in_prompt: true

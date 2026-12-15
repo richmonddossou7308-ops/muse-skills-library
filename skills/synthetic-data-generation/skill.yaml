@@ -1,0 +1,5 @@
+name: synthetic-data-generation
+title: "Synthetic Data Generation"
+description: "Generate synthetic data for fine-tuning, eval-set bootstrapping, RAG corpus augmentation, and rare-case coverage: Self-Instruct, Evol-Instruct, persona-based generation, distillation, filtering/dedup/decontamination, provenance and dataset cards. Use when real labeled data is scarce. Not when sufficient real labeled data exists."
+category: Données et analyse
+include_in_prompt: true

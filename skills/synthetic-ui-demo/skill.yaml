@@ -1,0 +1,5 @@
+name: synthetic-ui-demo
+title: Synthetic UI demo
+description: "Product demo and release-notes videos with no screen recording: rebuild app screens as static React, then drive them in Remotion with a scripted cursor and camera."
+category: Design et image
+include_in_prompt: true

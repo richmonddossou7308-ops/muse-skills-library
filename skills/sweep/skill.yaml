@@ -1,0 +1,5 @@
+name: sweep
+title: Sweep
+description: Find, prove, and fix one unnoticed problem per cycle, one PR each.
+category: Recherche et écriture
+include_in_prompt: true
