@@ -1,0 +1,7 @@
+name: azure-identity-ts
+title: Azure Identity Ts
+description: 'Authenticate to Azure services using Azure Identity library for JavaScript
+  (@azure/identity). Use when configuring authentication with DefaultAzureCredential,
+  managed identity, service principals, or interactive browser '
+category: Développement logiciel
+include_in_prompt: true

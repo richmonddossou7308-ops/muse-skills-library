@@ -1,0 +1,6 @@
+name: azure-keyvault-secrets-ts
+title: Azure Keyvault Secrets Ts
+description: Manage secrets using Azure Key Vault Secrets SDK for JavaScript (@azure/keyvault-secrets).
+  Use when storing and retrieving application secrets or configuration values.
+category: Développement logiciel
+include_in_prompt: true

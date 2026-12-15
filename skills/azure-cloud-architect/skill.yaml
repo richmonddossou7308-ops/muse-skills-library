@@ -1,0 +1,7 @@
+name: azure-cloud-architect
+title: Azure Cloud Architect
+description: Use when designing or costing an Azure architecture (AKS, App Service,
+  Functions, Cosmos DB, Bicep or ARM, Azure DevOps, migration to Azure). Designs it
+  with architecture_designer.py, generates Bicep with bicep_generator
+category: Développement logiciel
+include_in_prompt: true

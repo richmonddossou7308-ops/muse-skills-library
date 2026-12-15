@@ -1,0 +1,6 @@
+name: azure-functions
+title: Azure Functions
+description: Build serverless applications on Azure Functions. Configure triggers,
+  bindings, and deployment. Use when implementing serverless workloads on Azure.
+category: Développement logiciel
+include_in_prompt: true

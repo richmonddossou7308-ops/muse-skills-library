@@ -1,0 +1,5 @@
+name: azure-keyvault-secrets-rust
+title: Azure Keyvault Secrets Rust
+description: '|'
+category: Développement logiciel
+include_in_prompt: true

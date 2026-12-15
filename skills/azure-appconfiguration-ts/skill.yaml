@@ -1,0 +1,7 @@
+name: azure-appconfiguration-ts
+title: Azure Appconfiguration Ts
+description: Build applications using Azure App Configuration SDK for JavaScript (@azure/app-configuration).
+  Use when working with configuration settings, feature flags, Key Vault references,
+  dynamic refresh, or centralized configura
+category: Développement logiciel
+include_in_prompt: true

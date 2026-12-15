@@ -1,0 +1,7 @@
+name: azure-keyvault-keys-ts
+title: Azure Keyvault Keys Ts
+description: Manage cryptographic keys using Azure Key Vault Keys SDK for JavaScript
+  (@azure/keyvault-keys). Use when creating, encrypting/decrypting, signing, or rotating
+  keys.
+category: Développement logiciel
+include_in_prompt: true

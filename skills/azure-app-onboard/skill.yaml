@@ -1,0 +1,6 @@
+name: azure-app-onboard
+title: Azure App Onboard
+description: 'End-to-end orchestrator: from a business idea or existing app to a running
+  Azure deployment with cost estimates and pre-deploy approval.'
+category: IA et agents
+include_in_prompt: true

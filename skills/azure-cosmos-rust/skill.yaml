@@ -1,0 +1,5 @@
+name: azure-cosmos-rust
+title: Azure Cosmos Rust
+description: '|'
+category: Développement logiciel
+include_in_prompt: true

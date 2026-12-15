@@ -1,0 +1,5 @@
+name: azure-containerregistry-py
+title: Azure Containerregistry Py
+description: '|'
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: azure-kusto-graph
+title: Azure Kusto Graph
+description: Build and query Kusto graphs from natural language. Covers transient
+  graphs (make-graph), persistent graph models/snapshots, pattern matching (graph-match),
+  shortest paths, connected components, and graph-to-table export
+category: Développement logiciel
+include_in_prompt: true

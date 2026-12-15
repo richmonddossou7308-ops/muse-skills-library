@@ -1,0 +1,5 @@
+name: azure-keyvault-certificates-rust
+title: Azure Keyvault Certificates Rust
+description: '|'
+category: Développement logiciel
+include_in_prompt: true

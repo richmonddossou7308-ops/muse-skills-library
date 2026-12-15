@@ -1,0 +1,5 @@
+name: azure-logic-apps-standard-cli
+title: Azure Logic Apps Standard Cli
+description: 'name: azure-logic-apps-standard-cli'
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: azure-identity-rust
+title: Azure Identity Rust
+description: '|'
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: azure-kusto-irql
+title: Azure Kusto Irql
+description: Compose IRQL (Incident Response Query Language) queries for Kusto cybersecurity
+  investigations. Translates natural language hunting questions into composable IRQL
+  pipelines using Get_*, Extract_*, and Enrich_* functions.
+category: Développement logiciel
+include_in_prompt: true

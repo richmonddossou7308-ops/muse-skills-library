@@ -1,0 +1,5 @@
+name: azure-eventhub-py
+title: Azure Eventhub Py
+description: '|'
+category: Développement logiciel
+include_in_prompt: true

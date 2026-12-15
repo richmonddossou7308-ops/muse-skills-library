@@ -1,0 +1,5 @@
+name: azure-keyvault-py
+title: Azure Keyvault Py
+description: '|'
+category: Développement logiciel
+include_in_prompt: true

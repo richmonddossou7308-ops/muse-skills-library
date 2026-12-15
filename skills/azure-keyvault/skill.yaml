@@ -1,0 +1,7 @@
+name: azure-keyvault
+title: Azure Keyvault
+description: Manage secrets and certificates in Azure Key Vault. Configure access
+  policies, integrate with Azure services, and implement secure secret management.
+  Use when managing secrets in Azure environments.
+category: Développement logiciel
+include_in_prompt: true

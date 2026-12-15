@@ -1,0 +1,7 @@
+name: azure-cosmos-db-py
+title: Azure Cosmos Db Py
+description: Build Azure Cosmos DB NoSQL services with Python/FastAPI following production-grade
+  patterns. Use when implementing database client setup with dual auth (DefaultAzureCredential
+  + emulator), service layer classes with CRU
+category: Développement logiciel
+include_in_prompt: true

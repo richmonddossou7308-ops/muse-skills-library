@@ -1,0 +1,5 @@
+name: azure-data-tables-py
+title: Azure Data Tables Py
+description: '|'
+category: Données et analyse
+include_in_prompt: true

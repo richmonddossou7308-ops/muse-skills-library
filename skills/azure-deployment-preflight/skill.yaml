@@ -1,0 +1,5 @@
+name: azure-deployment-preflight
+title: Azure Deployment Preflight
+description: 'name: azure-deployment-preflight'
+category: Développement logiciel
+include_in_prompt: true
