@@ -1,0 +1,7 @@
+name: vllm-server
+title: Vllm Server
+description: Deploy and manage vLLM for high-throughput LLM inference. Configure continuous
+  batching, tensor parallelism, quantization, and OpenAI-compatible API endpoints
+  for production LLM serving.
+category: IA et agents
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: voice-preservation-cloning-consent-licenses
+title: "Conservation et clonage de voix : consentement et licences exactes"
+description: "Use when choosing XTTS, F5-TTS, OpenVoice or CosyVoice to preserve a voice, with consent and exact licenses. Not for imitating a third party without consent."
+category: Musique et audio
+include_in_prompt: true

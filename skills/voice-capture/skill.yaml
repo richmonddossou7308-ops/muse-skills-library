@@ -1,0 +1,7 @@
+name: voice-capture
+title: voice-capture
+description: This skill should be used when extracting voice profiles from sample
+  text, creating voice documentation, or matching a specific writing style. It applies
+  when users provide sample text and want to capture the voice for future use.
+category: Musique et audio
+include_in_prompt: true

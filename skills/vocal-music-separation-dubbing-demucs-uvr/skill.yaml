@@ -1,0 +1,5 @@
+name: vocal-music-separation-dubbing-demucs-uvr
+title: "Séparation voix/musique pour doublage : Demucs et UVR"
+description: "Use when extracting a clean music-and-effects bed and a reference voice for dubbing. Not for karaoke alone or remixing a song commercially without rights."
+category: Musique et audio
+include_in_prompt: true

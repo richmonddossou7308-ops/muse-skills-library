@@ -1,0 +1,5 @@
+name: visual-skills-video
+title: "Visual Skills Video (AI Film Director)"
+description: "Direct AI video like a film crew: cinematic dramaturgy (desire+obstacle+geometry+gaze+rhythm), blocking, camera and lighting vocabulary, montage, storyboards and shot lists, then exact prompt structure for image-to-video clips. Use when creating, improving, auditing or splitting prompts/scenes for AI video, storyboards or shot lists. Not for still images, editing or colour grading existing footage. CC-BY-4.0, attribution in LICENSE/NOTICE."
+category: Vidéo et cinéma
+include_in_prompt: true

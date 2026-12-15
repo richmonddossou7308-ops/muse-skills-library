@@ -1,0 +1,5 @@
+name: voice-checker
+title: Voice Checker (Lyrics Authenticity)
+description: 'Reviews lyrics/prose for AI-written patterns: abstract-noun stacking, cliches, over-explained metaphors, missing idiosyncrasy. Use before generation to catch AI-sounding lyrics. Not for rhyme/meter diagnosis (rhyme-checker, prosody-checker) or rewriting (lyric-refiner).'
+category: Musique et audio
+include_in_prompt: true

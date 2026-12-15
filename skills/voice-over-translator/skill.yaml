@@ -1,0 +1,7 @@
+name: voice-over-translator
+title: Voice Over Translator
+description: Translates a voice-over script into a target language while preserving
+  the approximate speech duration and natural delivery rhythm of the original, so
+  the translated audio fits the existing picture edit without re-cutting.
+category: Musique et audio
+include_in_prompt: true

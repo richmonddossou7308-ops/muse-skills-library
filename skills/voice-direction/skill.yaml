@@ -1,0 +1,5 @@
+name: voice-direction
+title: Voice Direction (AI casting & QA)
+description: 'Cast, direct, record and QA AI voices (ElevenLabs first; OpenAI, Gemini, Cartesia, Hume, Fish alternatives) for video voiceover and ads: feeling matrix, native-accent casting, inline direction tags, static/noise gates, blind casting tests, loudness-matched takes with word timings. Use when choosing, directing, fixing or evaluating a synthetic voice, or a voice sounds breathy, robotic or foreign. Not for human talent direction (use voiceover-direction). Recording requires provider account/credits (ElevenLabs: check balance first).'
+category: Musique et audio
+include_in_prompt: true

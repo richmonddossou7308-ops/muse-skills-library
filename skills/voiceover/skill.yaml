@@ -1,0 +1,5 @@
+name: voiceover
+title: Voiceover
+description: "Narration, sound effects and music beds: lines from the approved script, checked takes, one voice track and a word-timing map the animation follows."
+category: Musique et audio
+include_in_prompt: true

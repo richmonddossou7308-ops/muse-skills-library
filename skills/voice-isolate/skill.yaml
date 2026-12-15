@@ -1,0 +1,14 @@
+name: voice-isolate
+title: Voice Isolate
+description: Extracts clean voice samples from a video. Separates the vocal stem with
+  Demucs, gets speech timecodes with faster-whisper, detects the recurring percussive
+  "taka" SFX by its high-frequency signature in the accompaniment stem, drops the
+  whole word under each detected SFX, and exports the remaining clean spoken phrases
+  as individual sample clips plus a concatenated track. Use when the user gives a
+  video and wants the narrator's voice isolated, clean voice samples for cloning/TTS,
+  a voice-only audio track, background music/SFX removed from speech, or mentions
+  "solo la voz", "aislar la voz", "voz limpia", "muestras de voz", "quitar SFX/música",
+  "canal de voz", isolate/extract voice, voice samples, narrator voice, or vocal stem
+  from a video or reel.
+category: Musique et audio
+include_in_prompt: true

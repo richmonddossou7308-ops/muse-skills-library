@@ -1,0 +1,24 @@
+name: visual_deliverable_reference_check
+title: Visual Deliverable Reference Check
+description: Verify a visual deliverable built from a user reference or layout spec against that spec item by item before delivery.
+category: Design et image
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:d438777e-5db5-892c-ba04-cb0e7bff8ae9
+  - message:5422b77b-c6bc-8ac0-b675-7798a83361e2
+  - assistant-msg-01a26eda-a574-7c4b-b2a3-81ca40047116
+  - message:0db3c11e-85b7-832b-95fb-aaacda968b7d
+  - message:4cd3d03c-e75d-8688-8523-614608cdc995
+  - assistant-msg-01a26ef0-161b-7676-8b86-02bde9be7ab6
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the next 3 visual deliverable tasks built from a user reference or layout spec, each delivery reports a reference check covering item count and order, per item assignment, layout positions, named feature visibility and scale consistency, with no user correction on item assignment, layout position or feature visibility.
+    window_days: 30
+  needs_review: false
+  rationale: On Dec 13 2026 the user supplied specs (message:d438777e-5db5-892c-ba04-cb0e7bff8ae9) and a reference image (message:5422b77b-c6bc-8ac0-b675-7798a83361e2) for technical drawing sheets. The first delivery (assistant-msg-01a26eda-a574-7c4b-b2a3-81ca40047116) duplicated one part across two sheets and substituted an assembly sheet for the perspective sheet the user asked for, with mixed scales admitted. The user corrected the sheet assignment (message:0db3c11e-85b7-832b-95fb-aaacda968b7d) and then reported the open top was not visible (message:4cd3d03c-e75d-8688-8523-614608cdc995), forcing a redo (assistant-msg-01a26ef0-161b-7676-8b86-02bde9be7ab6). The unmanaged verification_before_completion skill gates code and PR claims and witness gates coding tasks through a CLI, while drawing_gdt_review reviews GD&T compliance of an existing drawing. None teaches checking a produced visual deliverable against a reference and layout spec item by item. The managed presenter_video_qa_gate covers video only and is still inside its measurement window. This skill locks item assignment, layout positions, named feature visibility and scale consistency before building and requires a ticked check of every item before delivery.
+  review_after: 2027-01-13T09:58:12.250548+00:00
+  reviewed_at: 2026-12-14T09:58:12.250548+00:00
+  run_id: sirun_f30035d4849445888442b185b2126f2e

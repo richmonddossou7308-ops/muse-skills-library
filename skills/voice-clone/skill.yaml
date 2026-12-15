@@ -1,0 +1,16 @@
+name: voice-clone
+title: Voice Clone
+description: Clone a narrator's voice from a clean voice audio file using MiniMax
+  voice-cloning on Replicate, then generate new speech (TTS) in that cloned voice
+  with MiniMax speech-2.8-hd. Cloning takes the clean voice MP3/WAV (e.g. voice_concat.mp3
+  from the voice-isolate skill), trains a voice (default speech-2.6-hd) and saves
+  voice_id + a preview under <avatar>/voices/<name>.json. Generation reuses the avatar's
+  trained voice (or trains one if missing), auto-detects the text language for MiniMax's
+  language_boost, supports per-line emotion and expressive interjections ((laughs),
+  (sighs), …) plus manual <#x#> pauses, and saves audio under <avatar>/generated-audios/
+  with a manifest.json. Use when the user wants to clone a voice, create/train a TTS
+  voice, get a voice_id, or GENERATE speech / narration / audio in a cloned voice,
+  or mentions "clonar la voz", "voice clone", "voice_id", "entrenar la voz", "generar
+  audio", "text to speech", or "TTS con la voz".
+category: Musique et audio
+include_in_prompt: true

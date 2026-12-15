@@ -1,0 +1,6 @@
+name: vocabulary-tiering-tool
+title: Vocabulary Tiering Tool
+description: Tier vocabulary from a text or topic into everyday, academic, and technical categories with
+  teaching priorities. Use when pre-teaching vocabulary or identifying language barriers in a text.
+category: Recherche et écriture
+include_in_prompt: true

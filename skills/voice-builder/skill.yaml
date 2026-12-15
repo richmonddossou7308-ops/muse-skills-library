@@ -1,0 +1,5 @@
+name: voice-builder
+title: "Voice Builder"
+description: "Use to build a reusable voice guide (voice.md) by analyzing a person's or brand's ACTUAL writing samples — so every other social skill can write in their exact voice instead of generic AI prose."
+category: Musique et audio
+include_in_prompt: true

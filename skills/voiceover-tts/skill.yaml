@@ -1,0 +1,5 @@
+name: voiceover-tts
+title: "Voiceover Tts"
+description: "Generate and time narration with text-to-speech (ElevenLabs, OpenAI TTS, Kokoro, Piper) or prepare a recorded voice - script prep, per-scene audio files, pacing, pronunciation, cleanup and loudness. Use when the user needs a voiceover, narration, dubbing, or voice cloning guidance."
+category: Musique et audio
+include_in_prompt: true

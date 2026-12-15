@@ -1,0 +1,8 @@
+name: voice
+title: Voice
+description: Text-to-Speech (TTS), voiceover, narration placement/sync, and custom
+  sound effects (SFX) generator. Use when the user wants generated speech from text,
+  wants to add/replace/align narration or voiceover for an existing video/timeline,
+  wants to keep existing voiceover synced after visual retiming...
+category: Musique et audio
+include_in_prompt: true

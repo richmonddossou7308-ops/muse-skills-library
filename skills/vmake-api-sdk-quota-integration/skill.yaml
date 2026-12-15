@@ -1,0 +1,5 @@
+name: vmake-api-sdk-quota-integration
+title: Vmake API/SDK — quota et intégration prudente
+description: "Use when: évaluer ou préparer une intégration de l'API HTTP, du SDK Python ou de la CLI officiels Vmake, avec compte développeur, paire de clés AK/SK, quota consommé et facturation à l'usage. Not for: créer un compte, générer ou saisir des clés, payer, installer un SDK sans accord, ni contourner quota, filigrane ou conditions commerciales."
+category: Développement logiciel
+include_in_prompt: true

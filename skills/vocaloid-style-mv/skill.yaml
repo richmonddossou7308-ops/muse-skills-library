@@ -1,0 +1,5 @@
+name: vocaloid-style-mv
+title: Vocaloid Style Mv
+description: Make an original animated music video (MV/PV) for a song from its audio file plus lyrics, in the Vocaloid/J-pop lyric-video tradition (tegaki, kinetic typography, anime-illustration MVs). Use whenever the user wants a music video or lyric video for a song. Not for editing existing footage or clip compilations.
+category: Musique et audio
+include_in_prompt: true

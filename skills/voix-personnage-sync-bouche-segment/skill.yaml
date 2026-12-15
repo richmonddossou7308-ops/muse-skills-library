@@ -1,0 +1,5 @@
+name: voix-personnage-sync-bouche-segment
+title: "Synchronisation bouche d'un personnage par segment"
+description: "Activer quand la bouche d'un personnage animé doit suivre sa réplique segment par segment, avec choix entre dialogue inclus, animation faciale locale ou plan d'écoute. Ne pas activer pour une voix off sans personnage visible ni pour cloner une voix. Voisines : cartoon-3d-character-lip-sync, voiceover-whole-take-sync-clips, conversion-voix-consentie-choix."
+category: Motion design et animation
+include_in_prompt: true

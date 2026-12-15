@@ -1,0 +1,5 @@
+name: vmake-product-image-cleanup
+title: Vmake Product Image Cleanup E-commerce
+description: "Use when: nettoyer une photo produit e-commerce (poussière, fond encombré, lumière terne, recadrage catalogue) avec les modèles image Vmake Seedream/GPT Image selon plan, après correction locale. Not for: régénérer/déformer le vrai produit, effacer un filigrane tiers, inventer prix, logo, certification ou accessoire absent."
+category: Design et image
+include_in_prompt: true

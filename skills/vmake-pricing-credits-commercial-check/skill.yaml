@@ -1,0 +1,5 @@
+name: vmake-pricing-credits-commercial-check
+title: Vmake — prix, crédits et droit commercial
+description: "Use when: décider si Vmake (vmake.ai) convient à une vidéo produit e-commerce, comparer Free/Plus/Pro, estimer un budget crédits ou vérifier le droit d'usage commercial et le filigrane avant de générer. Not for: intégrer l'API/SDK Vmake, produire la vidéo localement, ni promettre un coût par vidéo non affiché dans l'application."
+category: Marketing et vente
+include_in_prompt: true

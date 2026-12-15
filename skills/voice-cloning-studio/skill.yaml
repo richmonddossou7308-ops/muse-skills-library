@@ -1,0 +1,5 @@
+name: voice-cloning-studio
+title: Voice Cloning Studio
+description: Create, audition, refine, convert, and manage authorized reusable voices.
+category: Musique et audio
+include_in_prompt: true

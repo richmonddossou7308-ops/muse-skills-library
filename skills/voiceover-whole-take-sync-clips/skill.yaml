@@ -1,0 +1,5 @@
+name: voiceover-whole-take-sync-clips
+title: "Synchroniser les clips sur une voix off entière"
+description: "Use when syncing generated clips and on-screen text to a complete voiceover take using local transcription timestamps, without slicing the voice word by word. Not for lip-sync of a speaking character or for TTS voice selection."
+category: Vidéo et cinéma
+include_in_prompt: true

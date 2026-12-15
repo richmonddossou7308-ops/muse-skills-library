@@ -1,0 +1,5 @@
+name: voiceover-direction
+title: Voiceover Direction (human talent)
+description: 'Direct human voiceover talent to match brand vision: VO briefs, casting by brand personality, speakable scripts, session direction by intention not inflection, audition review and actionable take feedback. Use when hiring/briefing a voice artist, directing a recording session, or reviewing auditions. Not for AI/TTS voice generation (use voice-direction).'
+category: Musique et audio
+include_in_prompt: true
