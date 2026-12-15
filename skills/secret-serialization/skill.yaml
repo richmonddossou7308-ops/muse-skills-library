@@ -1,0 +1,7 @@
+name: secret-serialization
+title: Secret Serialization
+description: 'Finds secrets, tokens, passwords, and API keys that can leak through
+  generated serialization: Python dataclass repr and asdict, attrs, pydantic model_dump,
+  NamedTuple, JavaScript JSON.stringify and util.inspect, structur'
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: security-baseline
+title: Security Baseline
+description: Establish a security baseline for a website or web app.
+category: Développement logiciel
+include_in_prompt: true

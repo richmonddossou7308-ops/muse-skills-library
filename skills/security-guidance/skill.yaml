@@ -1,0 +1,8 @@
+name: security-guidance
+title: Security Guidance
+description: Use when installing or tuning the PreToolUse security hook that warns
+  before Claude writes command injection, XSS, SQL injection, unsafe deserialization,
+  eval or GitHub Actions injection. Warns once per file and rule; ENABLE_SECURITY_REMINDER=0
+  turns it off.
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: second-opinion
+title: Second Opinion
+description: Gets independent code reviews from Codex or Antigravity for uncommitted changes, branch diffs, and commits. Use when the user requests an external review, a second opinion on code, a codex review, a gemini review, an antigravity review, or /second-opinion.
+category: Développement logiciel
+include_in_prompt: true

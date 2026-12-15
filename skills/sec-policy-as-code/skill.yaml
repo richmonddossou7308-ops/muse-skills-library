@@ -1,0 +1,6 @@
+name: sec-policy-as-code
+title: Sec Policy As Code
+description: Implement policy as code with OPA, Sentinel, and Kyverno. Automate policy
+  enforcement in CI/CD and infrastructure. Use when enforcing compliance through automation.
+category: Développement logiciel
+include_in_prompt: true

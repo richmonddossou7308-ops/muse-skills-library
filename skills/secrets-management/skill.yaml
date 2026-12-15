@@ -1,0 +1,7 @@
+name: secrets-management
+title: Secrets Management
+description: Keeps credentials, API keys, and certificates out of code, images, and
+  logs, and moves them into a real secret store with tight, scoped runtime injection.
+  Use this whenever the user is hardcoding a password or token, ask
+category: Business et productivité
+include_in_prompt: true

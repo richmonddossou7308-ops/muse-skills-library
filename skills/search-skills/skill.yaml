@@ -1,0 +1,7 @@
+name: search-skills
+title: Search Skills
+description: Search AgentSkillsHub's security-graded directory of open-source AI agent
+  skills, Claude Skills, Codex skills, and MCP servers with category, star, quality,
+  and security-grade filters.
+category: IA et agents
+include_in_prompt: true

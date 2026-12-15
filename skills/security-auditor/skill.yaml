@@ -1,0 +1,7 @@
+name: security-auditor
+title: Security Auditor
+description: Runs an evidence-backed security audit of a code repository (secrets,
+  dependency advisories, commit history, then a Claude code review against a threat
+  model) and produces a findings JSON plus a...
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,13 @@
+name: search-console
+title: search-console
+description: Compte rendu SEO d'un site à partir de Google Search Console. Récupère
+  les données par l'API, calcule ce qui est du signal et ce qui est du bruit (seuils
+  calculés par script, jamais à l'œil), rend un tableau de bord HTML autonome, suit
+  l'effet de chaque changement mis en ligne et finit par un calendrier de relecture.
+  À utiliser quand on dit « fais-moi un compte rendu SEO de monsite.com », « rafraîchis
+  le dashboard », « est-ce que mon changement de titre a marché ? », « pourquoi mes
+  clics ont baissé ? », « qu'est-ce qui a bougé cette semaine ? », « mes pages sont-elles
+  indexées ? », « analyse mes données Search Console », « branche-moi Search Console
+  ».
+category: Marketing et vente
+include_in_prompt: true

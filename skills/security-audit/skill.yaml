@@ -1,0 +1,5 @@
+name: security-audit
+title: Security Audit
+description: Security guidance and vulnerability review for codebases, APIs, services, CLI tools, libraries, and daemons — focused reviews, vulnerability research, security audits, and pen tests.
+category: Développement logiciel
+include_in_prompt: true

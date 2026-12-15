@@ -1,0 +1,7 @@
+name: security-automation
+title: Security Automation
+description: Automate security workflows and remediation. Build security pipelines,
+  automate compliance checks, and implement SOAR capabilities. Use when scaling security
+  operations or implementing DevSecOps.
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,6 @@
+name: sec-disaster-recovery
+title: Sec Disaster Recovery
+description: Implement disaster recovery strategies and runbooks. Configure RPO/RTO
+  targets and failover procedures. Use when planning for business continuity.
+category: Business et productivité
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: secrets-vault-manager
+title: Secrets Vault Manager
+description: Use when setting up HashiCorp Vault, AWS Secrets Manager, Azure Key Vault
+  or GCP Secret Manager, rotating secrets or auditing secret access. Generates config
+  with vault_config_generator.py, plans rotation with rotation_p
+category: Développement logiciel
+include_in_prompt: true

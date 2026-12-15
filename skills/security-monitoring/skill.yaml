@@ -1,0 +1,5 @@
+name: security-monitoring
+title: "Security Monitoring"
+description: "Automate security monitoring, threat detection, incident response, and compliance workflows"
+category: Développement logiciel
+include_in_prompt: true

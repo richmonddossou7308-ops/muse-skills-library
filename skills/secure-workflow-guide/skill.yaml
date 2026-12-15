@@ -1,0 +1,5 @@
+name: secure-workflow-guide
+title: Secure Workflow Guide
+description: Guides through Trail of Bits' 5-step secure development workflow. Runs Slither scans, checks special features (upgradeability/ERC conformance/token integration), generates visual security diagrams, helps document security properties for fuzzing/verification, and reviews manual security areas. Use...
+category: Business et productivité
+include_in_prompt: true

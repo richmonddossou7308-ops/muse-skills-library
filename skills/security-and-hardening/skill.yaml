@@ -1,0 +1,7 @@
+name: security-and-hardening
+title: Security And Hardening
+description: Hardens code against vulnerabilities. Use when auditing an input handler
+  for vulnerabilities, when handling user input, authentication, data storage, or
+  external integrations, or when checking a login flow is safe agains
+category: Développement logiciel
+include_in_prompt: true

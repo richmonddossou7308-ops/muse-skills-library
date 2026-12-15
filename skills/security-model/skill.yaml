@@ -1,0 +1,7 @@
+name: security-model
+title: Security Model
+description: Define, review, or update SECURITY_MODEL.md files that tell security
+  review tools a repository's threat model, trust boundaries, invariants, reportable
+  finding classes, and exclusions. Use when asked to "write a security
+category: Développement logiciel
+include_in_prompt: true

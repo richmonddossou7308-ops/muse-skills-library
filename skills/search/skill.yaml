@@ -1,0 +1,5 @@
+name: search
+title: Search
+description: Search across all connected sources in one query.
+category: Développement logiciel
+include_in_prompt: true

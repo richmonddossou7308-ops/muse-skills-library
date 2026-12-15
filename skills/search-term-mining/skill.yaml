@@ -1,0 +1,9 @@
+name: search-term-mining
+title: Search Term Mining
+description: Finds converting Google Ads search terms that are not yet keywords, groups
+  them into themes and says where each belongs, from the search terms report and Performance
+  Max search terms insights. Use when asked for new keywords, keyword expansion, what
+  queries convert, or what to add after broad match finds new demand. Not for negatives
+  or waste (use wasted-spend-finder) or overlapping keywords (use keyword-cannibalization-check).
+category: Marketing et vente
+include_in_prompt: true

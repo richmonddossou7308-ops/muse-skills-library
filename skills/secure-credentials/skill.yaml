@@ -1,0 +1,6 @@
+name: secure-credentials
+title: Secure Credentials
+description: Handles API keys, passwords, tokens and one-time secret links with Claude
+  without the secret ever showing up in chat, logs, tool output or git.
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: search-term-miner
+title: Search Term Miner
+description: 'Turns a search-terms report into two standing outputs: new keywords/ad-groups
+  harvested from converting queries, and a negative-keyword + n-gram waste list built
+  from queries that spent without converting. It is the recu'
+category: Marketing et vente
+include_in_prompt: true
