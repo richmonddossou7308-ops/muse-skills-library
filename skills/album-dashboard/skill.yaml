@@ -1,0 +1,5 @@
+name: album-dashboard
+title: Album Dashboard
+description: 'Input: $ARGUMENTS (album name)'
+category: Données et analyse
+include_in_prompt: true

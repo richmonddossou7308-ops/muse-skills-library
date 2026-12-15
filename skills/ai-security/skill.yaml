@@ -1,0 +1,7 @@
+name: ai-security
+title: Ai Security
+description: Use when assessing an AI/ML system or LLM agent for prompt injection,
+  jailbreaks, model inversion, data poisoning or tool abuse. Maps findings to MITRE
+  ATLAS and scores robustness with ai_threat_scanner.py.
+category: IA et agents
+include_in_prompt: true

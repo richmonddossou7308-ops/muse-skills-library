@@ -1,0 +1,5 @@
+name: ai-resistant-assignments
+title: AI-Resistant Assignments
+description: 'Audit and redesign assignments so student thinking stays visible: AI vulnerability score, clear AI-use level, process evidence, unique/local inputs, in-class steps, oral checks, reasoning-weighted grading, no detectors. Use to make homework/essays AI-resistant. Not for proving AI use or doing graded work.'
+category: IA et agents
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: ai-video-qc-frames-contact-sheet
+title: "QC frames des clips IA : planche contact"
+description: "Use when quality-checking generated AI clips frame by frame via extracted stills and a contact sheet before montage or delivery: faces, hands, text, watermark, continuity. Not for loudness mastering or full edit QA of a finished film."
+category: Vidéo et cinéma
+include_in_prompt: true

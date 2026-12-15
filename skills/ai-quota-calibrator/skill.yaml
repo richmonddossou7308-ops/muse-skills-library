@@ -1,0 +1,7 @@
+name: ai-quota-calibrator
+title: Ai Quota Calibrator
+description: Calibrates black-box AI subscription quotas into API dollars, runway,
+  and top burning sessions by reconciling tokscale spend against live provider fractions
+  (Antigravity, Codex, custom caps). Use when asked how big a 5h/
+category: IA et agents
+include_in_prompt: true

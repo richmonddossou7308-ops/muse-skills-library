@@ -1,0 +1,7 @@
+name: alt-text-writer
+title: Alt Text Writer
+description: Writes descriptive alt text for editorial images following WCAG accessibility
+  guidelines — concise enough for screen readers, specific enough to convey the image's
+  editorial purpose.
+category: Recherche et écriture
+include_in_prompt: true

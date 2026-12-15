@@ -1,0 +1,5 @@
+name: ai-video
+title: Ai Video
+description: The model-agnostic AI-video router and brief — the counterpart to image-prompt. Use when someone asks "which AI video tool should I use," "make an AI video," "generate B-roll / a talking-head / a...
+category: Vidéo et cinéma
+include_in_prompt: true

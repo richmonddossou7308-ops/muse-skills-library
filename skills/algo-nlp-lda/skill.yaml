@@ -1,0 +1,5 @@
+name: algo-nlp-lda
+title: LDA Topic Modeling
+description: Implement LDA topic modeling to discover latent topics in document collections. Use this skill when the user needs to extract topics from a text corpus, categorize documents by theme, or explore thematic structure — even if they say 'what are the main topics', 'topic extraction', or 'document clustering by theme'. Not for supervised text classification or entity extraction (use algo-nlp-ner).
+category: Développement logiciel
+include_in_prompt: true

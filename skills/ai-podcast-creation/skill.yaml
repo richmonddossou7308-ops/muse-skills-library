@@ -1,0 +1,5 @@
+name: ai-podcast-creation
+title: AI Podcast Creation
+description: "Create AI podcasts and audio content via the inference.sh CLI: multi-voice TTS conversations (Kokoro, DIA, Chatterbox), AI intro/outro music, background beds, sound effects and media merging into full episodes, audiobooks and audio newsletters. Use when producing a synthetic-voice podcast episode end to end. Not for editing a human-recorded interview, podcast marketing, or RSS distribution. Requires the inference.sh belt CLI and account/credits (not installed here). Voice cloning only with the voice owner's own voice and explicit consent; disclose synthetic voices to listeners."
+category: Musique et audio
+include_in_prompt: true

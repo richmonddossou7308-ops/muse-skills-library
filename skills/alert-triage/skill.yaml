@@ -1,0 +1,9 @@
+name: alert-triage
+title: Alert Triage
+description: Prioritize and rank the Elastic Security alert queue by weighted risk
+  — base risk score, MITRE tactic boost, entity risk, and asset criticality — then
+  cluster alerts into entity groups. Use when an analyst asks what to focus on, which
+  alerts are most urgent, or wants a ranked starting point across the queue before
+  deeper investigation begins.
+category: Développement logiciel
+include_in_prompt: true

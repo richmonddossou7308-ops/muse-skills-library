@@ -1,0 +1,5 @@
+name: algo-risk-credit
+title: Credit Scoring Model
+description: Build credit scoring models to predict default probability from borrower characteristics. Use this skill when the user needs to assess creditworthiness, build a credit scorecard, or evaluate lending risk — even if they say 'predict default risk', 'credit scoring', or 'loan approval model'. Not for general tabular ML method choice (use machine-learning) or insurance/actuarial reserving.
+category: IA et agents
+include_in_prompt: true

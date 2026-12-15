@@ -1,0 +1,7 @@
+name: ai-security-hardening
+title: Ai Security Hardening
+description: Harden AI/LLM deployments against prompt injection, data exfiltration,
+  model theft, and supply chain attacks. Covers input validation, output filtering,
+  access control, model API security, and compliance controls for pro
+category: IA et agents
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: alphagenome
+title: AlphaGenome
+description: Queries precomputed AlphaGenome Atlas variant effects and scores regulatory DNA mutations
+  in GRCh38 with DeepMind sequence-to-function predictions across RNA-seq, DNase, ATAC, ChIP, CAGE, splicing
+  and contact-map tracks. Research only; not for clinical variant interpretation.
+category: Développement logiciel
+include_in_prompt: true

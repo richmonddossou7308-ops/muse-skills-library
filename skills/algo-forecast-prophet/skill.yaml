@@ -1,0 +1,5 @@
+name: algo-forecast-prophet
+title: Prophet Forecasting
+description: Build forecasting models with Meta's Prophet for business time series with holidays and changepoints. Use this skill when the user needs user-friendly time series forecasting, handling of missing data and holidays, or automatic changepoint detection — even if they say 'forecast with Prophet', 'business forecast', or 'easy time series model'. Not for stationarity/ACF-PACF-driven univariate modelling (use algo-forecast-arima) or causal impact estimation.
+category: Données et analyse
+include_in_prompt: true

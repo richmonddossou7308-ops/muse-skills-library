@@ -1,0 +1,7 @@
+name: aks-cost-optimization
+title: Aks Cost Optimization
+description: 'Analyze advanced AKS cost efficiency. WHEN: \"AKS NAP readiness\", \"AKS
+  bin packing\", \"AKS node scaling bottleneck\", \"AKS blocked scale-down\", \"AKS
+  storage cost\". DO NOT USE AS DIRECT ENTRY FOR: overall AKS cost '
+category: Développement logiciel
+include_in_prompt: true

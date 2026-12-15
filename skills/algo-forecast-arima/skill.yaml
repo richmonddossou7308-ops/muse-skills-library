@@ -1,0 +1,5 @@
+name: algo-forecast-arima
+title: ARIMA Time Series Model
+description: Build ARIMA models for time series forecasting with trend and seasonality decomposition. Use this skill when the user needs to forecast future values from historical sequential data, test for stationarity, or select ARIMA parameters — even if they say 'time series forecast', 'predict next month sales', or 'ARIMA model'. Not for business series with holidays/changepoints (use algo-forecast-prophet) or zero-shot foundation forecasting (use timesfm-forecasting).
+category: Données et analyse
+include_in_prompt: true

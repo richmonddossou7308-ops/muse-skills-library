@@ -1,0 +1,5 @@
+name: algo-rank-bayesian
+title: Bayesian Average Rating
+description: Apply Bayesian averaging to rank items by combining observed ratings with prior expectations. Use this skill when the user needs to rank items with varying review counts, build a 'top rated' list that handles low-sample items fairly, or implement IMDB-style weighted rating — even if they say 'weighted average rating', 'IMDB formula', or 'ranking with prior'. Not for full posterior inference on model parameters (use pymc); this is rating shrinkage only.
+category: Design et image
+include_in_prompt: true

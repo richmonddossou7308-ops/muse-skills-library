@@ -1,0 +1,7 @@
+name: alerting-design
+title: Alerting Design
+description: Covers designing alerts that page a human only when a human needs to
+  act — symptom-based alerting over cause-based, multi-window burn-rate alerts on
+  error budgets, severity tiers that route between page/ticket/dashboard,
+category: Design et image
+include_in_prompt: true

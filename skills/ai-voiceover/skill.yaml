@@ -1,0 +1,5 @@
+name: ai-voiceover
+title: Ai Voiceover
+description: The AI narration / voiceover mini-skill (ElevenLabs-led). Use when someone wants an "AI voiceover," "narration," "text-to-speech for a video," "voice for my Reel/Short/explainer," "clone my...
+category: Musique et audio
+include_in_prompt: true

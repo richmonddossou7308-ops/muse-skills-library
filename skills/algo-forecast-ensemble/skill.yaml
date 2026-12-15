@@ -1,0 +1,5 @@
+name: algo-forecast-ensemble
+title: Ensemble Forecasting
+description: Combine multiple forecasting models into ensemble predictions for improved accuracy. Use this skill when the user needs to improve forecast reliability, combine ARIMA/Prophet/ETS outputs, or build a robust forecasting pipeline — even if they say 'combine forecasts', 'model averaging', or 'which forecast should I trust'. Not for building a single base forecaster from scratch (use algo-forecast-arima or algo-forecast-prophet first).
+category: Données et analyse
+include_in_prompt: true

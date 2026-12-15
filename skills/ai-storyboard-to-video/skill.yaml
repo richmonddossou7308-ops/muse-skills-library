@@ -1,0 +1,5 @@
+name: ai-storyboard-to-video
+title: AI Storyboard to Video Prompts
+description: 'Convert a storyboard, script or scene description into an AI video production package: scene breakdown, shot list (one action per shot, camera/lens/duration), per-shot start-frame and animation prompts, and editing timeline. Use for storyboard to video prompts, script into AI video, shot-by-shot planning, multi-scene AI film. Not for print-ready storyboard sheets (use storyboard-md) or generating the clips themselves.'
+category: Vidéo et cinéma
+include_in_prompt: true

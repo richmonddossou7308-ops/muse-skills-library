@@ -1,0 +1,5 @@
+name: album-conceptualizer
+title: Album Conceptualizer
+description: 'When invoked for new album:'
+category: Musique et audio
+include_in_prompt: true

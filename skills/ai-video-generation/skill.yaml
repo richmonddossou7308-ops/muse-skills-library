@@ -1,0 +1,5 @@
+name: ai-video-generation
+title: AI Video Generation
+description: Generate AI videos with 40+ models (Veo 3.1, Seedance, Kling, Runway) via the inference.sh belt CLI — text-to-video, image-to-video, lipsync, avatars.
+category: Vidéo et cinéma
+include_in_prompt: true

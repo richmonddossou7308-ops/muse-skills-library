@@ -1,0 +1,5 @@
+name: ai-music
+title: AI Music
+description: Generate AI music on RunComfy — ElevenLabs premium vocals or cheap ACE Step tracks, plus inpaint and outpaint edits.
+category: Musique et audio
+include_in_prompt: true

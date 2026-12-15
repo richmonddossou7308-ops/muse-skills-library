@@ -1,0 +1,5 @@
+name: ai-song-formatter
+title: AI Song Formatter
+description: 'Formats lyrics for the AI music model the user generates with (Suno v6, Udio, Flow Music, ACE, Mureka, ElevenLabs, MiniMax Music 3, YuE2) without changing the song: section tags, cue syntax, limits, validation and repair. Use when the user is about to paste lyrics into a music model, wants them checked, or generated vocals skip lines, rush, repeat sections or sing the tags. Not for writing lyrics (lyrics-writer) or the style prompt (music-prompt-engineer).'
+category: Musique et audio
+include_in_prompt: true

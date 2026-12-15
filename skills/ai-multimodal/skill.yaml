@@ -1,0 +1,5 @@
+name: ai-multimodal
+title: Ai Multimodal
+description: Process and generate multimedia content using Google Gemini API.
+category: IA et agents
+include_in_prompt: true

@@ -1,0 +1,8 @@
+name: alert-analysis
+title: Alert Analysis
+description: 'Investigate a specific Elastic Security detection alert: gather context,
+  assess entity risk, classify the threat, document findings, and optionally acknowledge.
+  Use when triaging a single known alert, performing SOC investigation, or following
+  up after the security-alert-triage skill identifies a group to investigate.'
+category: Développement logiciel
+include_in_prompt: true

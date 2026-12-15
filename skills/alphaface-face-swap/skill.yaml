@@ -1,0 +1,6 @@
+name: alphaface-face-swap
+title: AlphaFace 256 (2026)
+description: >-
+  Use when: un swapper récent robuste aux poses, 256x256, via VisoMaster Fusion ou le dépôt officiel, en vérifiant les poids. Not for: affirmer un droit commercial sur les poids sans preuve: les sources divergent (dépôt MIT, poids classés non commerciaux ailleurs). Consentement obligatoire: uniquement soi-même, personnages fictifs/IA, ou personnes avec consentement documenté; rejeter usurpation, contournement de détection et suppression de filigrane d'autrui.
+category: Divers
+include_in_prompt: true

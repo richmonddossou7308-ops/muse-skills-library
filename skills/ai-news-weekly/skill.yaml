@@ -1,0 +1,14 @@
+name: ai-news-weekly
+title: Ai News Weekly
+description: Generate a strict, fact-only weekly AI news briefing covering the last
+  7 days — foundation models, agents, research papers, open-source releases, dev tools,
+  infra/GPUs, benchmarks, safety, regulation, funding, acquisitions, and enterprise
+  AI announcements. Use whenever the user asks for a "weekly AI news" briefing, "AI
+  news roundup", "what happened in AI this week", "AI news digest", or similar — even
+  if they just say "give me the AI news" or "/ai-news" without specifying a date range.
+  Requires live web search; never answer from memory since the report window is always
+  the trailing 7 days from today. Do not use for general AI questions, single-topic
+  deep dives, or news older than 7 days — this skill is specifically for the recurring
+  weekly-briefing format.
+category: IA et agents
+include_in_prompt: true

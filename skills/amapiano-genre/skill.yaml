@@ -1,0 +1,5 @@
+name: amapiano-genre
+title: Amapiano Genre Guide
+description: 'Amapiano log drums, piano chords, shakers, tempo and chant structure for Suno/ACE prompts. Use when making an amapiano track or afro-house-leaning song. Not for afrobeats (afrobeats-genre) or generic house.'
+category: Musique et audio
+include_in_prompt: true

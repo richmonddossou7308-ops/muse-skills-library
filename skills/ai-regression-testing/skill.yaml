@@ -1,0 +1,7 @@
+name: ai-regression-testing
+title: Ai Regression Testing
+description: Regression testing strategies for AI-assisted development. Sandbox-mode
+  API testing without database dependencies, automated bug-check workflows, and patterns
+  to catch AI blind spots where the same model writes and revie
+category: IA et agents
+include_in_prompt: true

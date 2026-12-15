@@ -1,0 +1,7 @@
+name: aks-gpu-inference
+title: Aks Gpu Inference
+description: 'Diagnose Day-2 AKS GPU and KAITO incidents using profile-aware, read-only
+  evidence. WHEN: ''Insufficient nvidia.com/gpu'', GPU pod Pending, model-load OOM,
+  DCGM/VRAM, KAITO Workspace not ready, or GPU autoscaling. DO NOT U'
+category: Développement logiciel
+include_in_prompt: true

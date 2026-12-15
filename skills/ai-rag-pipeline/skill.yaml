@@ -1,0 +1,5 @@
+name: "ai-rag-pipeline"
+title: "Ai Rag Pipeline"
+description: "Build RAG (Retrieval Augmented Generation) pipelines with web search and LLMs."
+category: IA et agents
+include_in_prompt: true

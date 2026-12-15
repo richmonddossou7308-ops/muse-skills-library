@@ -1,0 +1,5 @@
+name: algo-forecast-exponential
+title: Exponential Smoothing
+description: Apply exponential smoothing methods for time series forecasting with weighted moving averages. Use this skill when the user needs simple, robust forecasts, implement Holt-Winters for seasonal data, or build lightweight forecasting without complex models — even if they say 'simple forecast', 'moving average prediction', or 'smoothing method'. Not for covariate-driven or holiday-heavy forecasting (use algo-forecast-prophet).
+category: Développement logiciel
+include_in_prompt: true

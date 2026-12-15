@@ -1,0 +1,5 @@
+name: algo-rec-cf
+title: Collaborative Filtering
+description: Implement collaborative filtering for recommendations based on user behavior patterns. Use this skill when the user needs to build a recommendation engine from user-item interaction data, find similar users or items, or predict ratings — even if they say 'users who bought this also bought', 'similar users', or 'recommend based on behavior'. Not for content-only recommendation with no interaction history (cold start) or rating-matrix factorisation at scale (use algo-rec-mf).
+category: Développement logiciel
+include_in_prompt: true

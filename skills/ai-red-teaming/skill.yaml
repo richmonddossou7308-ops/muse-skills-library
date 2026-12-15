@@ -1,0 +1,6 @@
+name: ai-red-teaming
+title: Ai Red Teaming
+description: Run structured AI red team exercises for jailbreak resistance, data exfiltration
+  risk, harmful output controls, and agent tool abuse resilience.
+category: IA et agents
+include_in_prompt: true

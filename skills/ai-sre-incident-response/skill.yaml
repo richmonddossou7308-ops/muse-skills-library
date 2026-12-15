@@ -1,0 +1,6 @@
+name: ai-sre-incident-response
+title: Ai Sre Incident Response
+description: Build AI-focused SRE incident response practices for LLM outages, degraded
+  quality, runaway cost events, and safety regressions.
+category: IA et agents
+include_in_prompt: true

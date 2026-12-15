@@ -1,0 +1,6 @@
+name: aims-audit
+title: aims-audit
+description: ISO 42001 AI readiness check. Use before a stage 1 or internal audit,
+  or /compliance-os:aims-audit.
+category: Business et productivité
+include_in_prompt: true

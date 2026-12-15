@@ -1,0 +1,7 @@
+name: alloydb-basics
+title: Alloydb Basics
+description: Manages clusters, instances, and backups for AlloyDB for PostgreSQL,
+  and integrates with AlloyDB MCP tools for automated database operations including
+  AI-powered search and vector capabilities.
+category: Développement logiciel
+include_in_prompt: true

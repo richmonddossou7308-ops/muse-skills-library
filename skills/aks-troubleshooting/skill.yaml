@@ -1,0 +1,7 @@
+name: aks-troubleshooting
+title: Aks Troubleshooting
+description: 'Debug live Azure Kubernetes Service (AKS) incidents with a read-only,
+  evidence-first investigation. WHEN: pod crashes or Pending, CrashLoopBackOff, OOMKilled,
+  ImagePullBackOff, node NotReady, DNS or ingress failure, conn'
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: ai-pipeline-orchestration
+title: Ai Pipeline Orchestration
+description: Orchestrate AI/ML pipelines for data ingestion, model training, batch
+  inference, and RAG indexing using Prefect, Airflow, or Dagster. Build reliable,
+  observable, and retriable workflows for production AI systems.
+category: IA et agents
+include_in_prompt: true

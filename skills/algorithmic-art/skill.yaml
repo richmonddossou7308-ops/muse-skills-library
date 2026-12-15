@@ -1,0 +1,5 @@
+name: algorithmic-art
+title: Algorithmic Art
+description: Create original algorithmic art with p5.js using seeded randomness and interactive parameter exploration — flow fields, particle systems and generative visuals.
+category: Développement logiciel
+include_in_prompt: true

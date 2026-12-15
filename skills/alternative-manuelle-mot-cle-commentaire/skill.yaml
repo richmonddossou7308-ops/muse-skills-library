@@ -1,0 +1,5 @@
+name: alternative-manuelle-mot-cle-commentaire
+title: "Alternative manuelle au mot-clé en commentaire"
+description: "Activer quand l'automatisation commentaire vers message est indisponible, risquée ou interdite sur la plateforme, et qu'il faut livrer la ressource en manuel sans perdre le fil. Ne pas activer pour simuler de l'engagement ni pour spammer les commentaires. Voisines : linkmagnet-commentaire-ressource-officiel, manychat-ig-lead-magnet, community-engagement-comments-dms-at-scale."
+category: Réseaux sociaux
+include_in_prompt: true

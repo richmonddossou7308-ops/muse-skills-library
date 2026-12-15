@@ -1,0 +1,7 @@
+name: aks-known-issues
+title: Aks Known Issues
+description: 'Lookup documented AKS fixes only when the prompt includes an exact catalog
+  signature and all of its qualifiers: VMCannotFitEphemeralOSDisk; NodePoolMcVersionIncompatible;
+  ''NodeImageVersion is not accepted''; AKS SkuNotAva'
+category: Développement logiciel
+include_in_prompt: true
