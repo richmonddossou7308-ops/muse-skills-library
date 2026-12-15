@@ -1,0 +1,5 @@
+name: webapp-testing
+title: Webapp Testing - Tester des applications web locales avec Playwright
+description: Toolkit for interacting with and testing local web applications using Playwright, verifying frontend functionality, debugging UI behavior, and capturing screenshots and browser logs.
+category: Développement logiciel
+include_in_prompt: true

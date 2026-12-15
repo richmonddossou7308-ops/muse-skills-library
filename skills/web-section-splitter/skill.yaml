@@ -1,0 +1,7 @@
+name: web-section-splitter
+title: Web Section Splitter
+description: Breaks a long-form article into web-optimized sections with subheadings,
+  pull-quote suggestions, image placement markers, and reading-time estimates — ready
+  for a web editor to drop into a CMS.
+category: Développement logiciel
+include_in_prompt: true

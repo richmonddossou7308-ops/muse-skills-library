@@ -1,0 +1,5 @@
+name: web-search
+title: "CLAUDE OFFICE SKILL - Web Search"
+description: "Formulate effective web search queries, analyze search results, and synthesize findings. Optimize search strategies for different types of information needs."
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: walmart-review-checker
+title: Walmart Review Checker
+description: Walmart review authenticity analyzer. Detect fake reviews, suspicious
+  patterns, and rating manipulation. Includes WFS verified badge analysis, incentivized
+  review detection, and Walmart-specific red flag identification. No API key required.
+category: Développement logiciel
+include_in_prompt: true

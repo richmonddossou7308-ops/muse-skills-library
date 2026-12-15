@@ -1,0 +1,5 @@
+name: warehouse-performance-and-cost-optimization
+title: Warehouse Performance And Cost Optimization
+description: "Guides agents through warehouse performance and cost decisions. Use when optimizing BigQuery, Snowflake, Redshift, Athena, Synapse, or lakehouse query patterns, storage layout, and workload isolation. Not for blind optimization without observed cost or performance signals."
+category: IA et agents
+include_in_prompt: true

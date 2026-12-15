@@ -1,0 +1,6 @@
+name: web-testing
+title: Web Testing
+description: Web testing with Playwright, Vitest, k6. E2E/unit/integration/load/security/visual/a11y
+  testing.
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,6 @@
+name: webgl-halftone-drift
+title: Webgl Halftone Drift
+description: 'A self-contained WebGL2 hero: a flowing field screened through a rotated
+  halftone dot grid into a duotone print aesthetic; move the cursor to bend the drift.'
+category: Développement logiciel
+include_in_prompt: true

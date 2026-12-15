@@ -1,0 +1,5 @@
+name: "wav2lip-noncommercial-limits"
+title: "Wav2Lip: Non-Commercial Limits and Safe Alternatives"
+description: "Wav2Lip lip-sync is research/personal/non-commercial only because weights were trained on LRS2; no license file in repo. Use when evaluating Wav2Lip for a client, ad or monetized video and choosing a legal replacement. Not for shipping Wav2Lip output in commercial work."
+category: Vidéo et cinéma
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: web-image-optimization-pipeline
+title: Optimisation images web — WebP/AVIF/srcset
+description: 'Use when optimizing a site/app image set for speed: WebP/AVIF conversion, responsive srcset
+  widths, lazy loading rules, compression targets and a before/after weight report with sharp. Not for
+  choosing or art-directing the images, not for video compression, not for CDN/account setup.'
+category: Design et image
+include_in_prompt: true

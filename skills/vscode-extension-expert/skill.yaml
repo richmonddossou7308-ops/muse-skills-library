@@ -1,0 +1,5 @@
+name: vscode-extension-expert
+title: VS Code Extension Expert
+description: "Expert-level guidance for VS Code extension development. Use when implementing extension features, debugging extension code, designing WebView UIs, implementing Language Server Protocol features, or optimizing extension performance and publishing."
+category: Développement logiciel
+include_in_prompt: true

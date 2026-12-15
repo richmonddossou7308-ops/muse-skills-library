@@ -1,0 +1,9 @@
+name: wasted-spend-finder
+title: Wasted Spend Finder
+description: Finds Google Ads and Meta spend with no return from search term, placement,
+  location and ad exports, and turns it into exclusion lists. Use when asked where
+  budget is wasted, which terms to add as negatives, what to exclude, or why spend
+  rose without conversions. Not for pacing (use pacing-monitor), bid strategy (use
+  bid-strategy-recommendations) or overlapping keywords inside the account (use keyword-cannibalization-check).
+category: Marketing et vente
+include_in_prompt: true

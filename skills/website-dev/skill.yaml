@@ -1,0 +1,7 @@
+name: website-dev
+title: Website Dev
+description: 'Ship changes to an existing Next.js (or static) site that auto-deploys
+  from GitHub to Vercel, and prove they are live: fresh clone, canonical package manager
+  and build, local production check,...'
+category: Développement logiciel
+include_in_prompt: true

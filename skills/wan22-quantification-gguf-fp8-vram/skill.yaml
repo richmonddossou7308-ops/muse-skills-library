@@ -1,0 +1,5 @@
+name: wan22-quantification-gguf-fp8-vram
+title: "Wan 2.2 quantifié GGUF/FP8 — VRAM réelle par palier"
+description: "Use when fitting Wan 2.2 TI2V-5B or A14B onto 8-32GB consumer GPUs with community GGUF or FP8 builds, expert swapping and system-RAM offload, and judging quality loss. Not for official Alibaba weights or CPU-only inference promises."
+category: Vidéo et cinéma
+include_in_prompt: true

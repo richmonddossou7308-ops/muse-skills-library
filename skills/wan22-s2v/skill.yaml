@@ -1,0 +1,5 @@
+name: wan22-s2v
+title: Wan2.2-S2V-14B — speech-to-video 720p gros GPU
+description: Use when cinematic audio-driven video from a reference image, audio, optional prompt and optional pose video is needed at 480p or 720p. Not for small GPUs or dubbing existing footage.
+category: Vidéo et cinéma
+include_in_prompt: true

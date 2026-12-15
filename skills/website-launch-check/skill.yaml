@@ -1,0 +1,6 @@
+name: website-launch-check
+title: Website Launch Check
+description: 'A conversation, not a static report: settings first, then the site''s
+  own tests, then the'
+category: Développement logiciel
+include_in_prompt: true

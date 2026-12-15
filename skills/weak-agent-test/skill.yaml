@@ -1,0 +1,5 @@
+name: weak-agent-test
+title: Weak Agent Test
+description: Adversarial review — weak-agent harness for docx-cli
+category: IA et agents
+include_in_prompt: true

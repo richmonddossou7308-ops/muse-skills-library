@@ -1,0 +1,6 @@
+name: vpe-review
+title: vpe-review
+description: Challenge a plan on delivery speed, eng hiring, team structure or on-call.
+  Use when asked or /c-level-agents:vpe-review.
+category: IA et agents
+include_in_prompt: true

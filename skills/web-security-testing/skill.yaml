@@ -1,0 +1,6 @@
+name: web-security-testing
+title: Web Security Testing
+description: Web application security testing workflow for OWASP Top 10 vulnerabilities
+  including injection, XSS, authentication flaws, and access control issues.
+category: Développement logiciel
+include_in_prompt: true

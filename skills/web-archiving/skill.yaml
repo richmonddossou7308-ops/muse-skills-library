@@ -1,0 +1,8 @@
+name: web-archiving
+title: Web Archiving
+description: Produces a step-by-step archiving plan for preserving a live web page
+  using Wayback Machine and Archive.today, with multi-archive redundancy and guidance
+  on legal evidence preservation when the archived material may be needed in court
+  or regulatory proceedings.
+category: Développement logiciel
+include_in_prompt: true

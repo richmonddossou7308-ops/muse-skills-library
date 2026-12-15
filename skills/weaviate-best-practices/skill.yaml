@@ -1,0 +1,5 @@
+name: weaviate-best-practices
+title: "Weaviate Best Practices"
+description: "Use when building, migrating, reviewing, or scaling any Weaviate app or service: Docker Compose, Weaviate Cloud, weaviate-client, vector_config, quantization/RQ/HFresh, bulk ingestion, async indexing, hybrid/filtered search, reranking, or RAG. Not for live-cluster administration or ad-hoc data queries."
+category: Marketing et vente
+include_in_prompt: true

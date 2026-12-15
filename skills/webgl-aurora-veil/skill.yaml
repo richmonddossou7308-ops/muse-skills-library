@@ -1,0 +1,6 @@
+name: webgl-aurora-veil
+title: Webgl Aurora Veil
+description: 'A self-contained WebGL2 hero: layered aurora light curtains warped over
+  a night sky scattered with stars; move the cursor to sway the veil.'
+category: Développement logiciel
+include_in_prompt: true

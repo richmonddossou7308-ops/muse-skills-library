@@ -1,0 +1,7 @@
+name: web3d-model-viewer
+title: web3d-model-viewer
+description: 'Embedding 3D products with the <model-viewer> web component instead of three.js: AR on iOS
+  and Android, posters, hotspots, variants, material edits. Use for product pages and to decide model-viewer
+  versus three.js. Routes to `threejs-model-inspect`.'
+category: Motion design et animation
+include_in_prompt: true

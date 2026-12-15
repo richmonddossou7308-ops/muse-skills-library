@@ -1,0 +1,6 @@
+name: webhook-automation
+title: Webhook Automation
+description: Build and manage webhook-based integrations for real-time event processing
+  and API connections.
+category: Développement logiciel
+include_in_prompt: true

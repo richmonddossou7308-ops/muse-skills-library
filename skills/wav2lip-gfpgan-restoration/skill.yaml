@@ -1,0 +1,5 @@
+name: wav2lip-gfpgan-restoration
+title: Wav2Lip + GFPGAN Restoration Pipeline
+description: "Use when Wav2Lip output is too blurry and a GFPGAN face-restoration pass over extracted frames is planned to sharpen the 96x96 mouth patch. Not for commercial use (Wav2Lip blocks it), not when identity fidelity matters more than sharpness, not as a real-time pipeline."
+category: Design et image
+include_in_prompt: true

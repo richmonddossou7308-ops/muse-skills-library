@@ -1,0 +1,56 @@
+{
+  "skill_name": "web-section-splitter",
+  "status": "passed",
+  "test_cases": [
+    {
+      "test_id": "WSS-001",
+      "input_summary": "820-word article about librarians fighting misinformation, WordPress, with pull quote and image suggestions",
+      "scores": {
+        "coherence": 5,
+        "consistency": 5,
+        "fluency": 4,
+        "relevance": 5,
+        "professionalism": 4,
+        "actionability": 4,
+        "editorial_naturalness": 4
+      },
+      "mean_score": 4.5,
+      "editorial_naturalness_note": "EN backfill: zero lexical/structural/tonal tells detected in automated scan. Scored 4 (not 5) because full tell-by-tell examination not performed \u2014 EN=5 requires demonstrating zero tells, not just not finding any.",
+      "case_mean": 4.43
+    },
+    {
+      "test_id": "WSS-002",
+      "input_summary": "2,500-word investigative feature with data tables and multiple sources, Ghost CMS, 400-word max sections",
+      "scores": {
+        "coherence": 5,
+        "consistency": 4,
+        "fluency": 4,
+        "relevance": 4,
+        "professionalism": 5,
+        "actionability": 4,
+        "editorial_naturalness": 4
+      },
+      "mean_score": 4.33,
+      "editorial_naturalness_note": "EN backfill: zero lexical/structural/tonal tells detected in automated scan. Scored 4 (not 5) because full tell-by-tell examination not performed \u2014 EN=5 requires demonstrating zero tells, not just not finding any.",
+      "case_mean": 4.29
+    },
+    {
+      "test_id": "WSS-003",
+      "input_summary": "1,800-word travel feature adapted from print, Webflow, with video embed placements and reading time estimates",
+      "scores": {
+        "coherence": 5,
+        "consistency": 4,
+        "fluency": 5,
+        "relevance": 5,
+        "professionalism": 4,
+        "actionability": 4,
+        "editorial_naturalness": 4
+      },
+      "mean_score": 4.5,
+      "editorial_naturalness_note": "EN backfill: zero lexical/structural/tonal tells detected in automated scan. Scored 4 (not 5) because full tell-by-tell examination not performed \u2014 EN=5 requires demonstrating zero tells, not just not finding any.",
+      "case_mean": 4.43
+    }
+  ],
+  "overall_mean": 4.38,
+  "editorial_naturalness_mean": 4.0
+}

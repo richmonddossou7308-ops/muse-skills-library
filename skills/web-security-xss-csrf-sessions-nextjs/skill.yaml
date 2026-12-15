@@ -1,0 +1,5 @@
+name: web-security-xss-csrf-sessions-nextjs
+title: "Sécurité web : XSS, CSRF, sessions et en-têtes (Next.js)"
+description: "Use when: hardening a Next.js/React app against XSS, CSRF, session theft and missing security headers before real users and payments. Not for: penetration testing third-party sites or offensive security."
+category: Développement logiciel
+include_in_prompt: true

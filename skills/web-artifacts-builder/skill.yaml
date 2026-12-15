@@ -1,0 +1,5 @@
+name: web-artifacts-builder
+title: Web Artifacts Builder - Artefacts HTML complexes en React, Tailwind et shadcn/ui
+description: Suite of tools for creating elaborate, multi-component HTML artifacts using modern frontend web technologies (React, Tailwind CSS, shadcn/ui), bundled into a single HTML file.
+category: Développement logiciel
+include_in_prompt: true

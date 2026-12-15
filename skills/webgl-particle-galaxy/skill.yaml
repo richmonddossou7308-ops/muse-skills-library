@@ -1,0 +1,7 @@
+name: webgl-particle-galaxy
+title: Webgl Particle Galaxy
+description: A real-time particle galaxy — tens of thousands of additive-blended GPU
+  points spiraling around a bright core, their orbits solved entirely in the vertex
+  shader (from gl_VertexID), so the whole cloud draws in one call. R
+category: Développement logiciel
+include_in_prompt: true

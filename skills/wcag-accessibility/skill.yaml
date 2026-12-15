@@ -1,0 +1,6 @@
+name: wcag-accessibility
+title: Wcag Accessibility
+description: WCAG 2.2 AA compliance as required by the European Accessibility Act. Use when designing,
+  building or reviewing any user-facing interface for accessibility.
+category: Design et image
+include_in_prompt: true

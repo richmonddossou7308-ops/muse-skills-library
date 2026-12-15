@@ -1,0 +1,5 @@
+name: wan21-13b-local-video
+title: "Wan 2.1 1.3B — vidéo locale 480p vers 720p"
+description: "Use when generating local video with Wan 2.1 T2V-1.3B, sizing about 8.19 GB VRAM, planning 480p generation then upscale to 720p, or writing its prompts. Not for Wan 2.2 14B, image-to-video variants, or hosted Wan APIs."
+category: Vidéo et cinéma
+include_in_prompt: true

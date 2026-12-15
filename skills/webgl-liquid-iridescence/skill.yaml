@@ -1,0 +1,6 @@
+name: webgl-liquid-iridescence
+title: Webgl Liquid Iridescence
+description: 'A self-contained WebGL2 hero: a living oil-on-water field brightened
+  into iridescent caustic filaments; move the cursor to bend the flow.'
+category: Développement logiciel
+include_in_prompt: true

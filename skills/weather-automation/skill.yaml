@@ -1,0 +1,5 @@
+name: weather-automation
+title: "Weather Automation"
+description: "Automate weather-based workflows, forecasts, alerts, and location-aware notifications"
+category: Business et productivité
+include_in_prompt: true

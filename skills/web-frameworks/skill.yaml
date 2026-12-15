@@ -1,0 +1,7 @@
+name: web-frameworks
+title: Web Frameworks
+description: Build modern full-stack web applications with Next.js (App Router, Server
+  Components, RSC, PPR, SSR, SSG, ISR), Turborepo (monorepo management, task pipelines,
+  remote caching, para
+category: Développement logiciel
+include_in_prompt: true

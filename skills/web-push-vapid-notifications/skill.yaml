@@ -1,0 +1,5 @@
+name: web-push-vapid-notifications
+title: Web Push VAPID Notifications
+description: 'Use when implementing Web Push for a website or PWA: VAPID key pair, PushManager subscription, permission UX, server sending with payload encryption, subscription rotation and cleanup, iOS installed-PWA constraint. Not for native FCM/APNs in Flutter or Capacitor apps.'
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: web-perf
+title: Web Performance Audit
+description: Audit, diagnose, or optimize website loading and interaction performance, Core Web Vitals, and Lighthouse performance scores.
+category: Développement logiciel
+include_in_prompt: true

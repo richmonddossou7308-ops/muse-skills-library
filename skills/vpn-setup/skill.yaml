@@ -1,0 +1,6 @@
+name: vpn-setup
+title: Vpn Setup
+description: Configure WireGuard, OpenVPN, and cloud VPNs. Implement secure remote
+  access and site-to-site connectivity. Use when setting up secure network tunnels.
+category: Développement logiciel
+include_in_prompt: true

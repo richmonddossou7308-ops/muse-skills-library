@@ -1,0 +1,7 @@
+name: web-perimeter-owasp-2025-audit
+title: Web Perimeter Owasp 2025 Audit
+description: Passive, non-destructive web perimeter security auditing mapped to OWASP
+  Top 10:2025 surface leads, CDN Unkeyed Header Web Cache Poisoning (X-Forwarded-Host),
+  supply chain manifest exposure, git object dumping prevention
+category: Développement logiciel
+include_in_prompt: true

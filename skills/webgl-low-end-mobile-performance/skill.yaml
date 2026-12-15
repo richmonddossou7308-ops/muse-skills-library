@@ -1,0 +1,5 @@
+name: webgl-low-end-mobile-performance
+title: "WebGL Low-End Mobile Performance"
+description: "Use when a WebGL game or 3D experience must run on entry-level Android phones: frame budget, draw calls, fill rate, thermal throttling and quality scaling. Not for desktop-only 3D showcases."
+category: Développement logiciel
+include_in_prompt: true

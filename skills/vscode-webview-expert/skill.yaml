@@ -1,0 +1,5 @@
+name: vscode-webview-expert
+title: VS Code WebView Expert
+description: "Guidance for implementing VS Code WebView features: panels, secure CSP policies, extension-WebView communication, state persistence, performance and debugging. Use when creating or fixing VS Code WebView UIs."
+category: Développement logiciel
+include_in_prompt: true

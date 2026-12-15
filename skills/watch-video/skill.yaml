@@ -1,0 +1,8 @@
+name: watch-video
+title: watch-video — watch and remake any video
+description: Watch a video file or link as a viewer does (frames, cuts, sound, speech
+  in many languages, tone of voice) and turn it into a checked recipe to remake; understand,
+  summarize, critique or fact-check a video, learn a tutorial, subtitle or translate
+  it.
+category: Vidéo et cinéma
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: webgl-context-loss-recovery
+title: Récupération perte contexte WebGL
+description: 'Gérer webglcontextlost, mémoire GPU, onglet arrière-plan et reprise sans écran noir sur sites 3D clients. Use when canvas randomly goes black. Not for fixing corrupt models.'
+category: Développement logiciel
+include_in_prompt: true

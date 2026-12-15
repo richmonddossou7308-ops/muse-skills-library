@@ -1,0 +1,7 @@
+name: website-designer
+title: Website Designer
+description: Builds a business website in Claude Code that does not look like a generic
+  AI template, using Anthropic's Frontend Design plugin for the look and the 21st
+  MCP (21st.dev) for real, well-made UI...
+category: Développement logiciel
+include_in_prompt: true

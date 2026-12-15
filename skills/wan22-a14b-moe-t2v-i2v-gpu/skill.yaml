@@ -1,0 +1,5 @@
+name: wan22-a14b-moe-t2v-i2v-gpu
+title: "Wan 2.2 A14B MoE T2V/I2V — classe 80 Go officielle"
+description: "Use when sizing or running Wan2.2-T2V-A14B and Wan2.2-I2V-A14B mixture-of-experts models, their two 14B experts, 480p/720p output and official 80GB single-GPU requirement. Not for the 5B TI2V consumer model or hosted Wan APIs."
+category: Vidéo et cinéma
+include_in_prompt: true

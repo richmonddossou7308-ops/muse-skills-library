@@ -1,0 +1,5 @@
+name: wav2lip-classic-lipsync
+title: Wav2Lip Classic Lip-Sync
+description: "Use when lip-syncing an existing face video to a new audio track locally with the classic Wav2Lip model (Rudrabha/Wav2Lip), the CPU-feasible baseline replacing Sync.so for drafts. Not for commercial delivery, not for portrait-only avatar generation, not for diffusion-quality results."
+category: Vidéo et cinéma
+include_in_prompt: true

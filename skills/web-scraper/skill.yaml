@@ -1,0 +1,5 @@
+name: web-scraper
+title: Web Scraper
+description: "Generate browser console scripts to scrape paginated websites. Extracts structured data (text, images, links) across multiple pages using localStorage accumulation, then processes the JSON output. Use when the user says scrape, extract data from website, get all items from pages, download portfolio, collect listings, or paginated extraction. Not for bypassing authentication, paywalls, CAPTCHAs, rate limits, or robots.txt restrictions."
+category: Développement logiciel
+include_in_prompt: true

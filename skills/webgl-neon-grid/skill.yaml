@@ -1,0 +1,7 @@
+name: webgl-neon-grid
+title: Webgl Neon Grid
+description: A real-time synthwave scene — a perspective floor grid scrolling toward
+  a banded retro sun under a neon starfield, all from one fragment shader. No textures.
+  Rendered as a single self-contained `index.html`. Use when the
+category: Développement logiciel
+include_in_prompt: true

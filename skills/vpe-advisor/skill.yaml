@@ -1,0 +1,7 @@
+name: vpe-advisor
+title: Vpe Advisor
+description: Use when delivery is slowing, eng hiring is broken, team structure is
+  unclear or you need to decide when to add an eng manager. Runs delivery_throughput_analyzer.py
+  (DORA), eng_hiring_funnel_calculator.py and eng_team_st
+category: Marketing et vente
+include_in_prompt: true

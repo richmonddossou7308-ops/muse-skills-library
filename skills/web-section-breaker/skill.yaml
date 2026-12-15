@@ -1,0 +1,7 @@
+name: web-section-breaker
+title: Web Section Breaker
+description: Splits a long article or draft into web-optimised sections by inserting
+  clear subheadings and natural break points — without rewriting the text — so readers
+  can scan, navigate, and stay engaged on screen.
+category: Développement logiciel
+include_in_prompt: true

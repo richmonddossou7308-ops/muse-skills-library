@@ -1,0 +1,5 @@
+name: weather
+title: "Weather"
+description: "Get current weather and forecasts with free services, no API key required."
+category: Développement logiciel
+include_in_prompt: true

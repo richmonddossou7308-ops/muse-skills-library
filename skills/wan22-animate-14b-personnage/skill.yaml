@@ -1,0 +1,5 @@
+name: wan22-animate-14b-personnage
+title: "Wan 2.2 Animate-14B — animation et remplacement de personnage"
+description: "Use when transferring motion from a reference video onto a character image or replacing a character with Wan2.2-Animate-14B, including its preprocessing and high-VRAM needs. Not for lip-sync dubbing of existing footage or small GPUs."
+category: Vidéo et cinéma
+include_in_prompt: true

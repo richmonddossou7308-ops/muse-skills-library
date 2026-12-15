@@ -1,0 +1,5 @@
+name: wassenger-customer-support
+title: Wassenger Customer Support
+description: Run a WhatsApp customer support operation with Wassenger — multi-agent inbox, auto-replies, business-hours, SLA tracking (first-response, resolution), escalation rules, ticket lifecycle, FAQ deflection, and reporting on team performance. Use when the user runs (or is building) a customer support team that handles tickets over WhatsApp and needs to organize the inbox, hit SLAs, and report on CSAT and workload. Not for generic WhatsApp setup without a business workflow (use whatsapp-automation).
+category: Marketing et vente
+include_in_prompt: true

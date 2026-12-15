@@ -1,0 +1,5 @@
+name: wassenger-ecommerce
+title: Wassenger Ecommerce
+description: Automate WhatsApp for online stores using Wassenger — order confirmations, abandoned-cart recovery, shipping updates, delivery notifications, review requests, post-purchase upsell, and order-related customer support. Use when the user runs an e-commerce business (Shopify, WooCommerce, Tiendanube, Magento, custom) and wants to turn WhatsApp into a revenue and CSAT channel. Recipes compose wassenger-messaging, wassenger-webhooks, and wassenger-campaigns to wire store events to WhatsApp flows. Not for generic WhatsApp setup without a business workflow (use whatsapp-automation).
+category: Marketing et vente
+include_in_prompt: true

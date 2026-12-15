@@ -1,0 +1,5 @@
+name: wassenger-sales-bot
+title: Wassenger Sales Bot
+description: Build WhatsApp sales workflows with Wassenger — qualify inbound leads, schedule sales meetings (Calendly / Cal.com / Google Calendar), run follow-up sequences with cadence, sync to a CRM (HubSpot, Pipedrive, Salesforce), and hand off to a human salesperson at the right moment. Use when the user runs a sales team or is a solo founder closing deals via WhatsApp and wants to automate qualification, scheduling, and nurture without losing the human touch on warm leads. Not for generic WhatsApp setup without a business workflow (use whatsapp-automation).
+category: Marketing et vente
+include_in_prompt: true

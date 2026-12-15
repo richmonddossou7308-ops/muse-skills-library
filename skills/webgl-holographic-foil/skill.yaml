@@ -1,0 +1,7 @@
+name: webgl-holographic-foil
+title: Webgl Holographic Foil
+description: 'A self-contained WebGL2 hero: thin-film interference over a crushed-foil
+  surface whose palette shifts with the viewing angle; move the cursor to tilt the
+  film.'
+category: Développement logiciel
+include_in_prompt: true

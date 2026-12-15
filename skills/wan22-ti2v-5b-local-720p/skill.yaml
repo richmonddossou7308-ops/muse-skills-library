@@ -1,0 +1,5 @@
+name: wan22-ti2v-5b-local-720p
+title: "Wan 2.2 TI2V-5B local 720p sur GPU 24 Go"
+description: "Use when running Alibaba Wan2.2-TI2V-5B locally for 720p text-to-video or image-to-video 5s clips, sizing its 24GB VRAM official floor and 34GB download. Not for A14B MoE variants, speech-to-video, Animate, or CPU-only machines."
+category: Vidéo et cinéma
+include_in_prompt: true

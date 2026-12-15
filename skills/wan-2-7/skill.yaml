@@ -1,0 +1,5 @@
+name: wan-2-7
+title: Wan 2.7 Text-to-Video
+description: Generate text-to-video with Wan 2.7 on RunComfy via the runcomfy CLI.
+category: Vidéo et cinéma
+include_in_prompt: true

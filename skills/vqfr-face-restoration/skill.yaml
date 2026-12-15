@@ -1,0 +1,5 @@
+name: vqfr-face-restoration
+title: VQFR v2 — restauration visage à fidélité réglable
+description: "Use when: TencentARC dictionnaire vector-quantifié et décodeur parallèle, fidelity_ratio -f v2, extensions CUDA deform_conv, pour soi-même/fictif/consentement documenté. Not for: swap, usurpation."
+category: Divers
+include_in_prompt: true

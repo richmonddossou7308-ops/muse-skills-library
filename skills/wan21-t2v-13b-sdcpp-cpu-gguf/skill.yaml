@@ -1,0 +1,5 @@
+name: wan21-t2v-13b-sdcpp-cpu-gguf
+title: "Wan 2.1 T2V 1.3B CPU via stable-diffusion.cpp GGUF"
+description: "Use when generating text-to-video on a CPU-only machine (4 cores, ~8 GB RAM, no GPU) with Wan 2.1 T2V 1.3B through stable-diffusion.cpp vid_gen, GGUF-quantized diffusion plus UMT5-XXL GGUF encoder and Wan VAE, low resolution then upscale to 720p. Not for GPU Wan setups, Wan 14B/5B, image-to-video variants, or hosted Wan APIs."
+category: Vidéo et cinéma
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: wan2gp-local-video
+title: "Wan2GP — vidéo IA locale sur GPU modeste"
+description: "Use when installing or connecting Wan2GP (deepbeepmeep) for local AI video, linking it to Open Generative AI by folder or MCP server, or judging CUDA/ROCm GPU fit. Not for Apple Silicon local video, cloud video APIs, or ComfyUI graphs."
+category: Vidéo et cinéma
+include_in_prompt: true

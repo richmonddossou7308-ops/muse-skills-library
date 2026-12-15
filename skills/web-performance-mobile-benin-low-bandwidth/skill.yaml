@@ -1,0 +1,5 @@
+name: web-performance-mobile-benin-low-bandwidth
+title: "Performance web mobile et faible bande passante (Core Web Vitals)"
+description: "Use when: making a site fast on Benin mobile networks (4G variable, téléphones modestes) by hitting LCP/INP/CLS budgets with measured before/after. Not for: desktop-only dashboards or video-streaming optimisation."
+category: Développement logiciel
+include_in_prompt: true

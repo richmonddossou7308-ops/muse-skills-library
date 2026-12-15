@@ -1,0 +1,5 @@
+name: web-audio-game-sfx-music
+title: "Son de jeu web — Web Audio, SFX et musique"
+description: "Use when adding game sound with Web Audio API: unlock on first gesture, synthesized SFX, music loops, mixing, mute and low-bandwidth audio budgets. Not for studio music production or voice acting."
+category: Musique et audio
+include_in_prompt: true

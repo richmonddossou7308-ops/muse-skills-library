@@ -1,0 +1,7 @@
+name: webinar-marketing
+title: Webinar Marketing
+description: Use when planning, promoting or fixing a webinar or virtual event (registrations,
+  show-up, follow-up, conversion). Scores each funnel stage with webinar_funnel_scorer.py
+  to find where it leaks.
+category: Marketing et vente
+include_in_prompt: true

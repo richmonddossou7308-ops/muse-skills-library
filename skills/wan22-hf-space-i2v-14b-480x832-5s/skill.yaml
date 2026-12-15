@@ -1,0 +1,5 @@
+name: wan22-hf-space-i2v-14b-480x832-5s
+title: "Wan 2.2 I2V 14B Space ZeroGPU — 480x832, 5 s, 16 fps"
+description: "Use when generating 5-second vertical image-to-video clips on the community Wan2.2 I2V A14B ZeroGPU Spaces (fp8, Lightning 4-8 steps, 480x832 at 16fps) and upscaling to 720x1280 for delivery. Not for text-to-video, TI2V-5B local runs, or native 720p claims."
+category: Vidéo et cinéma
+include_in_prompt: true

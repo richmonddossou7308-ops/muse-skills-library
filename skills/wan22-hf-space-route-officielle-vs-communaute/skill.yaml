@@ -1,0 +1,5 @@
+name: wan22-hf-space-route-officielle-vs-communaute
+title: "Wan 2.2 HF Spaces — officiel pausé, communautaire ZeroGPU"
+description: "Use when choosing a Hugging Face Space to run Wan 2.2 online for free, distinguishing the paused official Wan-AI Wan-2.2-5B Space and S2V/Animate Spaces from community ZeroGPU Spaces like zerogpu-aoti. Not for local Wan 2.2 GPU installs or paid Wan APIs."
+category: Vidéo et cinéma
+include_in_prompt: true

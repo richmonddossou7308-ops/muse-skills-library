@@ -1,0 +1,5 @@
+name: webex-automation
+title: Webex Automation
+description: "Automate Cisco Webex messaging, rooms, teams, webhooks, and people management through natural language commands"
+category: IA et agents
+include_in_prompt: true

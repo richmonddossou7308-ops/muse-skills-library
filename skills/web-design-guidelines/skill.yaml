@@ -1,0 +1,5 @@
+name: web-design-guidelines
+title: Web Design Guidelines - Review UI against Vercel's Web Interface Guidelines
+description: Review UI code for Web Interface Guidelines compliance. Use when asked to review UI, check accessibility, audit design, review UX, or check a site against best practices.
+category: Design et image
+include_in_prompt: true

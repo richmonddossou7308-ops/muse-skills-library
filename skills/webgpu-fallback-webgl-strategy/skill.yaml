@@ -1,0 +1,5 @@
+name: webgpu-fallback-webgl-strategy
+title: Stratégie WebGPU fallback WebGL
+description: 'Décider WebGPU ou WebGL2 selon navigateur, capacités et bénéfice réel, avec fallback propre et parité visuelle. Use when evaluating WebGPU for a client site. Not for assuming universal support.'
+category: Développement logiciel
+include_in_prompt: true

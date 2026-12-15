@@ -1,0 +1,7 @@
+name: vscode-extension-builder-lawvable
+title: Vs Code Extension Antoine Louis
+description: Build VS Code extensions from scratch or convert existing JS/React/Vue
+  apps. Supports commands, webviews (React/Vue), custom editors, tree views, and AI
+  agent integration via file-bridge IPC. Use when user wants to creat
+category: IA et agents
+include_in_prompt: true

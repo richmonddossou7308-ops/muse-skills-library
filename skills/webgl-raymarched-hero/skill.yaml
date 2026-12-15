@@ -1,0 +1,7 @@
+name: webgl-raymarched-hero
+title: Webgl Raymarched Hero
+description: A real-time raymarched 3D hero — soft-shadowed morphing metaballs with
+  a fresnel rim light, sphere-traced per pixel in a fragment shader with a slow camera
+  orbit. No meshes, no textures. Rendered as a single self-contain
+category: Développement logiciel
+include_in_prompt: true

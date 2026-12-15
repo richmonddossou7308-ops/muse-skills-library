@@ -1,0 +1,6 @@
+name: waf-setup
+title: Waf Setup
+description: Deploy and tune Web Application Firewalls. Configure rules for OWASP
+  Top 10 protection. Use when protecting web applications from common attacks.
+category: Développement logiciel
+include_in_prompt: true

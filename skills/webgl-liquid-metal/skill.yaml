@@ -1,0 +1,7 @@
+name: webgl-liquid-metal
+title: Webgl Liquid Metal
+description: A real-time liquid-metal shader — a domain-warped noise field shaded
+  as molten chrome, with a sweeping specular highlight over an iridescent thin-film
+  (cosine-palette) sheen. No textures. Rendered as a single self-contai
+category: Développement logiciel
+include_in_prompt: true

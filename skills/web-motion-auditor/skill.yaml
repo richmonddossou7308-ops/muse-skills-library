@@ -1,0 +1,5 @@
+name: web-motion-auditor
+title: Web Motion Auditor
+description: Review web animations, transitions, scroll effects, reduced-motion support and motion performance.
+category: Motion design et animation
+include_in_prompt: true
