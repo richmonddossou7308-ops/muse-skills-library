@@ -1,0 +1,8 @@
+name: posthog
+title: PostHog
+description: 'Use PostHog product analytics: event tracking, funnels, retention, session replay with masking,
+  feature flags/experiments, JS and Python SDKs and API querying, on Cloud or self-hosted. Use when adding
+  PostHog or building product funnels/flags. Not for GA4/Plausible traffic (use google-analytics/plausible)
+  or error triage (use fix-posthog-issues).'
+category: Marketing et vente
+include_in_prompt: true

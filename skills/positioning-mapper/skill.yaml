@@ -1,0 +1,7 @@
+name: positioning-mapper
+title: Positioning Mapper
+description: Builds the Dunford-style positioning canvas that the rest of the launch
+  stands on — the named competitive alternatives users actually weigh (including spreadsheet,
+  manual process, and "do nothing"), the unique attributes
+category: Design et image
+include_in_prompt: true

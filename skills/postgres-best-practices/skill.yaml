@@ -1,0 +1,7 @@
+name: postgres-best-practices
+title: Postgres Best Practices
+description: Postgres performance optimization and best practices from Supabase. Use
+  this skill when writing, reviewing, or optimizing Postgres queries, schema designs,
+  or database configurations.
+category: Développement logiciel
+include_in_prompt: true

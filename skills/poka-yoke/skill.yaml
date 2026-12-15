@@ -1,0 +1,7 @@
+name: poka-yoke
+title: Poka Yoke
+description: 'description: ''Mistake-proof code so misuse cannot be expressed, rather
+  than warning against it. Use when designing an interface, schema, or state machine
+  and the user wants it hard to get wrong ("make invalid states unre'
+category: Développement logiciel
+include_in_prompt: true

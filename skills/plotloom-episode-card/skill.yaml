@@ -1,0 +1,5 @@
+name: plotloom-episode-card
+title: Plotloom Episode Card
+description: Creates a lean Plotloom episode intent card before video prompt generation. Use when the user says plan ep001, next episode, make a 45s/60s short-drama episode, define hook/reversal/cliffhanger, or when `episodes/epXXX/episode-card.md` is missing or thin before writing Seedance/Dreamina/video prompts.
+category: Vidéo et cinéma
+include_in_prompt: true

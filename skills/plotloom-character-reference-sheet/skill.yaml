@@ -1,0 +1,5 @@
+name: plotloom-character-reference-sheet
+title: Plotloom Character Reference Sheet
+description: 'Creates production-grade character reference sheet briefs/prompts for short dramas: turnaround, color palette, expressions, micro-expressions, head, wardrobe/accessory, props and hand gestures for AI-video consistency. Use when a named drama/sketch character needs a model sheet or identity lock before image-to-video. Not for generic character design without video continuity (use character-design).'
+category: Vidéo et cinéma
+include_in_prompt: true

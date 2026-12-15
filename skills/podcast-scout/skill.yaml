@@ -1,0 +1,5 @@
+name: "podcast-scout"
+title: "Podcast Scout"
+description: "Use when you want to find podcasts to pitch for guest appearances. Researches 5 matched podcasts, builds personalised outreach emails, and asks before sending."
+category: Musique et audio
+include_in_prompt: true

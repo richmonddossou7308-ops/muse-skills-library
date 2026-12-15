@@ -1,0 +1,5 @@
+name: plotloom-asset-selection
+title: Plotloom Asset Selection
+description: Reviews Plotloom image/video candidates and decides accept, reroll, revise_prompt, or ask_user before copying to `selected.*`. Use when the user asks to review a candidate, choose the best version, accept/reroll, check character consistency, evaluate model artifacts, or copy a candidate to `selected.mp4` / `selected.png` with backup semantics.
+category: Vidéo et cinéma
+include_in_prompt: true

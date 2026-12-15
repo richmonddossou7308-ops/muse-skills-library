@@ -1,0 +1,5 @@
+name: pm-spec-writing
+title: Pm Spec Writing
+description: Translate ideas, feature requests, or vague concepts into specific, actionable dev briefs.
+category: Recherche et écriture
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: pos-caisse-stock-boutique
+title: "POS caisse et stock boutique"
+description: "Use when: construire une caisse point de vente pour boutique béninoise : vente rapide, stock, encaissement espèces/Mobile Money, clôture journalière. Not for: une boutique en ligne (voir boutique-whatsapp-fcfa-benin) ou une comptabilité complète."
+category: Réseaux sociaux
+include_in_prompt: true

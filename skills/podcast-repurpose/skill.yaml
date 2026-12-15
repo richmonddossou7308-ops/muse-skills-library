@@ -1,0 +1,5 @@
+name: podcast-repurpose
+title: "Podcast Repurpose"
+description: "Turns one podcast episode transcript into a week of written content: an Episode Prep agent that checks the transcript and speaker names, a Clip Spotter that picks the best short-clip moments with exact timestamps and hooks for an editor..."
+category: Musique et audio
+include_in_prompt: true

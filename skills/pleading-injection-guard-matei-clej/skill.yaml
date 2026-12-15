@@ -1,0 +1,7 @@
+name: pleading-injection-guard
+title: Pleading Injection Guard Matei Clej
+description: Detects prompt injection hidden in documents from the other side (pleadings,
+  skeletons, bundles, served evidence, opponents' emails and attachments) before an
+  AI reads them, so the model is not turned against your client
+category: Divers
+include_in_prompt: true

@@ -1,0 +1,6 @@
+name: popular-api-fetcher
+title: Popular Api Fetcher
+description: Provide real-world API patterns and examples from well-known domains
+  and platforms.
+category: Développement logiciel
+include_in_prompt: true

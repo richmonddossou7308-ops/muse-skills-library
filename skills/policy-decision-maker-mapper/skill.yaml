@@ -1,0 +1,8 @@
+name: policy-decision-maker-mapper
+title: Policy Decision Maker Mapper
+description: Produces a structured map of the key individuals and institutions with
+  decision-making power over a specific policy issue — identifying who holds formal
+  authority, who influences the process, and where the pressure points are for journalists
+  covering the story.
+category: Business et productivité
+include_in_prompt: true

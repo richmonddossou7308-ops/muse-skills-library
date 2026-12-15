@@ -1,0 +1,8 @@
+name: power-pcb-design
+title: Power PCB Design Review
+description: 'Design and review power-electronics PCBs with a human approval gate after every step: electrical
+  net table, commutation and gate loops, insulation clearance/creepage, copper/via sizing, thermal and
+  EMC evidence. Use for buck/boost/inverter layout review in KiCad, Altium or similar, Si/IGBT/SiC/GaN.
+  Not for certifying safety/EMC compliance: standards and measurement remain the authority.'
+category: Design et image
+include_in_prompt: true

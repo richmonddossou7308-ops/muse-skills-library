@@ -1,0 +1,5 @@
+name: podcast-automation
+title: "Podcast Automation"
+description: "Automate podcast production workflows including recording, editing, publishing, and distribution"
+category: Musique et audio
+include_in_prompt: true

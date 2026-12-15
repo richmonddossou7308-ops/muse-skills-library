@@ -1,0 +1,5 @@
+name: postgresql-code-review
+title: Postgresql Code Review
+description: 'name: postgresql-code-review'
+category: Développement logiciel
+include_in_prompt: true

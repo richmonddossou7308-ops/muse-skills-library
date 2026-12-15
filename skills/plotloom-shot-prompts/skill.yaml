@@ -1,0 +1,5 @@
+name: plotloom-shot-prompts
+title: Plotloom Shot Prompts
+description: Writes Plotloom continuous video prompt tasks for Seedance, Dreamina/即梦, and similar video models. Use when the user asks for video prompts, Seedance prompts, 即梦视频提示词, turn an episode card into clips, preserve character-grid continuity, or create `episodes/epXXX/video-prompts.md` / `video-prompts-en.md` before adapter submission.
+category: Vidéo et cinéma
+include_in_prompt: true

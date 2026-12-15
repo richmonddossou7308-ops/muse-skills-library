@@ -1,0 +1,5 @@
+name: postman-testcase-generator
+title: Postman Testcase Generator
+description: Postman Test Script Writer
+category: Développement logiciel
+include_in_prompt: true

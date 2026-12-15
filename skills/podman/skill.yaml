@@ -1,0 +1,7 @@
+name: podman
+title: Podman
+description: Manage containers using Podman, the daemonless container engine. Run
+  rootless containers, create pods, manage images, and use Docker-compatible commands.
+  Use when working with Podman or requiring rootless container opera
+category: Design et image
+include_in_prompt: true

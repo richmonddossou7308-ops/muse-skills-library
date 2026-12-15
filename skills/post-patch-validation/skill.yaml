@@ -1,0 +1,5 @@
+name: post-patch-validation
+title: Post Patch Validation
+description: Validates security patches with reproducible baseline-versus-patched evidence, including original exploits, root-cause variants, behavior preservation, regressions, and newly introduced security failures. Use after a patch exists and before accepting, merging, or reporting it as fixed; also use w...
+category: Développement logiciel
+include_in_prompt: true

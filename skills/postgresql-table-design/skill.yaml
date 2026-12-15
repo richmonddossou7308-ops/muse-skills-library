@@ -1,0 +1,5 @@
+name: postgresql-table-design
+title: Postgresql Table Design
+description: Use this skill when designing or reviewing a PostgreSQL-specific schema. Covers best-practices, data types, indexing, constraints, performance patterns, and advanced features
+category: Développement logiciel
+include_in_prompt: true

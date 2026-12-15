@@ -1,0 +1,7 @@
+name: power-bi
+title: Power BI
+description: 'Microsoft Power BI end to end: semantic models, DAX measures, Power Query (M), storage modes/Direct Lake, report
+  design, RLS, Fabric integration and governance. Use when building or debugging a Power BI report, DAX measure or semantic
+  model. Not for Tableau/Looker or Excel-only analysis.'
+category: Données et analyse
+include_in_prompt: true

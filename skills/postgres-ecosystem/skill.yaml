@@ -1,0 +1,7 @@
+name: postgres-ecosystem
+title: Postgres Ecosystem
+description: Activate this skill for PostgreSQL, Supabase, Neon databases, complex
+  SQL queries, migrations, or Row Level Security (RLS). Use when designing schemas,
+  tuning queries, writing safe migrations, or enforcing multi-tenant isolation.
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,6 @@
+name: postgresql-optimization
+title: Postgresql Optimization
+description: PostgreSQL database optimization workflow for query tuning, indexing
+  strategies, performance analysis, and production database management.
+category: Développement logiciel
+include_in_prompt: true

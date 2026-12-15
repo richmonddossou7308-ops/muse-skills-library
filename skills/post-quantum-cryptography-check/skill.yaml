@@ -1,0 +1,9 @@
+name: post-quantum-cryptography-check
+title: Post Quantum Cryptography Check
+description: Read-only check of whether a project's public site, API or MCP endpoint
+  is ready for post-quantum cryptography and protected in transit, with a level from
+  0 to 4 and what to do next. Tests the hybrid post-quantum key exchange X25519MLKEM768
+  directly, plus the certificate, TLS versions, HTTPS redirect, HSTS and security
+  headers, DNSSEC, CAA and email spoofing, and Cloudflare zone settings and TLS t
+category: Développement logiciel
+include_in_prompt: true

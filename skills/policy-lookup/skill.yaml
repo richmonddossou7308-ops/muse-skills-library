@@ -1,0 +1,5 @@
+name: policy-lookup
+title: Policy Lookup
+description: Find and explain company policies in plain language.
+category: Recherche et écriture
+include_in_prompt: true

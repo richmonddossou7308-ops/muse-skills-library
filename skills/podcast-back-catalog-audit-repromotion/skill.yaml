@@ -1,0 +1,5 @@
+name: "podcast-back-catalog-audit-repromotion"
+title: "Podcast Back Catalog Audit Repromotion"
+description: "Audit the back catalog — find top-N evergreen episodes by listens; repurpose via Castmagic into LinkedIn / X / blog derivatives; re-audiogram via Headliner; Buffer cascade. Use when episodes 12+ months old still get listens but stop getting promoted, or when a host wants to wring more value from existing inventory before recording new episodes."
+category: Musique et audio
+include_in_prompt: true

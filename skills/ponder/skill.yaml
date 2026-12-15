@@ -1,0 +1,7 @@
+name: ponder
+title: Ponder
+description: 'description: ''Convergent deliberation loop - repeated grading passes
+  over one subject until the answer stops changing, with coverage enforced so no unit
+  is silently skipped. Use when the user says "ponder <anything" ("po'
+category: Développement logiciel
+include_in_prompt: true

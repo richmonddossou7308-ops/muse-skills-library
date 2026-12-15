@@ -1,0 +1,5 @@
+name: podcast-and-audiograms
+title: Podcast And Audiograms
+description: The audio-to-social pipeline skill -- turn a podcast episode into short, branded, captioned clips and audiograms that drive people back to the full episode. Use when someone wants to repurpose a...
+category: Musique et audio
+include_in_prompt: true

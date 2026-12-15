@@ -1,0 +1,5 @@
+name: porte-fusion-revue-agents
+title: Porte de fusion par revue d'agents
+description: Orchestrer code+sécurité+slop en porte de fusion avec seuils et boucle de correction.
+category: IA et agents
+include_in_prompt: true

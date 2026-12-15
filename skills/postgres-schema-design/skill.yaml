@@ -1,0 +1,6 @@
+name: postgres-schema-design
+title: Postgres Schema Design
+description: Comprehensive PostgreSQL-specific table design reference covering data
+  types, indexing, constraints, performance patterns, and advanced features
+category: Design et image
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: pocketbase
+title: PocketBase
+description: 'Assists with building backends using PocketBase, a single-binary backend with embedded SQLite, real-time subscriptions, file storage, and authentication. Use when creating MVPs, prototyping APIs, configuring collections and API rules, writing pb_hooks, or setting up auth flows. Trigger words: pocketbase, backend, sqlite, real-time, single binary, collections, pb.'
+category: Développement logiciel
+include_in_prompt: true

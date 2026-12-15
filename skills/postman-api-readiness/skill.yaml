@@ -1,0 +1,5 @@
+name: postman-api-readiness
+title: Postman API Readiness
+description: "Analyze any API for AI agent compatibility: scan OpenAPI specs across 8 pillars (48 checks), score agent-readiness 0-100, and provide prioritized fix recommendations. Use when asked if an API is agent-ready or to scan an API spec."
+category: Développement logiciel
+include_in_prompt: true

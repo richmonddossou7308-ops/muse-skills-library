@@ -1,0 +1,5 @@
+name: postman
+title: Postman
+description: "Full API lifecycle management through Postman: sync OpenAPI specs to collections, generate typed client code, run API tests, create mock servers, publish documentation, audit security against OWASP Top 10, and discover APIs across workspaces. Requires the Postman MCP Server or API key for cloud features."
+category: IA et agents
+include_in_prompt: true

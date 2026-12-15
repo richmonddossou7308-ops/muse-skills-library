@@ -1,0 +1,5 @@
+name: policy-summary
+title: Policy Summary
+description: Generate client-friendly policy summaries that explain coverage in plain language Summarize the actual policy wording; not legal advice.
+category: Développement logiciel
+include_in_prompt: true

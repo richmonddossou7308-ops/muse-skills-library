@@ -1,0 +1,5 @@
+name: podcast-episode
+title: Podcast Episode Editor
+description: 'Full video-podcast episode editor (needs video-studio-core): switch 2-4 synced cameras to whoever talks, light filler/crosstalk removal, matched levels, cold-open teaser, name cards, chapters, 16:9 episode plus audio MP3/WAV at -16 LUFS and clip material. Use for edit my podcast, multicam podcast, interview episode. Not for cutting a long podcast into shorts only (use video-to-shorts-skill).'
+category: Musique et audio
+include_in_prompt: true

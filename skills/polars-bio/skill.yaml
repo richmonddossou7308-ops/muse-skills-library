@@ -1,0 +1,7 @@
+name: polars-bio
+title: Polars-Bio Genomic Intervals
+description: Performs genomic interval overlap, nearest, merge, coverage, complement and subtraction on
+  Polars DataFrames and reads/writes BED, VCF, BCF, BAM, CRAM, GFF, GTF, FASTA and FASTQ. Use for coordinate-aware
+  genomic joins and lazy bioinformatics I/O; not for alignment or variant calling.
+category: Science et santé
+include_in_prompt: true

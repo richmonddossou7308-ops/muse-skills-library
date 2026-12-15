@@ -1,0 +1,5 @@
+name: plugkit
+title: PlugKit - Piloter tes réseaux sociaux depuis Claude
+description: Brancher Claude sur Instagram, TikTok, YouTube, Facebook et LinkedIn via le serveur MCP PlugKit pour publier, programmer, répondre aux DM et automatiser le commentaire vers DM.
+category: Vidéo et cinéma
+include_in_prompt: true

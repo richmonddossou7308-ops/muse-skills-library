@@ -1,0 +1,5 @@
+name: pocketbase-best-practices
+title: Pocketbase Best Practices
+description: "PocketBase development best practices covering collection design, API rules, authentication, SDK usage, query optimization, realtime subscriptions, file handling, deployment, and server-side extending (Go + JSVM). Current as of PocketBase v0.40 and JS SDK v0.28. Use when building PocketBase backends, designing schemas, implementing access control, setting up auth flows, or optimizing performance."
+category: Développement logiciel
+include_in_prompt: true

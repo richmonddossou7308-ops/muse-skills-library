@@ -1,0 +1,7 @@
+name: polling-analysis-writer
+title: Polling Analysis Writer
+description: Analyses poll or survey results and writes a clear, accurate, publication-ready
+  explanation for a general audience — covering the headline finding, key subgroup
+  breakdowns, methodology caveats, and what the numbers do and do not mean.
+category: Recherche et écriture
+include_in_prompt: true

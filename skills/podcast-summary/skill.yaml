@@ -1,0 +1,5 @@
+name: podcast-summary
+title: Podcast summary
+description: "Turn a podcast or interview link into an animated summary video for 0 dollars, locally: whole-sentence clips of the speakers' real voices cut from the episode."
+category: Vidéo et cinéma
+include_in_prompt: true

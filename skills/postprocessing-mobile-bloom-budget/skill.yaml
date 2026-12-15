@@ -1,0 +1,5 @@
+name: postprocessing-mobile-bloom-budget
+title: Post-processing mobile bloom budget
+description: 'Ajouter bloom, vignette et grade couleur Three.js sans effondrer le FPS mobile, passes conditionnelles par palier. Use when glow sells the premium look. Not for every scene by default.'
+category: Business et productivité
+include_in_prompt: true

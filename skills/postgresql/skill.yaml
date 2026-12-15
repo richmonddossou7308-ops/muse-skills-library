@@ -1,0 +1,6 @@
+name: postgresql
+title: Postgresql
+description: Administer PostgreSQL databases. Configure replication, backups, and
+  performance tuning. Use when managing PostgreSQL deployments.
+category: Développement logiciel
+include_in_prompt: true

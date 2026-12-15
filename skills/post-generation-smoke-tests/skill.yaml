@@ -1,0 +1,5 @@
+name: post-generation-smoke-tests
+title: "Tests automatiques après génération d'app IA"
+description: "Use when: mettre en place des smoke tests et un contrôle de build automatiques après chaque génération ou régénération d'app par un builder IA, y compris via son agent Testing. Not for: une suite de tests exhaustive d'un produit mature ni les tests unitaires fins (voir e2e-testing)."
+category: IA et agents
+include_in_prompt: true

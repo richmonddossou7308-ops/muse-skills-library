@@ -1,0 +1,7 @@
+name: positioning-truth-tracer
+title: Positioning Truth Tracer
+description: 'Reconciles the reused positioning canvas against two truth surfaces
+  — what the product can actually ship (the stage record) and what the claims ledger
+  has substantiated — to produce the differentiation truth set: the set'
+category: Design et image
+include_in_prompt: true

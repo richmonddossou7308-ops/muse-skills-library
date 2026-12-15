@@ -1,0 +1,8 @@
+name: portfolio-page
+title: Portfolio Page — portfolio étudiant en ligne
+description: 'Builds a one-page student portfolio site from real work only: inventory of projects with
+  proof links, honest blurbs, static HTML/CSS, deployed live and linked from the CV. Use when asked make
+  my portfolio, portfolio étudiant, personal site, or CV projects have nowhere to be seen. Not for inventing
+  projects or generic website building.'
+category: Développement logiciel
+include_in_prompt: true

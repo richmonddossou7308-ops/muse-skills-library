@@ -1,0 +1,6 @@
+name: pol-probe
+title: Pol Probe
+description: Define a Proof of Life probe to test a risky hypothesis cheaply. Use
+  when you need harsh truth before building real product.
+category: Recherche et écriture
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: postmortem-writing
+title: Postmortem Writing
+description: Write effective blameless postmortems with root cause analysis, timelines,
+  and action items. Use when conducting incident reviews, writing postmortem documents,
+  or improving incident response processes.
+category: Business et productivité
+include_in_prompt: true

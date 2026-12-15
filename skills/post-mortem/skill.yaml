@@ -1,0 +1,6 @@
+name: post-mortem
+title: post-mortem
+description: Use for /c-level-agents:post-mortem, or when a decision hits its 90-day
+  review or kill criteria. Scores it against the original assumptions and dissent.
+category: IA et agents
+include_in_prompt: true

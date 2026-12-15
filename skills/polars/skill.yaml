@@ -1,0 +1,7 @@
+name: polars
+title: Polars
+description: High-performance DataFrame library for Python ETL, analytics, and pandas
+  migration. It supports expression-based data manipulation with lazy query optimization,
+  parallel execution, streaming out-of-core processing, Arrow
+category: Développement logiciel
+include_in_prompt: true

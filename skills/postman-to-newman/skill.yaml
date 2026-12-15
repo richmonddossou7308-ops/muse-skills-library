@@ -1,0 +1,5 @@
+name: postman-to-newman
+title: Postman To Newman
+description: Generates Newman CLI commands, shell scripts, and Jenkins pipeline configs
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: postiz-agent
+title: Postiz Agent
+description: Schedule social media posts to 28+ channels via Postiz. Requires Postiz installed and POSTIZ_API_URL; not installed.
+category: IA et agents
+include_in_prompt: true

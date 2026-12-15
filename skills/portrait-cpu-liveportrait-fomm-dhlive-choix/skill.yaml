@@ -1,0 +1,5 @@
+name: portrait-cpu-liveportrait-fomm-dhlive-choix
+title: "Portrait CPU : LivePortrait, FOMM, DH_live_mini, choix"
+description: "Use when choosing a CPU portrait animation route (LivePortrait driving video, FOMM, DH_live_mini, Wav2Lip) by input available, license traps, resolution and consent. Not for diffusion talking-head GPU models like SadTalker or MuseTalk sizing."
+category: Vidéo et cinéma
+include_in_prompt: true

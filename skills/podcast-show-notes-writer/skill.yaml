@@ -1,0 +1,7 @@
+name: podcast-show-notes-writer
+title: Podcast Show Notes Writer
+description: Writes complete, publication-ready podcast show notes — including episode
+  summary, timestamped chapter markers, key takeaways, guest bio, and relevant links
+  — formatted for podcast hosting platforms and listener discovery.
+category: Musique et audio
+include_in_prompt: true

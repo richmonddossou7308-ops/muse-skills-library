@@ -1,0 +1,5 @@
+name: ponytail
+title: Ponytail - Lazy Senior Dev Mode
+description: Write the smallest change that fully solves a coding task, reusing what already exists, and say what was skipped and what the risk is.
+category: Développement logiciel
+include_in_prompt: true

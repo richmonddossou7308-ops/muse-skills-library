@@ -1,0 +1,7 @@
+name: policy-as-code
+title: Policy As Code
+description: Covers enforcing infrastructure and cluster rules automatically, before
+  a bad change ever reaches production — OPA, Sentinel, and Kyverno policies evaluated
+  against the plan or admission request, and testing those polici
+category: Développement logiciel
+include_in_prompt: true

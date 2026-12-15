@@ -1,0 +1,7 @@
+name: policy-decisionmakers-finder
+title: Policy Decisionmakers Finder
+description: Maps the roles, institutions, and access channels a journalist needs
+  to identify who actually controls a given policy area — from elected officials to
+  unelected technocrats to influential advisers.
+category: Business et productivité
+include_in_prompt: true

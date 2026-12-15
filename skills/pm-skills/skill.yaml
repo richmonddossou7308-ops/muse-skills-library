@@ -1,0 +1,8 @@
+name: pm-skills
+title: Pm Skills
+description: 'Router for project-management skills: sprints, portfolio health, Jira,
+  Confluence, stakeholder comms, plus a delivery loop. Use whenever a delivery request
+  is unclear about which PM skill fits, or the user asks to run a delivery loop or
+  pull Jira data into one.'
+category: Business et productivité
+include_in_prompt: true

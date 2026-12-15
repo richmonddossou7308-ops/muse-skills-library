@@ -1,0 +1,7 @@
+name: podcast-episode-script-writer
+title: Podcast Episode Script Writer
+description: Writes a complete, ready-to-record podcast episode script — including
+  intro, segmented body content, transitions, and outro — matched to the host's voice
+  and episode topic.
+category: Musique et audio
+include_in_prompt: true

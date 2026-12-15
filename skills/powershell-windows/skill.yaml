@@ -1,0 +1,6 @@
+name: powershell-windows
+title: Powershell Windows
+description: PowerShell Windows patterns. Critical pitfalls, operator syntax, error
+  handling.
+category: Développement logiciel
+include_in_prompt: true

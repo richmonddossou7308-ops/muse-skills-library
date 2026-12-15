@@ -1,0 +1,7 @@
+name: poster-template-print-social
+title: Affiche — template print + social
+description: Use when building a reusable poster template that exports both print-ready A4/A3 (CMYK-aware,
+  bleed, margins) and social formats (story, square) from the same layout system. Not for one-off event
+  flyer copywriting, not for ad banner matrices, not for video posters/thumbnails.
+category: Design et image
+include_in_prompt: true

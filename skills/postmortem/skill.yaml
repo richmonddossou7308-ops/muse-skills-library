@@ -1,0 +1,6 @@
+name: postmortem
+title: Postmortem
+description: Use after a failed launch, missed quarter or bad hire. Runs a blameless
+  5-Whys with a change register.
+category: Business et productivité
+include_in_prompt: true
