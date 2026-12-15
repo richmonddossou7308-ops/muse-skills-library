@@ -1,0 +1,7 @@
+name: video-editing-router
+title: Video Editing Router
+description: Entry point for any video creation or editing request. Use first when the user wants to make,
+  edit, cut, caption, dub, resize, export, or automate a video, and you must pick the right route and
+  the right companion skills (ffmpeg, Remotion, moviepy, captions, voiceover, screen recording, shorts).
+category: Vidéo et cinéma
+include_in_prompt: true

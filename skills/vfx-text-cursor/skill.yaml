@@ -1,0 +1,6 @@
+name: vfx-text-cursor
+title: Vfx Text Cursor
+description: Cursor light trail, chromatic rays, and directional flares for word-by-word
+  quote reveals in video intros.
+category: Vidéo et cinéma
+include_in_prompt: true

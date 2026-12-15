@@ -1,0 +1,8 @@
+name: video-animatic
+title: Video Animatic
+description: Use when building an animation, motion graphic, kinetic type, animated
+  chart from data, or animatic with code and rendering it to MP4 frame-exact. Compiles
+  a scene.v1 JSON into a seekable HTML timeline, lints readability, flashes and contrast,
+  renders with Playwright, and exports clean keyframes for
+category: Motion design et animation
+include_in_prompt: true

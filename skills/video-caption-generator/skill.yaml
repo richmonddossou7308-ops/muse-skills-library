@@ -1,0 +1,5 @@
+name: video-caption-generator
+title: Video Caption Generator
+description: 'Transcribe short videos from a Drive folder, dedupe by content, and write social captions plus YouTube and Facebook titles. Drafts only.'
+category: Vidéo et cinéma
+include_in_prompt: true

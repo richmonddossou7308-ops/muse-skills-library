@@ -1,0 +1,5 @@
+name: video-analysis
+title: Video Analysis
+description: 'Read transcripts first and inspect video silently when visuals or timing matter. Transcript review, demo verification.'
+category: Vidéo et cinéma
+include_in_prompt: true

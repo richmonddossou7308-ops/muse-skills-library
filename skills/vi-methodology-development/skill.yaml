@@ -1,0 +1,7 @@
+name: vi-methodology-development
+title: Vi Methodology Development
+description: Formulate, implement, or review a variational-inference or VAE research
+  method, from generative assumptions and ELBO to posterior queries and validation.
+  Use for method development or scvi-tools model integration; not…
+category: Design et image
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: video-inpainting
+title: Video Inpainting
+description: Region edits across video frames on RunComfy via the runcomfy CLI.
+category: Vidéo et cinéma
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: video-editing
+title: Video Editing
+description: AI-assisted video editing workflows for cutting, structuring, and augmenting
+  real footage. Covers the full pipeline from raw capture through FFmpeg, Remotion,
+  ElevenLabs, fal.ai, and final polish in Descript or CapCut. U
+category: Vidéo et cinéma
+include_in_prompt: true

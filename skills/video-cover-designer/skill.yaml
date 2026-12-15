@@ -1,0 +1,7 @@
+name: video-cover-designer
+title: Video Cover Designer
+description: 'Use when creating 9:16 covers/thumbnails for Shorts/TikTok/Reels that must never block the
+  face: expression frame choice, face safe-zone anchor, two-tier yellow-brush + white-sans type, headless
+  Chrome render. Not for 16:9 YouTube thumbnails.'
+category: Vidéo et cinéma
+include_in_prompt: true

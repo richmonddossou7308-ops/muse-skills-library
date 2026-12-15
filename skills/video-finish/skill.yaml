@@ -1,0 +1,13 @@
+name: video-finish
+title: Video Finish
+description: Finishes generated or low-resolution video — upscale, film look, grain, watermark, delivery
+  encode — in the order that survives platform recompression. Use when AI-generated footage (Seedance,
+  Veo, Kling, Runway) needs to reach a deliverable; when choosing an upscaler or tier; when applying a
+  Dehancer film look or a LUT; when deciding grain; or when a finished master looks mushy, bands, or loses
+  its grain after upload. Triggers — "upscale this video", "which Topaz model", "Starlight or Rhea", "add
+  the film look", "apply the LUT", "should I add grain", "where does the watermark go", "4K or 1080p",
+  "why did my grain disappear after uploading", "too big to upload", "fit it under Discord's limit". Not
+  for LUFS loudness mastering of the audio — use mastering-audio. Not for the EDL-driven spot finish,
+  the hero chain or the deliverable QC — use video-finish-qc.
+category: Vidéo et cinéma
+include_in_prompt: true

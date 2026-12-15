@@ -1,0 +1,6 @@
+name: video-compositing
+title: Video Compositing
+description: Assemble footage, captions, graphics and audio into a rendered video.
+  Use when the required renderer is available; check host prerequisites before execution.
+category: Vidéo et cinéma
+include_in_prompt: true

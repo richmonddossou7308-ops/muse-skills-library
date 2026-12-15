@@ -1,0 +1,7 @@
+name: video-breakdown
+title: Video Breakdown
+description: Measure any reference video from its file and turn what it teaches into a new style in styles/. Use when the user says break down this video, how did they edit this, what makes this reel work,
+  study this mp4, measure this video, I want my reels to feel like this one, make a style from this, or drops a video file and asks what is going on in it. Also the first step of "build my reel in this
+  look". It measures frames, cuts, colours, motion timing, a word-level transcript and the sound profile, then writes styles/<name>/STYLE.md in the same format as styles/window/STYLE.md.
+category: Vidéo et cinéma
+include_in_prompt: true

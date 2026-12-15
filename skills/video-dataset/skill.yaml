@@ -1,0 +1,5 @@
+name: video-dataset
+title: Video Dataset (VidNavigator)
+description: 'Build a CSV/JSON spreadsheet from many online videos via VidNavigator (API key required, not connected): find TikTok/YouTube videos, extract the same fields (product, price, claims, opinion) from each, one row per video. Use for datasets, brand/mention tracking or comparing creators at volume. Not for searching/watching a single video (use vidnavigator-search/watch-video).'
+category: Vidéo et cinéma
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: video-gen-reroll-triage
+title: "Triage des générations vidéo : garder, corriger, régénérer"
+description: "Use when triaging generated AI video clips against accept/reject criteria and spending a limited reroll budget where it matters most. Not for editing a clip that is already accepted or for prompt dialect rewriting."
+category: Vidéo et cinéma
+include_in_prompt: true

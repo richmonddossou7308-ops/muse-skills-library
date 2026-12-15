@@ -1,0 +1,8 @@
+name: video-gen
+title: Video Gen
+description: AI video generation via Fal.ai, Seedance 2.0, Kling, MiniMax Hailuo,
+  xAI Grok Imagine, Google Gemini Omni, OFox, and Agnes Video. Use when the user wants
+  to generate a video clip — text-to-video, image-to-video, first/last-frame transitions,
+  reference-guided generation, multi-shot, or...
+category: Vidéo et cinéma
+include_in_prompt: true

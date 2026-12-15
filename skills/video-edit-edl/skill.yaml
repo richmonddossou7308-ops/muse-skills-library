@@ -1,0 +1,13 @@
+name: video-edit-edl
+title: Video Edit Edl
+description: 'Builds the EDIT of a generated-video piece as a derived EDL: the script rewritten as a beat
+  list FIRST, the picked keepers placed by derivation, the sound placed from picture markers, the script-fidelity
+  gate before any finish, and every note applied as a parameter change to a NEW version file. Genre switch:
+  ads, film, music video. Use when approved keepers need a cut, a cut note or a client round changes a
+  cut, or an EDL must be checked against the script. Triggers — "build the EDL", "cut it", "move the line
+  to", "the word should be at", "shave a bit off the end", "carry the sound into the next shot", "beat
+  sheet", "does the cut follow the script", "new version", "make the alternate". Not for reading a seed
+  or setting its window — use video-take-review. Not for the render, the upscale or the delivery encode
+  — use video-finish-qc. Not for voicing or sourcing the sound — use spot-audio-assembly.'
+category: Vidéo et cinéma
+include_in_prompt: true

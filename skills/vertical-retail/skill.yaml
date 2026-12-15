@@ -1,0 +1,10 @@
+name: vertical-retail
+title: Vertical Retail
+description: 'Retail and e-commerce domain knowledge for specifying a small-business
+  storefront product: SKU versus variant, channel-aware inventory, reorder point with
+  lead time and safety stock, landed-cost margin, available-to-sell, pricing floors
+  and cart recovery consent. Use when writing catalog, inventory, pricing or cart
+  sections of a retail product spec or auditing a shop system design. Not for running
+  a shop day to day (use stock-take-plan, shrink-report) or marketing copy.'
+category: Marketing et vente
+include_in_prompt: true

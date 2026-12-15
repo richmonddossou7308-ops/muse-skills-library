@@ -1,0 +1,5 @@
+name: video-edit
+title: Video Edit
+description: Edit existing video on RunComfy — restyle, background swap, motion control, outfit swap — routed to the right model.
+category: Vidéo et cinéma
+include_in_prompt: true

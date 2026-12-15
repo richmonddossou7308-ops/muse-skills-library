@@ -1,0 +1,5 @@
+name: video-animate
+title: video-animate
+description: Animate a video once the previz, characters, moodboard, script and sound exist.
+category: Motion design et animation
+include_in_prompt: true

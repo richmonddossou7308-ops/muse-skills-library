@@ -1,0 +1,7 @@
+name: video-edit-pipeline
+title: video-edit-pipeline — master edit orchestration
+description: 'Master orchestration skill for producing a finished short-form video
+  from raw talking-head footage: routes every stage to the right specialist skill
+  and owns the intake, style, edit, QA, deliver and revise loop end to end.'
+category: Vidéo et cinéma
+include_in_prompt: true

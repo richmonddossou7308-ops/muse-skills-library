@@ -1,0 +1,10 @@
+name: video-enhance
+title: Video Enhance
+description: AI video enhancement using Real-ESRGAN (4x upscaling, 720p to 4K, 2-6GB VRAM), Practical-RIFE
+  (frame interpolation for smooth slow motion, 60+ FPS at 720p), CodeFormer (face restoration for old/low-quality
+  footage, adjustable fidelity), and rembg (transparent video via background removal, VP9+alpha or ProRes
+  4444). Use when user says "upscale", "enhance video", "4K", "super resolution", "frame interpolation",
+  "slow motion AI", "smooth slow motion", "restore faces", "fix faces", "remove video background", "transparent
+  video", "increase resolution", or "improve quality".
+category: Vidéo et cinéma
+include_in_prompt: true

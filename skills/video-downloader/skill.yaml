@@ -1,0 +1,5 @@
+name: video-downloader
+title: Video Downloader
+description: Download YouTube videos with customizable quality and format options, including audio-only downloads as MP3.
+category: Vidéo et cinéma
+include_in_prompt: true

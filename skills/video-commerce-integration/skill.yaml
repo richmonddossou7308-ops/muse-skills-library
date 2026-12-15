@@ -1,0 +1,9 @@
+name: video-commerce-integration
+title: Video Commerce Integration
+description: Enable shoppable video and live shopping on a store — interactive product hotspots, one-click
+  checkout from video, platform choice (Tolstoy, Videowise, Firework, YouTube Shopping, TikTok Shop),
+  custom hotspot player pattern and measurement. Use to add shoppable video to product pages or plan on-site
+  live shopping. Not for producing the shoppable creative itself (use ugc-tiktok-shop-content) or running
+  the live show (use live-engagement).
+category: Vidéo et cinéma
+include_in_prompt: true

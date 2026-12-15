@@ -1,0 +1,5 @@
+name: video-gen-model-router-budget
+title: "Choisir le modèle vidéo IA selon budget et filigrane"
+description: "Use when choosing between hosted video models (Veo, Kling, Runway, Luma, Pika, Hailuo, Seedance) by real cost per usable 5-second clip, free quota, watermark and commercial rights. Not for local GPU models (see local-video-models-cpu-reality) or for writing the prompt itself."
+category: Vidéo et cinéma
+include_in_prompt: true

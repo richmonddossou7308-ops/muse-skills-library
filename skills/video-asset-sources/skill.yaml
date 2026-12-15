@@ -1,0 +1,5 @@
+name: video-asset-sources
+title: video-asset-sources
+description: Find B-roll, stock footage, music, sound effects, motion blocks, lower thirds, transitions, fonts, icons, logos, LUTs and HDRIs that an AI agent can really fetch and legally put in a video.
+category: Vidéo et cinéma
+include_in_prompt: true

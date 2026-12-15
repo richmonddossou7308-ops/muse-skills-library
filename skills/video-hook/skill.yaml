@@ -1,0 +1,7 @@
+name: video-hook
+title: Video Hook — visual beat-1 engineering
+description: 'Design the opening 0-3 seconds of vertical video: visual hooks (text cold open, pattern
+  interrupt, zoom, match cut), audio hooks and beat-1 retention architecture. Use when a voice hook alone
+  will not survive muted viewing. Not for generic editing.'
+category: Vidéo et cinéma
+include_in_prompt: true

@@ -1,0 +1,8 @@
+name: video-analyze
+title: Video Analyze
+description: Video analysis and inspection using FFprobe and FFmpeg. Reads metadata, codec info, resolution,
+  bitrate, duration, HDR status, keyframe structure, audio loudness, scene boundaries, and quality metrics
+  (VMAF, SSIM, PSNR). Use when user says "analyze", "inspect", "info", "metadata", "quality", "VMAF",
+  "SSIM", "PSNR", "scene detect", "keyframes", "HDR", "bitrate", "ffprobe", or "what codec".
+category: Vidéo et cinéma
+include_in_prompt: true

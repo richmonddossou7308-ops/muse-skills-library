@@ -1,0 +1,43 @@
+name: vertical_video_production
+title: Vertical Video Production
+description: Produce verified organic vertical videos and montages with synced voice, sound effects and direct-link delivery.
+category: Vidéo et cinéma
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - 6be66de9
+  - c3ac2cfb
+  - 33075d27
+  - 9b028c40
+  - fab33d4b
+  - 2f8d2851
+  - d73fb835
+  - 2d781ef2
+  - 248570b5
+  - 5fa36003
+  - 4efc115e
+  - 9a672857
+  - 48e525b1
+  - b09ae6fb
+  - 77ea5cba
+  - c8ee3b4e
+  - 20d627c0
+  - 2fdde738
+  - 49e90570
+  - de2ace3b
+  - 0ef2cb85
+  - 61871f9a
+  - /opt/muse/skills/advertising-campaigns/SKILL.md
+  - /opt/muse/skills/social-publishing/SKILL.md
+  - /opt/hatch/connectors/runway_mcp/CONNECTOR.md
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the next 3 vertical video tasks, each delivered file has verified duration, size, loudness and sync specs plus a direct link, and needs no more than 2 correction rounds per task.
+    window_days: 30
+  needs_review: false
+  rationale: [boulangerie] needed 9 versions across voice rejects, sync, volume, transition and duration corrections, with sample-first voice choice only arriving late. Cotonou exact reproduction was rejected when condensed, then accepted only after locking hero, audio, timings and researched locations. Mon autre rejected black and white and generated clips, requiring real extracts and exact cuts. Chat previews repeatedly failed, requiring direct links. No existing system skill covers this organic vertical video method, as advertising_campaigns covers paid campaigns. One consolidated managed skill captures sample-first voice, segment sync, sound on every effect, measured verification, exact reproduction and direct-link delivery.
+  review_after: 2027-01-05T11:03:51.168526+00:00
+  reviewed_at: 2026-12-06T11:03:51.168526+00:00
+  run_id: sirun_3bd5ced021a64e0b935382fd8429070e

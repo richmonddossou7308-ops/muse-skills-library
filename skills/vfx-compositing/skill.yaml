@@ -1,0 +1,10 @@
+name: vfx-compositing
+title: Vfx Compositing
+description: Provider-independent VFX compositing direction for generated video, ads, trailers, product
+  films, social clips, explainers, mixed-source edits, and image/video composites. Use when an agent must
+  plan, brief, generate, integrate, repair, or quality-check visual effects composites involving plates,
+  alpha/mattes, keying, roto, tracking, stabilization, matchmove, lighting/color integration, grain/noise/sharpness,
+  shadows/reflections/contact, depth/atmosphere, AI-generated elements, clean plates, editor/colorist
+  handoff, rights/safety, or compositing QA.
+category: Vidéo et cinéma
+include_in_prompt: true

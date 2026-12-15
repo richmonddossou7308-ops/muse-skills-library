@@ -1,0 +1,51 @@
+# Glossary (chapters 1-12)
+
+- **Alpha channel**: transparency data in a video or image; straight alpha stores colour independent of opacity, premultiplied alpha stores colour already scaled by opacity.
+- **Anchor point (pivot)**: the point around which scale and rotation happen.
+- **Animatic**: stills in order with a provisional soundtrack and real timings, used to approve pace before rendering.
+- **Anticipation**: a small preparatory move before the main movement.
+- **Banding**: visible steps in a gradient caused by too few levels per channel.
+- **Bit depth**: number of levels per colour channel; low depth limits how far a grade can be pushed.
+- **Bleach bypass**: a look with reduced saturation, high contrast and grain, deep blacks.
+- **Brief**: the written plan stating goal, audience, message, duration, formats, tone, limits and budget.
+- **Clip gain**: level adjustment applied to a clip before effects.
+- **Correction**: making shots technically accurate and consistent, as distinct from grading.
+- **dBTP (true peak)**: the highest reconstructed sample level; not the same as a plain peak reading (dBFS).
+- **Follow-through**: light parts keep moving briefly after the body stops.
+- **Grading**: giving shots an intended mood or look after correction.
+- **Handles**: extra frames beyond a cut needed to build a transition.
+- **Hyperlapse**: a moving time-lapse that depends on a steady route and pace.
+- **Insert / overwrite / replace**: edit modes; insert pushes later material, overwrite covers it, replace swaps in place.
+- **Interface overlay**: platform buttons and text covering parts of a vertical frame.
+- **Limited / full range**: the span of levels a video file uses; a wrong reading looks grey or crushed.
+- **Log profile**: a flat recording curve that keeps wide tonal range for grading.
+- **LUFS**: average perceived loudness over time.
+- **LUT (3D)**: a grid mapping input colours to output colours with interpolation between points.
+- **Master**: the high-quality intermediate file from which delivery versions are made.
+- **Offline media**: clips whose files the editor can no longer find.
+- **Parade / waveform / vectorscope**: scopes for channels, brightness and hue-saturation.
+- **Parallax**: nearer planes shifting more than farther ones when the camera moves.
+- **Previsualization**: planning the result in cheap form (storyboard, animatic) before expensive work.
+- **Qualifier**: a selection by hue, saturation or luminance.
+- **Reveal cut**: an in-camera transition cut when a gesture covers the lens.
+- **Safe area**: the central zone of a frame that platform interfaces do not cover.
+- **Stagger**: elements starting a few frames apart so a group moves as a wave.
+- **3-2-1 rule**: three copies on at least two media types, one stored elsewhere.
+- **Back light / key / fill**: the three lights of a basic setup; separation, look, shadow softening.
+- **Call sheet**: the day's document with times, places, contacts and notes, confirmed by the team.
+- **Checksum**: a per-file fingerprint used to verify a copy against its source.
+- **Cover (cutaway)**: a shot placed over the main picture to hide an edit; also, in seamless transitions, the element that hides a cut.
+- **Contingency**: a reserve in a budget for the unplanned.
+- **Match cut**: a cut linking two shots through a shared action, shape or movement.
+- **Editing mode (fast assembly / precise)**: two working modes of one editor over the same timeline and media; fast for rough cuts, precise for multi-track trimming, effects and multicam (chapter 7.10).
+- **Mode (documentary)**: poetic, expository, observational, participatory, reflexive or performative approach.
+- **Proximity effect**: change in a directional microphone's tone as distance changes.
+- **Room tone**: the ambience of a space without speech, recorded to fill pauses.
+- **Shutter angle**: 360 x exposure time x frame rate; about 180 degrees gives natural motion blur.
+- **Slate (clapperboard)**: board and clap that aligns sound and picture and labels the take; a tail slate is filmed at the end.
+- **Whip pan**: a fast pan whose blur hides a cut when both clips move alike.
+- **Window (power window)**: a soft-edged geometric shape isolating part of the frame for a correction.
+- **Characters per second (subtitles)**: reading-speed limit of a subtitle line; one platform guide states up to 20 for adults in English (chapter 4.9).
+- **Opening sound**: a short recognisable sound or spoken line that starts every episode of a show (chapter 13).
+- **Register (show)**: the chosen formal or informal form of address, kept the same across episodes (chapter 13).
+- **Show glossary**: a short list of the show's name, audience name, part names and pronunciations (chapter 13).

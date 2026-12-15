@@ -1,0 +1,5 @@
+name: video-design
+title: Video design
+description: "Visual design for videos: colour by act, type scale, chart and layout rules for 16:9 and 9:16 scenes, and a contact-sheet critique of the render."
+category: Vidéo et cinéma
+include_in_prompt: true

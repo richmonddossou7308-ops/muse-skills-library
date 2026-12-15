@@ -1,0 +1,7 @@
+name: video-caption-designer
+title: Video Caption Designer
+description: Use when applying animated CSS/JS caption presets (Hormozi, MrBeast, Cyberpunk Neon, Clean
+  Minimalist) to 9:16 vertical video with headless Chrome rendering. Not for static subtitles or raw 16:9;
+  for ASS burn-in use whisper-caption-burn.
+category: Vidéo et cinéma
+include_in_prompt: true

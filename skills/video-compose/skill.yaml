@@ -1,0 +1,14 @@
+name: video-compose
+title: Video Compose
+description: Compose a polished video reel from a folder of source clips and images
+  using a Python+FFmpeg pipeline with Remotion title overlays. The skill drafts an
+  interactive treatment (shot list) with the user, analyzes available assets via ffprobe
+  + PySceneDetect + Gemini Vision, generates branded background music via bg-music-hq,
+  builds a beat-synced Edit Decision List (EDL), renders a low-res preview for approval,
+  then renders animated titles via Remotion (ProRes 4444 with alpha) and the final
+  composite via FFmpeg with Ken Burns motion, xfade transitions, and music mixing.
+  Use when the user asks to compose, edit, assemble, or stitch a video reel from a
+  folder of clips and photos, especially when they want titles, transitions, background
+  music, or VEED.io / Adobe-Premiere-style auto-editing without a voiceover.
+category: Vidéo et cinéma
+include_in_prompt: true

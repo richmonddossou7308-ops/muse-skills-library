@@ -1,0 +1,5 @@
+name: video-clip-pipeline
+title: Video Clip Pipeline
+description: 'Extract, score, and package clips from long-form video. Moment finder, clip validator, batch processor.'
+category: Vidéo et cinéma
+include_in_prompt: true
