@@ -1,0 +1,11 @@
+name: blender-car-film
+title: blender-car-film
+description: Make a short cinematic story film in Blender with Claude (about 20 seconds,
+  several shots, a car, night, snow, sound and voice) - storyboard first, a real downloaded
+  car model, a set Claude builds in Python, a live bridge so Claude drives the open
+  Blender, hand-held cameras, snow particles, a render that went from a 5-8 hour estimate
+  to about 1 hour, and a resumable overnight render queue. Use when someone wants
+  a short film / car story / night or snow scene in Blender with Claude, or asks for
+  any single step (live bridge, snow particles, render speed-up, render queue, grade).
+category: Motion design et animation
+include_in_prompt: true

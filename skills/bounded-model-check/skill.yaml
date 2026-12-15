@@ -1,0 +1,5 @@
+name: bounded-model-check
+title: "Bounded Model Check - prouver jusqu'à une borne"
+description: "Check a small function against every input up to a bound with bounded model checking (Kani for Rust, CBMC/ESBMC for C/C++, CrossHair for Python, JBMC experimental for Java). Use to prove no panic, overflow or out-of-bounds on parsers, decoders and size/offset/money arithmetic. Go/TypeScript: no mature tool, route to property testing."
+category: Développement logiciel
+include_in_prompt: true

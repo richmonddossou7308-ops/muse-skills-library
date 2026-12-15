@@ -1,0 +1,5 @@
+name: blender-mcp
+title: Blender MCP - Des vidéos en 3D sans connaître Blender
+description: Piloter Blender avec Claude via MCP pour construire des scènes 3D, régler lumière et caméra, et vérifier le rendu, avec le mode sûr et la télémétrie coupée.
+category: Motion design et animation
+include_in_prompt: true

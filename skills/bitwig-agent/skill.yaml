@@ -1,0 +1,5 @@
+name: bitwig-agent
+title: Bitwig Agent
+description: Guide or carry out Bitwig Studio music production, sound design, The Grid patching, mixing, export and troubleshooting, through the bitwig-agent CLI or MCP tools. Use for Bitwig clips, bass or lead parts, Grid patches, modulation, sidechain, bounce and export, loudness checks, or when a Bitwig project, device or automation misbehaves.
+category: IA et agents
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: blue-green-deploy
+title: Blue Green Deploy
+description: Configure zero-downtime deployment strategies including blue-green, canary,
+  and rolling deployments. Implement traffic shifting, health checks, and rollback
+  procedures. Use when implementing production deployment strateg
+category: Développement logiciel
+include_in_prompt: true

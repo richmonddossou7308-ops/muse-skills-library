@@ -1,0 +1,7 @@
+name: boilerplate-writer
+title: Boilerplate Writer
+description: Writes a standard "About [Organisation]" boilerplate paragraph for use
+  at the foot of press releases, media statements, and all official communications
+  materials.
+category: Recherche et écriture
+include_in_prompt: true

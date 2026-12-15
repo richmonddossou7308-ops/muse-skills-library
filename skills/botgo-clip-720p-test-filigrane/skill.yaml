@@ -1,0 +1,5 @@
+name: botgo-clip-720p-test-filigrane
+title: "BotGo clip test 5 s 720p : protocole filigrane, quota, qualité"
+description: "Use when running the first controlled BotGo AI free test clip (5 s, 720x1280, image-to-video) to verify watermark, credits, queue, resolution, public visibility and character consistency before any production use. Not for mass generation, automation, client assets upload, or paid subscription."
+category: Vidéo et cinéma
+include_in_prompt: true

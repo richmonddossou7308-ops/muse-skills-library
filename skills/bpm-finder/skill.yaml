@@ -1,0 +1,5 @@
+name: bpm-finder
+title: BPM Finder
+description: 'Finds and works with tempo: estimates BPM from tap timings or a description, gives genre tempo ranges, and converts BPM into delay times, bar lengths and durations, with half-time/double-time readings. Use when the user asks for the BPM of a song, the right tempo for a genre (e.g. drill), or tempo math. Not for song form timing alone (song-structure).'
+category: Musique et audio
+include_in_prompt: true

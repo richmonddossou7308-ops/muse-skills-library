@@ -1,0 +1,5 @@
+name: bitbucket
+title: Bitbucket
+description: "Manage repositories, pipelines, and code review with Bitbucket Cloud. Use when setting up Bitbucket repositories, configuring Bitbucket Pipelines CI/CD, managing pull requests, branch permissions, or using the Bitbucket REST API."
+category: Développement logiciel
+include_in_prompt: true

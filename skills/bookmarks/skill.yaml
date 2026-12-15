@@ -1,0 +1,7 @@
+name: bookmarks
+title: Bookmarks Organizer
+description: Build a unified bookmark system importing saves from all platforms into
+  one organized, actionable collection with triage and review. Use when saved links
+  are scattered and unread. Not for note-taking systems or file organization.
+category: Recherche et écriture
+include_in_prompt: true

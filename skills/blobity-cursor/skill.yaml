@@ -1,0 +1,6 @@
+name: blobity-cursor
+title: Blobity Cursor
+description: Use when adding or repairing Blobity cursor effects in HTML, React, Vue, or Astro, especially
+  theme-aware colors, tooltip mode, touch-device behavior, and SPA lifecycle cleanup.
+category: Développement logiciel
+include_in_prompt: true

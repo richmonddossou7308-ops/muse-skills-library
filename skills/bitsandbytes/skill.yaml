@@ -1,0 +1,7 @@
+name: bitsandbytes
+title: Bitsandbytes
+description: Configure or debug bitsandbytes 4-bit/8-bit model loading, quantization
+  settings, supported hardware, and PEFT/QLoRA preparation. Use for an actual bitsandbytes
+  integration rather than generic model optimization.
+category: Développement logiciel
+include_in_prompt: true

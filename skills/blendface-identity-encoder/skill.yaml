@@ -1,0 +1,6 @@
+name: blendface-identity-encoder
+title: BlendFace identity encoder
+description: >-
+  Use when: améliorer le désenchevêtrement identité/attributs (coiffure, etc.) dans un modèle de swap de recherche, en remplaçant ArcFace. Not for: un usage commercial ou un swap prêt à l'emploi: c'est un encodeur, licence du dépôt non identifiée clairement. Consentement obligatoire: uniquement soi-même, personnages fictifs/IA, ou personnes avec consentement documenté; rejeter usurpation, contournement de détection et suppression de filigrane d'autrui.
+category: Divers
+include_in_prompt: true

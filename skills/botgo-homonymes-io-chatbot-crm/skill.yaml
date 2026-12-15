@@ -1,0 +1,5 @@
+name: botgo-homonymes-io-chatbot-crm
+title: "BotGo homonymes : botgo.io chatbot/CRM WhatsApp, vigilance bannissement"
+description: "Use when BotGo might mean botgo.io (Indian chatbot/CRM/process automation, WhatsApp) or Tencent botgo SDK, to disambiguate from botgo.ai video and assess WhatsApp ban, pricing and data risks. Not for connecting [boulangerie] order number, outbound campaigns, spam, or uploading client/candidate data."
+category: Marketing et vente
+include_in_prompt: true

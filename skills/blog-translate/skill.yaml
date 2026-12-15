@@ -1,0 +1,5 @@
+name: "blog-translate"
+title: "Blog Translate"
+description: "Translate existing blog posts into one or more target languages with SEO-optimized localization. Produces native-quality translations that preserve markdown structure, frontmatter, schema JSON-LD, image and chart embeds, and citation capsules. Localizes keywords, meta tags, numbers, dates, currencies, and quote styles per locale. Flags machine-translation artifacts for review. Run BEFORE blog-localize: this handles language conversion; localize handles cultural adaptation after translation completes. Use when planning free, worldwide organic promotion in this area. Not for paid ads, fake engagement, spam, black-hat tactics, or guaranteed virality."
+category: Recherche et écriture
+include_in_prompt: true

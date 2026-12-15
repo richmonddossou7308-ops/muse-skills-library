@@ -1,0 +1,7 @@
+name: botkits-storytelling-hooks
+title: Botkits Storytelling Hooks — fact-first
+description: Write a storytelling hook from a real fact you already have, filling every blank with a verifiable
+  date, cost, question or rule and checking the body pays it off. Use for post or video opening lines.
+  Not for copying another writer's hooks or inventing numbers.
+category: Recherche et écriture
+include_in_prompt: true

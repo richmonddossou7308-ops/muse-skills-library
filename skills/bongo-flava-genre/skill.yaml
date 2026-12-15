@@ -1,0 +1,5 @@
+name: bongo-flava-genre
+title: Bongo Flava Genre Guide
+description: 'Bongo Flava (Tanzanian pop/hip-hop): Swahili hooks, melodies, rhythms and Suno tags. Use when making a bongo flava track. Not for afrobeats (afrobeats-genre) or afropop (afropop-genre).'
+category: Musique et audio
+include_in_prompt: true

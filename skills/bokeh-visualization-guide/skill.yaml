@@ -1,0 +1,7 @@
+name: bokeh-visualization-guide
+title: Bokeh Visualization Guide
+description: 'Bokeh interactive browser visualizations from Python: figures, glyphs, ColumnDataSource, linked plots, widgets
+  and Bokeh server apps. Use when creating a Bokeh chart or interactive Python dashboard. Not for Streamlit apps (use streamlit-dashboards)
+  or static publication figures.'
+category: Données et analyse
+include_in_prompt: true

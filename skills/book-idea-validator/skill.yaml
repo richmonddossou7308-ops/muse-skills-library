@@ -1,0 +1,6 @@
+name: book-idea-validator
+title: book-idea-validator
+description: Stress-test book concepts against existing research before committing
+  to
+category: Recherche et écriture
+include_in_prompt: true

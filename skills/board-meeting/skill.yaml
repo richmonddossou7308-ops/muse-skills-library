@@ -1,0 +1,7 @@
+name: board-meeting
+title: Board Meeting
+description: 'Use for /c-level-agents:boardroom or a strategic question that needs
+  a structured multi-executive deliberation. Runs six phases: context, isolated C-suite
+  views, critic, synthesis, founder review and decision.'
+category: Business et productivité
+include_in_prompt: true

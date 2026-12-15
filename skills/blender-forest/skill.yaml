@@ -1,0 +1,13 @@
+name: blender-forest
+title: blender-forest
+description: Make an ultra-realistic 3D environment in Blender with Claude (a forest,
+  a nature scene, a car driving through it) by following a long YouTube tutorial instead
+  of writing a prompt - Claude watches the tutorial, writes the shot plan, checks
+  the downloaded assets for anything unsafe, builds the world in stages with its own
+  scatter system, rigs the car itself, measures the camera moves from the reference
+  frames, benchmarks the render settings and renders overnight. Use when someone wants
+  a realistic environment / forest / landscape / car-in-nature shot in Blender with
+  Claude, wants to "recreate a tutorial scene", or asks for any single step (scatter,
+  gravel path, car rig, render benchmark, clay preview).
+category: Motion design et animation
+include_in_prompt: true

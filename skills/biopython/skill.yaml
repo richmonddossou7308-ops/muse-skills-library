@@ -1,0 +1,7 @@
+name: biopython
+title: Biopython
+description: Provides Biopython workflows for sequence manipulation, file parsing
+  (FASTA/GenBank/PDB), phylogenetics, and programmatic NCBI/PubMed access (Bio.Entrez).
+  Supports batch processing, custom molecular-biology pipelines, BL
+category: Développement logiciel
+include_in_prompt: true

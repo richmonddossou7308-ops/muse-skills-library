@@ -1,0 +1,8 @@
+name: blog-writing
+title: Blog Writing
+description: Write, review, or improve a blog post against this repo's own blog style
+  guide (voice, banned language, post types) and a shared set of craft rules. Use
+  when drafting or reviewing a blog post, announcement, or engineering write-up, or
+  when the user states a blog-writing preference to record as a style rule.
+category: Recherche et écriture
+include_in_prompt: true

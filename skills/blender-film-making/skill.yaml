@@ -1,0 +1,15 @@
+name: blender-film-making
+title: blender-film-making
+description: Make a cinema-quality animated short (5-30 s) entirely from Python in
+  headless Blender - path-traced Cycles, a furry or sculpted hero character built
+  from code, key/fill/rim lighting with a mood shift, volumetric light shafts, depth
+  of field, motion blur, and an original synthesized orchestral score, reviewed frame
+  by frame before delivery. Use this whenever the user wants a "Pixar-style", "cinematic",
+  "movie quality" or "path-traced" clip, asks for another film "using the same technique"
+  or "like Little Light / Star Kitten / Ember", wants a character-driven story short
+  with fur, emotion or atmosphere, or asks for a film with its own music and sound
+  - even if they only say "make me a video of X". The user can also start it with
+  /start-blender-film, which interviews them for the story first. For quick toon or
+  Eevee clips, title cards and turntables, use blender-film instead.
+category: Motion design et animation
+include_in_prompt: true

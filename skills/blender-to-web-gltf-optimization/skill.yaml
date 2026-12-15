@@ -1,0 +1,5 @@
+name: blender-to-web-gltf-optimization
+title: Blender vers web glTF optimisé
+description: 'Préparer un modèle Blender 4.5 pour le web: topologie, UV, matériaux PBR, animations, export glTF et contrôle navigateur. Use when a Blender asset goes to a website. Not for film rendering.'
+category: Motion design et animation
+include_in_prompt: true

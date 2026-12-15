@@ -1,0 +1,5 @@
+name: board-advisor
+title: Board Advisor
+description: Turns Claude into a brutally honest board member instead of a yes man.
+category: Business et productivité
+include_in_prompt: true

@@ -1,0 +1,8 @@
+name: blender-film
+title: blender-film
+description: Make short cinematic or fun animated video clips (5-30 s) entirely from
+  Python in headless Blender, then encode an MP4 with ffmpeg. Use when the user asks
+  for a 3D animated clip, short film, toy commercial, holiday card, product turntable
+  or "make a video in Blender".
+category: Motion design et animation
+include_in_prompt: true

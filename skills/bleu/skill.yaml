@@ -1,0 +1,9 @@
+name: bleu
+title: Bleu
+description: Use this skill whenever a developer wants to turn an idea into a complete,
+  production-ready, end-to-end system plan BEFORE writing any code. Trigger on 'plan
+  this system', 'design the architecture for', 'help me blueprint', 'deep plan for
+  X', 'break this idea into components', 'expand into action points', 'full implementation
+  plan', or when the user pastes a project idea wanting architecture, comp
+category: Développement logiciel
+include_in_prompt: true

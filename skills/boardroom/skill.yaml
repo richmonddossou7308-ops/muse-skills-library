@@ -1,0 +1,7 @@
+name: boardroom
+title: boardroom
+description: Use for /c-level-agents:boardroom, or a decision spanning several executive
+  domains (a pricing change, raise vs cut). Runs a 6-phase C-suite deliberation and
+  writes a board memo.
+category: Marketing et vente
+include_in_prompt: true

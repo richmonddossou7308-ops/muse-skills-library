@@ -1,0 +1,5 @@
+name: bla-anti-copie
+title: BLA anti-copie - Mets un piège dans ton appli avant de publier
+description: Protéger un site web publié contre la copie par des IA en glissant de fausses clés et du faux code dans la version compilée, sans rien changer pour les vrais visiteurs.
+category: Développement logiciel
+include_in_prompt: true

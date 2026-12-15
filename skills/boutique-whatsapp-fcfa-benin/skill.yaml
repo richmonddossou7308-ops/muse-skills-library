@@ -1,0 +1,5 @@
+name: boutique-whatsapp-fcfa-benin
+title: "Boutique WhatsApp FCFA Bénin"
+description: "Use when: construire une boutique en ligne béninoise où le panier se transforme en commande WhatsApp pré-remplie, prix en FCFA (XOF), sans compte client obligatoire. Not for: un paiement en ligne intégré (voir boutique-saspay-checkout-benin), une marketplace multi-vendeurs, ou un catalogue sans commande."
+category: Réseaux sociaux
+include_in_prompt: true

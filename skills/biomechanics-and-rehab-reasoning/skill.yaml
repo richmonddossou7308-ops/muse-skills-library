@@ -1,0 +1,5 @@
+name: biomechanics-and-rehab-reasoning
+title: Biomechanics And Rehab Reasoning
+description: '"Mechanisms and reasoning for musculoskeletal rehab and lifting claims, educational only: clinical reasoning (pre-test probability, sensitivity, specificity, likelihood ratios, limits of special tests, reading studies), pain science (nociception, central sensitisation, nociplastic pain, biopsychosocial model, red and yellow flags), biomechanics basics (kinetics, torque, joints, spine, gait), load and capacity (Goldilocks, envelope of function, healing phases, tendons), regional functional anatomy, squat and deadlift mechanics, imaging and passive modalities, posture, feet and mobility myths. Use when the user asks why a rehab, posture, imaging, butt wink, depth or exercise-form claim does or does not hold, how to judge a test or a study, or how pain and load relate. Gives no diagnosis, treatment plan, dose or prescribed exercise; reports counter-arguments." allowed-tools: - Read - Grep argument-hint: [claim, mechanism, study, or chapter number]'
+category: Motion design et animation
+include_in_prompt: true

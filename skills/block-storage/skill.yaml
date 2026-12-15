@@ -1,0 +1,6 @@
+name: block-storage
+title: Block Storage
+description: Manage block storage volumes and LVM. Configure cloud block storage and
+  local disks. Use when managing disk storage.
+category: Développement logiciel
+include_in_prompt: true

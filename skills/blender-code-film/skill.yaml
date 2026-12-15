@@ -1,0 +1,8 @@
+name: blender-code-film
+title: Blender film from code
+description: 'Make a short 3D film in Blender written entirely in Python by an agent
+  (Claude Fable 5.2, Claude Code, Codex): the shots and the look as data, a world
+  built from code (procedural terrain, hundreds of instanced props, node materials,
+  lights, haze), one camera per shot bound to timeline markers, a sti'
+category: Motion design et animation
+include_in_prompt: true

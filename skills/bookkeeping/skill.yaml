@@ -1,0 +1,5 @@
+name: bookkeeping
+title: Bookkeeping
+description: 'Small-business double-entry bookkeeping and ledger hygiene: chart of accounts, posting transactions to the right account and side, clearing uncategorized bank or Mobile Money lines, cash vs accrual, and proving the ledger ties to the bank. Use when books must be audit-ready or a ledger will not reconcile. Not for interpreting runway or P&L cadence (use finance-ops) or issuing invoices (use invoicing).'
+category: Business et productivité
+include_in_prompt: true

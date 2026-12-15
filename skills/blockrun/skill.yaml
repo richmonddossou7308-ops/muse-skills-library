@@ -1,0 +1,7 @@
+name: blockrun
+title: Blockrun
+description: Use when user needs capabilities Claude lacks (image generation, real-time
+  X/Twitter data) or explicitly requests external models ("blockrun", "use grok",
+  "use gpt", "dall-e", "deepseek")
+category: Design et image
+include_in_prompt: true

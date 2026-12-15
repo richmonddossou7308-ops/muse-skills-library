@@ -1,0 +1,9 @@
+name: blender-compositing
+title: Blender Compositing
+description: Blender's compositor post-processes renders with a node graph, and this skill scripts it
+  from Python (bpy) in Blender 5.x. Use when the user wants to set up compositor nodes, add post-processing
+  effects, color correct renders, combine render passes, apply blur or glare, key green screens, write
+  passes to multilayer EXR, or port a compositing script that broke after Blender 5.0 (scene.node_tree,
+  CompositorNodeComposite, glare_type and file_slots are gone).
+category: Motion design et animation
+include_in_prompt: true

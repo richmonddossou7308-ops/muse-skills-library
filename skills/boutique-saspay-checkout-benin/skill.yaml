@@ -1,0 +1,5 @@
+name: boutique-saspay-checkout-benin
+title: "Checkout SASPay Bénin"
+description: "Use when: brancher un paiement en ligne béninois (MTN MoMo, Moov Money, Celtiis Cash, carte) via une session de checkout hébergée SASPay sur un site Next.js. Not for: une commande WhatsApp sans paiement en ligne, un abonnement récurrent (voir abonnement-saas-mobile-money), ou Stripe/Paystack qui n'acceptent pas le Bénin en direct."
+category: Réseaux sociaux
+include_in_prompt: true

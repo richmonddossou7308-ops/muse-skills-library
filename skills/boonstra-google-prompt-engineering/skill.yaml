@@ -1,0 +1,5 @@
+name: boonstra-google-prompt-engineering
+title: "Boonstra Google Prompt Engineering"
+description: "Knowledge base from Prompt Engineering by Lee Boonstra (Google, Sept 2024). Use when applying Boonstra frameworks for temperature/top-K/top-P, zero/few-shot, system/role/contextual/step-back prompting, CoT, self-consistency, ToT, ReAct, APE, code prompting, or documentation best practices. Not for provider schema enforcement."
+category: IA et agents
+include_in_prompt: true

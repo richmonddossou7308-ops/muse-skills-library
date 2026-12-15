@@ -1,0 +1,13 @@
+name: blender-product-film
+title: Blender Product Film
+description: Premium 3D product films rendered in Blender (headless, GPU) — dark studio,
+  rim light, light sweeps, glass/liquid/metal materials, condensation and bubbles,
+  macro and orbit camera moves, shallow depth of field, then crisp 2D titles, transitions,
+  music and SFX in the edit. Builds a round product (bottle, can, jar) directly from
+  a user's product photo (real silhouette + projected label), or a procedural one.
+  Use for product launch / hero / commercial films whose reference is 3D or photoreal
+  CG (Apple-style "black stage + a line of light" films), for any request to make
+  a product look expensive, and whenever the video-clone router picks the premium-product-3d
+  style.
+category: Motion design et animation
+include_in_prompt: true

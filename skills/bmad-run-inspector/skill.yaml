@@ -1,0 +1,5 @@
+name: bmad-run-inspector
+title: Bmad Run Inspector
+description: Inspect and explain bmad-loop run artifacts under `.bmad-loop/runs/`.
+category: IA et agents
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: bitbucket-workflow
+title: Bitbucket Workflow
+description: "Bitbucket best practices for pull requests, Pipelines CI/CD, Jira integration, and Atlassian ecosystem workflows. Use when structuring Bitbucket PRs, Gitflow branching, Jira smart commits, or deployment environments."
+category: Business et productivité
+include_in_prompt: true

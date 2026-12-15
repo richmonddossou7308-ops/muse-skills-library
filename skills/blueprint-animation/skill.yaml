@@ -1,0 +1,6 @@
+name: blueprint-animation
+title: Blueprint Animation
+description: Blueprint animation that explains UX decisions step by step. With Before and After, changed parts rebuild. With one screen, each module is annotated with what and why. For case studies and
+  posts.
+category: Motion design et animation
+include_in_prompt: true

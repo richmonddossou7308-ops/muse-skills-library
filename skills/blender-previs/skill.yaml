@@ -1,0 +1,5 @@
+name: blender-previs
+title: "Blender Previs — white-model blocking and cut timing"
+description: "Turn a story or shot list into a color-coded white-model previs video in Blender: placeholder blocking, exact cut timing and a machine-readable geometry-to-role map (shot-table schema included) for downstream video generation. Use for blocking/timing previews before spending generation credits. Requires a Blender MCP harness; not for lookdev or final renders."
+category: Motion design et animation
+include_in_prompt: true

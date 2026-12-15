@@ -1,0 +1,7 @@
+name: blueprint
+title: Blueprint
+description: 'Turn a one-line objective into a step-by-step construction plan for
+  multi-session, multi-agent engineering projects: one-PR-sized steps with self-contained
+  context briefs, dependency graph with parallel-step detection, a'
+category: IA et agents
+include_in_prompt: true

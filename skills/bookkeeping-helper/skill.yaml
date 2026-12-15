@@ -1,0 +1,5 @@
+name: bookkeeping-helper
+title: Bookkeeping Helper
+description: Categorize transactions from a pasted CSV or bank statement, flag anomalies, and produce a monthly profit-and-loss summary for a small business. Use when the user says 'categorize my transactions', 'help with bookkeeping', 'monthly P&L', 'reconcile my statement', or 'where did my money go this month'.
+category: Business et productivité
+include_in_prompt: true

@@ -1,0 +1,8 @@
+name: book-to-skill
+title: Book To Skill
+description: Use when turning a book, docs folder or spec collection (PDF, EPUB, DOCX,
+  HTML, Markdown) into an agent skill, before summarizing it by hand. Extracts with
+  extract_document.py, compiles chapters, glossary and cheatsheet, validates with
+  book_skill_validator.py and enforces a rights gate.
+category: Recherche et écriture
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: booking-acompte-mobile-money
+title: "Booking avec acompte Mobile Money"
+description: "Use when: construire une réservation de service (salle, prestation, location) sécurisée par un acompte Mobile Money, solde à l'arrivée. Not for: une billetterie d'événement public, une réservation hôtelière multi-chambres (voir hotel-auberge-reservation-directe), ou un agenda sans paiement."
+category: Divers
+include_in_prompt: true

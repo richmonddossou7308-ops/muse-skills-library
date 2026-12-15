@@ -1,0 +1,5 @@
+name: board-update
+title: Board Update
+description: Build a board or investor update with revenue performance, pipeline, hiring, and strategic narrative. Use when the user says 'board update', 'investor update', 'board deck', 'investor email', 'monthly update to investors', 'board report', or needs to summarize business performance for a board or investor audience.
+category: Business et productivité
+include_in_prompt: true
