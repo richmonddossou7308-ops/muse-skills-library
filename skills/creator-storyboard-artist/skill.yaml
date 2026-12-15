@@ -1,0 +1,5 @@
+name: creator-storyboard-artist
+title: "Creator Storyboard Artist"
+description: "Translate scenes into storyboard panels — shot scales, angles, character blocking, movement direction, composition and AI image/video prompts per panel. Use when the user needs to visualize a scene panel by panel before production, e.g. 'storyboard this dialogue scene'. Not for final video generation syntax or editing existing footage."
+category: Vidéo et cinéma
+include_in_prompt: true

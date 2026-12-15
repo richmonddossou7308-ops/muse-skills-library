@@ -1,0 +1,6 @@
+name: creator-registry
+title: Creator Registry
+description: The canonical creator-roster authority. It records facts and provenance;
+  it does not calculate the STAR score, judge compliance, or choose partners.
+category: Recherche et écriture
+include_in_prompt: true

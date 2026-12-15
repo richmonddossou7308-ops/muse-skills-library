@@ -1,0 +1,5 @@
+name: creator-shot-list-designer
+title: "Creator Shot List Designer"
+description: "Convert scenes and storyboards into shot lists with technical specs, dramatic justification, edit intent and AI-producible chunking into short clips. Use when the user needs shot planning, edit-aware shot sequencing or breakdown of a scene into producible shots. Not for drawing storyboard panels (use creator-storyboard-artist)."
+category: Vidéo et cinéma
+include_in_prompt: true

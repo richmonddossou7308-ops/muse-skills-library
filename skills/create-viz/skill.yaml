@@ -1,0 +1,5 @@
+name: create-viz
+title: Create Viz
+description: "Create publication-quality visualizations with Python. Use when turning query results or a DataFrame into a chart, selecting the right chart type for a trend or comparison, generating a plot for a report or presentation,"
+category: Développement logiciel
+include_in_prompt: true

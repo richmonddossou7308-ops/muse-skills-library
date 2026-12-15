@@ -1,0 +1,7 @@
+name: creating-mermaid-dbt-dag
+title: Creating Mermaid Dbt Dag
+description: Generates a Mermaid flowchart diagram of dbt model lineage using MCP
+  tools, manifest.json, or direct code parsing as fallbacks. Use when visualizing
+  dbt model lineage and dependencies as a Mermaid diagram in markdown for
+category: Design et image
+include_in_prompt: true

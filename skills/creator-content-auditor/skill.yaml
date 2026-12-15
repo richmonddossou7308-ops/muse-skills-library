@@ -1,0 +1,7 @@
+name: creator-content-auditor
+title: Creator Content Auditor
+description: Gate one influencer deliverable (or a tightly defined asset set) with
+  the STAR framework and return the profile-weighted SQS (Star Quality Score) plus
+  creator-ready feedback. This is the STAR discipline's sole scoring au
+category: Recherche et écriture
+include_in_prompt: true

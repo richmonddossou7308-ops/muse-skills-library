@@ -1,0 +1,7 @@
+name: creative-pretesting-framework
+title: Creative Pretesting Framework
+description: Designs creative pretests (System1, Kantar LINK+, Neurons) and interprets Star/Spike/Fluency
+  scores into a go/refine/kill gate before media spend. Use when asked 'is this ad good enough to run'
+  or to read a pretest readout. Not a substitute for the paid test itself; vendor tests need budget/account.
+category: Développement logiciel
+include_in_prompt: true

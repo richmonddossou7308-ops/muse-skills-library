@@ -1,0 +1,9 @@
+name: creative-prompt-engineering
+title: Creative Prompt Engineering
+description: 'Structures prompts for image/video generators: camera-first scaffolds, engine grammar (Runway,
+  Midjourney --sref/--sw, Flux paragraphs, Kling beat windows, Luma + vectors, Veo/Flow anchors), weighted
+  vs bare negatives, and draft-then-quality credit spend. Trigger on writing or repairing prompts, choosing
+  an engine, artifact suffixes, or suppressing Veo speech for an external track. Not /identity-lock stacks
+  (LoRA, IP-Adapter, contact sheets) and not timeline NLE assembly.'
+category: IA et agents
+include_in_prompt: true

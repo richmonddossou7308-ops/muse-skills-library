@@ -1,0 +1,5 @@
+name: creator-cinematographer
+title: "Creator Cinematographer"
+description: "Translate scripts and a director's vision into cinematic visual language — motivated lighting plans, camera, lens, framing, color, atmosphere and movement, with a per-scene cinematography sheet. Use when the user wants a lighting plan, shot composition, lens choice or cinematography-grounded image/video prompts. Not for color grading/VFX (use a grading skill) or model-specific generation syntax."
+category: Vidéo et cinéma
+include_in_prompt: true
