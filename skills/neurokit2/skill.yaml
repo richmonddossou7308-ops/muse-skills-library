@@ -1,0 +1,7 @@
+name: neurokit2
+title: Neurokit2
+description: Builds and audits reproducible NeuroKit2 research workflows for physiological
+  time-series preprocessing, event/interval analysis, multimodal alignment, variability,
+  and complexity. Use when code imports neurokit2 or need
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: new-relic
+title: New Relic
+description: Configure New Relic observability platform for infrastructure and application
+  monitoring. Set up APM agents, create dashboards, configure alerts, and implement
+  distributed tracing. Use when implementing full-stack observ
+category: IA et agents
+include_in_prompt: true

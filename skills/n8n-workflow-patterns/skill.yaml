@@ -1,0 +1,5 @@
+name: n8n-workflow-patterns
+title: N8N Workflow Patterns
+description: Proven architectural patterns for building n8n workflows.
+category: Business et productivité
+include_in_prompt: true

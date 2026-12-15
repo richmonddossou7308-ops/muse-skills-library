@@ -1,0 +1,5 @@
+name: new-album
+title: New Album
+description: Create a new album directory structure with all required files and templates.
+category: Musique et audio
+include_in_prompt: true

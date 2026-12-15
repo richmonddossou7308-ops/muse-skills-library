@@ -1,0 +1,8 @@
+name: naming-convention
+title: Naming Convention
+description: 'Name a batch of video deliverables so each filename says what the file actually is — subject,
+  variant axis, and treatment — instead of `render-final-v3.mp4`. Use whenever more than two files are
+  being handed over, and whenever someone says "rename these", "give these descriptive names", "I can''t
+  tell these apart", "name them so I know which is which", "put the product in the filename", "which one '
+category: Vidéo et cinéma
+include_in_prompt: true

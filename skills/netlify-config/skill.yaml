@@ -1,0 +1,11 @@
+name: netlify-config
+title: Netlify Config
+description: Configure Netlify builds and routing via netlify.toml, _redirects, and _headers. Use when
+  setting a build command or publish directory, validating netlify.toml against its JSON schema, adding
+  redirects/rewrites/proxies or an SPA fallback rewrite, or setting custom response headers or basic auth.
+  Also use when managing environment variables and secrets, scoping vars per deploy context, marking a
+  var as secret or disabling secret scanning, handling sensitive vars in fork Deploy Previews, configuring
+  functions bundling or the Netlify Server region/size, ignoring builds, or wiring up a monorepo or JavaScript
+  SPA on Netlify.
+category: Développement logiciel
+include_in_prompt: true

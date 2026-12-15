@@ -1,0 +1,7 @@
+name: new-video
+title: New Video
+description: 'Edit a new video from a raw take: find takes and false starts, cut pauses,
+  fix the transcript, cut out the person for the poster, beat list of cards and stickers,
+  frames for approval, master, cover, archive (Russian-language skill).'
+category: Vidéo et cinéma
+include_in_prompt: true

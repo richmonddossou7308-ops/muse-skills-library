@@ -1,0 +1,5 @@
+name: netsuite-automation
+title: Netsuite Automation
+description: "NetSuite Automation: manage customers, sales orders, invoices, inventory, and records via Oracle NetSuite ERP with SuiteQL queries"
+category: Marketing et vente
+include_in_prompt: true

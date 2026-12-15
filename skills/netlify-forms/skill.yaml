@@ -1,0 +1,10 @@
+name: netlify-forms
+title: Netlify Forms
+description: Use this skill whenever a developer wants to add a contact form, signup form, file upload
+  form, or any HTML form to a Netlify site without a backend, or asks why form submissions are missing,
+  going to spam, or returning 404. It covers data-netlify form markup, AJAX/fetch submission, React/Vue/Next.js/Nuxt/SvelteKit/Astro
+  JS-rendered or SSR forms that need a static skeleton, custom thank-you pages, honeypot or reCAPTCHA
+  spam protection, email/Slack/webhook notifications and subject lines, reading or exporting submissions
+  through the Netlify API, and triggering functions on form submission.
+category: Développement logiciel
+include_in_prompt: true

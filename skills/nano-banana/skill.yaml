@@ -1,0 +1,8 @@
+name: nano-banana
+title: Nano Banana (image prompt craft)
+description: 'Use to write great prompts for Nano Banana (Google''s Gemini image model:
+  Nano Banana Pro = Gemini 3 Pro Image) to generate or edit images for social media
+  — the image-prompt-craft mini-skill. Run when the user wants a nano-banana / Gemini
+  image prompt, an AI image for a post (quote graphic, carousel'
+category: Design et image
+include_in_prompt: true

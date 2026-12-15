@@ -1,0 +1,8 @@
+name: n8n-skills
+title: n8n Skills (pack)
+description: 'Use when building, editing, validating, testing, or debugging an n8n
+  workflow through the n8n-mcp MCP server — designing a flow, configuring a node,
+  writing an expression or Code node, wiring credentials, or fixing one that misbehaves.
+  The entry-point skill for the n8n-mcp-skills pack: it routes you'
+category: IA et agents
+include_in_prompt: true

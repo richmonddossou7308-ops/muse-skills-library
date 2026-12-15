@@ -1,0 +1,7 @@
+name: mvvm-toolkit
+title: Mvvm Toolkit
+description: 'description: ''CommunityToolkit.Mvvm (the MVVM Toolkit) core: source
+  generators (ObservableProperty, RelayCommand, NotifyPropertyChangedFor, NotifyCanExecuteChangedFor,
+  NotifyDataErrorInfo), base classes (ObservableObject'
+category: Recherche et écriture
+include_in_prompt: true

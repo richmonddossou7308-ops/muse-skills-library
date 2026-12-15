@@ -1,0 +1,7 @@
+name: narrative-drift-monitor
+title: Narrative Drift Monitor
+description: Watches a live narrative for drift after it has landed — the surfaces
+  that have quietly drifted away from the [narrative-registry](../../../protocol/narrative-registry/SKILL.md)
+  canon over time, the competitors that have
+category: Divers
+include_in_prompt: true

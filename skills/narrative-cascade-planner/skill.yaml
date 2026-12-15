@@ -1,0 +1,7 @@
+name: narrative-cascade-planner
+title: Narrative Cascade Planner
+description: Maps the narrative-registry canon onto every owned surface as a per-surface
+  message-match spec and cuts a handoff brief to each discipline's creative builder.
+  It is the first move of the TALE Land phase and feeds the L d
+category: Réseaux sociaux
+include_in_prompt: true

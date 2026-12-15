@@ -1,0 +1,5 @@
+name: nda-triage
+title: Nda Triage
+description: Screen incoming NDAs and classify them as GREEN (standard), YELLOW (needs review), or RED (significant issues). Use when a new NDA comes in from sales or business development, when assessing NDA risk level, or when deciding whether an NDA needs full counsel review. General triage method, jurisdiction to specify; not Beninese law.
+category: Marketing et vente
+include_in_prompt: true

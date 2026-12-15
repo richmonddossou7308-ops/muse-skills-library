@@ -1,0 +1,7 @@
+name: netlify-deploy
+title: Netlify Deploy
+description: Deploy web projects to Netlify using the Netlify CLI (`npx netlify`).
+  Use when the user asks to deploy, host, publish, or link a site/repo on Netlify,
+  including preview and production deploys.
+category: Développement logiciel
+include_in_prompt: true

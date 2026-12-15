@@ -1,0 +1,5 @@
+name: napkin
+title: Napkin - Per-Project Mistake Runbook
+description: Keep a curated per-project runbook of mistakes and corrections so the same errors are not repeated, and read it before starting work on that project.
+category: Développement logiciel
+include_in_prompt: true

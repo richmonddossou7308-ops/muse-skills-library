@@ -1,0 +1,7 @@
+name: neon-instagres
+title: Neon Instagres
+description: Instantly provision production-ready Postgres databases with Neon Instagres.
+  Use when setting up databases, when users mention PostgreSQL/Postgres, database
+  setup, or need a development database. Works with Drizzle, Prisma, raw SQL.
+category: Développement logiciel
+include_in_prompt: true

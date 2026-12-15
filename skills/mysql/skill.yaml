@@ -1,0 +1,6 @@
+name: mysql
+title: Mysql
+description: Administer MySQL/MariaDB databases. Configure replication and optimize
+  performance. Use when managing MySQL deployments.
+category: Développement logiciel
+include_in_prompt: true

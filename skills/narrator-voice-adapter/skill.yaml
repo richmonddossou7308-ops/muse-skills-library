@@ -1,0 +1,7 @@
+name: narrator-voice-adapter
+title: Narrator Voice Adapter
+description: Rewrites existing narration or commentary to match a defined presenter
+  or narrator voice and tone, preserving the factual content while adapting register,
+  sentence structure, and personality.
+category: Musique et audio
+include_in_prompt: true

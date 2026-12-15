@@ -1,0 +1,7 @@
+name: narrative-quality-auditor
+title: Narrative Quality Auditor
+description: 'Audit narrative truth, message-system coherence, or measured effectiveness
+  as separate TALE profiles. There is no v18 overall composite: truth cannot be averaged
+  away by coherence, and coherence cannot stand in for effec'
+category: Réseaux sociaux
+include_in_prompt: true

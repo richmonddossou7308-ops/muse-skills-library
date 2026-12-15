@@ -1,0 +1,5 @@
+name: nano-banana-edit
+title: Nano Banana Edit
+description: Edit images with Google Nano Banana 2 (image-to-image edit endpoint) 
+category: Design et image
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: new-hire
+title: New Hire
+description: 'Onboards a new team member from the team''s own documents with five
+  agents: a two-week day-by-day training plan, a docs-only Q&A Project that says "ask
+  your manager" when the docs are silent,...'
+category: IA et agents
+include_in_prompt: true

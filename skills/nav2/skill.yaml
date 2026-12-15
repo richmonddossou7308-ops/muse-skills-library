@@ -1,0 +1,8 @@
+name: nav2
+title: Nav2 Navigation Tuning
+description: 'Bring up and tune the ROS2 Nav2 stack: behaviour trees, costmap layers, planner/controller/smoother
+  servers, AMCL vs slam_toolbox localisation, waypoint following and diagnosing a robot that will not
+  move to goal. Use for Nav2 configuration or navigation failures. Not for ROS2 basics/TF teaching, Gazebo
+  simulation setup, or arm manipulation.'
+category: Éducation et formation
+include_in_prompt: true

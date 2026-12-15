@@ -1,0 +1,5 @@
+name: net-new-video-editor
+title: Net New Video Editor
+description: 'Turn fresh talking-head recordings into reversible, review-ready vertical drafts. JSON edit plans, FFmpeg rendering, captions, hook cards.'
+category: Vidéo et cinéma
+include_in_prompt: true

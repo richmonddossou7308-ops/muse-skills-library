@@ -1,0 +1,5 @@
+name: n8n-workflow
+title: n8n Workflow
+description: Automate document workflows with n8n - 7800+ workflow templates.
+category: Business et productivité
+include_in_prompt: true

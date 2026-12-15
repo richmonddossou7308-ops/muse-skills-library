@@ -1,0 +1,5 @@
+name: netlify-dns
+title: Netlify DNS
+description: Manage Netlify DNS zones/records and attach custom domains to Netlify projects with HTTPS and propagation checks. Use when pointing a domain or free subdomain at Netlify, whose free plan permits commercial use within credits. Not for buying a domain or non-Netlify DNS.
+category: Développement logiciel
+include_in_prompt: true

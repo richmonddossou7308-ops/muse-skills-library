@@ -1,0 +1,7 @@
+name: new-designation-screening-test
+title: New Sanctions Designation Screening Test Amir Fadavi
+description: Generate a spreadsheet of test entries — newly designated names from
+  OFAC, OFSI, and EU sanctions lists plus deliberate variations of those names — to
+  validate that a sanctions screening system catches fresh designations
+category: Business et productivité
+include_in_prompt: true

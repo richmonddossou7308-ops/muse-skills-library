@@ -1,0 +1,5 @@
+name: neon-postgres-branching-migrations-safe
+title: "Neon Postgres : branches, migrations sûres, scale-to-zero"
+description: "Use when: running production Postgres on Neon with preview branches, safe migrations and scale-to-zero behaviour handled in the app. Not for: self-hosted Postgres tuning or non-Postgres databases."
+category: Développement logiciel
+include_in_prompt: true

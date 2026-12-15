@@ -1,0 +1,7 @@
+name: narrative-baseline-mapper
+title: Narrative Baseline Mapper
+description: Inventories what every owned surface says today — the homepage headline,
+  the pricing page value line, the docs intro, the pitch-deck one-liner, the social
+  bios, the email footer — and reads each against the intended mess
+category: Réseaux sociaux
+include_in_prompt: true

@@ -1,0 +1,6 @@
+name: naming-analyzer
+title: Naming Analyzer
+description: Suggest better variable, function, and class names based on context and
+  conventions.
+category: Développement logiciel
+include_in_prompt: true

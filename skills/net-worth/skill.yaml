@@ -1,0 +1,5 @@
+name: net-worth
+title: Net Worth
+description: Calculate net worth from assets and liabilities with a formatted statement. General financial education only.
+category: Business et productivité
+include_in_prompt: true

@@ -1,0 +1,10 @@
+name: nano-banana-pro-json
+title: Nano Banana Pro Json
+description: 'Generate and edit raster images with Google''s Nano Banana models (Nano
+  Banana 3 by default, Nano Banana Pro on request): create an image, or change an
+  existing one ("change the background", "replace X with Y"). Covers logos and brand
+  marks, product and marketing shots, hero images, ad creative, packaging mockups
+  and illustrated infographics, with style presets, aspect ratios and WebP output.
+  The default skill for generating or editing an image.'
+category: Vidéo et cinéma
+include_in_prompt: true

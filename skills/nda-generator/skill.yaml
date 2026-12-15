@@ -1,0 +1,5 @@
+name: nda-generator
+title: "CLAUDE OFFICE SKILL - Enhanced Metadata v2.0"
+description: "I help you create professional Non-Disclosure Agreements (NDAs) for various business situations. Whether you're meeting potential investors, hiring contractors, or exploring partnerships, I'll generate an appropriate NDA."
+category: Business et productivité
+include_in_prompt: true

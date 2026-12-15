@@ -1,0 +1,8 @@
+name: negotiation-prep-skill
+title: Supplier Negotiation Preparation
+description: Builds a structured supplier negotiation brief with objectives, evidence, leverage, prioritised
+  asks, trades, pushback responses, fallbacks and approval limits. Use before a supplier price rise, renewal,
+  new contract, service-level or performance discussion. Not for negotiating autonomously, contacting
+  a supplier without approval, or inventing alternatives.
+category: Business et productivité
+include_in_prompt: true

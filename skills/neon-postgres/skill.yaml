@@ -1,0 +1,5 @@
+name: neon-postgres
+title: Neon Postgres
+description: '>-'
+category: IA et agents
+include_in_prompt: true

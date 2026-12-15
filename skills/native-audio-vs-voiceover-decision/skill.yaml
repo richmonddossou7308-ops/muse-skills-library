@@ -1,0 +1,5 @@
+name: native-audio-vs-voiceover-decision
+title: "Audio natif du modèle ou voix off séparée"
+description: "Use when deciding whether to keep a video model's native dialogue/ambience (Veo, Kling, Hailuo) or replace it with a controlled voiceover track, and how to strip or blend tracks in editing. Not for cloning a real person's voice without consent."
+category: Musique et audio
+include_in_prompt: true
