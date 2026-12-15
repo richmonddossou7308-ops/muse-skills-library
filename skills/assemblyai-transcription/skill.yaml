@@ -1,0 +1,5 @@
+name: assemblyai-transcription
+title: AssemblyAI Transcription
+description: Transcribe audio/video with AssemblyAI, including speaker diarization and timestamped output for captions and analysis. Use when AssemblyAI is named or when diarized, timestamped transcripts are required from recorded media. Not for realtime turn-taking in a live voice agent and not for generating speech.
+category: Vidéo et cinéma
+include_in_prompt: true

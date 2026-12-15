@@ -1,0 +1,7 @@
+name: assembly-cut-notes
+title: Assembly Cut Notes
+description: Produces structured editorial notes from an assembly cut description,
+  identifying material gaps, sequence order issues, and structural foundations before
+  the rough cut stage.
+category: Vidéo et cinéma
+include_in_prompt: true

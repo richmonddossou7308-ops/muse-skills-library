@@ -1,0 +1,7 @@
+name: audience-feedback-summarizer
+title: Audience Feedback Summarizer
+description: Takes a batch of reader comments, survey responses, or audience messages
+  and returns a structured summary organized by theme, sentiment, and actionable takeaways
+  — turning scattered feedback into a clear editorial brief.
+category: Données et analyse
+include_in_prompt: true

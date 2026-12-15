@@ -1,0 +1,5 @@
+name: astro-i18n-setup
+title: Astro I18N Setup
+description: Astro i18n setup (scaffold-time, opt-in)
+category: Développement logiciel
+include_in_prompt: true

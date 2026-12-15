@@ -1,0 +1,5 @@
+name: audio-production
+title: Audio Production and Podcast Mastering
+description: "Spoken-audio production pipeline: transcribe, cut by keep/remove segments, edit, and master podcasts, YouTube replays, community calls and dev logs with an FFmpeg chain (80 Hz high-pass, adaptive noise reduction, loudnorm to -16 LUFS podcast target), then bundle deliverables. Use when a long spoken recording must become a clean publishable episode. Not for music mixing/mastering, composing, or synthetic-voice generation. Requires FFmpeg; transcription may need a paid API — confirm cost first. Scripts are not installed here."
+category: Musique et audio
+include_in_prompt: true

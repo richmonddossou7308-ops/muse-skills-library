@@ -1,0 +1,6 @@
+name: audience-persona-builder
+title: Audience Persona Builder
+description: Generates an audience persona for the channel — who the viewer is, what
+  they need, why they watch, and what content decisions follow.
+category: Business et productivité
+include_in_prompt: true

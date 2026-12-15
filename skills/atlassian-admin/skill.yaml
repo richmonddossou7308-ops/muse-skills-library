@@ -1,0 +1,6 @@
+name: atlassian-admin
+title: Atlassian Admin
+description: 'Use for Atlassian org administration: Jira or Confluence users and groups,
+  permissions, SSO, marketplace apps or security policy. Audits permissions with permission_audit_tool.py.'
+category: Marketing et vente
+include_in_prompt: true

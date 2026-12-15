@@ -1,0 +1,5 @@
+name: audio-description
+title: Audio-description writing
+description: Write an audio-description script that gives blind and low-vision viewers the essential visuals in a video, placed in verified dialogue gaps or folded into existing narration, with a cue sheet and timing notes. Use when someone asks for audio description, AD, described video or narration of on-screen action for accessibility. Not for dialogue subtitles (subtitle-editor) or alt text for a still image (image-descriptions).
+category: Musique et audio
+include_in_prompt: true

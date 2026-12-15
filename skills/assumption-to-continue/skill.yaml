@@ -1,0 +1,7 @@
+name: assumption-to-continue
+title: Assumption To Continue
+description: Continue a task when an unclear detail can be resolved with a reasonable,
+  reversible assumption. Use when ambiguity about format, implementation, or another
+  routine choice would otherwise interrupt in-scope work.
+category: Développement logiciel
+include_in_prompt: true

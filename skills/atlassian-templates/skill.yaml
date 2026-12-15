@@ -1,0 +1,6 @@
+name: atlassian-templates
+title: Atlassian Templates
+description: Use when creating or changing Jira or Confluence templates, blueprints
+  or page layouts for reuse across the org. Scaffolds them with template_scaffolder.py.
+category: Développement logiciel
+include_in_prompt: true

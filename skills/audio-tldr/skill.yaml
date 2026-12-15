@@ -1,0 +1,7 @@
+name: audio-tldr
+title: Audio Tldr
+description: 'Turn any video / audio / podcast into key takeaways + a summary. Two-phase
+  design: transcription is cached on disk, so re-summarizing (or summarizing from
+  a different angle) reuses the cached transcript instead of re-tra'
+category: Musique et audio
+include_in_prompt: true

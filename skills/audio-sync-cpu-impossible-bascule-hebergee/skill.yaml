@@ -1,0 +1,5 @@
+name: audio-sync-cpu-impossible-bascule-hebergee
+title: "Audio synchronisé : impossible CPU local, bascule hébergée"
+description: "Use when a request needs native audio-synced video or exact lip-sync and local CPU models cannot do it, to route to LTX-2.5 or MiniMax H3 hosted, Flow/Vids, or separated Bella voiceover plus motion design. Not for TTS voice choice alone."
+category: Vidéo et cinéma
+include_in_prompt: true

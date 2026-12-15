@@ -1,0 +1,5 @@
+name: audio-reactive-video-composition
+title: Audio-Reactive Video Composition
+description: Translate measured audio features into deterministic beat-, onset-, phrase- and spectrum-reactive video timing and motion. Use when visuals, typography or edits must sync precisely to music or voice energy. Not for music-video concept direction or audio generation.
+category: Vidéo et cinéma
+include_in_prompt: true

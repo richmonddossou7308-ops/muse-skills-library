@@ -1,0 +1,5 @@
+name: audio-mixing
+title: "Audio Mixing"
+description: "Mix voiceover, background music and sound effects for video - ducking music under speech, fades, loudness normalization (LUFS), noise reduction and music selection. Use when audio sounds uneven, music overpowers speech, or the user asks to add or balance music."
+category: Musique et audio
+include_in_prompt: true

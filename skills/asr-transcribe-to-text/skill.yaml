@@ -1,0 +1,7 @@
+name: asr-transcribe-to-text
+title: Asr Transcribe To Text
+description: 'Transcribes audio or video to speaker-labeled, timestamped text, locally
+  with MLX on Apple Silicon or remotely. Use for 转录 / 录音转文字 / 说话人分离 / 字幕, and also
+  for preparing audio for ASR without transcribing: 转格式, 降采样到 16kHz,'
+category: Vidéo et cinéma
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: attention-choreography
+title: Attention Choreography
+description: Reading order and gaze path choreography for animation. Use when sequencing element entrances by visual importance - F-pattern for text content, Z-pattern for landing pages, center-out for hero sections, or custom focus anchor hierarchies. Part of soilmass motion-design-agent token system; tokens/ files not bundled. Adapt to 720p video, no watermark.
+category: Motion design et animation
+include_in_prompt: true

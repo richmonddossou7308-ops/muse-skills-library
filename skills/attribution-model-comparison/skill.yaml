@@ -1,0 +1,10 @@
+name: attribution-model-comparison
+title: Attribution Model Comparison
+description: Compares how much credit each campaign and channel gets under platform-reported
+  attribution (Google Ads, Meta 7-day click / 1-day view), GA4 data-driven and GA4
+  last click, and uses lift tests or MMM as the tie-breaker. Use when asked which
+  attribution model to trust, why Google Ads, Meta and GA4 disagree, or whether a
+  campaign is over- or under-credited. Not for the order of touchpoints, path length
+  or time to convert (use conversion-path-analysis).
+category: Marketing et vente
+include_in_prompt: true

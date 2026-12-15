@@ -1,0 +1,7 @@
+name: audience-segment-builder
+title: Audience Segment Builder
+description: Turns the user's own customer/CRM/GA4 export into seed audiences, value-based
+  lookalike SEED lists, exclusion/suppression segments, and a cross-platform funnel-stage
+  targeting map. It defines who the audiences are and ho
+category: Marketing et vente
+include_in_prompt: true

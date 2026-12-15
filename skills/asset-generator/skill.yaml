@@ -1,0 +1,11 @@
+name: asset-generator
+title: Asset Generator
+description: Generate image assets for web and mobile apps using Google Gemini 3 Pro
+  Image (Nano Banana Pro). Supports style presets (icon, illustration, logo, mascot,
+  hero, marketing, infographic, etc.), transparent backgrounds via ML removal, multiple
+  formats (PNG, WebP, JPEG), up to 14 reference images, native 4K resolution, and
+  platform-specific export (iOS icons, Android icons, favicons, PWA, social media).
+  Use when the user asks to generate, create, or produce images, icons, illustrations,
+  logos, mascots, app assets, or any visual content for their app or website.
+category: Design et image
+include_in_prompt: true

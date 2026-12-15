@@ -1,0 +1,5 @@
+name: assess-react-native-migration
+title: Assess React Native Migration
+description: Assesses whether and how an existing mobile product should migrate to React Native. Use when auditing one or more product repositories for migration readiness, including products whose iOS, Android, and other clients live in separate directories or repositories; choosing brownfield, greenfield, or a checkpoint-based path; defining a representative trial; or preparing a baseline and ROI decision before implementation. When product scope or material evidence is unavailable, grills the stakeholder with exactly one…
+category: Développement logiciel
+include_in_prompt: true

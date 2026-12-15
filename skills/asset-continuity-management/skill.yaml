@@ -1,0 +1,5 @@
+name: asset-continuity-management
+title: Asset Continuity Management
+description: "Provider-independent asset continuity and version management for generated-media production. Use when an agent must track generated or reference assets, prompts, seeds, model/tool versions, manifests, approvals, edit decisions, derivatives, localization variants, metadata/provenance, and continuity QA across image, video, audio, avatar, product-ad, social, explainer, or film-style pipelines. Not for writing the shot prompts themselves or for final encode/delivery."
+category: Business et productivité
+include_in_prompt: true

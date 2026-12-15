@@ -1,0 +1,6 @@
+name: audio-router
+title: Audio Router
+description: StepFun ASR/TTS配音; transcript/妙记→纪要, merge/review minutes; 通用ASR/校字直达。daudio
+  波形/吞字/尾衰（waveform/cutpoint/tail）、中文配音句首突然加速、音高不一致和配音接缝。
+category: Musique et audio
+include_in_prompt: true

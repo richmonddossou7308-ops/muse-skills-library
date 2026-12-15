@@ -1,0 +1,6 @@
+name: asset-inventory
+title: Asset Inventory
+description: Maintain IT asset inventory and configuration management database. Track
+  hardware, software, and cloud resources. Use when managing IT assets.
+category: Développement logiciel
+include_in_prompt: true

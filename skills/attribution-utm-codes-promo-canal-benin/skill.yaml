@@ -1,0 +1,5 @@
+name: attribution-utm-codes-promo-canal-benin
+title: "Attribution simple : UTM et codes promo par canal (Bénin)"
+description: "Attribuer chaque commande à son canal grâce à des liens UTM propres et des codes promo par canal, y compris hors ligne, pour une boutique FCFA. Utiliser quand on demande « d'où viennent mes clients », « code promo par réseau ». Ne pas utiliser pour générer des UTM publicitaires avancés (utm-tracking-generator) ni modéliser l'attribution multi-touch."
+category: Développement logiciel
+include_in_prompt: true

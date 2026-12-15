@@ -1,0 +1,6 @@
+name: atelier-ux
+title: Atelier Ux
+description: 'Atelier suite — the UX architecture & flows layer (planning-first). Decide how a product is STRUCTURED before any page is styled: the information architecture (content/feature inventory, grouping, sitemap, labels in the user''s words), the navigation model (top-nav / sidebar / tab-bar / hub-and-spoke, URL structure, breadcrumbs, search), the critical user flows (signup → activation, the core task, checkout) with their dead-ends and decision points, and the five states every screen must handle (ideal / empty / loading / error / partial). Produces an IA + Flow artifact — analogous to the Direction Doc — that atelier-layout realizes as page structure and atelier-components builds. Use whenever structuring a new app/product/site, deciding what pages or screens exist and how they connect, designing a user flow, journey, navigation model, sitemap, onboarding/activation, or progressive disclosure — or when a product feels confusing, disorganized, or full of dead-ends. Runs right after
+  atelier-direction: ux owns structure, direction owns aesthetic, layout owns the visual grid. Part of the Atelier suite.'
+category: Design et image
+include_in_prompt: true

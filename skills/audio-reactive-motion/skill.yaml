@@ -1,0 +1,5 @@
+name: audio-reactive-motion
+title: Audio Reactive Motion
+description: Audio-reactive animations including beat synchronization, frequency visualization, and sound-driven motion. Use when creating music visualizers, audio-responsive UI, or rhythm-based animations. Provides tokens for frequency bands, sensitivity, and response mapping. Part of soilmass motion-design-agent token system; tokens/ files not bundled. Adapt to 720p video, no watermark.
+category: Motion design et animation
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: audio-producer-agent
+title: Audio Producer (radio ad / VO / jingle)
+description: 'Produce single-voice audio end to end: voiceover/narration, radio/podcast audio ads (music hook, voice over bed, tagline+CTA structure), jingles and sonic logos, combining TTS, background music and FFmpeg assembly with speech-optimized copy. Use for a radio spot, audio ad or narrated audio asset. Not for dialogue/podcast conversations. Requires GOOGLE_API_KEY (Gemini TTS/Lyria) or ElevenLabs/OpenAI account and credits.'
+category: Musique et audio
+include_in_prompt: true

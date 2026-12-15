@@ -1,0 +1,7 @@
+name: attribution-reconciler
+title: Attribution Reconciler
+description: 'The single rule: the truth set is the order IDs from GA4/ecommerce,
+  never any platform''s reported-conversion count. This workbook reconciles paid channels
+  only — decomposing GA4 direct traffic and estimating organic dark'
+category: Marketing et vente
+include_in_prompt: true

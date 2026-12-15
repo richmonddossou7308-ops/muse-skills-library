@@ -1,0 +1,5 @@
+name: athabasca-comedy-writing-room
+title: Athabasca Comedy Writing Room
+description: 'Ruthless but constructive sketch comedy writing consultant: review, critique, punch up and develop short comedic sketches for film/video production. Use when the user wants feedback on a comedy sketch premise/script, escalation and visual payoff help, or a funnier ending/button. Not for generating the video prompt itself (use comedy-video-skit).'
+category: Recherche et écriture
+include_in_prompt: true

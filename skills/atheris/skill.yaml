@@ -1,0 +1,5 @@
+name: atheris
+title: Atheris
+description: Sets up and runs Atheris, the coverage-guided Python fuzzer built on libFuzzer. Covers TestOneInput harnesses, FuzzedDataProvider, instrumenting both pure Python and native C extensions, and running under AddressSanitizer. Use when fuzzing a Python package, hunting memory corruption in a Python C...
+category: Développement logiciel
+include_in_prompt: true

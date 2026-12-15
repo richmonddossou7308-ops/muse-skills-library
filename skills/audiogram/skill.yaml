@@ -1,0 +1,7 @@
+name: audiogram
+title: Audiogram
+description: Turn an audio clip (a podcast highlight, a voiceover, a quote) into a
+  short, captioned video with amplitude-driven waveforms, frequency bars, synced captions,
+  cover-art layout, a progress bar, and 1:1 / 9:16 social framing.
+category: Vidéo et cinéma
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: asset-description-writer
+title: Asset Description Writer
+description: Writes structured, searchable descriptions for digital assets — photos,
+  videos, audio files, graphics, and documents — enabling accurate retrieval from
+  a digital asset management (DAM) system or media archive.
+category: Recherche et écriture
+include_in_prompt: true

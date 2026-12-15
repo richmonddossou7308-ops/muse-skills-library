@@ -1,0 +1,7 @@
+name: astropy
+title: Astropy
+description: Core Python library for astronomy and astrophysics workflows that need
+  Astropy APIs, including units/quantities, coordinates, FITS I/O, tables, time systems,
+  WCS, and cosmology. Use when implementing or debugging astrono
+category: Développement logiciel
+include_in_prompt: true

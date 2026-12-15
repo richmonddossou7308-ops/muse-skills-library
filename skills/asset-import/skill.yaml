@@ -1,0 +1,8 @@
+name: asset-import
+title: Asset Import
+description: Use when acquiring or importing media into a OpenChatCut project asset
+  library for video editing or creation, including local/attached videos, user-provided
+  paths, public media URLs, web video/audio/image assets, upload fallback decisions,
+  and deciding between import_media, download_media, or...
+category: Vidéo et cinéma
+include_in_prompt: true
