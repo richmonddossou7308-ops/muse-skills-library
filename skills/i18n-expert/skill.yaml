@@ -1,0 +1,7 @@
+name: i18n-expert
+title: I18N Expert
+description: This skill should be used when setting up, auditing, or enforcing internationalization/localization
+  in UI codebases (React/TS, i18next or similar, JSON locales), including installing/configuring
+  the i18n framework, repla
+category: Développement logiciel
+include_in_prompt: true

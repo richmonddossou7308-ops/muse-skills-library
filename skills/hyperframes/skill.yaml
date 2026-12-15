@@ -1,0 +1,5 @@
+name: hyperframes
+title: HyperFrames - Ton code devient une vraie vidéo
+description: Claude écrit une animation comme une page web en HTML/CSS et HyperFrames la filme image par image dans Chrome pour en faire un MP4, gratuitement et sans limite d'usage commercial.
+category: Motion design et animation
+include_in_prompt: true

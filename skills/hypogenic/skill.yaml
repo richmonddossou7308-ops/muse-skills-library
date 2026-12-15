@@ -1,0 +1,7 @@
+name: hypogenic
+title: Hypogenic
+description: Plans and audits use of ChicagoHAI HypoGeniC/HypoRefine for LLM-assisted
+  hypothesis generation from labeled text datasets. Use for the `hypogenic` package,
+  its task configs, hypothesis banks, or HypoBench datasets—not fo
+category: IA et agents
+include_in_prompt: true

@@ -1,0 +1,11 @@
+name: hypothesis-testing
+title: Hypothesis Testing
+description: Applies the scientific method to debugging by helping users form specific,
+  testable hypotheses, design targeted experiments, and systematically confirm or
+  reject theories to find root causes. Use when a user says their code isn't working,
+  they're getting an error, something broke, they want to troubleshoot a bug, or they're
+  trying to figure out what's causing an issue. Concrete actions include isolating
+  failing components, forming and testing hypotheses, analyzing error messages, tracing
+  execution paths, and interpreting test results to narrow down root causes.
+category: Données et analyse
+include_in_prompt: true

@@ -1,0 +1,6 @@
+name: hypit
+title: Hypit
+description: 'Direct and produce videos with Hypit: image, video and audio generation,
+  SVML/SVS/SVRun authoring, video direction, voice and performance craft.'
+category: Vidéo et cinéma
+include_in_prompt: true

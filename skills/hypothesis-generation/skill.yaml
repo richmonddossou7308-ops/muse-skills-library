@@ -1,0 +1,7 @@
+name: hypothesis-generation
+title: Hypothesis Generation
+description: Formulates evidence-bounded scientific questions, candidate hypotheses,
+  rival explanations, causal or associational claims, discriminating predictions,
+  measurements, and preregistration-ready analysis plans. Used when tu
+category: Recherche et écriture
+include_in_prompt: true
