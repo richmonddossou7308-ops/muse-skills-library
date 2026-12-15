@@ -1,0 +1,5 @@
+name: "remotion-render"
+title: "Remotion Render"
+description: "Render videos from React/Remotion component code via inference.sh."
+category: Motion design et animation
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: remotion-programmatic-video
+title: Remotion Programmatic Video
+description: Build videos as React code with Remotion - compositions, sequences, springs, interpolation,
+  audio sync, data-driven props, studio preview and rendering to MP4. Use for explainers, product demos,
+  release notes, data charts, branded templates, or any video that should be reproducible from code.
+category: Motion design et animation
+include_in_prompt: true

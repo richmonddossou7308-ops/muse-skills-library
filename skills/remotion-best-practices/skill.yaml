@@ -1,0 +1,5 @@
+name: remotion-best-practices
+title: Remotion Best Practices
+description: 'Best practices for Remotion video creation in React — scaffolding, compositions, animations, transitions — PLUS hard-won rules for high-fidelity product-demo videos: real logos/icons, precise YouTube-reference matching, full-screen camera zooms, click-targets that actually hit, content-tight rectangle highlights, voiceover regeneration discipline, audio-level normalization (no double-boost), per-scene voice-sync math, Studio detail-page mirror patterns, bold-not-subtle connection lines, and the YouTube publication kit (chapters, description, thumbnail, hashtags) that turns a render into a shipped video. Use with official Remotion skills. Adapt to 720p, no watermark; check Remotion licence for commercial company use.'
+category: Motion design et animation
+include_in_prompt: true

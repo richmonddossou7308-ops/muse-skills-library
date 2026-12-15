@@ -1,0 +1,5 @@
+name: remotion-skills
+title: Remotion Skills - Faire des vidéos en React
+description: Les skills officielles Remotion pour écrire des vidéos en React avec Claude, en 14 sous-skills, du projet au rendu MP4.
+category: Motion design et animation
+include_in_prompt: true

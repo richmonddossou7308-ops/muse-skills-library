@@ -1,0 +1,7 @@
+name: rem-reflect
+title: Rem Reflect
+description: Self Learning from this machine's Claude Code, Codex, Hermes, OpenClaw,
+  Cursor, Gemini, Grok and OpenCode sessions. Decide skill changes and lessons with
+  accept/reject/tbd; recall lessons at session start.
+category: Développement logiciel
+include_in_prompt: true

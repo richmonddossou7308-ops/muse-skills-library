@@ -1,0 +1,5 @@
+name: rembg-matting-edge-cleanup
+title: "Détourage rembg — matting et bords propres"
+description: "Use when cutting out a subject with local rembg u2netp and cleaning alpha edges (halo, fringe, hair) before compositing. Not for video background removal pipelines or hosted removal services."
+category: Vidéo et cinéma
+include_in_prompt: true

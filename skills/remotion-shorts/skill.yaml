@@ -1,0 +1,8 @@
+name: remotion-shorts
+title: remotion-shorts
+description: Render 1080x1920 vertical Shorts from clips with the bundled Remotion
+  templates - one video fullscreen (center-cropped) or two videos stacked top/bottom
+  (split screen). Use for "make a short", "split screen short", "fullscreen short",
+  or when video-shorts assembles its shots.
+category: Motion design et animation
+include_in_prompt: true

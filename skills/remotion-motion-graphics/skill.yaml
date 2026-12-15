@@ -1,0 +1,6 @@
+name: remotion-motion-graphics
+title: Remotion Motion Graphics
+description: Build animated motion graphics as real video with Remotion (React-based
+  programmatic video) and export them as MP4 or as transparent ProRes/PNG sequences.
+category: Motion design et animation
+include_in_prompt: true
