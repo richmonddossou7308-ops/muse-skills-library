@@ -1,0 +1,8 @@
+name: energy-systems
+title: Energy Systems
+description: 'Analyse energy systems: renewable resource integration, grid/microgrid modelling, battery
+  storage optimisation, energy efficiency and techno-economic analysis. Use when users discuss solar/wind
+  integration, storage sizing, microgrids, LCOE or power-system design. Not for site resource measurement
+  alone (use renewable-resource-assessment) or electrical wiring/installation.'
+category: Design et image
+include_in_prompt: true

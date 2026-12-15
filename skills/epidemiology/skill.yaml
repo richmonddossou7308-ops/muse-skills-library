@@ -1,0 +1,9 @@
+name: epidemiology
+title: Epidemiology
+description: 'Epidemiological analysis: SIR/SEIR disease modelling, outbreak investigation, incidence/prevalence,
+  risk factors, and causal inference from observational data. Use when the user discusses disease spread,
+  R0, epidemic curves, vaccine efficacy, or population-level public-health data. Not for individual patient
+  diagnosis or treatment (population-level analysis only). Information only, never diagnosis or prescription;
+  refer medical concerns to a qualified professional.'
+category: Science et santé
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: entry-point-analyzer
+title: Entry Point Analyzer
+description: Analyzes smart contract codebases to identify state-changing entry points for security auditing. Detects externally callable functions that modify state, categorizes them by access level (public, admin, role-restricted, contract-only), and generates structured audit reports. Excludes view/pure/re...
+category: Développement logiciel
+include_in_prompt: true

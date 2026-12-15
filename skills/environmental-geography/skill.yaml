@@ -1,0 +1,11 @@
+name: environmental-geography
+title: Environmental Geography
+description: Human modification of Earth's systems and the geographic dimensions of environmental change.
+  Covers climate change science (greenhouse effect, feedback loops, projections), deforestation and land
+  use change, desertification and soil degradation, water resource management, biodiversity loss and conservation
+  geography, pollution and environmental justice, and sustainability frameworks. Use when reasoning about
+  human impacts on the environment, environmental policy, conservation planning, climate adaptation, or
+  the spatial distribution of environmental risks. Not for climate policy advocacy without evidence, GIS
+  production, or physical processes alone (use physical-geography).
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: eol-readiness-advisor
+title: Eol Readiness Advisor
+description: Run a go/no-go assessment for retiring a product or feature, then right-size
+  the effort. Use when someone says "we should probably kill this" and nobody has
+  made the call.
+category: Divers
+include_in_prompt: true

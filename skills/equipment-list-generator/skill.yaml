@@ -1,0 +1,7 @@
+name: equipment-list-generator
+title: Equipment List Generator
+description: Generates a categorised equipment packing list for a documentary shoot,
+  tailored to the production format, shooting conditions, and crew size — ready to
+  use as a hire order, packing checklist, or kit manifest.
+category: Vidéo et cinéma
+include_in_prompt: true

@@ -1,0 +1,6 @@
+name: entra-agent-id
+title: Entra Agent ID
+description: Provision Microsoft Entra Agent Identity Blueprints and per-instance
+  Agent Identities via Microsoft Graph, and configure OAuth 2.0 token exchange.
+category: IA et agents
+include_in_prompt: true

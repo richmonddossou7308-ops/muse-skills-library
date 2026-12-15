@@ -1,0 +1,7 @@
+name: env-secrets-manager
+title: Env Secrets Manager
+description: Use when auditing .env files, planning credential rotation, chasing a
+  missing env var in production or hardening a repo against leaked secrets. Scans
+  for committed secrets and drift with env_auditor.py.
+category: Business et productivité
+include_in_prompt: true

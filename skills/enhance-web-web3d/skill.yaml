@@ -1,0 +1,7 @@
+name: enhance-web-web3d
+title: Enhance Web Web3D
+description: Add purposeful 3D/WebGL and scroll choreography to an existing site with Three.js/R3F, GSAP,
+  or Motion. Use when "add 3D", "WebGL hero", "React Three Fiber", or "scroll-driven 3D". Motion without
+  3D → enhance-motion.
+category: Développement logiciel
+include_in_prompt: true

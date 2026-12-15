@@ -1,0 +1,6 @@
+name: eol-process
+title: Eol Process
+description: Run a product sunset end to end — decide, align, plan, prepare, announce,
+  close. Use when you need the whole EOL process, not just one artifact.
+category: Marketing et vente
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: epic-hypothesis
+title: Epic Hypothesis
+description: Frame an epic as a testable hypothesis with target user, expected outcome,
+  and validation method. Use when defining a major initiative before roadmap, discovery,
+  or delivery planning.
+category: Recherche et écriture
+include_in_prompt: true

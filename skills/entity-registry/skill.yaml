@@ -1,0 +1,7 @@
+name: entity-registry
+title: Entity Registry
+description: The canonical machine-facing entity authority. It records identity and
+  recognition facts with provenance; it does not own positioning, brand voice, claim
+  approval, or page copy.
+category: Marketing et vente
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: enforcement-action-analysis-amir-fadavi
+title: Enforcement Action Analysis Amir Fadavi
+description: Analyze any OFAC or OFSI enforcement action — by URL, pasted text, or
+  uploaded document — and produce a structured root cause analysis as a formatted
+  Excel (.xlsx) spreadsheet. Use this skill whenever a user names, links
+category: Business et productivité
+include_in_prompt: true

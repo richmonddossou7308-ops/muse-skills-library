@@ -1,0 +1,7 @@
+name: episode-summary-writer
+title: Episode Summary Writer
+description: Writes concise episode summaries in three lengths — platform short (100
+  words), directory standard (150 words), and promotional long (250 words) — for podcast
+  directories, promotional emails, and social bios.
+category: Recherche et écriture
+include_in_prompt: true

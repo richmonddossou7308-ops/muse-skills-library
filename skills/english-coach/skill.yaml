@@ -1,0 +1,7 @@
+name: english-coach
+title: English Coach
+description: Invoke when the user wants to practice English. Corrects grammar, spelling, and expression
+  in every response. Adapts to the user's level over time. Not for code reviews or technical docs. Use
+  when practising English in real conversation with corrections and micro-lessons.
+category: Développement logiciel
+include_in_prompt: true

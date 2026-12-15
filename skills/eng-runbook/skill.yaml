@@ -1,0 +1,7 @@
+name: eng-runbook
+title: Eng Runbook
+description: An engineering runbook — service overview, alerts table, dashboards links,
+  common procedures with copy-pasteable commands, on-call rotation, and an incident-response
+  checklist. Use when the brief mentions "runbook", "ops
+category: Développement logiciel
+include_in_prompt: true

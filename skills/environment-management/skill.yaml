@@ -1,0 +1,7 @@
+name: environment-management
+title: Environment Management
+description: Covers keeping dev, staging, and prod as the same system at different
+  sizes rather than forked copies that drift apart — parity via values not branches,
+  ephemeral preview environments per pull request, and keeping non-pr
+category: Business et productivité
+include_in_prompt: true

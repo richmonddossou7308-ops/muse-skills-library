@@ -1,0 +1,5 @@
+name: entra-agent-user
+title: Entra Agent User
+description: 'name: entra-agent-user'
+category: IA et agents
+include_in_prompt: true

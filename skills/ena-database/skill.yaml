@@ -1,0 +1,7 @@
+name: ena-database
+title: Ena Database
+description: Access European Nucleotide Archive via API/FTP. Retrieve DNA/RNA sequences,
+  raw reads (FASTQ), genome assemblies by accession, for genomics and bioinformatics
+  pipelines. Supports multiple formats.
+category: Développement logiciel
+include_in_prompt: true

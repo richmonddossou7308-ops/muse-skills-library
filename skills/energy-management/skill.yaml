@@ -1,0 +1,8 @@
+name: energy-management
+title: Energy Management
+description: 'Build an energy management system: drivers/drains map, calendar energy
+  audit, energy-aligned schedule, recovery routines and 2-week experiments. Use for
+  sustainable pacing and preventing exhaustion through schedule design. Not for medical
+  advice, time/task systems (personal-productivity), or therapy.'
+category: Business et productivité
+include_in_prompt: true

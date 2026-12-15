@@ -1,0 +1,8 @@
+name: english
+title: English Writing
+description: Write and correct English that reads native in any variety and register,
+  fixing article, preposition, tense, false-friend and collocation leaks. Use when
+  English sounds stiff, translated or AI-generated, or US/UK variety must be consistent.
+  Not for translation (translate) or IELTS/TOEFL exam prep.
+category: Recherche et écriture
+include_in_prompt: true

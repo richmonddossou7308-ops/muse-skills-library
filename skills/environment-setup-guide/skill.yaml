@@ -1,0 +1,6 @@
+name: environment-setup-guide
+title: Environment Setup Guide
+description: Guide developers through setting up development environments with proper
+  tools, dependencies, and configurations
+category: Développement logiciel
+include_in_prompt: true

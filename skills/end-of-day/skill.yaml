@@ -1,0 +1,5 @@
+name: end-of-day
+title: End Of Day
+description: The closing beat of the day - every call processed or explicitly skipped, the CRM brought current, commitments captured, and tomorrow's top three teed up.
+category: Marketing et vente
+include_in_prompt: true

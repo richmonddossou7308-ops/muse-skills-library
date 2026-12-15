@@ -1,0 +1,11 @@
+name: epistemology
+title: Epistemology
+description: Theory of knowledge and justification across the Western philosophical tradition. Covers
+  the tripartite analysis (justified true belief), Gettier problems, foundationalism vs. coherentism vs.
+  reliabilism, skepticism (Cartesian and external world), rationalism vs. empiricism, Kant's synthesis,
+  social and feminist epistemology, pragmatist epistemology, naturalized epistemology, and philosophy
+  of science (Popper, Kuhn, Lakatos, Feyerabend). Use when analyzing claims about knowledge, evidence,
+  certainty, justification, or scientific method. Not for general philosophy survey (use philosophy-ideas)
+  or empirical science results; focus on knowledge, justification and skepticism.
+category: Réseaux sociaux
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: enhance-pwa
+title: Enhance Pwa
+description: 'Add or upgrade PWA features: manifest, service worker, offline mode,
+  install prompt, push, background sync. Use when "make it a PWA", "offline support",
+  or "install prompt". Native → mobile-capacitor-platform.'
+category: Développement logiciel
+include_in_prompt: true

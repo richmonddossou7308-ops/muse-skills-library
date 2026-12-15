@@ -1,0 +1,7 @@
+name: enhance-capacitor-ui
+title: Enhance Capacitor Ui
+description: Separate desktop and mobile UI in hybrid apps shipped as PWA + iOS +
+  Android (Capacitor, Tauri, Expo Web, Ionic). Use when a UI sweep "improved one surface
+  and broke the other".
+category: Design et image
+include_in_prompt: true

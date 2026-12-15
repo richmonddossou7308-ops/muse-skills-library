@@ -1,0 +1,7 @@
+name: engineering-advanced-skills
+title: Engineering Advanced Skills
+description: 'Pick the right advanced engineering skill: agents, RAG, MCP, CI/CD,
+  databases, observability, release. Use whenever the user asks which skill fits a
+  task.'
+category: Développement logiciel
+include_in_prompt: true
