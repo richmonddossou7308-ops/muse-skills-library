@@ -1,0 +1,5 @@
+name: superCMO-skills
+title: SuperCMO Skills
+description: Generate end-to-end marketing campaigns from a product photo and a brief — UGC videos, ad videos, product photography (23 skills; requires API keys, generation paid per use, dry_run available).
+category: Vidéo et cinéma
+include_in_prompt: true

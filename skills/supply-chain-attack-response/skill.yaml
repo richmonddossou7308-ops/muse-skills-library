@@ -1,0 +1,7 @@
+name: supply-chain-attack-response
+title: Supply Chain Attack Response
+description: Detect, respond to, and prevent software supply chain attacks on package
+  registries, container images, and CI/CD pipelines with lockfile auditing, provenance
+  verification, and emergency response playbooks.
+category: Développement logiciel
+include_in_prompt: true

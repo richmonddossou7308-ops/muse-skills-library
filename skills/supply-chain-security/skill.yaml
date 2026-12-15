@@ -1,0 +1,7 @@
+name: supply-chain-security
+title: Supply Chain Security
+description: 'Establishes trust in what you build and ship — SBOMs, build provenance,
+  dependency pinning and verification, artifact signing, and signature verification
+  before deploy. Use this whenever the user is asking what''s inside '
+category: Développement logiciel
+include_in_prompt: true

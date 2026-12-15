@@ -1,0 +1,5 @@
+name: svd-license-community-commercial
+title: "Licence SVD : Community License et usage commercial"
+description: "Use when checking whether Stable Video Diffusion weights or outputs can be used commercially under the Stability AI Community License, including the 1 million USD revenue threshold, registration, attribution and gated Hugging Face access. Not for legal advice, other Stability models, or hosted API terms."
+category: Vidéo et cinéma
+include_in_prompt: true

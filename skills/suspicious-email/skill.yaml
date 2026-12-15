@@ -1,0 +1,5 @@
+name: suspicious-email
+title: "CLAUDE OFFICE SKILL - Enhanced Metadata v2.0"
+description: "Analyze emails for phishing, scam indicators, and security threats"
+category: Business et productivité
+include_in_prompt: true

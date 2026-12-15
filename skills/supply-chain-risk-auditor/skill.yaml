@@ -1,0 +1,8 @@
+name: supply-chain-risk-auditor
+title: Supply Chain Risk Auditor
+description: 'Audits a project''s dependencies for supply-chain risk: version-matched
+  advisories for direct dependencies and the full lockfile tree, abandoned or archived
+  upstreams, npm publisher concentration, and install-time script execution. Use when
+  asked to audit dependencies, assess supply-chain or third...'
+category: Développement logiciel
+include_in_prompt: true

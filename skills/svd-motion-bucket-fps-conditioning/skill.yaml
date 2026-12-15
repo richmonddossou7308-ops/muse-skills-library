@@ -1,0 +1,5 @@
+name: svd-motion-bucket-fps-conditioning
+title: "SVD : motion bucket, fps et conditionnement image"
+description: "Use when tuning Stable Video Diffusion motion_bucket_id, fps, noise_aug_strength, seed and input image preparation to get controlled movement from a still image. Not for text prompting SVD, camera-path control in other models, or lip-sync generation."
+category: Vidéo et cinéma
+include_in_prompt: true

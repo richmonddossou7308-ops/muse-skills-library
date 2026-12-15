@@ -1,0 +1,5 @@
+name: svd-vertical-720p-short-clips
+title: "SVD en clips courts verticaux 720p sans filigrane"
+description: "Use when turning Stable Video Diffusion outputs into vertical 720p short clips for social ads, choosing portrait crops, chaining 14 or 25 frame generations and finishing with ffmpeg. Not for native vertical SVD training claims, long-form generation, or adding watermarks."
+category: Vidéo et cinéma
+include_in_prompt: true

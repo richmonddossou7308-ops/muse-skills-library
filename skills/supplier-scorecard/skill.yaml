@@ -1,0 +1,5 @@
+name: supplier-scorecard
+title: Supplier Scorecard
+description: Build supplier performance scorecards with KPIs, quality metrics, delivery performance, cost management, and improvement plans
+category: Développement logiciel
+include_in_prompt: true

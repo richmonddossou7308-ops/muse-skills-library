@@ -1,0 +1,5 @@
+name: svd-img2vid-diffusers-gpu
+title: "SVD image-to-video avec diffusers sur GPU"
+description: "Use when running Stable Video Diffusion SVD or SVD-XT locally with diffusers StableVideoDiffusionPipeline on an NVIDIA GPU, loading fp16 weights and exporting a 14 or 25 frame clip. Not for CPU-only machines, text-to-video prompts, ComfyUI graphs, or hosted SVD APIs."
+category: Vidéo et cinéma
+include_in_prompt: true

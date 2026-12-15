@@ -1,0 +1,8 @@
+name: support-ops
+title: Support Ops
+description: Use for any customer support operations question - SLA attainment and
+  breaches (first response, resolution, business hours, weekends, tickets about to
+  breach), how many agents to schedule per hour for a phone, chat or email queue and
+  where the roster is short (Erlang C, service level, handle time, s
+category: Marketing et vente
+include_in_prompt: true

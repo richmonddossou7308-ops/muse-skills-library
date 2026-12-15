@@ -1,0 +1,7 @@
+name: superset
+title: Apache Superset
+description: 'Apache Superset BI: SQL Lab, chart exploration, dashboard design with native/cross filters, virtual datasets
+  and Jinja, caching, RBAC/RLS, guest-token embedding and deployment. Use when building or troubleshooting Superset/Preset
+  charts, dashboards or config. Not for Metabase/Looker or pure SQL authoring.'
+category: Développement logiciel
+include_in_prompt: true

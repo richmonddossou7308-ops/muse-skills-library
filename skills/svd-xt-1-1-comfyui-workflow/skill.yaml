@@ -1,0 +1,5 @@
+name: svd-xt-1-1-comfyui-workflow
+title: "SVD-XT 1.1 dans ComfyUI"
+description: "Use when building a ComfyUI workflow for Stable Video Diffusion XT 1.1, placing the fp16 checkpoint and CLIP Vision encoder, wiring SVD_img2vid_Conditioning and exporting frames. Not for diffusers scripts, Wan or LTX ComfyUI graphs, or CPU-only ComfyUI."
+category: Vidéo et cinéma
+include_in_prompt: true

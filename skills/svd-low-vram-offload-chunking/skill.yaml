@@ -1,0 +1,5 @@
+name: svd-low-vram-offload-chunking
+title: "SVD basse VRAM : offload et chunking"
+description: "Use when Stable Video Diffusion runs out of VRAM on an 8 to 12 GB GPU and needs model CPU offload, UNet forward chunking, smaller decode_chunk_size or fewer frames. Not for making SVD run without a GPU, quantizing other video models, or training SVD."
+category: Vidéo et cinéma
+include_in_prompt: true

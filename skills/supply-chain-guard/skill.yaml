@@ -1,0 +1,7 @@
+name: supply-chain-guard
+title: Supply Chain Guard
+description: Detect and remediate software supply chain attacks in npm, PyPI, crates.io,
+  GitHub Actions, and CI/CD pipelines by scanning for known compromised packages,
+  malicious versions, filesystem IOCs, C2 indicators, and CI/CD misconfigurations.
+category: Développement logiciel
+include_in_prompt: true

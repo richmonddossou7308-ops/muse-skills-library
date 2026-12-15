@@ -1,0 +1,5 @@
+name: superset-and-metrics-serving
+title: Superset And Metrics Serving
+description: "Guides agents through Superset and metrics-serving workflows. Use when publishing governed metrics to Superset, defining semantic consistency for dashboards, or managing chart-ready analytical datasets. Not for self-service-only BI with no governance expectations or exploratory metrics without shared definitions."
+category: Données et analyse
+include_in_prompt: true

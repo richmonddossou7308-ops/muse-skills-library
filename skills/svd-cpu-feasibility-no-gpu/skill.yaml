@@ -1,0 +1,5 @@
+name: svd-cpu-feasibility-no-gpu
+title: "SVD sans GPU : faisabilité CPU et variantes quantifiées"
+description: "Use when evaluating whether Stable Video Diffusion can run on a CPU-only machine, checking GGUF, ONNX, optimum, bitsandbytes or TensorRT variants and proving infeasibility from RAM and VRAM numbers. Not for GPU installation steps, Wan CPU workflows, or hosted generation."
+category: Vidéo et cinéma
+include_in_prompt: true

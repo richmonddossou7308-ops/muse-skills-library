@@ -1,0 +1,5 @@
+name: surge-hebergement-statique-gratuit
+title: "Surge : hébergement statique gratuit, domaine personnalisé inclus"
+description: "Use when: publishing a static site free with Surge (unlimited projects, free custom domain and certificate, no bandwidth metering) and explaining its publish-rate and size limits. Not for: server-side apps, functions, or sites needing redirects/password protection on the free plan."
+category: Développement logiciel
+include_in_prompt: true

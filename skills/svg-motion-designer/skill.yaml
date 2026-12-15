@@ -1,0 +1,5 @@
+name: svg-motion-designer
+title: Svg Motion Designer
+description: Transform static SVG files and vector graphics into animated After Effects shape layers using ExtendScript. Covers vector path conversion, Trim Paths stroke reveals, shape morphing, layer separation, gradient vector styling, and fluid motion design. Use for animated SVG/logo/icon shape layers in After Effects. Requires After Effects; not for web-only SVG animation (use svg-animation).
+category: Motion design et animation
+include_in_prompt: true

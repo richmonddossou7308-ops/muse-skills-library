@@ -1,0 +1,5 @@
+name: svg-animation
+title: SVG Animation
+description: 'Use when animating an SVG: stroke draw-on/signature, path morphing, motion along a path, animated icons/logos, gradients or filters via CSS, SMIL, or GSAP MorphSVG/MotionPath. Not for raster image or video animation.'
+category: Motion design et animation
+include_in_prompt: true
