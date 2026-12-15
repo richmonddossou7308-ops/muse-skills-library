@@ -1,0 +1,7 @@
+name: stepfun-tts
+title: Stepfun Tts
+description: Generates speech with StepFun contextual TTS, including Chinese/Japanese
+  speech, emotional delivery, inline natural-language directions, cloned voices and
+  batch voice lines. Supports native HTTP, SSE, WebSocket and voice
+category: Musique et audio
+include_in_prompt: true

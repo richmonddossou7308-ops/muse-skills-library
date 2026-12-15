@@ -1,0 +1,7 @@
+name: stick-figure-shorts
+title: Stick Figure Shorts
+description: Makes original stick-figure story films (20–60 s, 16:9 for a YouTube
+  channel by default, 9:16 on request) drawn entirely in code, with SVG and React
+  in Remotion, voiced with ElevenLabs and timed word by word.
+category: Vidéo et cinéma
+include_in_prompt: true

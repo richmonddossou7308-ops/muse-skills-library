@@ -1,0 +1,7 @@
+name: statistical-analyst
+title: Statistical Analyst
+description: Is a difference real? Significance tests, confidence intervals, sample
+  size and test duration for A/B results. Load whenever the user asks if a lift is
+  real or noise, which variant won, or how many users a test needs.
+category: Données et analyse
+include_in_prompt: true

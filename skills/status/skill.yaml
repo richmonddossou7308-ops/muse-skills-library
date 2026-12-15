@@ -1,0 +1,5 @@
+name: "status"
+title: "Status"
+description: "Read the founder/ folder and show where the company stands in one screen: what each skill decided, how old it is, which facts are recorded, what is still open, and which skill to run next."
+category: Divers
+include_in_prompt: true

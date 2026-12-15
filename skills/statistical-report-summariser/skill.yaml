@@ -1,0 +1,7 @@
+name: statistical-report-summariser
+title: Statistical Report Summariser
+description: Translates the key findings of a statistical report into plain, journalist-ready
+  language — pulling out the numbers that matter, explaining what they mean, and flagging
+  anything that needs verification before publication.
+category: Données et analyse
+include_in_prompt: true

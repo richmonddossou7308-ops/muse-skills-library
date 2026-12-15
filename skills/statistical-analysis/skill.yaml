@@ -1,0 +1,5 @@
+name: statistical-analysis
+title: Statistical Analysis
+description: Apply statistical methods including descriptive stats, trend analysis, outlier detection, and hypothesis testing.
+category: Données et analyse
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: status-report
+title: Status Report
+description: Generate a status report with KPIs, risks, and action items.
+category: Business et productivité
+include_in_prompt: true

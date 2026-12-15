@@ -1,0 +1,5 @@
+name: stat-hypothesis-testing
+title: Hypothesis Testing
+description: Conduct statistical hypothesis testing including null/alternative hypothesis formulation, p-values, Type I/II errors, and test statistic selection. Use this skill when the user needs to determine whether a result is statistically significant, choose the right statistical test, interpret p-values correctly, or evaluate research findings — even if they say 'is this result significant', 'which statistical test should I use', or 'what does this p-value mean'. Not for causal effect estimation from observational data (use stat-causal-inference) or A/B test sizing/analysis.
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: stateful-workloads
+title: Stateful Workloads
+description: Covers running stateful systems — databases, queues, search indexes —
+  on Kubernetes, including StatefulSets and stable identity, durable storage, backup
+  and failover built into the platform rather than bolted on, and the
+category: Développement logiciel
+include_in_prompt: true

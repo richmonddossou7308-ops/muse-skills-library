@@ -1,0 +1,7 @@
+name: statistics-researcher
+title: Statistics Researcher
+description: Compiles a structured set of credible, ready-to-cite statistics on a
+  specific topic, sourced from recognised institutions, government databases, and
+  peer-reviewed research.
+category: Recherche et écriture
+include_in_prompt: true

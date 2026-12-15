@@ -1,0 +1,7 @@
+name: statsmodels
+title: Statsmodels
+description: 'Fits and diagnoses Python statistical models including OLS, GLM, discrete
+  and mixed models, ARIMA and SARIMAX. Supports coefficient inference, marginal effects,
+  model comparison and time series forecasting with explicit '
+category: Développement logiciel
+include_in_prompt: true

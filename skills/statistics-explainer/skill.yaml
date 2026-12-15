@@ -1,0 +1,7 @@
+name: statistics-explainer
+title: Statistics Explainer
+description: Rewrites a complex statistic — including percentage changes, relative
+  risk, confidence intervals, medians, and index numbers — in plain language that
+  a general audience can understand without sacrificing factual accuracy.
+category: Données et analyse
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: status-report-drafter-scott-margetts
+title: Status Report Drafter Scott Margetts
+description: Draft matter status reports from emails, call notes, and updates. Internal
+  and client-facing formats, RAG logic, variance commentary, escalation flags. Use
+  when asked to draft a status report, write a project update, sum
+category: IA et agents
+include_in_prompt: true

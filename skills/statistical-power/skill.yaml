@@ -1,0 +1,5 @@
+name: statistical-power
+title: Statistical Power
+description: Calculates sample sizes and statistical power for study planning.
+category: Données et analyse
+include_in_prompt: true
