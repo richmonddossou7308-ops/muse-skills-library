@@ -1,0 +1,7 @@
+name: github-sensitive-data-cleanup
+title: Github Sensitive Data Cleanup
+description: Scans and removes sensitive data (secrets, API keys, private domains/IPs,
+  PII) from GitHub repository history, then verifies and force-pushes safely. Use
+  for 清理敏感数据 / 历史重写 / 泄露, "scan sensitive data", "clean git history"
+category: Développement logiciel
+include_in_prompt: true

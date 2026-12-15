@@ -1,0 +1,5 @@
+name: gitea-tea
+title: Gitea via tea CLI — forge Git auto-hébergée
+description: Work with Gitea using tea CLI for auth, repo, issue, pull request, release, actions, webhook, and notification workflows. Use when user references Gitea, self-hosted git forges, or asks for tea commands.
+category: Développement logiciel
+include_in_prompt: true

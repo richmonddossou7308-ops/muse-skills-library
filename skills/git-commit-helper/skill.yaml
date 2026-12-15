@@ -1,0 +1,6 @@
+name: git-commit-helper
+title: Git Commit Helper
+description: Generate descriptive commit messages by analyzing git diffs. Use when
+  the user asks for help writing commit messages or reviewing staged changes.
+category: Développement logiciel
+include_in_prompt: true

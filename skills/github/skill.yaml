@@ -1,0 +1,5 @@
+name: github
+title: GitHub
+description: "Interact with GitHub using the gh CLI: create issues, open pull requests, check CI status, review PRs, manage releases, and run advanced queries with --json/--jq. Use for GitHub repositories, PRs, issues, code search, releases, or Actions runs."
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: gitlab-workflow
+title: GitLab Workflow
+description: "GitLab best practices for merge requests, CI/CD pipelines, issue tracking, and DevOps workflows. Use when working with GitLab projects, merge requests, .gitlab-ci.yml, environments, or the glab CLI."
+category: Business et productivité
+include_in_prompt: true

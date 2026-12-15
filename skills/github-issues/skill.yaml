@@ -1,0 +1,7 @@
+name: github-issues
+title: Github Issues
+description: Create, manage, triage, and close GitHub issues. Search existing issues,
+  add labels, assign people, and link to PRs. Works with gh CLI or falls back to git
+  + GitHub REST API via curl.
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: github-review-pr
+title: Github Review Pr
+description: Reviews PRs against the live base with immutable objects and three-way
+  merges. Use for PR review/merge readiness, main changed, closed-PR reconsideration,
+  open-PR sweeps, review-led repair, or explicitly requested indepe
+category: Développement logiciel
+include_in_prompt: true

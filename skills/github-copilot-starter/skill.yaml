@@ -1,0 +1,5 @@
+name: github-copilot-starter
+title: Github Copilot Starter
+description: 'name: github-copilot-starter'
+category: Développement logiciel
+include_in_prompt: true

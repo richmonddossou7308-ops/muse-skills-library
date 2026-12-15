@@ -1,0 +1,7 @@
+name: git-workflow-and-versioning
+title: Git Workflow And Versioning
+description: 'Structures git workflow practices. Use when making any code change.
+  Use when committing, branching, resolving conflicts, splitting uncommitted work
+  in a messy working tree into clean atomic commits, opening or reviewing '
+category: Développement logiciel
+include_in_prompt: true

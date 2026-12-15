@@ -1,0 +1,7 @@
+name: git-workflow
+title: Git Workflow
+description: Git workflow patterns including branching strategies, commit conventions,
+  keeping history clean and readable, tidying local commits before merging, merge
+  vs rebase, conflict resolution, and collaborative development best
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: git-flow-branch-creator
+title: Git Flow Branch Creator
+description: 'name: git-flow-branch-creator'
+category: Développement logiciel
+include_in_prompt: true

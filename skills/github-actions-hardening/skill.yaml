@@ -1,0 +1,5 @@
+name: github-actions-hardening
+title: Github Actions Hardening
+description: 'name: github-actions-hardening'
+category: Développement logiciel
+include_in_prompt: true

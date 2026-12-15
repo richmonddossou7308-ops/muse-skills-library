@@ -1,0 +1,7 @@
+name: git-worktree-manager
+title: Git Worktree Manager
+description: Use when running several branches or agents in parallel on one repo.
+  Creates worktrees with isolated ports and env via worktree_manager.py and removes
+  stale ones with worktree_cleanup.py.
+category: Développement logiciel
+include_in_prompt: true

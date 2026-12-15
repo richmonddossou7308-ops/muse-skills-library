@@ -1,0 +1,5 @@
+name: gif-cinema
+title: GIF Cinema
+description: "Make multi-scene animated stories and motion-design GIFs or MP4s from existing GIFs, editable text/shape/stroke layers, sprite atlases and reviewed takes."
+category: Motion design et animation
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: ghostty-use
+title: Ghostty Use
+description: Backs up Codex/Claude/agy sessions across terminals, restores IDs in
+  Ghostty and locates open tabs (保存会话/重启前备份/恢复窗口/会话找不到). Lists, attaches, saves and
+  moves UU Remote sessions to ordinary Ghostty tabs (网易 UU). Audits sur
+category: Business et productivité
+include_in_prompt: true

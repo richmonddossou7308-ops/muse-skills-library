@@ -1,0 +1,7 @@
+name: gitops
+title: Gitops
+description: Establishes Git as the single source of truth for deployed state, with
+  a pull-based controller reconciling the cluster to match a repo instead of humans
+  or pipelines pushing changes via kubectl or helm. Use this whenever
+category: Développement logiciel
+include_in_prompt: true

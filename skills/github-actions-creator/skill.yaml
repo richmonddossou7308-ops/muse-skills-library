@@ -1,0 +1,8 @@
+name: github-actions-creator
+title: Github Actions Creator
+description: Use when the user wants to create, generate, or set up a GitHub Actions
+  workflow. Handles CI/CD pipelines, testing, deployment, linting, security scanning,
+  release automation, Docker builds, scheduled tasks, and any custom workflow for
+  any language or framework.
+category: Développement logiciel
+include_in_prompt: true

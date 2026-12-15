@@ -1,0 +1,5 @@
+name: github-release
+title: Github Release
+description: Guides IA through releasing a new version of a GitHub library end-to-end.
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: github-repo-management
+title: Github Repo Management
+description: Clone, create, fork or configure a specific GitHub repository, release,
+  workflow or secret when requested. Use for repository administration; read-only
+  inspection does not authorize visibility changes, publication or…
+category: Développement logiciel
+include_in_prompt: true

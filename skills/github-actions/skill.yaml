@@ -1,0 +1,7 @@
+name: github-actions
+title: Github Actions
+description: Build, test, and deploy applications using GitHub Actions workflows.
+  Create CI/CD pipelines, configure runners, manage secrets, and automate software
+  delivery. Use when working with GitHub repositories, automating builds
+category: Développement logiciel
+include_in_prompt: true

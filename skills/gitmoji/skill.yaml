@@ -1,0 +1,7 @@
+name: gitmoji
+title: Gitmoji
+description: 'description: ''Generates commit messages following the gitmoji convention
+  (https://gitmoji.dev) — picks the right emoji for the intent of the change and writes
+  a well-formed message. Use when asked to "write a gitmoji com'
+category: Développement logiciel
+include_in_prompt: true

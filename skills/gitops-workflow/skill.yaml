@@ -1,0 +1,6 @@
+name: gitops-workflow
+title: Gitops Workflow
+description: Complete guide to implementing GitOps workflows with ArgoCD and Flux
+  for automated Kubernetes deployments.
+category: Business et productivité
+include_in_prompt: true

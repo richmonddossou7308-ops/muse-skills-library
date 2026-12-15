@@ -1,0 +1,7 @@
+name: github-pr-workflow
+title: Github Pr Workflow
+description: Prepare or manage a GitHub PR, its requested CI repairs, or an authorized
+  merge. Use for the specified PR lifecycle steps; editing alone does not imply commit/push/merge
+  and a review does not imply posting.
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: gitlab-pages-ci
+title: Gitlab Pages Ci
+description: "GitLab CI — test job and GitLab Pages job (artifact `public/`); `.gitlab-ci.yml` templates"
+category: Développement logiciel
+include_in_prompt: true

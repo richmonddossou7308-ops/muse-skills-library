@@ -1,0 +1,5 @@
+name: git-hooks-automation
+title: "Git Hooks Automation - qualité avant CI"
+description: "Set up Git hooks with Husky, lint-staged, the pre-commit framework and commitlint: automate formatting, linting, type-checking and commit-message enforcement before code reaches CI. Use when asked for pre-commit hooks or local quality gates. Hooks are fast feedback; CI remains the authoritative gate."
+category: Développement logiciel
+include_in_prompt: true

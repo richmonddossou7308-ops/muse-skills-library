@@ -1,0 +1,5 @@
+name: git-story-film
+title: "Git story film"
+description: "Direct an animated film of about two minutes from a software repository's Git history, from real commits to a rendered MP4."
+category: Vidéo et cinéma
+include_in_prompt: true

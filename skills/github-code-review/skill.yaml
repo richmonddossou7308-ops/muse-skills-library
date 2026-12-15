@@ -1,0 +1,7 @@
+name: github-code-review
+title: Github Code Review
+description: Review a local diff or GitHub PR for concrete correctness and risk findings.
+  Use for an explicit code review; report locally unless posting comments or a formal
+  review was requested.
+category: Développement logiciel
+include_in_prompt: true

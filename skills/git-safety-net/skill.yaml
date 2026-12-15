@@ -1,0 +1,7 @@
+name: git-safety-net
+title: Git Safety Net
+description: 'Audits, preserves and recovers local Git state before cleanup: unpushed
+  or wrong-branch commits, dirty worktrees, duplicate clones, stashes, dangling commits,
+  squash-merge uncertainty. Use when the user fears lost work, '
+category: Développement logiciel
+include_in_prompt: true

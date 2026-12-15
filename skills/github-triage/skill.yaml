@@ -1,0 +1,5 @@
+name: github-triage
+title: Github Triage
+description: Triages a repository's open GitHub issues and pull requests via the gh CLI. Optionally reviews and merges ready PRs — incrementally merging passing automated/bot PRs and maintainer-approved ones, and spawning review subagents for never-reviewed ones — then closes already-resolved issues with comm...
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: glassmorphism
+title: Glassmorphism
+description: 'Use for frosted glass UI and Apple liquid-glass style: translucent panels with backdrop-filter blur, edge/specular highlights, SVG refraction, hover/scroll/enter motion, and reduced-transparency fallbacks. Not as a default surface over flat backgrounds.'
+category: Motion design et animation
+include_in_prompt: true

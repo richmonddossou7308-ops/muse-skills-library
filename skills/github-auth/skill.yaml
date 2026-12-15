@@ -1,0 +1,7 @@
+name: github-auth
+title: Github Auth
+description: Set up or troubleshoot GitHub authentication when the requested operation
+  lacks suitable access. Reuse working connectors/credentials; ordinary GitHub reads
+  and local diffs do not require reauthentication or global Git…
+category: Développement logiciel
+include_in_prompt: true

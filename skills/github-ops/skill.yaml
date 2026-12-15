@@ -1,0 +1,7 @@
+name: github-ops
+title: Github Ops
+description: GitHub repository operations, automation, and management. Issue triage,
+  PR management, CI/CD operations, release management, and security monitoring using
+  the gh CLI. Use when the user wants to manage GitHub issues, PRs,
+category: Développement logiciel
+include_in_prompt: true

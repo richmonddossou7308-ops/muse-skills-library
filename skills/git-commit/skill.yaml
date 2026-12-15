@@ -1,0 +1,7 @@
+name: git-commit
+title: Git Commit
+description: 'description: ''Use this skill when the user wants to make a Git commit
+  or split changes into more than one commit. Also use it when the user types "/commit"
+  or asks for a conventional commit. The skill examines the diff, '
+category: Développement logiciel
+include_in_prompt: true

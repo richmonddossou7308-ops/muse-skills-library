@@ -1,0 +1,7 @@
+name: giurisprudenza-lampo
+title: Giurisprudenza Lampo Giovanna Panucci
+description: Ricerca giurisprudenziale rapida per ottenere un quadro di orientamento
+  iniziale su un tema giuridico. Si attiva con "giurisprudenza-lampo [tema]", "cerca
+  giurisprudenza su [tema]", "sentenze su [tema]", "pronunce su [te
+category: Divers
+include_in_prompt: true

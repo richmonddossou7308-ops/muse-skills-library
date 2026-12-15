@@ -1,0 +1,7 @@
+name: github-contributor
+title: Github Contributor
+description: Ships pull requests to open-source projects you don't maintain — CONTRIBUTING
+  compliance, PR-size/scope checks, minimal-diff implementation, AI-disclosure PR
+  descriptions, and rebase or bot-review replies. Use for 提 PR /
+category: Développement logiciel
+include_in_prompt: true
