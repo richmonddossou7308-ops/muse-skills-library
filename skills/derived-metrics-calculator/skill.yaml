@@ -1,0 +1,7 @@
+name: derived-metrics-calculator
+title: Derived Metrics Calculator
+description: Takes raw numbers you provide and calculates derived figures — percentage
+  changes, per-capita rates, index values, or ratios — with plain-language explanations
+  ready to drop into a story.
+category: Données et analyse
+include_in_prompt: true

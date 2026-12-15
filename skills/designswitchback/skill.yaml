@@ -1,0 +1,5 @@
+name: designswitchback
+title: Designswitchback
+description: Design a switchback experiment step-by-step. Use for marketplace or supply-demand experiments with strong network effects where user-level randomization is infeasible. Not for user-level randomization without interference (use ab-test-setup) or geographic units (use designgeo).
+category: Marketing et vente
+include_in_prompt: true

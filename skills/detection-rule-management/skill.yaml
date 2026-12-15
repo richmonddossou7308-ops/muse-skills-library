@@ -1,0 +1,7 @@
+name: detection-rule-management
+title: Detection Rule Management
+description: Create, tune, and manage Elastic Security detection rules (SIEM and Endpoint).
+  Use for false positives, exceptions, new coverage, noisy rules, or rule management
+  via Kibana API.
+category: Business et productivité
+include_in_prompt: true

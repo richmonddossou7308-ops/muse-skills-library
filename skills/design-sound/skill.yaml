@@ -1,0 +1,9 @@
+name: design-sound
+title: Design Sound
+description: 'Make, find, choose and mix SFX and music for a video, game or reel: search the sound library,
+  fetch real sounds from the web, make sounds by code (learn a recording into a model with knobs, or write
+  a designed gesture), fit music to the cut, mix to platform loudness and check every cue. ElevenLabs
+  and picture foley only when named. Licences are warned, never blocking. Use automatically for sound
+  d'
+category: Musique et audio
+include_in_prompt: true

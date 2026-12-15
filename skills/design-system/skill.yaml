@@ -1,0 +1,5 @@
+name: design-system
+title: Design System
+description: Audit, document, or extend your design system.
+category: Design et image
+include_in_prompt: true

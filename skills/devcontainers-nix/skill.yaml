@@ -1,0 +1,7 @@
+name: devcontainers-nix
+title: Devcontainers Nix
+description: 'Create reproducible development environments with Dev Containers, Nix
+  flakes, and Devbox for consistent toolchains across teams. Use when onboarding developers,
+  standardizing build environments, or eliminating "works on '
+category: Développement logiciel
+include_in_prompt: true

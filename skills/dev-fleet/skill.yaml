@@ -1,0 +1,9 @@
+name: dev-fleet
+title: Dev Fleet
+description: Drive the development agent fleet (code-builder, fact-verifier, coherence-checker,
+  code-reviewer) through build, verify, cohere, review and commit with explicit hand-offs.
+  Use for a non-trivial change where correctness and fact accuracy matter and the
+  steps must actually run in order, when choosing which fleet agent to dispatch, or
+  when wiring a new agent into the pipeline.
+category: IA et agents
+include_in_prompt: true

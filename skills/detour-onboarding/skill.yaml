@@ -1,0 +1,5 @@
+name: detour-onboarding
+title: Detour Onboarding
+description: 'Complete onboarding guide for developers who are new to Detour, the open-source deferred deep linking SDK by Software Mansion. Use this skill whenever a user asks what Detour is, how to get started with Detour, how to set up deep linking with Detour, how to install the Detour SDK, how to configure the Detour dashboard, or how deferred deep linking works. Also use it when the user has no prior deep linking setup and wants to add deep links to their app. Covers everything from zero to production: account setup,…'
+category: Business et productivité
+include_in_prompt: true

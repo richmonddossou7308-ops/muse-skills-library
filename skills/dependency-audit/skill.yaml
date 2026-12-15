@@ -1,0 +1,6 @@
+name: dependency-audit
+title: Dependency Audit
+description: Run a dependency audit for Composer or npm projects and propose a safe
+  upgrade plan.
+category: Développement logiciel
+include_in_prompt: true

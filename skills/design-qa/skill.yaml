@@ -1,0 +1,8 @@
+name: design-qa
+title: Design QA
+description: 'Use when a UI screen, page or component is about to be called done,
+  handed off or shipped, or when generated UI looks generic or half-finished. Gates
+  the rendered result, not the design file - finds controls that do nothing, placeholder
+  copy, removed focus rings, missing loading/empty/error states, '
+category: Design et image
+include_in_prompt: true

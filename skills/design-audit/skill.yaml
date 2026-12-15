@@ -1,0 +1,5 @@
+name: design-audit
+title: Design Audit
+description: Design audit checklist - motion gaps, accessibility, color consistency, responsive, performance.
+category: Design et image
+include_in_prompt: true

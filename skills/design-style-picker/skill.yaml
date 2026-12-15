@@ -1,0 +1,7 @@
+name: design-style-picker
+title: Design Style Picker
+description: Batch-generate and compare visual design directions so a user can choose
+  the style they actually want. Use when the user says they cannot describe an abstract
+  visual style, asks for many style options, wants to choose fr
+category: Design et image
+include_in_prompt: true

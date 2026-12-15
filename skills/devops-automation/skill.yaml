@@ -1,0 +1,5 @@
+name: devops-automation
+title: "DevOps Automation"
+description: "DevOps and IT Ops automation - CI/CD, monitoring, incident management, and infrastructure workflows"
+category: Développement logiciel
+include_in_prompt: true

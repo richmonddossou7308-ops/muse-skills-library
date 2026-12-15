@@ -1,0 +1,5 @@
+name: designclustertest
+title: Designclustertest
+description: Design a cluster randomized experiment step-by-step. Use when treatment affects groups (cities, stores, schools), network effects are present, or user-level randomization would cause interference. Not for individual randomization without interference (use ab-test-setup).
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: desktop-client-dev
+title: Desktop Client Dev
+description: Develop, extend, test and release the OpenMotion / OpenDesign Next cloud-first
+  Electron desktop client, universal host bridge, local atomic capabilities, Web Connect
+  Script, and two-tier signed configuration. Use when ch
+category: Développement logiciel
+include_in_prompt: true

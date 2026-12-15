@@ -1,0 +1,8 @@
+name: design-system-audit
+title: Design System Adoption Audit
+description: Assess adoption, coverage, repeated patterns, deviations and documented exceptions of a named
+  design system across a defined sample of product artifacts with an as-of boundary. Use for adoption
+  and deviation questions. Not for defining a new system, refactoring, or claiming organisation-wide adoption
+  from an undeclared sample.
+category: Design et image
+include_in_prompt: true

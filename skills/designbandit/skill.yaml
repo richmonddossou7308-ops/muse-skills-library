@@ -1,0 +1,5 @@
+name: designbandit
+title: Designbandit
+description: Design a multi-armed bandit for continuous optimization step-by-step. Use for content recommendations, personalization, or when minimizing regret matters more than establishing causality. Not for proving causality with a fixed A/B test (use ab-test-setup) or delayed rewards.
+category: Données et analyse
+include_in_prompt: true

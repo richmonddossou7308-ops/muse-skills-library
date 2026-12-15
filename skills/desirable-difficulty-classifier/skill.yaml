@@ -1,0 +1,8 @@
+name: desirable-difficulty-classifier
+title: Desirable Difficulty Classifier
+description: Classifies a learning activity or study method as a desirable difficulty (spacing, interleaving,
+  retrieval, generation) or useless friction, with redesign advice. Use when auditing a study method,
+  course or practice regimen for evidence-based difficulty. Not for building a full study schedule (use
+  retrieval-practice-study-system).
+category: Éducation et formation
+include_in_prompt: true

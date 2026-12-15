@@ -1,0 +1,5 @@
+name: design-system-brand-kit-tokens-css-variables
+title: "Design system et Brand Kit : tokens CSS réutilisables"
+description: "Use when: turning a client's logo, colours and type into reusable design tokens and components so every page/poster stays consistent and mobile-first. Not for: inventing a brand identity from scratch or logo design contests."
+category: Design et image
+include_in_prompt: true

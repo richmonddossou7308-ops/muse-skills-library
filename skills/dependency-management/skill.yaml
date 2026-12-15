@@ -1,0 +1,5 @@
+name: dependency-management
+title: Dependency Management
+description: Manage third-party libraries, runtimes, and SaaS dependencies.
+category: Développement logiciel
+include_in_prompt: true

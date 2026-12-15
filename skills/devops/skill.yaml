@@ -1,0 +1,7 @@
+name: devops
+title: Devops
+description: Deploy to Cloudflare (Workers, R2, D1), Docker, GCP (Cloud Run, GKE),
+  Kubernetes (kubectl, Helm). Use for serverless, containers, CI/CD, GitOps, security
+  audit.
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: dependency-auditor
+title: Dependency Auditor
+description: Audit project dependencies for CVEs and licenses and plan safe upgrades.
+  Use whenever the user asks if their packages are safe, before a release or major
+  version bump, while chasing a CVE, or for a license review.
+category: Développement logiciel
+include_in_prompt: true

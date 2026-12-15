@@ -1,0 +1,5 @@
+name: deploy-checklist
+title: Deploy Checklist
+description: Pre-deployment verification checklist.
+category: Développement logiciel
+include_in_prompt: true

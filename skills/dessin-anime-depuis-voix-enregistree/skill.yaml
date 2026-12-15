@@ -1,0 +1,5 @@
+name: dessin-anime-depuis-voix-enregistree
+title: "Dessin animé depuis une voix enregistrée"
+description: "Activer quand un épisode animé vertical part d'une prise de voix déjà enregistrée ou dictée et qu'il faut en tirer scènes, images de base et animation synchronisée. Ne pas activer pour écrire le scénario seul, choisir une voix TTS, ni pour un cartoon dessiné en code SVG. Voisines : cartoon-shorts, voiceover-whole-take-sync-clips, decoupage-voix-en-scenes-5s."
+category: Motion design et animation
+include_in_prompt: true

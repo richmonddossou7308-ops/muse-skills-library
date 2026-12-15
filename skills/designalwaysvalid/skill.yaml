@@ -1,0 +1,5 @@
+name: designalwaysvalid
+title: Designalwaysvalid
+description: Design an always-valid (mSPRT / confidence-sequence) test that allows continuous peeking without alpha inflation. Use when peek discipline is hard to enforce or when a live dashboard is desired. Not for pre-planned interim looks only (use designsequential).
+category: Design et image
+include_in_prompt: true

@@ -1,0 +1,8 @@
+name: design-animate
+title: Design Animate
+description: 'Add purposeful motion to interfaces using modern CSS — scroll-driven animations, view transitions,
+  @starting-style, and GPU-accelerated transforms. Zero JS animation libraries needed. Supports web and
+  Flutter. Use when: ''add animation'', ''animate'', ''add motion'', ''transitions'', ''scroll animation'',
+  ''page transitions'', ''loading animation'', ''micro-interactions''.'
+category: Motion design et animation
+include_in_prompt: true

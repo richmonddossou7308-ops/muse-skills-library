@@ -1,0 +1,5 @@
+name: deploy-to-vercel
+title: Deploy to Vercel
+description: Deploy applications and websites to Vercel as preview by default, linked to git for automatic deploys.
+category: Développement logiciel
+include_in_prompt: true

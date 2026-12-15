@@ -1,0 +1,7 @@
+name: dependency-updater
+title: Dependency Updater
+description: Smart dependency management for any language. Auto-detects project type,
+  applies safe updates automatically, prompts for major versions, diagnoses and fixes
+  dependency issues.
+category: Recherche et écriture
+include_in_prompt: true

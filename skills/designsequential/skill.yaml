@@ -1,0 +1,5 @@
+name: designsequential
+title: Designsequential
+description: Design a sequential (group sequential) experiment with formal interim analyses and alpha-spending functions. Use when you want the option to stop early for efficacy, futility, or harm without inflating false positive rates. Not for continuous peeking on a live dashboard (use designalwaysvalid).
+category: Données et analyse
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: design-critique
+title: Design Critique
+description: Get structured design feedback on usability, hierarchy, and consistency.
+category: Design et image
+include_in_prompt: true

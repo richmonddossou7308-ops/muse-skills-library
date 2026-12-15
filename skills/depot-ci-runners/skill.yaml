@@ -1,0 +1,4 @@
+name: "depot-ci-runners"
+title: "Depot CI et runners GitHub Actions"
+description: "Depot (depot.dev) : runners GitHub Actions et Depot CI hébergés payants sans palier gratuit, CLI MIT installée localement, migration de workflows. À utiliser pour évaluer Depot honnêtement avant tout compte."
+category: Développement logiciel

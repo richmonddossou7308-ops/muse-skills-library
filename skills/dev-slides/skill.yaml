@@ -1,0 +1,5 @@
+name: dev-slides
+title: "CLAUDE OFFICE SKILL - Enhanced Metadata v2.0"
+description: "This skill enables creation of developer-focused presentations using **Slidev** - a Vue-powered presentation framework. Write slides in Markdown with live code demos, diagrams, and components."
+category: Business et productivité
+include_in_prompt: true

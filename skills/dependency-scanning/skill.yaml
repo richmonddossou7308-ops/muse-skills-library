@@ -1,0 +1,7 @@
+name: dependency-scanning
+title: Dependency Scanning
+description: Scan package dependencies for known vulnerabilities using Snyk, Dependabot,
+  and OWASP Dependency-Check. Identify and remediate vulnerable libraries in your
+  software supply chain. Use when managing third-party dependencie
+category: Développement logiciel
+include_in_prompt: true

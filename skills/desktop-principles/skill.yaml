@@ -1,0 +1,5 @@
+name: desktop-principles
+title: Desktop Principles
+description: Desktop-specific UX principles - hover states, pointer precision, keyboard shortcuts, multi-window, focus management. Covers macOS, Windows, Linux, web desktop.
+category: Développement logiciel
+include_in_prompt: true

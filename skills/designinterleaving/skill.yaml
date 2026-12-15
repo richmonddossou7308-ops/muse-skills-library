@@ -1,0 +1,5 @@
+name: designinterleaving
+title: Designinterleaving
+description: Design an interleaving experiment to compare two ranking or recommendation systems. Use when comparing search results, recommendation feeds, or any system that produces ranked lists. Much more sensitive than standard A/B tests for ranking quality. Not for non-ranking product changes (use ab-test-setup).
+category: Données et analyse
+include_in_prompt: true

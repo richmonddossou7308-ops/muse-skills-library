@@ -1,0 +1,7 @@
+name: devops-terraform-modules
+title: Devops Terraform Modules
+description: Covers designing Terraform modules that are reusable and composable rather
+  than copy-pasted or over-engineered — clean input/output interfaces, version pinning,
+  and knowing when abstraction earns its complexity. Use this
+category: Développement logiciel
+include_in_prompt: true

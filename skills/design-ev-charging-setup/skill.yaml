@@ -1,0 +1,7 @@
+name: design-ev-charging-setup
+title: Design EV Charging Setup
+description: Use when planning or installing home EV charging equipment to select the right charger level,
+  electrical requirements, and installation approach. Not for DIY work on the main electrical panel —
+  final installation and permits belong to a licensed electrician.
+category: Design et image
+include_in_prompt: true

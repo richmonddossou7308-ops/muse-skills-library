@@ -1,0 +1,7 @@
+name: developer-experience
+title: Developer Experience
+description: Cuts the friction between having an idea and seeing it running — fast
+  local feedback loops, painless environment setup, and DORA-plus metrics that reveal
+  where time actually goes. Use this whenever the user complains loc
+category: Développement logiciel
+include_in_prompt: true

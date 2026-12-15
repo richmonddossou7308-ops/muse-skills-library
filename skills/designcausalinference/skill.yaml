@@ -1,0 +1,5 @@
+name: designcausalinference
+title: Designcausalinference
+description: Design a causal inference study using observational methods (DiD, RDD, PSM, IV) step-by-step. Use when randomization is not possible and you need to analyze historical data, policy changes, or natural experiments. Not when randomization is feasible (use ab-test-setup/designclustertest).
+category: Développement logiciel
+include_in_prompt: true

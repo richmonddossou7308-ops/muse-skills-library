@@ -1,0 +1,9 @@
+name: design-mirror
+title: Design Mirror
+description: Replicate the visual style of any website and apply it to your existing
+  codebase. Use this skill whenever the user wants to match a site's design, mirror
+  a UI aesthetic, make their app look like another site, or replicate a specific visual
+  style from a URL. Trigger on phrases like 'make it look like', 'match the design
+  of', 'copy the style from', 'I want my app to look like X', 'mirror this design
+category: Design et image
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: deprecation-and-migration
+title: Deprecation And Migration
+description: Manages deprecation and migration. Use when removing old systems, APIs,
+  or features. Use when migrating users from one implementation to another. Use when
+  migrating a database schema in production, such as renaming or dr
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,6 @@
+name: derisk-measurement-advisor
+title: Derisk Measurement Advisor
+description: Identify what to measure, test, or track to de-risk a product or AI idea.
+  Use when stress-testing an idea across internal (DUFV) and external (PESTEL) dimensions.
+category: Réseaux sociaux
+include_in_prompt: true

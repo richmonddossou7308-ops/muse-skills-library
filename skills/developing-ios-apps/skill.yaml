@@ -1,0 +1,7 @@
+name: developing-ios-apps
+title: Developing Ios Apps
+description: 'Builds and ships iOS/macOS apps with XcodeGen, SwiftUI and SPM: Xcode
+  build fixes, device deployment, Apple Developer signing/notarization, CI/CD pipelines.
+  Use for XcodeGen project.yml setup, "Library not loaded @rpath"'
+category: Développement logiciel
+include_in_prompt: true

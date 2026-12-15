@@ -1,0 +1,7 @@
+name: deployment-strategies
+title: Deployment Strategies
+description: 'Chooses and implements the deployment technique — blue-green, canary,
+  rolling, or shadow — that buys the most information before you''re fully committed,
+  plus the rollback plan that makes each one safe. Use this whenever '
+category: Développement logiciel
+include_in_prompt: true

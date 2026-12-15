@@ -1,0 +1,12 @@
+name: deploying-containers-to-amazon-lightsail
+title: Deploying Containers to Amazon Lightsail
+description: Deploys, hosts, or runs a container or Docker app on Amazon Lightsail Container Service and
+  returns a live, managed HTTPS URL at a flat monthly price — no cluster, VPC, load balancer, or registry
+  to set up. Used when deploying a container image to Lightsail from a local Docker build, a public registry
+  image, or a GitHub repo, or when a Lightsail container deployment fails or won't serve — including when
+  the request doesn't name Lightsail but asks to run one always-on container behind a public URL at a
+  flat, predictable monthly price. Not for running an app on a Lightsail instance (VM) or Amazon EC2 instead
+  of the container service, and not for workloads needing Kubernetes, autoscaling, scale-to-zero, or per-request
+  pricing (use Amazon ECS/EKS or ECS Express Mode).
+category: Marketing et vente
+include_in_prompt: true

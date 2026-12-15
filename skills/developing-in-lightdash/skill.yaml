@@ -1,0 +1,7 @@
+name: developing-in-lightdash
+title: Developing in Lightdash
+description: 'Lightdash BI-as-code: semantic layer YAML (metrics, dimensions, joins on dbt models), charts/dashboards/spaces
+  as code, lightdash CLI deploy/upload/download/lint and data apps. Use when editing Lightdash YAML, metrics or dashboards
+  as code. Not for dbt modeling without Lightdash or other BI tools (use data-bi-tools).'
+category: Développement logiciel
+include_in_prompt: true

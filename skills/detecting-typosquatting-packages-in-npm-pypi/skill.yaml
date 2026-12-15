@@ -1,0 +1,5 @@
+name: detecting-typosquatting-packages-in-npm-pypi
+title: "Typosquatting Defense - protéger ses dépendances npm/PyPI"
+description: "Defend your own project's dependency tree against typosquatting and dependency confusion in npm and PyPI: watchlist from your manifests, generate typo variants, check registry existence, score lookalikes, emit a blocklist. Defensive only; manual review before any action, no bulk takedowns."
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,8 @@
+name: design-system-guard
+title: Design System Guard
+description: Protect UI consistency by reviewing code, pull requests, components or specs against the
+  project's actual design tokens, spacing, typography, color, radius, variants, reusable patterns, dark
+  mode and contrast. Use before implementation when a feature risks new visual primitives. Not for inventing
+  a replacement design system.
+category: Design et image
+include_in_prompt: true

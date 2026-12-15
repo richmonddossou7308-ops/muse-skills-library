@@ -1,0 +1,5 @@
+name: design-screens
+title: Design Screens
+description: "Use when designing, building, or changing a product screen, flow, or component in Figma, an HTML prototype, or product code, including new screens, states, redesigns, and edits to approved work. Not for auditing an existing design system without changing screens."
+category: Design et image
+include_in_prompt: true

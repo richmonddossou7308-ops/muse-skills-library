@@ -1,0 +1,7 @@
+name: design-system-boss
+title: Design System Boss
+description: A router. Read the app, match one playbook, copy its steps into .design-system/state.md
+  word for word, and run them. A step you drop stays in the list as skipped (<reason>).
+  Words and default taste are in build-design-sy
+category: Design et image
+include_in_prompt: true

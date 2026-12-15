@@ -1,0 +1,7 @@
+name: develop-premiere-pro-mcp
+title: develop-premiere-pro-mcp — dev guide
+description: 'Develop, debug, test, review, document, and release the premiere-pro-mcp
+  repository: MCP tools, schemas, server registration, CEP or UXP bridges, generated
+  ExtendScript, authority profiles, packaging and release metadata.'
+category: Vidéo et cinéma
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: design-system-patterns
+title: Design System Patterns
+description: 'Build scalable design systems with design tokens, theming infrastructure,
+  and component architecture patterns. Use when creating design tokens, implementing
+  theme switching, building component libraries, or establishing '
+category: Design et image
+include_in_prompt: true

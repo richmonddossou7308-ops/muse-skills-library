@@ -1,0 +1,7 @@
+name: design-code-architecture
+title: Design Code Architecture
+description: 'Guided journey from an app idea to a deliberate architecture: boundaries,
+  domain model, data decisions, and resilience, making only the expensive-to-reverse
+  decisions and deferring the rest. Orchestrates eight skills pha'
+category: Design et image
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: designgeo
+title: Designgeo
+description: Design a geo experiment / matched markets test. Use when user-level randomization is infeasible (brand, TV, OOH, marketplace supply-side) but you can randomize or match at geographic units (DMAs, cities, states). Not for user-level online tests (use ab-test-setup) or time-based marketplace tests (use designswitchback).
+category: Marketing et vente
+include_in_prompt: true

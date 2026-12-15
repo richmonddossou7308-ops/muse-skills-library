@@ -1,0 +1,5 @@
+name: deps
+title: "Deps"
+description: "Use when installing, adding, updating or upgrading packages, fixing audit findings, hitting a minimum release age error, hardening a dependency supply chain, pinning versions, adding registry/security flags, or setting up Renovate. Enforces the release-age gate without exception, never resolves audi"
+category: Développement logiciel
+include_in_prompt: true
