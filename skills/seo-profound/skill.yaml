@@ -1,0 +1,5 @@
+name: seo-profound
+title: "Seo Profound"
+description: "Profound LLM citation tracker (extension). Time-series brand citation rates across ChatGPT, Perplexity, and other LLMs. Pairs with seo-seranking for triangulated AI visibility coverage."
+category: Marketing et vente
+include_in_prompt: true

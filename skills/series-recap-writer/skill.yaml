@@ -1,0 +1,7 @@
+name: series-recap-writer
+title: Series Recap Writer
+description: Writes a concise "previously on" or "catch-up" block that brings new
+  readers up to speed on a running story — summarising key developments in chronological
+  order and framing what is at stake as the story continues.
+category: Recherche et écriture
+include_in_prompt: true

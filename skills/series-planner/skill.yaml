@@ -1,0 +1,5 @@
+name: series-planner
+title: Series Planner
+description: 'Design a recurring content series/format that earns follows: format choice (countdown challenge, teardown, rating, myth-busting, one question, build in public), ownable name, fixed opening/cover/cadence, series keyword and first 10 episodes. Use when the user says ''recurring format'', ''content series'', ''30 days of'', ''weekly show'' or ''what format should I own''. Not for writing one episode''s story/script (use storytelling skills) or a full content calendar (use content-calendar).'
+category: Business et productivité
+include_in_prompt: true

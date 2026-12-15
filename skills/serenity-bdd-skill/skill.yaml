@@ -1,0 +1,5 @@
+name: serenity-bdd-skill
+title: Serenity Bdd Skill
+description: import net.serenitybdd.annotations.Step;
+category: Développement logiciel
+include_in_prompt: true

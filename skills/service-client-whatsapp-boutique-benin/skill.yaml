@@ -1,0 +1,5 @@
+name: service-client-whatsapp-boutique-benin
+title: "Service client WhatsApp d'une boutique : réponses rapides et escalade"
+description: "Tenir le service client WhatsApp d'une petite boutique béninoise sans outil payant : réponses rapides, message d'absence, horaires, escalade des cas sensibles. Utiliser quand les mêmes questions reviennent ou qu'une plainte s'envenime. Ne pas utiliser pour une équipe support multi-agents avec SLA (voir wassenger-customer-support)."
+category: Réseaux sociaux
+include_in_prompt: true

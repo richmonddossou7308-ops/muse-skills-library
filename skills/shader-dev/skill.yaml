@@ -1,0 +1,7 @@
+name: shader-dev
+title: Shader Dev GLSL
+description: 'GLSL ShaderToy/WebGL2 techniques: ray marching, SDF 2D/3D, fluid, particles, noise, lighting,
+  shadows, post-processing. Use when writing or debugging a fragment shader, SDF scene or procedural effect.
+  Not for Three.js scene setup, WebGPU/TSL, or video grading.'
+category: Vidéo et cinéma
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: service-connectivity
+title: Service Connectivity
+description: Covers making service-to-service connections reliable and secure — service
+  discovery, mutual TLS, timeouts and retries with circuit breakers, backpressure
+  under load, and secure links across hybrid or multi-cloud boundar
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: service-catalog
+title: Service Catalog
+description: Builds and maintains a catalog of every service, its owner, and its scaffolding
+  template so "who owns this" and "how do I start a new one" always have one authoritative
+  answer. Use this whenever the user sets up Backstag
+category: Développement logiciel
+include_in_prompt: true

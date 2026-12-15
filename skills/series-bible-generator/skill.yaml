@@ -1,0 +1,7 @@
+name: series-bible-generator
+title: Series Bible Generator
+description: Generates a complete documentary series bible from a concept brief and
+  episode outline, covering show premise, tone, episode structure, subject profiles,
+  visual approach, and target audience.
+category: Vidéo et cinéma
+include_in_prompt: true

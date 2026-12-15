@@ -1,0 +1,7 @@
+name: serverless
+title: Serverless
+description: Covers functions and managed compute where the platform enforces statelessness
+  and bills per request — cold starts, event-driven design, concurrency limits, and
+  when serverless does not fit. Use this whenever the user is
+category: Design et image
+include_in_prompt: true

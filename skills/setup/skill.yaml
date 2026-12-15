@@ -1,0 +1,6 @@
+name: setup
+title: Setup
+description: 'Use for /autoresearch-agent:setup, or to start a new autoresearch experiment:
+  target, eval command, metric, direction, evaluator.'
+category: IA et agents
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: seo-unlighthouse
+title: "Seo Unlighthouse"
+description: "Multi-page Lighthouse audit via the MIT-licensed Unlighthouse CLI. Free-tier alternative to running PageSpeed against every URL on a site, no API quota burn, runs locally."
+category: Marketing et vente
+include_in_prompt: true

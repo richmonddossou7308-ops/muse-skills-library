@@ -1,0 +1,9 @@
+name: set-up-drift-alerts
+title: Set Up Drift Alerts
+description: Catch an LLM/agent app silently getting worse in production — quality dropping, cost creeping
+  up, inputs shifting away from what was tested — with baseline-relative drift alerts. Use when the user
+  says "monitor my LLM in production", "alert me when quality drops", "detect drift", "my app got worse
+  and I didn't notice", or "set up monitoring/alerting for my AI app". Not for offline eval suites in
+  CI (use build-eval-dataset / llm-as-judge) or generic infrastructure monitoring.
+category: IA et agents
+include_in_prompt: true

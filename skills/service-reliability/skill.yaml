@@ -1,0 +1,11 @@
+name: service-reliability
+title: Service Reliability
+description: 'Design and operate service reliability targets in Elastic Observability:
+  choose an SLI type and a defensible target, pick a time window and budgeting method,
+  create and maintain SLOs through the Kibana API, attach burn-rate alert rules, and
+  decide when an SLO is the wrong instrument and a threshold rule, anomaly job, or
+  synthetics monitor is right. Use when defining or reviewing SLOs and error budgets,
+  tuning burn-rate alerting, reducing alert noise, or setting up availability monitoring
+  for a user-facing endpoint.'
+category: Développement logiciel
+include_in_prompt: true

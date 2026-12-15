@@ -1,0 +1,7 @@
+name: server-security-init
+title: Server Security Init
+description: Use when safely initializing or hardening a newly installed or rebuilt
+  Ubuntu/Debian server over SSH, including SSH keys, a non-root sudo user, SSH policy,
+  server timezone, UFW, fail2ban, local SSH config, and lockout-sa
+category: Développement logiciel
+include_in_prompt: true

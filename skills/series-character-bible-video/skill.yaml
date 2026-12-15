@@ -1,0 +1,5 @@
+name: series-character-bible-video
+title: "Bible personnage pour série vidéo IA"
+description: "Use when a recurring character must stay identical across episodes and clips of an AI video series: reference sheet, wardrobe locks, forbidden traits and per-episode checks. Not for one-off clips or for face-swap/lip-sync avatar pipelines."
+category: Vidéo et cinéma
+include_in_prompt: true

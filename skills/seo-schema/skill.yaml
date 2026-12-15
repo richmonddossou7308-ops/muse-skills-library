@@ -1,0 +1,5 @@
+name: seo-schema
+title: "Seo Schema"
+description: "Detect, validate, or generate Schema.org JSON-LD for a supplied page or entity. Use only when structured data or rich-result markup is requested."
+category: Marketing et vente
+include_in_prompt: true

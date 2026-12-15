@@ -1,0 +1,7 @@
+name: shap
+title: Shap
+description: Explain and audit machine-learning predictions with SHAP. Use for selecting
+  SHAP explainers and maskers, computing and validating feature attributions, handling
+  multi-output explanations, and producing local or global SH
+category: IA et agents
+include_in_prompt: true

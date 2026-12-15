@@ -1,0 +1,5 @@
+name: serial-story-reels
+title: Serial Story Reels
+description: Create EPISODIC story video series with Google Flow / Veo 3.1 — a story bible (season arc + episode hooks/cliffhangers), character sheets with verbatim blocks (original or user's uploaded reference images → Flow Ingredients), and a self-verified copy-paste Veo prompt pack for every scene of every episode, engineered so the SAME characters stay consistent ACROSS episodes (verbatim character block + grade + cinematic token in every prompt). Cinematic action/motion language (fights, chases, physics), native Veo dialogue/SFX + a Kokoro voiceover line sheet, and genre presets (comic, love story, action, thriller, fantasy). Use when building a multi-episode vertical story series (Partie 1/2/3) with consistent characters, episode hooks and cliffhangers. Not for a single standalone reel or for rendering video itself; bundled scripts are not included, apply the checks manually.
+category: Vidéo et cinéma
+include_in_prompt: true

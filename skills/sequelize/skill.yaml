@@ -1,0 +1,5 @@
+name: sequelize
+title: Sequelize — Node.js SQL ORM
+description: Sequelize is a promise-based ORM for Node.js supporting PostgreSQL, MySQL, MariaDB, SQLite, and MS SQL. Use when a user asks to define Sequelize models, write queries with associations and eager loading, create or run migrations with sequelize-cli, use transactions, or tune connection pooling in a Node.js or TypeScript backend.
+category: Développement logiciel
+include_in_prompt: true

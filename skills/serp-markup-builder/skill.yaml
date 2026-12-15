@@ -1,0 +1,7 @@
+name: serp-markup-builder
+title: Serp Markup Builder
+description: 'Builds everything that lives in a page''s <head> and shapes its search
+  + answer-engine presence: title/meta/social tags (mode meta) and Schema.org JSON-LD
+  (mode schema). Both modes operate on the same document head and wr'
+category: Réseaux sociaux
+include_in_prompt: true

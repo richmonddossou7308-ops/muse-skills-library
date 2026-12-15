@@ -1,0 +1,6 @@
+name: serp-analysis
+title: Serp Analysis
+description: Maps SERP structure, ranking patterns, and feature opportunities so the
+  user can target a query realistically.
+category: Développement logiciel
+include_in_prompt: true

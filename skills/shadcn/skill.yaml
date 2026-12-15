@@ -1,0 +1,6 @@
+name: shadcn
+title: Shadcn
+description: Manages shadcn/ui components and projects, providing context, documentation,
+  and usage patterns for building modern design systems.
+category: Recherche et écriture
+include_in_prompt: true

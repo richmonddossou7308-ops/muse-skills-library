@@ -1,0 +1,6 @@
+name: server-management
+title: Server Management
+description: Server management principles and decision-making. Process management,
+  monitoring strategy, and scaling decisions. Teaches thinking, not commands.
+category: Business et productivité
+include_in_prompt: true

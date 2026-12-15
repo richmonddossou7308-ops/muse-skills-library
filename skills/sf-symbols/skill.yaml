@@ -1,0 +1,8 @@
+name: sf-symbols
+title: Sf Symbols
+description: SF Symbols end-to-end — choosing and configuring the 7,000+ system symbols (rendering modes,
+  variable color/draw, gradients), authoring custom symbols that interpolate across weights, and the animation
+  preset vocabulary. Use when picking iconography, building custom symbols, animating symbol state changes,
+  or rendering values as symbols.
+category: Motion design et animation
+include_in_prompt: true

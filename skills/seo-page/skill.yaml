@@ -1,0 +1,5 @@
+name: seo-page
+title: "Seo Page"
+description: "Analyze one supplied URL across on-page, content, technical metadata, schema, images, and performance. Use only for a single-page review."
+category: Marketing et vente
+include_in_prompt: true
