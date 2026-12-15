@@ -1,0 +1,7 @@
+name: video-production
+title: Video Production
+description: Use when the user wants a finished video out of gflow rather than a single
+  clip — a scripted scene, a talking-head or dialogue piece, an explainer, a product
+  montage, a story sequence, an audition or rehearsal...
+category: Vidéo et cinéma
+include_in_prompt: true

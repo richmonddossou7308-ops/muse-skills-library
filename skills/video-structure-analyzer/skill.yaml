@@ -1,0 +1,7 @@
+name: video-structure-analyzer
+title: Video Structure Analyzer
+description: Decompose viral short videos, vlogs, ads or competitor videos into shot-level
+  breakdowns, viral mechanics, reusable structures and machine-readable production
+  briefs (Chinese/English).
+category: Vidéo et cinéma
+include_in_prompt: true

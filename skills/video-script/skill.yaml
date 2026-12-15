@@ -1,0 +1,8 @@
+name: video-script
+title: Video script
+description: 'Write the script for any video before anything is generated: what is
+  said, shown and heard in every beat, sized to the clock and the video model. A brief
+  and a facts file in; one script table out (time, spoken line, on-screen text, visual,
+  sound), three hooks, and a check that measures pace, hook ti'
+category: Vidéo et cinéma
+include_in_prompt: true

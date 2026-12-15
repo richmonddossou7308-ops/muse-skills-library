@@ -1,0 +1,14 @@
+name: video-refs-continuity
+title: Video Refs Continuity
+description: 'Continuity through consistency for generated video: builds the DERIVED reference set and
+  start image every shot needs, keeps the continuity ledger between shots, and runs the refs gate in code
+  before any generation call. Use when a shot must match the shot before it (room, cast, seats, wardrobe,
+  held props, door swing, a named state), when a character, product or room reference is built or cut
+  from a keeper, when a plate or start image is generated, or when seeds keep drifting between shots.
+  Triggers — "continuity", "refs gate", "reference set", "start image", "continuity ledger", "backfill
+  from accepted", "the door is on the wrong wall", "not the same guy", "the same shape in all videos".
+  Not for the cost line, the GO and the submit itself — use video-gen-cost-gate. Not for the prompt''s
+  wording — use video-prompt-dialects. Not for upscale, film look, grain or the delivery encode — use
+  video-finish.'
+category: Vidéo et cinéma
+include_in_prompt: true

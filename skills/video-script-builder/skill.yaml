@@ -1,0 +1,7 @@
+name: video-script-builder
+title: Video Script Builder
+description: Convert a video voiceover script into a precise, renderer-bound storyboard
+  specification for HyperFrames or Remotion, or revise an existing spec (Chinese-language
+  skill).
+category: Vidéo et cinéma
+include_in_prompt: true

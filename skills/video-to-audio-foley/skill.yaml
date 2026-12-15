@@ -1,0 +1,5 @@
+name: video-to-audio-foley
+title: Video-to-Audio Foley
+description: "Use for video-conditioned audio and automated Foley production: adding synchronized sound effects, ambience, impacts, footsteps, cloth, prop, and environmental audio to silent or under-sounded video using video-to-audio models, text-to-sound tools, manual spot lists, editing, rights checks, and QA. Not for manual Foley planning without a video input (use sound-design-foley). Hosted V2A models may need account/credits — check before any paid call."
+category: Vidéo et cinéma
+include_in_prompt: true

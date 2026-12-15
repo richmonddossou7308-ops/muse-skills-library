@@ -1,0 +1,7 @@
+name: video-planning
+title: Video Planning
+description: Plan a video before building it - brief, script, scene list, voiceover timing, asset checklist.
+  Use when starting a new video from an idea, writing a narration script, storyboarding scenes, or estimating
+  length and frame counts.
+category: Vidéo et cinéma
+include_in_prompt: true

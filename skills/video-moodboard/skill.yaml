@@ -1,0 +1,5 @@
+name: video-moodboard
+title: video-moodboard
+description: Build a moodboard that AI image and video models actually follow, in the order that matters most, and prove it on stills before any video is paid for.
+category: Vidéo et cinéma
+include_in_prompt: true

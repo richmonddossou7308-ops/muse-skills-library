@@ -1,0 +1,5 @@
+name: video-locale-sdcpp-gguf-video
+title: "stable-diffusion.cpp vidéo GGUF : Wan, LTX, AnimateDiff"
+description: "Use when evaluating stable-diffusion.cpp vid_gen with GGUF quantized video models (Wan2.1/2.2, LTX-2.x, HunyuanVideo 1.5, AnimateDiff SD1.5) on CPU or small GPU. Not for image-only sd.cpp recipes already covered or for ComfyUI node graphs."
+category: Vidéo et cinéma
+include_in_prompt: true

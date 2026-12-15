@@ -1,0 +1,5 @@
+name: video-locale-svd-vs-mochi-comparaison
+title: "SVD vs Mochi en local : comparaison honnête"
+description: "Use when comparing Stable Video Diffusion and Genmo Mochi 1 for local free unlimited installation, licences, VRAM, resolution and output type. Not for installing either model step by step (voir skills svd-*/mochi-*) nor for hosted APIs."
+category: Vidéo et cinéma
+include_in_prompt: true

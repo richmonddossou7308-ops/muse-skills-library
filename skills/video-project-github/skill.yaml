@@ -1,0 +1,5 @@
+name: video-project-github
+title: video-project-github
+description: Keep an AI video project, or any agent-built project, in a private GitHub repo, even when the person has never used git.
+category: Vidéo et cinéma
+include_in_prompt: true

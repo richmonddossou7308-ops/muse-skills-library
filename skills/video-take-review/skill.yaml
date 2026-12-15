@@ -1,0 +1,15 @@
+name: video-take-review
+title: Video Take Review
+description: 'The per-seed READ of generated takes before the operator sees them: continuity across the
+  take''s own cuts and against the established shots FIRST, then the acceptance matrix (script beat, technical,
+  anatomy, faces, product, eyelines, audio, named states at 4× on every frame, dignity), then voids and
+  usable windows, then clips to the operator with residual doubts and frame times. Use when seeds land,
+  a take must be judged against the ledger, the operator names a defect on a frame, a keeper''s window
+  must be set, or an instrument''s number is about to be trusted. Triggers — "review the seeds", "which
+  take", "continuity sheet", "is this seed usable", "cut before it breaks", "the same guy?", "frame 0:41",
+  "check every frame", "break down the client''s clips", "which window of this clip". Not for building
+  the references the next shot needs — use video-refs-continuity. Not for the cost line or the submit
+  — use video-gen-cost-gate. Not for placing the pick or applying a cut note — use video-edit-edl. Not
+  for the delivered file''s loudness or encode — use video-finish-qc.'
+category: Vidéo et cinéma
+include_in_prompt: true

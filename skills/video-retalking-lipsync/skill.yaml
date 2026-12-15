@@ -1,0 +1,5 @@
+name: video-retalking-lipsync
+title: VideoReTalking Lip-Sync
+description: "Use when re-dubbing an existing talking-head video with VideoReTalking (expression neutralization, lip-sync, face enhancement) and optional expression control. Not for commercial use, not for extreme head poses, not on a CPU-only VM without accepting very slow runs."
+category: Vidéo et cinéma
+include_in_prompt: true

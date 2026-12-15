@@ -1,0 +1,9 @@
+name: video-qa
+title: Video Qa
+description: Four-layer QA for a rendered video edit — run it on any .mp4/.mov you or a pipeline just
+  produced. Use when asked to QA / check / verify / audit a render or export, hunt clipped words, duplicate
+  dialogue at cuts, dead air, splice clicks, black / frozen / flash frames, loudness (LUFS) or clipping
+  problems, confirm a fix after a re-render, or build an inspection packet (contact sheet + waveform +
+  tr
+category: Vidéo et cinéma
+include_in_prompt: true

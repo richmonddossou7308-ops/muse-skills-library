@@ -1,0 +1,7 @@
+name: video-package
+title: Video Package (Cover Check)
+description: 'Use when a short video is finished and needs its cover checked/made ready: cover frame without
+  half-captions, hook text complete, top/bottom platform bands clear, retry moments. Cover only; not publishing,
+  scheduling, hooks or analytics.'
+category: Vidéo et cinéma
+include_in_prompt: true

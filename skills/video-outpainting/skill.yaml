@@ -1,0 +1,5 @@
+name: video-outpainting
+title: Video Outpainting
+description: Extend the spatial canvas of a video and change its aspect ratio on RunComfy via the runcomfy CLI.
+category: Vidéo et cinéma
+include_in_prompt: true

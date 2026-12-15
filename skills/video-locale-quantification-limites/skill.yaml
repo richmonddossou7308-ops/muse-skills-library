@@ -1,0 +1,5 @@
+name: video-locale-quantification-limites
+title: "Quantification vidéo GGUF/FP8 : ce qu'elle sauve, ce qu'elle ne sauve pas"
+description: "Use when judging whether GGUF, FP8 or INT8 quantization makes a video model fit CPU or small-VRAM hardware, including text-encoder and activation costs. Not for LLM quantization or image-only GGUF level choice."
+category: Vidéo et cinéma
+include_in_prompt: true

@@ -1,0 +1,14 @@
+name: video-prompt-dialects
+title: Video Prompt Dialects
+description: Writes the prompt for a video or still generation in the DIALECT the venue speaks — Seedance
+  2.5 / 2.0 (the 【】 template, @ImageN roles with exclusions, cause-before-reaction event script), MiniMax
+  H3 (typed Subject labels, verbatim dialogue), the Create-a-Meme front-end (@refN, 2000-char cap), kie
+  gpt-image-2.5 / nano-banana-pro stills — from a shot document and its accepted references, then lints
+  it before the gate. Use when a prompt is being authored or rewritten, when a venue refuses or misreads
+  one, when "cinematic" or a negative list is about to be written, when a shot must continue a keeper
+  or match a start image, or when the same shot moves to another venue. Triggers — "write the prompt",
+  "prompt for this shot", "rewrite for Higgsfield", "the model widened the shot", "it rendered what I
+  forbade", "nsfw on the prompt words", "lint the prompt". Not for the reference set or the start image
+  the prompt cites — use video-refs-continuity. Not for the cost line and the submit — use video-gen-cost-gate.
+category: Vidéo et cinéma
+include_in_prompt: true

@@ -1,0 +1,8 @@
+name: video-review-canvas
+title: Video Review Canvas
+description: 'Publish a finished (or draft) video cut to a frame.io-style review canvas on here.now —
+  a player with a frame-accurate scrubber, persistent timeline notes, version comparison, replies, resolution
+  and evidence, and a clickable beat map — then read those notes back before the next cut. Use this to
+  DELIVER any video edit for review: reel recuts, brand-deal edits, motion-graphics ads, carousel videos,'
+category: Vidéo et cinéma
+include_in_prompt: true

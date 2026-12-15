@@ -1,0 +1,18 @@
+name: video-remix
+title: Video Remix
+description: Analyze the visual + narrative + audio MOLD of one or more reference
+  videos (reels/shorts/talking-head clips) — format/ratio, per-scene layout, character
+  position + gaze, palette and color combinations, on-screen elements, action types,
+  caption type/style, brand watermark/logo placement and how it appears/disappears,
+  transitions, the intro->development->close arc, background music and voice-vs-music
+  ducking, and how many distinct presenters speak — then REGENERATE a brand-new reel
+  on NEW content that reuses that exact mold at premium quality. The remix reuses
+  the repo's existing skills to invent or reuse one or more avatars, build the locations
+  the mold's scenes call for, clone/design voices, score music with the same ducking,
+  and compose/caption/polish the final video in the mold's ratio. Frame analysis uses
+  Gemini vision (asset-generator key). Use when the user wants to clone/replicate/copy
+  the structure, ritmo, look, captions and music of a reference video/reel, turn a
+  winning reel into a reusable template, or "make me a video like this one but about
+  <topic>" with my avatars.
+category: Vidéo et cinéma
+include_in_prompt: true

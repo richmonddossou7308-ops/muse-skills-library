@@ -1,0 +1,5 @@
+name: "video-localization"
+title: "Video Localization"
+description: "Localize a finished video: subtitle limits per language, re-timing, per-language burn-in, dubbed voice-over. Use for translated captions or dubs."
+category: Vidéo et cinéma
+include_in_prompt: true

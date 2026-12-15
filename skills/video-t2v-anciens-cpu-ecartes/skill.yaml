@@ -1,0 +1,5 @@
+name: video-t2v-anciens-cpu-ecartes
+title: "Anciens modèles T2V/I2V écartés sur CPU : Zeroscope, Hotshot-XL, LaVie, VideoCrafter, DynamiCrafter, SEINE"
+description: "Use when evaluating whether legacy open video models (ModelScope/Zeroscope, Hotshot-XL, LaVie, VideoCrafter2, DynamiCrafter, SEINE, AnimateDiff without motion-module runtime) can run on a CPU-only ~8 GB RAM machine, with sourced memory, license and watermark figures. Not for Wan/LTX/Hunyuan modern models or hosted video services."
+category: Vidéo et cinéma
+include_in_prompt: true

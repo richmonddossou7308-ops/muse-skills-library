@@ -1,0 +1,5 @@
+name: video-locale-cpu-voies-reelles
+title: "Vidéo IA sur CPU sans GPU : voies réelles et temps chiffrés"
+description: "Use when asking what AI video generation can really run on a CPU-only machine with about 8 GB RAM, with timed routes (AnimateDiff Lightning, FOMM, RIFE) versus motion design. Not for GPU model installation or hosted video pricing."
+category: Vidéo et cinéma
+include_in_prompt: true

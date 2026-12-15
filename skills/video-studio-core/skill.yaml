@@ -1,0 +1,5 @@
+name: video-studio-core
+title: Video Studio Core
+description: 'Shared engine/editor brain for Video Studio skills: transcribe and smart-cut raw footage (pause/filler/retake, J/L cuts), multi-clip timelines, face-following reframe, colour grade, motion overlays, loudness mix, platform exports with subtitles/chapters/thumbnails/QC. Use directly for a plain professional edit or via genre skills (podcast-episode, micro-drama...). Not for a single paper-style talking-head short (use short-editing).'
+category: Vidéo et cinéma
+include_in_prompt: true

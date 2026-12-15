@@ -1,0 +1,5 @@
+name: video-locale-pc-gpu-minimal-choix
+title: "PC GPU minimal pour vidéo IA locale : paliers et recommandation"
+description: "Use when choosing a minimal GPU PC for local AI video (SVD, Mochi, Wan, LTX) by VRAM tier, system RAM and intended clips. Not for buying advice with live prices, cloud GPU rental, or gaming PC builds."
+category: Vidéo et cinéma
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: video-locale-budget-temps-ram
+title: "Budget temps et RAM d'un modèle vidéo local : méthode de calcul"
+description: "Use when estimating whether a local video model fits a machine and how long one second of video will take, from weights, encoder, activations, frames and steps. Not for choosing a hosted provider or for LLM token budgeting."
+category: Vidéo et cinéma
+include_in_prompt: true

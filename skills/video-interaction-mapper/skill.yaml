@@ -1,0 +1,5 @@
+name: video-interaction-mapper
+title: Video Interaction Mapper
+description: This skill should be used when the user asks to analyze a UI screen recording and map interaction states into Figma. Trigger for requests such as "put video frames in Figma", "extract states from my recording", "map interactions from video to Figma", "analyze this screen recording", "create a sto...
+category: Vidéo et cinéma
+include_in_prompt: true

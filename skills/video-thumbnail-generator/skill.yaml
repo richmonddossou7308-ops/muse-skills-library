@@ -1,0 +1,7 @@
+name: video-thumbnail-generator
+title: Video Thumbnail Generator
+description: Create platform-ready thumbnails from real video frames. Use when the
+  user wants a thumbnail, cover image, YouTube cover, Shorts cover, Bilibili cover,
+  Xiaohongshu cover, or other video poster image.
+category: Vidéo et cinéma
+include_in_prompt: true
