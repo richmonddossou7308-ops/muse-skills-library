@@ -1,0 +1,5 @@
+name: metadata-management
+title: Music Metadata Management
+description: "Manage release metadata correctly: titles, artist/feature credits, ISRC/UPC, genre, explicit flags, songwriter/publisher splits, lyrics and artwork specs, and consistency across distributor, stores and collecting societies. Use when preparing a release package or fixing metadata errors that delay delivery or misdirect royalties. Not for choosing a distributor, pitching playlists, or legal rights advice. Verify identifiers against the distributor's own records; never invent ISRC/UPC codes."
+category: Développement logiciel
+include_in_prompt: true

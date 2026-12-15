@@ -1,0 +1,5 @@
+name: microsoft-ads-search-audit
+title: Microsoft Ads Search Audit
+description: Audits a Microsoft Advertising (Bing Ads)
+category: Marketing et vente
+include_in_prompt: true

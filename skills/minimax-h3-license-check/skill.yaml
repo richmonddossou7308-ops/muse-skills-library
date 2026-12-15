@@ -1,0 +1,5 @@
+name: minimax-h3-license-check
+title: MiniMax H3 licence et territoire
+description: 'Use when checking whether MiniMax H3 open weights may be downloaded, self-hosted or used commercially from a given country (Community License, excluded territories). Not for legal advice or hosted API terms.'
+category: Vidéo et cinéma
+include_in_prompt: true

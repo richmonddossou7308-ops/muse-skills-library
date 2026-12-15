@@ -1,0 +1,5 @@
+name: minimax-music-gen
+title: Minimax Music Gen
+description: Use when user wants to generate music, songs, or audio tracks. Triggers on any request involving music creation, song writing, lyrics generation, audio production, or covers. Also triggers when user provides lyrics and wants them turned into a song, or describes a mood/scene and wants background music. Supports multilingual triggers — match equivalent phrases in any language. Do NOT use for music playback of existing files, music theory questions, or music recommendation without generation.
+category: Musique et audio
+include_in_prompt: true

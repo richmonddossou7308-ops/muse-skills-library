@@ -1,0 +1,8 @@
+name: microsoft-clarity
+title: Microsoft Clarity
+description: Implement Microsoft Clarity heatmaps, session recordings, smart events and Consent Mode v2,
+  and diagnose UX friction (rage/dead clicks, scroll depth). Use when adding Clarity to a site or analyzing
+  Clarity recordings/heatmaps. Not for GA4 traffic reporting (use google-analytics) or product funnels
+  (use product-analytics/PostHog skills); never bypass visitor consent or masking.
+category: Marketing et vente
+include_in_prompt: true

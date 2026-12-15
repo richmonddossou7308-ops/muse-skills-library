@@ -1,0 +1,8 @@
+name: minecraft-story
+title: Minecraft Story
+description: Bikin video storytelling Minecraft format "In this world / In this town" (fiktif, wajib 2:15)
+  dari analisa script referensi → script VO → skin karakter → storyboard + LAYOUT → Wave Produksi paralel
+  (set, visual, kamera) → compile & cek → VO lock → take code-driven (Scarpet + BBS + ReplayMod) → render.
+  Pakai saat user minta video cerita Minecraft "in this world/town".
+category: Recherche et écriture
+include_in_prompt: true

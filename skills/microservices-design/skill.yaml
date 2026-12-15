@@ -1,0 +1,7 @@
+name: microservices-design
+title: Microservices Design
+description: Microservices design patterns including service mesh, event-driven architecture,
+  saga pattern, and API gateway. Use when working on this backend/API/database/language
+  area; do not use for unrelated frontend, DevOps, or testing-only tasks.
+category: Design et image
+include_in_prompt: true

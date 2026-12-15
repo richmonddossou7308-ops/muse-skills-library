@@ -1,0 +1,5 @@
+name: mira-drama
+title: Mira Drama
+description: 'Write and shoot AI short dramas on Mira: vertical micro-drama series, mini-series of 3-10 episodes for Reels and TikTok, a single dramatic scene with dialogue. Covers the series and episode architecture, the first five seconds, the end-of-episode hook, payoff beats, villains, dialogue as action, blocking and power in a two-hander, the continuity bible across shots and episodes, how much one generated shot can hold, dialogue timing per model, reaction and contact shots, and how to repair a take or cut around it. Every shot leaves with a camera move and a light picked from the craft banks. Use it for "short drama", "micro drama", "vertical drama", "series", "episode", "cliffhanger", "dialogue scene", "шорт драма", "мини-сериал", "серия", "сериал для рилс", "клиффхэнгер", "диалоговая сцена". NOT the camera and light banks themselves (mira-craft) or what each model does with a prompt (mir...'
+category: Vidéo et cinéma
+include_in_prompt: true

@@ -1,0 +1,6 @@
+name: microsoft-foundry
+title: Microsoft Foundry
+description: Build, deploy, evaluate, optimize, fine-tune, and manage Microsoft Foundry
+  agents, models, and resources end to end.
+category: IA et agents
+include_in_prompt: true

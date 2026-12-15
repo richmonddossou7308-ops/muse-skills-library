@@ -1,0 +1,5 @@
+name: mixer-doctor
+title: Mixer Doctor
+description: Use when the user describes a mix problem ("muddy", "harsh", "no headroom", "vocals get lost", "kick and bass fighting") or asks for a mix audit. Diagnoses the issue from session state and proposes specific corrective moves with EQ, compression, sends, and routing.
+category: Musique et audio
+include_in_prompt: true

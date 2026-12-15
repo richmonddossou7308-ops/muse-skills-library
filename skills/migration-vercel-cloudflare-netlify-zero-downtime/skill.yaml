@@ -1,0 +1,5 @@
+name: migration-vercel-cloudflare-netlify-zero-downtime
+title: "Migration Vercel vers Cloudflare Pages / Netlify sans coupure"
+description: "Use when: migrating a live Next.js site from Vercel Hobby to Cloudflare Pages or Netlify free for commercial-use compliance, without downtime, keeping the database and orders intact. Not for: blind redeploys, changing domain and host the same day without a rollback plan."
+category: Développement logiciel
+include_in_prompt: true

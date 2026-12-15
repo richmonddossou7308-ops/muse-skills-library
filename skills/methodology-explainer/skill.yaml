@@ -1,0 +1,7 @@
+name: methodology-explainer
+title: Methodology Explainer
+description: Writes a plain-language explanation of a data journalism methodology
+  — what data was used, where it came from, how it was processed, and what the analysis
+  found — suitable for publication alongside a data story.
+category: Recherche et écriture
+include_in_prompt: true

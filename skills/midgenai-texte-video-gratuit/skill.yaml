@@ -1,0 +1,5 @@
+name: midgenai-texte-video-gratuit
+title: "MidGenAI texte→vidéo gratuit sans crédit ni plafond annoncé, sans filigrane annoncé"
+description: "Use when generating free text-to-video B-roll clips on MidGenAI (midgenai.com, no signup, no credits/daily cap announced, up to 10s, up to 1080p claimed, no watermark claimed, commercial use in Terms) then finishing at 720x1280. Not for image-to-video/first-frame character continuity, sensitive uploads, account creation, or bypassing fair-use rate limits."
+category: Vidéo et cinéma
+include_in_prompt: true

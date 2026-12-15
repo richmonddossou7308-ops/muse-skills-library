@@ -1,0 +1,5 @@
+name: "metrics-dashboard"
+title: "Metrics Dashboard"
+description: "Pick the 5 metrics that matter at a startup's current stage, with definitions, targets, actions when below target, a minimal tracking setup, and a weekly review template."
+category: Données et analyse
+include_in_prompt: true

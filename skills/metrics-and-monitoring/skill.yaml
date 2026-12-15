@@ -1,0 +1,7 @@
+name: metrics-and-monitoring
+title: Metrics And Monitoring
+description: Covers instrumenting and collecting numeric time-series data — the Prometheus
+  data model, choosing between counters, gauges, and histograms, controlling cardinality
+  before it controls your bill, applying RED and USE syst
+category: Données et analyse
+include_in_prompt: true

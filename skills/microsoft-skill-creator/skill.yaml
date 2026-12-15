@@ -1,0 +1,5 @@
+name: microsoft-skill-creator
+title: Microsoft Skill Creator
+description: 'name: microsoft-skill-creator'
+category: IA et agents
+include_in_prompt: true

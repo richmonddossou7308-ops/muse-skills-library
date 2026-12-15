@@ -1,0 +1,5 @@
+name: mixing-feedback
+title: Mixing Feedback
+description: 'Gives structured mix feedback and fixes: balance, EQ, compression, low end, vocals, stereo, depth and loudness, from a description, meter/spectrum screenshot or analysis output. Use when the user asks for mix feedback, says their mix sounds muddy, harsh, thin, quiet or amateur, or asks for loudness targets. Not for arrangement choices (arrangement-advisor).'
+category: Musique et audio
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: minimax-h3-cpu-gate
+title: MiniMax H3 faisabilité CPU/GPU locale
+description: 'Use when deciding if MiniMax H3 local weights can run on a given machine, especially CPU-only low-RAM PCs, before downloading tens of GB. Not for ComfyUI wiring on a real GPU or hosted generation.'
+category: Vidéo et cinéma
+include_in_prompt: true

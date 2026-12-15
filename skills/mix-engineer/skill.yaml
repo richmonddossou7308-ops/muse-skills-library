@@ -1,0 +1,5 @@
+name: mix-engineer
+title: Mix Engineer
+description: 'When invoked with an album:'
+category: Musique et audio
+include_in_prompt: true

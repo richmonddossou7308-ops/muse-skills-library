@@ -1,0 +1,7 @@
+name: metacognitive-prompt-library
+title: Metacognitive Prompt Library
+description: Builds a library of metacognitive prompts for planning, monitoring and evaluating a specific
+  task, developing thinking-about-thinking during independent work. Use when a student rushes, never checks,
+  or cannot judge their own understanding. Not for subject-matter tutoring (use agent-tutor).
+category: IA et agents
+include_in_prompt: true

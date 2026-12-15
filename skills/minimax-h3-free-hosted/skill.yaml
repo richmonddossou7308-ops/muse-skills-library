@@ -1,0 +1,5 @@
+name: minimax-h3-free-hosted
+title: MiniMax H3 gratuit hébergé sans filigrane
+description: 'Use when generating MiniMax H3 clips free and watermark-free through hosted lanes (LoreMotion 720p 5s, Movoa 480p 4s) with no local GPU. Not for local weights, paid API, or Hailuo watermarked free trial.'
+category: Vidéo et cinéma
+include_in_prompt: true

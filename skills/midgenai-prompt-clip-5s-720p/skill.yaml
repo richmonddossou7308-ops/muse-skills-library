@@ -1,0 +1,5 @@
+name: midgenai-prompt-clip-5s-720p
+title: "Prompt MidGenAI texte→vidéo : clip 5 s vertical fini en 720x1280"
+description: "Use when writing MidGenAI text-to-video prompts for 5-second vertical B-roll/ambiance clips finished at 720x1280 (single action, slow camera move, no text/logo, consistent style wording across a series). Not for recurring-character fidelity, real-person likeness, prices/contacts in-frame, or image-to-video workflows."
+category: Vidéo et cinéma
+include_in_prompt: true

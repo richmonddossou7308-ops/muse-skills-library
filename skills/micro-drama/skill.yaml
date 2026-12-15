@@ -1,0 +1,5 @@
+name: micro-drama
+title: Micro-Drama Series Editor
+description: 'Vertical micro-drama series editor (needs video-studio-core): cut scripted footage into 60-120s 9:16 episodes with cold conflict open, one escalation/turn, J/L dialogue cuts, reaction shots, cliffhanger in last 3s, episode cards, series template and trailer. Use for vertical drama series, ReelShort-style episodes, cliffhanger episodes. Not for writing the drama script itself.'
+category: Vidéo et cinéma
+include_in_prompt: true

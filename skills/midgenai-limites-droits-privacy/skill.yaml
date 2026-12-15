@@ -1,0 +1,5 @@
+name: midgenai-limites-droits-privacy
+title: "MidGenAI limites réelles, licence commerciale CGU §8 et privacy fournisseurs tiers"
+description: "Use when checking MidGenAI free limits, commercial licence, fair-use/rate-limit caveats and upload privacy before client use (midgenai.com terms/privacy, Indian law, third-party AI providers). Not for generating clips themselves, legal advice, or uploading sensitive client assets."
+category: Vidéo et cinéma
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: microsoft-docs
+title: Microsoft Docs
+description: 'description: ''Query official Microsoft documentation to find concepts,
+  tutorials, and code examples across Azure, .NET, Agent Framework, Aspire, VS Code,
+  GitHub, and more. Uses Microsoft Learn MCP as the default, with Co'
+category: IA et agents
+include_in_prompt: true

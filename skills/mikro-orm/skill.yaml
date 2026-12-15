@@ -1,0 +1,5 @@
+name: mikro-orm
+title: MikroORM — TypeScript ORM with Unit of Work
+description: MikroORM is a TypeScript ORM for Node.js built on the Data Mapper, Unit of Work, and Identity Map patterns, supporting PostgreSQL, MySQL, MariaDB, SQLite, and MongoDB. Use when a user asks to define decorator-based entities, set up automatic change tracking and batched flushes, write query-builder queries, generate or run migrations, seed a database, or build a DDD-friendly data layer in TypeScript.
+category: Développement logiciel
+include_in_prompt: true

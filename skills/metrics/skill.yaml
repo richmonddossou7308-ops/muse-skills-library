@@ -1,0 +1,7 @@
+name: metrics
+title: Metrics
+description: Query resource usage metrics for Railway services. Use when user asks
+  about resource usage, CPU, memory, network, disk, or service performance like "how
+  much memory is my service using" or "is my service slow".
+category: Données et analyse
+include_in_prompt: true

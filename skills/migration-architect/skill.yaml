@@ -1,0 +1,7 @@
+name: migration-architect
+title: Migration Architect
+description: 'Plan a migration with zero or minimal downtime: phased plan, compatibility
+  check, rollback scripts, for schemas, databases and services. Load whenever the
+  user must change a live table, move a database or cut over withou'
+category: Développement logiciel
+include_in_prompt: true

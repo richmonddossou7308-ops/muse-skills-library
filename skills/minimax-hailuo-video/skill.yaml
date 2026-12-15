@@ -1,0 +1,5 @@
+name: minimax-hailuo-video
+title: MiniMax Hailuo Video
+description: 'Use MiniMax first-party Hailuo video API across global and mainland-China platforms: text-to-video, image-to-video, first/last-frame and subject-reference modes, with exact cost approval, async jobs and provenance. Use when designing, implementing or debugging direct Hailuo API workflows. Not for the consumer Hailuo site, Video Agent templates or unrelated MiniMax modalities.'
+category: Vidéo et cinéma
+include_in_prompt: true

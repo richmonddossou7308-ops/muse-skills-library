@@ -1,0 +1,5 @@
+name: micro-interaction
+title: Micro-interaction
+description: 'Use for UI feedback motion: hover/press effects, toggles, like buttons, toasts, drawers/modals, list reordering, shared-element layout transitions with Framer Motion (motion/react) or modern CSS. Not for page-level scroll storytelling.'
+category: Motion design et animation
+include_in_prompt: true

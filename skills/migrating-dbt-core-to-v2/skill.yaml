@@ -1,0 +1,7 @@
+name: migrating-dbt-core-to-v2
+title: Migrating Dbt Core To V2
+description: Use when a user needs help triaging dbt-core to dbt v2 migration errors.
+  Runs dbt-autofix first, then classifies remaining errors into actionable categories
+  (auto-fixable, guided fixes, needs input, blocked).
+category: Développement logiciel
+include_in_prompt: true

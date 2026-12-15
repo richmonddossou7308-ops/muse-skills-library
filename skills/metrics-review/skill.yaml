@@ -1,0 +1,5 @@
+name: metrics-review
+title: Metrics Review
+description: Review and analyze product metrics with trend analysis and actionable insights.
+category: Données et analyse
+include_in_prompt: true

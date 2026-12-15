@@ -1,0 +1,8 @@
+name: minio
+title: MinIO
+description: 'Self-host S3-compatible object storage with MinIO: deployment, mc client, buckets, presigned
+  upload URLs, scoped keys, lifecycle rules and backups. Use when a user asks to set up self-hosted object
+  storage, create an S3-compatible store on their own server, or use MinIO for uploads/backups. Not for
+  managed cloud buckets (use cloudflare-r2 or s3-storage).'
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: midi-generation
+title: Midi Generation
+description: Generate MIDI files with GM instruments and music theory. Use when creating music, composing melodies, or generating MIDI files.
+category: Musique et audio
+include_in_prompt: true

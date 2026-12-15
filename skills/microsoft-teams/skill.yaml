@@ -1,0 +1,5 @@
+name: microsoft-teams
+title: "Microsoft Teams Automation"
+description: "Automate Microsoft Teams messaging, meetings, channels, and workflow integrations"
+category: Business et productivité
+include_in_prompt: true

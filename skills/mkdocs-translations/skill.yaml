@@ -1,0 +1,5 @@
+name: mkdocs-translations
+title: Mkdocs Translations
+description: 'name: mkdocs-translations'
+category: Recherche et écriture
+include_in_prompt: true

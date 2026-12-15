@@ -1,0 +1,7 @@
+name: minimalist
+title: Minimalist
+description: 'Write the least code: no over-engineering, fewer dependencies. Use whenever
+  the user wants it simpler; applies a ladder first: YAGNI, reuse, stdlib, native
+  platform, existing deps.'
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,6 @@
+name: microsoft-ads
+title: Microsoft Ads
+description: This skill tells you how to read and change Microsoft Advertising (Bing
+  Ads) campaigns through AdKit. It covers the steps, not the strategy.
+category: Marketing et vente
+include_in_prompt: true

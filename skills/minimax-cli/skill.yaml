@@ -1,0 +1,5 @@
+name: minimax-cli
+title: MiniMax CLI
+description: Use the MiniMax mmx CLI for text, image, video, voice, and music generation. Requires mmx-cli install and MiniMax API key; not installed; paid per use.
+category: Développement logiciel
+include_in_prompt: true
