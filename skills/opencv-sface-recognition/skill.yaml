@@ -1,0 +1,5 @@
+name: opencv-sface-recognition
+title: OpenCV SFace — embedding 128-d commercial (Apache-2.0)
+description: "Use when: vérifier/comparer des visages consentants avec SFace (OpenCV Zoo) + YuNet, pile commerciale Apache/MIT, pour soi-même, un personnage fictif ou une personne avec consentement documenté. Not for: identifier des tiers sans consentement, surveillance."
+category: Divers
+include_in_prompt: true

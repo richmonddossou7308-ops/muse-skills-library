@@ -1,0 +1,5 @@
+name: openmontage
+title: OpenMontage - Un studio de production complet du script au rendu
+description: Faire de l'agent un studio de production complet — recherche, script, images, voix, montage et rendu avec Remotion ou HyperFrames — en suivant le mode d'emploi du dépôt.
+category: Vidéo et cinéma
+include_in_prompt: true

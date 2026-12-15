@@ -1,0 +1,7 @@
+name: openlineage
+title: OpenLineage
+description: 'OpenLineage lineage tracking: RunEvent/Job/Dataset facets, Marquez backend, Airflow/Spark/dbt
+  integrations and column-level lineage. Use when instrumenting pipelines for lineage or impact analysis.
+  Not for catalog governance alone or dbt docs (use maintaining-dbt-documentation).'
+category: Développement logiciel
+include_in_prompt: true

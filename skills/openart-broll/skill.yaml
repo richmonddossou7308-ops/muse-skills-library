@@ -1,0 +1,8 @@
+name: openart-broll
+title: Openart Broll
+description: GENERATE B-roll, talking-head clips, and screen-blend motion-graphic overlays for an edit
+  through the OpenArt MCP (Seedance, Kling, Wan, Gemini Omni, Grok Imagine, Nano Banana and more) — identity-referenced
+  talking heads from a reference video, product/scene beats, and flat-black overlay clips generated per
+  spoken line. Use when an edit needs generated footage or overlays and the OpenArt MCP is c
+category: Vidéo et cinéma
+include_in_prompt: true

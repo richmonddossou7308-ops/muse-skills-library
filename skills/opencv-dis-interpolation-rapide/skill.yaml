@@ -1,0 +1,5 @@
+name: opencv-dis-interpolation-rapide
+title: OpenCV DIS — interpolation x2 rapide CPU
+description: "Use when: interpoler x2 vite et léger sur CPU avec le flux optique dense OpenCV DIS déjà installé (pubs 720×1280, délais courts, RAM basse), ou comparer DIS contre RIFE/minterpolate avec mesures locales. Not for: qualité maximale sur vidéo naturelle (RIFE ncnn CPU) ni grands mouvements/occlusions complexes."
+category: Vidéo et cinéma
+include_in_prompt: true

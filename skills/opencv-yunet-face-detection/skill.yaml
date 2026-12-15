@@ -1,0 +1,5 @@
+name: opencv-yunet-face-detection
+title: OpenCV YuNet — détection visage + 5 landmarks (MIT)
+description: "Use when: détecter des visages et 5 landmarks en local/commercial avec YuNet (OpenCV Zoo, FaceDetectorYN), CPU léger, pour soi-même, un personnage fictif ou une personne avec consentement documenté. Not for: identification seule (ajouter SFace), foule dense très petits visages sans test."
+category: Divers
+include_in_prompt: true

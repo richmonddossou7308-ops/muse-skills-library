@@ -1,0 +1,7 @@
+name: openclaw
+title: Openclaw
+description: Audits, diffs, copies, and lists providers/models, adds models, and switches
+  the default model in local openclaw.json configs; diagnoses gateway/plugin failures
+  (down, parked, broken, or out of date after an upgrade). Us
+category: Développement logiciel
+include_in_prompt: true

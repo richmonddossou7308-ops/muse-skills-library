@@ -1,0 +1,6 @@
+name: openclaw-local-mac-mini
+title: Openclaw Local Mac Mini
+description: Set up OpenClaw locally and run it reliably on a Mac mini for private,
+  always-on local agent workflows.
+category: IA et agents
+include_in_prompt: true

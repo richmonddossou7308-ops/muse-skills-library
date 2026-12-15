@@ -1,0 +1,7 @@
+name: openmotion-content-cover
+title: Openmotion Content Cover
+description: OpenMotion — Read a video or article, pull its strongest line, and lay
+  out a set of cover options in bold and safe styles, then pick and finish one. Use
+  for video thumbnails, social covers and article headers.
+category: Recherche et écriture
+include_in_prompt: true

@@ -1,0 +1,8 @@
+name: openchatcut-plugin-basics
+title: Openchatcut Plugin Basics
+description: Use for video editing or video creation work that should be editable
+  in OpenChatCut, even when the user does not explicitly mention OpenChatCut. Covers
+  local/attached video editing, captions/subtitles, transcription, trimming, talking-head
+  cleanup, highlights, B-roll, overlays, generation,...
+category: Vidéo et cinéma
+include_in_prompt: true

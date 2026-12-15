@@ -1,0 +1,7 @@
+name: openmotion-bilingual-captions
+title: Openmotion Bilingual Captions
+description: 'OpenMotion — Add two-line bilingual captions to a talking video: the
+  spoken line on top, its translation underneath, timed and styled as one readable
+  pair. Use for interviews, tutorials and talks published to two languag'
+category: Vidéo et cinéma
+include_in_prompt: true

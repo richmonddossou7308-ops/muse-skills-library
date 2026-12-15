@@ -1,0 +1,7 @@
+name: openclaw-model-switch
+title: Openclaw Model Switch
+description: 'Switches or repairs an OpenClaw instance''s model config: changes the
+  default model, adds model definitions, and fixes 401 "Invalid token", "No available
+  channel / model not found", "Thinking level X is not supported", or'
+category: Business et productivité
+include_in_prompt: true

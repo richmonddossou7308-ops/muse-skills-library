@@ -1,0 +1,7 @@
+name: openmotion-caption-styling
+title: Openmotion Caption Styling
+description: 'OpenMotion — Restyle the word-timed captions on a talking video and
+  let the user compare a few looks, such as clean sentence captions, bold pop words
+  or a marker box on key words. Use when a talking video needs captions '
+category: Vidéo et cinéma
+include_in_prompt: true

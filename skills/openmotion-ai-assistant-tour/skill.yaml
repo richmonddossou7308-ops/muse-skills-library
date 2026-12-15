@@ -1,0 +1,7 @@
+name: openmotion-ai-assistant-tour
+title: Openmotion Ai Assistant Tour
+description: 'OpenMotion — Make an AI assistant feature tour: orb intro, a prompt
+  that types a real request, a tilted answer card that streams in, and quick result
+  actions. Use for chatbot, copilot and AI feature launches.'
+category: IA et agents
+include_in_prompt: true

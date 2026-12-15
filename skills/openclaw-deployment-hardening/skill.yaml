@@ -1,0 +1,7 @@
+name: openclaw-deployment-hardening
+title: Openclaw Deployment Hardening
+description: Secure OpenClaw deployments with preflight hardening checks, CI/CD guardrails,
+  container runtime restrictions, and post-deploy verification. Use when shipping
+  OpenClaw with Docker, Kubernetes, or automated release pipeli
+category: Développement logiciel
+include_in_prompt: true
