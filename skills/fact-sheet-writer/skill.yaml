@@ -1,0 +1,7 @@
+name: fact-sheet-writer
+title: Fact Sheet Writer
+description: Produces a concise, structured fact sheet on any topic for production
+  teams — covering key facts, essential terminology, background context, and common
+  misconceptions — so crew and contributors arrive on set informed.
+category: Recherche et écriture
+include_in_prompt: true

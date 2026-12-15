@@ -1,0 +1,7 @@
+name: fal-video-generation
+title: Fal Video Generation
+description: Generate or transform a fal video clip. Use for image animation, reference
+  video, extension, restyling or upscaling; use storyboard-to-short-film for a complete
+  cut.
+category: Vidéo et cinéma
+include_in_prompt: true

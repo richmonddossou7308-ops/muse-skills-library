@@ -1,0 +1,6 @@
+name: feature-investment-advisor
+title: Feature Investment Advisor
+description: Evaluate feature investments using revenue impact, cost structure, ROI,
+  and strategy. Use when deciding whether a feature deserves investment.
+category: Business et productivité
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: festival-synopsis-writer
+title: Festival Synopsis Writer
+description: Writes short (50 words), medium (100 words), and long (250 words) festival
+  synopses for a documentary film — formatted to meet the standard submission requirements
+  of international film festivals.
+category: Recherche et écriture
+include_in_prompt: true

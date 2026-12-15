@@ -1,0 +1,5 @@
+name: fastapi-flask-choosing-production-api
+title: "FastAPI ou Flask : choisir et durcir une API Python"
+description: "Use when: choosing between FastAPI and Flask for a production API or small web service, then hardening validation, auth and deployment. Not for: full CMS/back-office needs (Django) or data-science notebooks."
+category: Développement logiciel
+include_in_prompt: true

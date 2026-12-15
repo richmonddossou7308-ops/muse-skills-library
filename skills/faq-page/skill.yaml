@@ -1,0 +1,7 @@
+name: faq-page
+title: Faq Page
+description: A Frequently Asked Questions (FAQ) page with collapsible accordion sections,
+  search functionality, and category filtering. Use when the brief asks for "FAQ",
+  "help center", "questions", or "support page".
+category: Design et image
+include_in_prompt: true

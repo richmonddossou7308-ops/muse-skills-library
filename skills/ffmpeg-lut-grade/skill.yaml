@@ -1,0 +1,5 @@
+name: ffmpeg-lut-grade
+title: "Ffmpeg Lut Grade"
+description: "Color grading and LUT application with ffmpeg: lut3d (.cube/.3dl), lut1d, haldclut, colorbalance, selectivecolor, colormatrix, colorlevels, colorchannelmixer, hue. Use when the user asks to apply a LUT, apply a .cube file, color grade, do a cinematic look, apply a film emulation, adjust shadows/midtones/highlights independently, apply a Hald CLUT, fix color cast, or match color between clips."
+category: Vidéo et cinéma
+include_in_prompt: true

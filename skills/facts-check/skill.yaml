@@ -1,0 +1,5 @@
+name: facts-check
+title: Facts Check
+description: 'Facts check: one list of approved facts, every page compared with it'
+category: IA et agents
+include_in_prompt: true

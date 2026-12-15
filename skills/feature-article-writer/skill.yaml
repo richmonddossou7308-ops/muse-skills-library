@@ -1,0 +1,7 @@
+name: feature-article-writer
+title: Feature Article Writer
+description: Write a long-form feature article from provided notes, interview transcripts,
+  or a detailed brief — structured using a five-part narrative arc (hook, context,
+  development, turn, resolution).
+category: Recherche et écriture
+include_in_prompt: true

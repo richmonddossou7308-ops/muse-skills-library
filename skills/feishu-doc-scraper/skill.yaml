@@ -1,0 +1,7 @@
+name: feishu-doc-scraper
+title: Feishu Doc Scraper
+description: Extracts Feishu/Lark Docs, Wiki, Sheets, and Minutes (妙记) transcripts
+  into faithful local Markdown via the lark-cli API — no LLM paraphrasing, browser-DOM
+  fallback when lark-cli can't reach content. Use whenever the sour
+category: IA et agents
+include_in_prompt: true

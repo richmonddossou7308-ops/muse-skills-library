@@ -1,0 +1,6 @@
+name: fal-script-writer
+title: Fal Script Writer
+description: Write timed scripts and shot tables for short films or ads. Use for story
+  beats, voiceover budgets and continuity notes; this skill makes no model calls.
+category: Recherche et écriture
+include_in_prompt: true

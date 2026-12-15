@@ -1,0 +1,5 @@
+name: ffmpeg-chromakey
+title: "Ffmpeg Chromakey"
+description: "Chromakey, greenscreen, and compositing with ffmpeg: chromakey, colorkey, hsvkey, lumakey, chromakey_cuda, despill, backgroundkey, overlay with alpha. Use when the user asks to do a greenscreen, remove a green/blue background, chroma key, key out a color, composite a subject onto a new background, fix spill from a greenscreen, layer transparent video, or replace a solid background with another video."
+category: Vidéo et cinéma
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: ffmpeg-lufs-voiceover-mastering
+title: "Ffmpeg Lufs Voiceover Mastering"
+description: "Master spoken voiceovers and background music to -14 LUFS (-1.0 dBTP) with automatic FFmpeg sidechain ducking for YouTube Shorts, TikTok, and Reels. Use when the task matches ffmpeg-lufs-voiceover-mastering in video editing/post-production. Not for unrelated generation or publishing tasks."
+category: Vidéo et cinéma
+include_in_prompt: true

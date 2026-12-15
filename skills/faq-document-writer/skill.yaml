@@ -1,0 +1,8 @@
+name: faq-document-writer
+title: Faq Document Writer
+description: Writes a journalist-facing FAQ document for a crisis or complex issue,
+  anticipating the questions journalists are most likely to ask and providing approved,
+  consistent answers that spokespeople and press officers can use verbatim or as a
+  guide.
+category: Recherche et écriture
+include_in_prompt: true

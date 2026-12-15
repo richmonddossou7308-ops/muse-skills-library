@@ -1,0 +1,6 @@
+name: fal-recipes
+title: Fal Recipes
+description: Consult fal pipeline recipes for try-on, restoration, lip sync and production
+  techniques. Use as supporting guidance rather than a second orchestration layer.
+category: Développement logiciel
+include_in_prompt: true

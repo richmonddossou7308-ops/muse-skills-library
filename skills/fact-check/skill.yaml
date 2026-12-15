@@ -1,0 +1,5 @@
+name: fact-check
+title: "Fact Check"
+description: "Use when checking the numbers, claims, and sources in a written draft before it is sent or published, such as 'fact-check this', 'fact check my post', 'check my numbers', 'double-check the figures', 'do these numbers add up', 'is this stat right', 'verify the claims', 'verify the sources', 'check th"
+category: Business et productivité
+include_in_prompt: true

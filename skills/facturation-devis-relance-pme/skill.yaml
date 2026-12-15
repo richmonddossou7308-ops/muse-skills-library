@@ -1,0 +1,5 @@
+name: facturation-devis-relance-pme
+title: "Facturation devis et relance PME"
+description: "Use when: construire devis et factures pour PME/prestataire béninois : PDF propre, envoi WhatsApp, suivi payé/impayé, relances. Not for: une comptabilité SYSCOHADA complète ou un logiciel de paie."
+category: Réseaux sociaux
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: facture-recu-pdf-fcfa-local
+title: "Facture / reçu / devis PDF FCFA en local"
+description: "Use when: générer une facture, un reçu ou un devis PDF en FCFA hors ligne depuis un CSV/JSON d'articles, avec QR WhatsApp de paiement. Not for: relances d'impayés (invoice-chase) ni comptabilité complète."
+category: Réseaux sociaux
+include_in_prompt: true

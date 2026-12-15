@@ -1,0 +1,7 @@
+name: favicon-app-icon-pack
+title: Favicon & app icons — pack complet
+description: 'Use when generating the full favicon/app-icon pack from the brand icon: ico, PNG sizes,
+  maskable PWA icons, apple-touch-icon, manifest entries and browser theme-color. Not for designing the
+  logo/icon itself (use logo-variant-pack-generator), not for native store listing screenshots.'
+category: Design et image
+include_in_prompt: true

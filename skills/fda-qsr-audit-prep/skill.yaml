@@ -1,0 +1,6 @@
+name: fda-qsr-audit-prep
+title: fda-qsr-audit-prep
+description: Use for /compliance-os:fda-qsr-audit-prep, or before an FDA inspection,
+  QMSR internal audit or Form 483 response.
+category: Business et productivité
+include_in_prompt: true

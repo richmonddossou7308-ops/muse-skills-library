@@ -1,0 +1,5 @@
+name: fastapi-templates
+title: Fastapi Templates
+description: Create production-ready FastAPI projects with async patterns, dependency injection, and comprehensive error handling. Use when building new FastAPI applications or setting up backend API projects.
+category: Développement logiciel
+include_in_prompt: true

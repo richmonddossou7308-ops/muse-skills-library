@@ -1,0 +1,7 @@
+name: faster-whisper-karaoke-silence-cutter
+title: Faster-Whisper Karaoke Silence Cutter
+description: 'Use when a vertical clip needs dead-air removal AND karaoke captions in one local pass:
+  faster-whisper timestamps, silence detection with breath padding, safe-zone ASS burn. Not for already-tight
+  final cuts or cloud transcription.'
+category: Musique et audio
+include_in_prompt: true

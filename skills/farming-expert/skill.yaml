@@ -1,0 +1,8 @@
+name: farming-expert
+title: Farming Expert
+description: 'Precision agriculture and farm management systems: GPS guidance, variable-rate application,
+  soil mapping, drone/satellite crop monitoring, IoT sensors and yield estimation. Use when planning crop
+  rotation with sensor data, precision-ag systems or farm analytics code. Not for low-input agroecology
+  design (use s4ag-regenerative) or tech procurement strategy (use agriculture-tech).'
+category: Développement logiciel
+include_in_prompt: true

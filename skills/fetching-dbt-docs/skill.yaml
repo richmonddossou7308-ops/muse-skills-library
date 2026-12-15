@@ -1,0 +1,7 @@
+name: fetching-dbt-docs
+title: Fetching Dbt Docs
+description: Retrieves and searches dbt documentation pages in LLM-friendly markdown
+  format. Use when fetching dbt documentation, looking up dbt features, or answering
+  questions about dbt Cloud, dbt Core, or the dbt Semantic Layer.
+category: IA et agents
+include_in_prompt: true

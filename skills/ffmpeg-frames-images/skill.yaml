@@ -1,0 +1,5 @@
+name: ffmpeg-frames-images
+title: "Ffmpeg Frames Images"
+description: "Extract frames, make thumbnails, build sprite/contact sheets, import/export image sequences, and create high-quality GIFs (palettegen+paletteuse) with ffmpeg. Use when the user asks to grab a thumbnail, extract frames, take a screenshot at a timestamp, create a contact sheet or sprite sheet, convert video to images/PNGs/JPGs, convert an image sequence to video, or make a GIF from a video."
+category: Vidéo et cinéma
+include_in_prompt: true

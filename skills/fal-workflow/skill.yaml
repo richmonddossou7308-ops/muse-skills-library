@@ -1,0 +1,6 @@
+name: fal-workflow
+title: Fal Workflow
+description: Author fal workflow JSON or orchestrate multi-step genmedia jobs. Use
+  for reusable model chains, batch pipelines and frame bridging.
+category: Business et productivité
+include_in_prompt: true

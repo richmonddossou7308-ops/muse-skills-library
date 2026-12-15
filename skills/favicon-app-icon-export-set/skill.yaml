@@ -1,0 +1,5 @@
+name: favicon-app-icon-export-set
+title: "Favicon et icônes d'app — jeu d'exports"
+description: "Use when exporting a complete favicon/app-icon set from a logo master (ICO, PNG sizes, maskable, apple-touch) with safe padding. Not for logo creation or website deployment."
+category: Design et image
+include_in_prompt: true

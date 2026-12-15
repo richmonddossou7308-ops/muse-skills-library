@@ -1,0 +1,12 @@
+name: fact-checker
+title: Fact Checker
+description: Verify the factual claims in a piece of text — an article, post, transcript,
+  list of statements, or anything else the user pastes in — and return a Markdown
+  table classifying each claim as Correct, Partially Correct, or Incorrect, backed
+  by cited sources. Trigger this whenever the user asks to "fact-check", "verify",
+  "check the accuracy of", "is this true", or shares a draft/post/claim and wants
+  to know if the numbers, dates, quotes, or statements in it hold up. Works in any
+  language — match the output language to the language of the claims being checked
+  (e.g. English claims get an English table, Arabic claims get an Arabic table).
+category: Recherche et écriture
+include_in_prompt: true

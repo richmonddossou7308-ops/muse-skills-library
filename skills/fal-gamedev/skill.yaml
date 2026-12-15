@@ -1,0 +1,6 @@
+name: fal-gamedev
+title: Fal Gamedev
+description: Generate individual 2D pixel art characters, animation sheets and backgrounds
+  with fal. Use game-asset-production for an engine-ready asset pack and validation.
+category: Motion design et animation
+include_in_prompt: true

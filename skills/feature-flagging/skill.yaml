@@ -1,0 +1,5 @@
+name: feature-flagging
+title: Feature Flagging
+description: Operational discipline for feature flags as production infrastructure.
+category: Business et productivité
+include_in_prompt: true

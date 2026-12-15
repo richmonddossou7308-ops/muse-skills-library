@@ -1,0 +1,5 @@
+name: ffmpeg-quality
+title: "Ffmpeg Quality"
+description: "Measure encode quality with ffmpeg reference-vs-distorted filters: libvmaf (Netflix VMAF), psnr, ssim, vmafmotion, identity, msad, blockdetect, blurdetect. Use when the user asks to measure VMAF, run VMAF scoring, compute PSNR, compute SSIM, compare encoded vs source quality, benchmark a codec, find the best CRF for a target VMAF, verify encoder output, or QA a transcoded file against the original."
+category: Vidéo et cinéma
+include_in_prompt: true

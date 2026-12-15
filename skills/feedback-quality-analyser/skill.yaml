@@ -1,0 +1,7 @@
+name: feedback-quality-analyser
+title: Feedback Quality Analyser
+description: Analyses written feedback for quality, specificity, actionability and impact on learning,
+  and rewrites it as formative feedback. Use when reviewing teacher, peer or AI feedback on student work.
+  Not for grading the work itself or diagnosing the student's errors (use stuck-and-error-diagnosis-coach).
+category: Éducation et formation
+include_in_prompt: true

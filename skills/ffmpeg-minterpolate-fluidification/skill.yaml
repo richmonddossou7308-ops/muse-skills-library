@@ -1,0 +1,5 @@
+name: ffmpeg-minterpolate-fluidification
+title: ffmpeg minterpolate — fluidification mesurée
+description: "Use when: fluidifier un clip avec ffmpeg seul (minterpolate mci/blend, framerate) sans rien installer, choisir les paramètres et connaître les artefacts mesurés sur cette machine. Not for: qualité maximale (RIFE ncnn CPU ou OpenCV DIS locaux) ni conversion de fps broadcast avec timecode."
+category: Vidéo et cinéma
+include_in_prompt: true

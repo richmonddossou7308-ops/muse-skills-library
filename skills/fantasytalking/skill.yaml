@@ -1,0 +1,5 @@
+name: fantasytalking
+title: FantasyTalking — portrait Wan2.1-720P
+description: Use when realistic talking portrait generation from one image, audio and optional behaviour prompt is needed on Wan2.1. Not for dubbing existing video or guaranteed long duration.
+category: Vidéo et cinéma
+include_in_prompt: true

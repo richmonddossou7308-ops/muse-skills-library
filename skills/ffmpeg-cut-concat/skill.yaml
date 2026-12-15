@@ -1,0 +1,5 @@
+name: ffmpeg-cut-concat
+title: "Ffmpeg Cut Concat"
+description: "Trim, cut, split, segment, and concatenate media with ffmpeg (stream copy when possible, re-encode across cut boundaries). Use when the user asks to trim a video, cut a clip, extract a segment by timestamps, remove a section, split into parts, join/merge videos, concatenate files, or build a segmented HLS-style playlist."
+category: Vidéo et cinéma
+include_in_prompt: true

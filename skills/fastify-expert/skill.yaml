@@ -1,0 +1,10 @@
+name: fastify-expert
+title: Fastify Expert
+description: Use when building or debugging Fastify services - files importing fastify,
+  fastify-plugin, @fastify/* packages, or @sinclair/typebox; projects with a Fastify
+  app factory, route plugins, or app.inject() tests; mentions of Fastify 5, encapsulation,
+  decorators, hooks, TypeBox type provider, @fastify/jwt, or pino logging. Builds
+  typed REST APIs, wires plugins and encapsulation correctly, adds JSON Schema validation
+  and JWT auth, integrates Prisma/Drizzle/pg, writes inject-based tests.
+category: Développement logiciel
+include_in_prompt: true

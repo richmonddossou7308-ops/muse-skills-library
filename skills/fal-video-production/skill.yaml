@@ -1,0 +1,6 @@
+name: fal-video-production
+title: Fal Video Production
+description: Coordinate fal short-ad production with per-shot picture, voice, music
+  and final quality checks. Use when a finished ad with audio is requested.
+category: Vidéo et cinéma
+include_in_prompt: true

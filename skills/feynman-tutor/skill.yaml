@@ -1,0 +1,9 @@
+name: feynman-tutor
+title: Feynman Tutor
+description: Activate when the user wants to deeply understand a concept by explaining it in their own
+  words (Feynman Technique) and receiving Socratic questions to eliminate logic gaps and jargon. DO NOT
+  activate for active reading of a specific doc or article before summarizing (use docs-deconstructor),
+  simulated job interviews (use mock-interview), multiple-choice quizzes (use quiz-master), Anki flashcards
+  (use flashcards-srs), or code debugging (use code-mentor).
+category: Éducation et formation
+include_in_prompt: true

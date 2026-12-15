@@ -1,0 +1,6 @@
+name: fal-regenerate-3d
+title: Fal Regenerate 3D
+description: Build a Three.js character selector with fal-generated 3D characters,
+  companions, textures and video backgrounds. Use for an interactive 3D roster experience.
+category: Vidéo et cinéma
+include_in_prompt: true

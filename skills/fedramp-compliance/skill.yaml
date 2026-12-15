@@ -1,0 +1,7 @@
+name: fedramp-compliance
+title: Fedramp Compliance
+description: Implement FedRAMP requirements for federal cloud services. Configure
+  NIST 800-53 controls and continuous monitoring. Use when providing cloud services
+  to US federal agencies.
+category: Développement logiciel
+include_in_prompt: true

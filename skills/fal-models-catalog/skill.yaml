@@ -1,0 +1,6 @@
+name: fal-models-catalog
+title: Fal Models Catalog
+description: Compare fal model families by modality and role. Use for catalog exploration;
+  verify current availability and contracts before execution.
+category: Développement logiciel
+include_in_prompt: true

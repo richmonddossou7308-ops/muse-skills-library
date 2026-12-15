@@ -1,0 +1,6 @@
+name: fal-prompting
+title: Fal Prompting
+description: Write prompts for a selected fal model family. Use for GPT Image, Kling
+  and Happy Horse parameter-specific prompt craft; select an endpoint before use.
+category: Design et image
+include_in_prompt: true

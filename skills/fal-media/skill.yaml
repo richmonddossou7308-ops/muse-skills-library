@@ -1,0 +1,7 @@
+name: fal-media
+title: Fal Media
+description: Generate or process media with connected fal MCP tools. Use for Fal model
+  selection, schemas, pricing, uploads and job recovery; preserve an explicitly chosen
+  provider.
+category: Marketing et vente
+include_in_prompt: true

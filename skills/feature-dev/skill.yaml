@@ -1,0 +1,5 @@
+name: feature-dev
+title: Feature Dev
+description: Structured seven-phase feature development workflow from Anthropic's official feature-dev plugin, adapted as a guide — discovery, exploration, questions, architecture, implementation, review, summary.
+category: Business et productivité
+include_in_prompt: true

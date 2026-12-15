@@ -1,0 +1,8 @@
+name: fact-check-prompt
+title: Fact Check Prompt
+description: Generates a systematic fact-checking checklist from a draft article,
+  categorizing every verifiable claim by type and priority, with the specific verification
+  question, recommended source type, and appropriate verification strategy for each
+  — across six distinct claim categories with tailored methodo
+category: Business et productivité
+include_in_prompt: true

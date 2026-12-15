@@ -1,0 +1,5 @@
+name: feature-launch-playbook
+title: Feature Launch Playbook
+description: The operational playbook for launching a feature well.
+category: Marketing et vente
+include_in_prompt: true

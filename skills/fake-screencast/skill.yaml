@@ -1,0 +1,7 @@
+name: fake-screencast
+title: Fake Screencast
+description: Turn static SCREENSHOTS into a simulated screen recording (TSX) — a fake
+  screencast with an animated cursor that eases to targets and clicks, a browser URL
+  bar that updates per page, hard-cut navigations, in-page filter crossfades, smoot...
+category: Vidéo et cinéma
+include_in_prompt: true

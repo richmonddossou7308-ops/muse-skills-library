@@ -1,0 +1,6 @@
+name: fal-motion-graphics
+title: Fal Motion Graphics
+description: Render animated titles, lower thirds, logo cards and captions over video.
+  Use for deterministic text and logo motion with a verified local renderer.
+category: Motion design et animation
+include_in_prompt: true

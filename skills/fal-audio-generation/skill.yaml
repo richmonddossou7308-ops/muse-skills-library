@@ -1,0 +1,6 @@
+name: fal-audio-generation
+title: Fal Audio Generation
+description: Produce fal voiceover, dubbing, speech transcription, sound effects or
+  music. Use for audio deliverables, a pinned project voice and timing checks.
+category: Musique et audio
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: fal-redesign
+title: Fal Redesign
+description: Upgrade a coded website to award-tier, editorially-crafted design using
+  fal.ai. Takes a local HTML file or a dev-server URL, screenshots it, has an opus-4.7
+  vision model write a gpt-image-2 edit prompt, uses fal-ai/gpt-i
+category: Design et image
+include_in_prompt: true
