@@ -1,0 +1,5 @@
+name: face-restoration-lipsync
+title: Face Restoration for Lip-Sync (GFPGAN/CodeFormer)
+description: "Use when choosing between GFPGAN and CodeFormer to restore a lip-synced face and tuning fidelity versus sharpness. Not for commercial CodeFormer use (S-Lab non-commercial), not when restoration would change identity, not as a substitute for a better lip-sync model."
+category: Science et santé
+include_in_prompt: true

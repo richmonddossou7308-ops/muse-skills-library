@@ -1,0 +1,5 @@
+name: expo-tablet-phone-adaptive-layout
+title: Layouts adaptatifs téléphone/tablette en Expo
+description: "Use when: une app RN/Expo doit bien vivre sur petit téléphone, grand téléphone, tablette et pliable : breakpoints, master-detail, orientation. Not for: design mobile de base déjà couvert (mobile-design)."
+category: Développement logiciel
+include_in_prompt: true

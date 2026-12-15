@@ -1,0 +1,7 @@
+name: evidence-streamlit-marimo-reports
+title: Evidence Streamlit Marimo Reports
+description: 'Code-first analytical reports and data apps with Evidence.dev (Markdown+SQL static reports), Streamlit (Python
+  data apps) and Marimo (reactive notebooks): choosing the tool, structure, deployment. Use when asked for a Streamlit dashboard,
+  Evidence report or marimo app. Not for classic BI tools like Tableau/Looker (use data-bi-tools).'
+category: Développement logiciel
+include_in_prompt: true

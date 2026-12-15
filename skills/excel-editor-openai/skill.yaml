@@ -1,0 +1,7 @@
+name: xlsx-processing-openai
+title: Excel Editor Openai
+description: 'Toolkit for comprehensive Spreadsheet reading, creation, editing, and
+  analysis with visual quality control. Use to work with spreadsheets (.xlsx, .xlsm,
+  .csv, .tsv) for: (1) Creating new spreadsheets with formulas and fo'
+category: IA et agents
+include_in_prompt: true

@@ -1,0 +1,8 @@
+name: facebook-page-analyst
+title: Facebook Page Analyst
+description: Analyses an organic Facebook Page from its connected insights, posts and comments, with a
+  monthly report, reach trend, top posts, post types, best time to post, followers, negative feedback
+  and comment response time. Use when asked how a Facebook Page is doing, why reach dropped or when to
+  post.
+category: Réseaux sociaux
+include_in_prompt: true

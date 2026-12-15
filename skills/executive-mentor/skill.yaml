@@ -1,0 +1,7 @@
+name: executive-mentor
+title: Executive Mentor
+description: Use when a founder or executive needs a plan stress-tested, a dreaded
+  decision made, a hard board meeting prepared or an honest post-mortem. Adversarial
+  thinking partner; scores options with decision_matrix_scorer.py and
+category: Business et productivité
+include_in_prompt: true

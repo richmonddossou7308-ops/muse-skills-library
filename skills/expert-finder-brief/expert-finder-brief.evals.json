@@ -1,0 +1,79 @@
+{
+  "skill_name": "expert-finder-brief",
+  "status": "passed",
+  "eval_date": "2026-03-16",
+  "overall_mean": 4.3,
+  "editorial_naturalness_mean": 4.3,
+  "dimension_means": {
+    "coherence": 4.7,
+    "consistency": 4.3,
+    "fluency": 4.3,
+    "relevance": 4.3,
+    "professionalism": 4.3,
+    "actionability": 4.0,
+    "editorial_naturalness": 4.3
+  },
+  "test_cases": [
+    {
+      "id": "tc1",
+      "input": "Story: Investigating chemical exposure at a residential housing development built on former industrial land. Publication: regional investigative news outlet. No experts yet. 6-week deadline.",
+      "scores": {
+        "coherence": 5,
+        "consistency": 5,
+        "fluency": 5,
+        "relevance": 4,
+        "professionalism": 4,
+        "actionability": 4,
+        "editorial_naturalness": 5
+      },
+      "case_mean": 4.57,
+      "editorial_naturalness_note": "Zero tells; imperative voice is direct and operational; sourcing tactics are specific enough to read as a real senior editor's memo to a reporter",
+      "notes": "Domains were well-separated: toxicology, environmental law, EPA enforcement, and affected residents. Finding strategies for academic toxicologists and EPA alumni were specific and realistic."
+    },
+    {
+      "id": "tc2",
+      "input": "Story: Investigating gender pay gap at a regional university. Publication: national higher education journal. One expert already identified: an HR consultant. Tight 3-week deadline.",
+      "scores": {
+        "coherence": 5,
+        "consistency": 4,
+        "fluency": 4,
+        "relevance": 5,
+        "professionalism": 4,
+        "actionability": 4,
+        "editorial_naturalness": 4
+      },
+      "case_mean": 4.29,
+      "editorial_naturalness_note": "Register correct; one minor tonal tell — approach notes use slightly cautious hedging rather than the direct operational voice seen in tc1",
+      "notes": "Brief correctly flagged that HR consultants hired by institutions have inherent conflicts. Finding strategy for labor economists was practical. Approach notes were realistic about faculty willingness to criticize own institution."
+    },
+    {
+      "id": "tc3",
+      "input": "Story: Cybersecurity breach at a state government agency exposing citizen data. Publication: technology and policy magazine. No experts identified. Standard deadline.",
+      "scores": {
+        "coherence": 4,
+        "consistency": 4,
+        "fluency": 4,
+        "relevance": 4,
+        "professionalism": 5,
+        "actionability": 4,
+        "editorial_naturalness": 4
+      },
+      "case_mean": 4.14,
+      "editorial_naturalness_note": "Register correct but two minor tells — some finding strategies default to generic patterns rather than story-specific sourcing routes, reading more like a template than a tailored brief",
+      "notes": "Domains covered technical forensics, state IT policy, and legal liability. Sourcing risks section correctly warned about vendor NDAs restricting forensics firms. Actionability was slightly lower — some finding strategies were generic."
+    }
+  ],
+  "editorial_naturalness_baseline": {
+    "eval_date": "2026-05-03",
+    "issue": "AUT-23",
+    "protocol": "EVAL_FRAMEWORK.md Section A — Editorial Naturalness rubric (1-5 anchored on observable lexical, structural, tonal, and genre tells).",
+    "calibration_methodology": "Single-output baseline pass scoring the in-skill canonical example (the dimension reviewer's primary calibration target per the AUT-23 SKILL_TEMPLATE.md update).",
+    "editorial_naturalness_score": 5,
+    "tells_observed": "None. Imperative voice is direct and operational ('Come with data,' 'Lead with the systemic question, not the specific hospital, to lower defensiveness').",
+    "strongest_genre_craft": "Working editor's voice — short sentences, named platforms, specific search filters. The Sourcing Risks section names real failure modes ('advocacy capture,' 'overreliance on government sources') without abstracting them. Reads like a memo from a senior investigations editor briefing a junior reporter.",
+    "new_overall_mean_7dim": 4.54,
+    "editorial_naturalness_mean": 5.0,
+    "status_decision": "stable (passes both bars)",
+    "note_on_pre_existing_fields": "The overall_mean, dimension_means, and per-test-case scores below are preserved as a record of the original eval session and were never updated by the AUT-7 actionability relift. The eval_score in the skill frontmatter and EVAL_SUMMARY.md table reflect post-AUT-7 + post-AUT-23 values; this baseline block is the new authoritative source for those numbers."
+  }
+}

@@ -1,0 +1,5 @@
+name: expo-sqlite-local-data-sync
+title: SQLite local avec Expo — données structurées et migrations
+description: "Use when: base locale relationnelle expo-sqlite, schéma, migrations, requêtes performantes, synchro avec serveur. Not for: simples préférences (MMKV/AsyncStorage) ni secrets (SecureStore)."
+category: Développement logiciel
+include_in_prompt: true

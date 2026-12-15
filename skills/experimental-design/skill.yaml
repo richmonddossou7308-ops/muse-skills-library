@@ -1,0 +1,6 @@
+name: experimental-design
+title: Experimental Design
+description: 'Designs experiments and studies before data is collected: choosing a
+  design, randomizing, blocking, and laying out.'
+category: Design et image
+include_in_prompt: true

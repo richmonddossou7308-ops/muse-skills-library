@@ -1,0 +1,5 @@
+name: experiment-design
+title: Experiment Design
+description: A discipline for designing experiments (A/B tests, multivariate, holdouts) so the results actually answer the question you asked.
+category: Design et image
+include_in_prompt: true

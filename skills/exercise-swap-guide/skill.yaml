@@ -1,0 +1,10 @@
+name: exercise-swap-guide
+title: Exercise Swap Guide
+description: 'Provide easier, harder and alternative versions of an exercise for a given constraint: the
+  movement pattern it trains, regressions, progressions, equipment substitutes and the reason for each
+  choice. Use when asked for a regression for this exercise, what to swap when a client cannot do this
+  movement, alternatives without this equipment or how to progress this exercise. Produces a swap table
+  by constraint, a progression ladder, selection reasoning and a note on when to refer. Not for building
+  a full program (use workout-planner) or treating pain/injury.'
+category: Divers
+include_in_prompt: true

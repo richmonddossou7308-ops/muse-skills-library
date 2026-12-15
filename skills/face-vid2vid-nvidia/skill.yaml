@@ -1,0 +1,5 @@
+name: face-vid2vid-nvidia
+title: Face-Vid2Vid NVIDIA Talking Head
+description: Research reference for NVIDIA face-vid2vid one-shot free-view talking-head synthesis from source image and driving motion. Uniquement soi-même, personnages fictifs/IA, ou consentement documenté de la personne; jamais usurpation, contournement de détection, ni suppression de filigrane. Use when evaluating non-commercial NVIDIA research or its keypoint approach. Not for commercial production or impersonation.
+category: Motion design et animation
+include_in_prompt: true

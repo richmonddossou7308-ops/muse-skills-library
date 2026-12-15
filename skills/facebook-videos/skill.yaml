@@ -1,0 +1,10 @@
+name: facebook-videos
+title: Facebook Videos
+description: Download public Facebook videos (a watch link, video permalink, reel,
+  fb.watch short link, or a Page's videos tab) to a local folder, named by upload
+  datetime (YYYY-MM-DD_HH-MM-SS.mp4). Single-engine yt-dlp + ffmpeg; uses --cookies-from-browser
+  for login-walled public videos. Use when the user asks to download a Facebook video
+  or reel, save an FB video locally, grab a video from a facebook.com/watch or fb.watch
+  link, or batch-download a Page's videos.
+category: Vidéo et cinéma
+include_in_prompt: true

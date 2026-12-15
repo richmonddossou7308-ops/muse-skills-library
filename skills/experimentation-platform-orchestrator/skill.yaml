@@ -1,0 +1,5 @@
+name: experimentation-platform-orchestrator
+title: Experimentation Platform Orchestrator
+description: A platform decision framework for experimentation.
+category: IA et agents
+include_in_prompt: true

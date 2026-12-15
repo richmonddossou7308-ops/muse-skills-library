@@ -1,0 +1,6 @@
+name: expense-report
+title: Expense Report
+description: Organize business expenses into clear, categorized reports suitable for
+  reimbursement requests, accounting, and tax preparation.
+category: Business et productivité
+include_in_prompt: true

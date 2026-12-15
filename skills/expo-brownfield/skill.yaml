@@ -1,0 +1,5 @@
+name: expo-brownfield
+title: Expo Brownfield
+description: Integrate Expo and React Native into an existing native iOS or Android app. Use for brownfield, embedding a React Native screen in SwiftUI/UIKit or Kotlin, or AAR/XCFramework packaging. Covers isolated and integrated approaches. For building or distributing a purely native app with EAS, use eas-a...
+category: Développement logiciel
+include_in_prompt: true

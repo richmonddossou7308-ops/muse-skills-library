@@ -1,0 +1,5 @@
+name: expo-push-notifications-fcm-apns
+title: Push notifications Expo — FCM, APNs et tokens
+description: "Use when: notifications push distantes/locales avec expo-notifications, tokens, canaux Android, deep link depuis notification. Not for: rédaction marketing des messages (push-notification-writer) ni Expo Go Android (push retiré, development build requis)."
+category: Développement logiciel
+include_in_prompt: true

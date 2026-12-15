@@ -1,0 +1,7 @@
+name: excalidraw-use
+title: Excalidraw Use
+description: 'Places existing images onto an Excalidraw whiteboard, turns a slide
+  deck into clean per-slide images, and inspects a .excalidraw file. Use whenever
+  someone mentions Excalidraw, a whiteboard/canvas, .excalidraw, 白板 or 画板 '
+category: Design et image
+include_in_prompt: true

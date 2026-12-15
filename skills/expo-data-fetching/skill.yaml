@@ -1,0 +1,5 @@
+name: expo-data-fetching
+title: Expo Data Fetching
+description: Implement or debug data fetching in Expo apps. Use for fetch API calls, React Query, SWR, authenticated requests, caching, retries, offline support, loading and error states, or Expo Router data loaders (useLoaderData).
+category: Développement logiciel
+include_in_prompt: true

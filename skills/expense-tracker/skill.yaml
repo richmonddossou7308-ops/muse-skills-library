@@ -1,0 +1,5 @@
+name: expense-tracker
+title: Expense Tracker
+description: Automate expense tracking, receipt processing, approval workflows, and reimbursement management.
+category: Business et productivité
+include_in_prompt: true

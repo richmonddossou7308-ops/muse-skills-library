@@ -1,0 +1,5 @@
+name: expo-go-qr-dev-workflow
+title: Expo Go et QR code — workflow de développement
+description: "Use when: démarrer/tester une app Expo sur téléphone réel via Expo Go et QR code, choisir LAN/tunnel, diagnostiquer un QR qui ne charge pas. Not for: modules natifs custom, push Android, validation release (development build requis)."
+category: Développement logiciel
+include_in_prompt: true

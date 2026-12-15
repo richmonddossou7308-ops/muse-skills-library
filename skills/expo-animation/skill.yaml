@@ -1,0 +1,5 @@
+name: expo-animation
+title: Expo Animation
+description: Build animations in React Native and Expo, making the decisions in the order that determines whether they feel right — should it animate, which thread it runs on, which properties, spring or timing, how the gesture hands off, how it degrades. Writes the implementation with Reanimated, Gesture Han...
+category: Motion design et animation
+include_in_prompt: true

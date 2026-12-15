@@ -1,0 +1,5 @@
+name: face-alignment-5point
+title: Alignement visage 5 points — crop canonique 512/112
+description: "Use when: aligner un visage détecté vers un crop canonique (512 restauration, 112 embedding) par transformation de similarité 5 points, pour soi-même, un personnage fictif ou une personne avec consentement documenté. Not for: déformer un visage pour tromper une vérification d'identité."
+category: Divers
+include_in_prompt: true

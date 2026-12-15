@@ -1,0 +1,5 @@
+name: expo-image-media-optimization
+title: Images et médias Expo — expo-image, cache et bande passante
+description: "Use when: afficher/cacher des images avec expo-image, placeholders, formats, redimensionnement serveur, économie de data. Not for: édition photo avancée ni vidéo longue."
+category: Design et image
+include_in_prompt: true

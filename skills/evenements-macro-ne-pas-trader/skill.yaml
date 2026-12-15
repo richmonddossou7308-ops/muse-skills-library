@@ -1,0 +1,5 @@
+name: evenements-macro-ne-pas-trader
+title: "Événements macro : quand ne pas trader (NFP, CPI, FOMC)"
+description: "Calendrier et conduite autour des annonces macro NFP CPI FOMC BCE décisions de taux : élargissement des spreads, gaps, slippage, fenêtres d'abstention avant après, positions ouvertes. Use when the user veut trader une annonce, demande l'heure d'un NFP CPI FOMC ou garde une position pendant une publication. Not for parier sur le chiffre publié."
+category: Divers
+include_in_prompt: true

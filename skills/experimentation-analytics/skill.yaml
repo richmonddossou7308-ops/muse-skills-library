@@ -1,0 +1,5 @@
+name: experimentation-analytics
+title: Experimentation Analytics
+description: How to read experiment results without fooling yourself.
+category: Données et analyse
+include_in_prompt: true

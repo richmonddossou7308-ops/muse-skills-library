@@ -1,0 +1,5 @@
+name: event-store-design
+title: Event Store Design
+description: Design and implement event stores for event-sourced systems. Use when building event sourcing infrastructure, choosing event store technologies, or implementing event persistence patterns.
+category: Développement logiciel
+include_in_prompt: true

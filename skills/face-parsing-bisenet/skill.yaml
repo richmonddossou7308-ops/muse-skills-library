@@ -1,0 +1,5 @@
+name: face-parsing-bisenet
+title: Face parsing BiSeNet — masques 19 classes
+description: "Use when: segmenter un visage aligné en 19 classes (peau, cheveux, yeux, lèvres, lunettes…) avec BiSeNet pour masquer un recollage ou une retouche locale, pour soi-même, un personnage fictif ou une personne avec consentement documenté. Not for: modifier l'apparence d'un tiers sans consentement."
+category: Divers
+include_in_prompt: true

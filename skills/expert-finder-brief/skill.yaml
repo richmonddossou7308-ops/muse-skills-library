@@ -1,0 +1,6 @@
+name: expert-finder-brief
+title: Expert Finder Brief
+description: Generates a structured brief identifying the types of experts needed
+  for a story, where to find them, and how to approach them credibly.
+category: Recherche et écriture
+include_in_prompt: true

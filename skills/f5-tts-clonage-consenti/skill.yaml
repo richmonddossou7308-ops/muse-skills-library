@@ -1,0 +1,5 @@
+name: f5-tts-clonage-consenti
+title: "F5-TTS — clonage consenti"
+description: "Use when testing high-fidelity zero-shot cloning of your own/consented voice with F5-TTS flow matching, mainly English/Chinese checkpoints. Not for commercial use of released weights, not a native French solution, nor any unconsented voice. Clonage uniquement de la voix propre de l'utilisateur ou avec consentement documenté de la personne — jamais d'usurpation ni de deepfake vocal de tiers."
+category: Musique et audio
+include_in_prompt: true

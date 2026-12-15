@@ -1,0 +1,6 @@
+name: exa-search
+title: Exa Search
+description: Searches scientific and technical web content with Exa and extracts page
+  or PDF text from URLs in batches.
+category: Recherche et écriture
+include_in_prompt: true

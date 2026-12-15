@@ -1,0 +1,7 @@
+name: event-timeline-compiler
+title: Event Timeline Compiler
+description: Compiles key events into a structured, scannable timeline — formatted
+  as a table or numbered list — designed for use in graphic production, digital interactives,
+  sidebar fact boxes, and editorial planning documents.
+category: Développement logiciel
+include_in_prompt: true

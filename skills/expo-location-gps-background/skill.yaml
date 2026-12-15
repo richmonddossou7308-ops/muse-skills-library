@@ -1,0 +1,5 @@
+name: expo-location-gps-background
+title: GPS et géolocalisation Expo — premier plan et arrière-plan
+description: "Use when: position ponctuelle, suivi livraison, géofencing, permissions localisation Android/iOS avec expo-location. Not for: cartographie complète ni navigation turn-by-turn."
+category: Développement logiciel
+include_in_prompt: true

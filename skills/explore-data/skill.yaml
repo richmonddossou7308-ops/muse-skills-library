@@ -1,0 +1,5 @@
+name: explore-data
+title: Explore Data
+description: Profile and explore a dataset to understand its shape, quality, and patterns.
+category: Données et analyse
+include_in_prompt: true

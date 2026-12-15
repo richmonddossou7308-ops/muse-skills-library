@@ -1,0 +1,5 @@
+name: expo-ota-rollback-runtime-version
+title: EAS Update OTA — channels, runtimeVersion et rollback
+description: "Use when: publier un correctif JS/asset via EAS Update, gérer channels/branches, runtimeVersion, rollback d'une OTA défectueuse. Not for: changements natifs (nouveau binaire requis) ni build initial."
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: evolutionary-architecture
+title: "Evolutionary Architecture - changement guidé incrémental"
+description: "Design and maintain architectures that support guided, incremental change. Use for fitness functions, architecture testing, strangler fig migration, and protecting architectural characteristics as systems evolve. Not for greenfield architecture selection alone."
+category: Développement logiciel
+include_in_prompt: true

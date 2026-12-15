@@ -1,0 +1,5 @@
+name: expo-native-ui
+title: Expo Native Ui
+description: Build beautiful, native-feeling Expo screens. Covers Apple HIG styling, semantic colors, native controls, SF Symbols, media, visual effects, gradients, storage, and responsive layout. For routing and navigation, use the expo-router skill; for motion and animation, use the expo-animation skill.
+category: Design et image
+include_in_prompt: true

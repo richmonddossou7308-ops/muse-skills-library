@@ -1,0 +1,5 @@
+name: excel-automation
+title: Excel Automation
+description: Advanced Excel automation using xlwings to interact with live Excel instances.
+category: Business et productivité
+include_in_prompt: true

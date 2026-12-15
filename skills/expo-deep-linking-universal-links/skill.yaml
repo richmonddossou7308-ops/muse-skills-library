@@ -1,0 +1,5 @@
+name: expo-deep-linking-universal-links
+title: Deep linking Expo — scheme, universal links, app links
+description: "Use when: liens qui ouvrent un écran précis (partage produit, notification, retour paiement), scheme custom, Universal Links iOS / App Links Android. Not for: navigation interne simple (expo-router suffit)."
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: expo-secure-store-biometrics-auth
+title: SecureStore, biométrie et session mobile Expo
+description: "Use when: stocker tokens, déverrouillage biométrique (expo-local-authentication), session et refresh token en mobile. Not for: stocker de gros volumes ni remplacer l'auth serveur."
+category: Développement logiciel
+include_in_prompt: true

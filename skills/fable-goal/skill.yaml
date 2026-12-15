@@ -1,0 +1,7 @@
+name: fable-goal
+title: Fable Goal
+description: Use when the user wants a /goal prompt rather than the build itself ('/fable-goal',
+  'turn this into a goal prompt', 'write the prompt that builds X'). Turns their ramble
+  into one copy-paste prompt checked by goal_prompt_self_check.py.
+category: Recherche et écriture
+include_in_prompt: true

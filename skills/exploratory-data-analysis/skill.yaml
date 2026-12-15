@@ -1,0 +1,7 @@
+name: exploratory-data-analysis
+title: Exploratory Data Analysis
+description: 'Performs bounded, local exploratory analysis of explicitly supported
+  scientific files. Supports redacted CSV/TSV/JSON profiles; optional NumPy, HDF5,
+  FASTA/FASTQ, and basic image metadata inspection; missingness/leakage '
+category: Données et analyse
+include_in_prompt: true

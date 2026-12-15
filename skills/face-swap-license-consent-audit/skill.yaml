@@ -1,0 +1,6 @@
+name: face-swap-license-consent-audit
+title: Audit licence + consentement face swap
+description: >-
+  Use when: choisir un modèle de swap selon le cadre réel (personnel, recherche, client payant) et prouver consentement et licence avant production. Not for: contourner une licence non commerciale, une détection ou un filigrane: refuser et proposer une voie licite. Consentement obligatoire: uniquement soi-même, personnages fictifs/IA, ou personnes avec consentement documenté; rejeter usurpation, contournement de détection et suppression de filigrane d'autrui.
+category: Divers
+include_in_prompt: true

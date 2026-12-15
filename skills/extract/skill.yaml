@@ -1,0 +1,7 @@
+name: extract
+title: extract
+description: Turn a fix or pattern that keeps coming up into a reusable skill with
+  SKILL.md, reference docs and examples. Use whenever the user runs /si:extract or
+  wants to package a recurring solution or lesson as a skill.
+category: Éducation et formation
+include_in_prompt: true

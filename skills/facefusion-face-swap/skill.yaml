@@ -1,0 +1,6 @@
+name: facefusion-face-swap
+title: FaceFusion face swap local
+description: >-
+  Use when: remplacer AKOOL en local avec une plateforme maintenue, choix de modèles et processeurs empilables (swap, enhancer, lip sync). Not for: un simple échange ponctuel sans installation, ou un usage commercial sans vérifier la licence du modèle choisi. Consentement obligatoire: uniquement soi-même, personnages fictifs/IA, ou personnes avec consentement documenté; rejeter usurpation, contournement de détection et suppression de filigrane d'autrui.
+category: Divers
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: eventbrite-automation
+title: Eventbrite Automation
+description: "Automate Eventbrite event management, attendee tracking, organization discovery, and category browsing through natural language commands"
+category: IA et agents
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: evidence-charts
+title: Evidence Charts
+description: 'Evidence.dev chart components in Markdown reports: line/bar/area/scatter, BigValue KPI cards, DataTable, echarts
+  options, formatting and series configuration. Use when adding or configuring charts/KPI cards in an Evidence.dev report.
+  Not for Evidence layout/UI components or Streamlit charts (use streamlit-dashboards).'
+category: Design et image
+include_in_prompt: true

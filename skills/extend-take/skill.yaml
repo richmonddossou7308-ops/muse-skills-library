@@ -1,0 +1,7 @@
+name: extend-take
+title: Extend Take
+description: 'Carry one take on through Suno''s MCP server: build the continuation,
+  show what it costs, get a go-ahead, send it, join each continuation into a whole
+  song, log the whole songs, and hand off to listening.'
+category: Musique et audio
+include_in_prompt: true

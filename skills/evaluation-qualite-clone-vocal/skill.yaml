@@ -1,0 +1,5 @@
+name: evaluation-qualite-clone-vocal
+title: "Évaluation qualité d'un clone vocal consenti"
+description: "Use when evaluating your own/consented voice clone before publishing: listening tests, intelligibility, similarity, stability and licence check. Not for scoring unconsented clones or evading detection. Clonage uniquement de la voix propre de l'utilisateur ou avec consentement documenté de la personne — jamais d'usurpation ni de deepfake vocal de tiers."
+category: Musique et audio
+include_in_prompt: true

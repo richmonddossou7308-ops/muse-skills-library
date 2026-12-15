@@ -1,0 +1,7 @@
+name: expert-identifier
+title: Expert Identifier
+description: Generate a structured expert-sourcing strategy for a story — identifying
+  the types of experts needed, the criteria for selecting them, where to look, and
+  what questions to ask when vetting candidates.
+category: Business et productivité
+include_in_prompt: true

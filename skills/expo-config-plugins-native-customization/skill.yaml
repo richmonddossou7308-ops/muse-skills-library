@@ -1,0 +1,5 @@
+name: expo-config-plugins-native-customization
+title: Config plugins Expo — personnalisation native sans éjecter
+description: "Use when: modifier AndroidManifest/Info.plist/Gradle via config plugins, permissions, schemes, éviter l'éjection manuelle. Not for: écrire un module natif complet (expo-module déjà présente)."
+category: Développement logiciel
+include_in_prompt: true

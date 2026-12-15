@@ -1,0 +1,5 @@
+name: "facebook-upload"
+title: "Facebook Upload"
+description: "使用 sau CLI 登录 Facebook 个人主页，立即发布视频或图文，查询原作品、移至垃圾箱或永久删除。"
+category: Réseaux sociaux
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: explicit-checker
+title: Explicit Checker
+description: 'Path to scan: $ARGUMENTS'
+category: Musique et audio
+include_in_prompt: true

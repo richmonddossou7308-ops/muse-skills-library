@@ -1,0 +1,6 @@
+name: execute
+title: execute
+description: Use for /c-level-agents:execute, or to turn an approved decision into
+  a 90-day plan with weekly milestones and owners.
+category: IA et agents
+include_in_prompt: true

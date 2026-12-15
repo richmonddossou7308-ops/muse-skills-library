@@ -1,0 +1,6 @@
+name: face-swap-video-720p-qc
+title: Workflow vidéo face swap 720p + QC
+description: >-
+  Use when: préparer, tester et contrôler un swap vidéo complet en 720p cohérent, quel que soit le modèle licite choisi. Not for: masquer un échec de swap, retirer un filigrane d'autrui ou livrer sans contrôle des plans difficiles. Consentement obligatoire: uniquement soi-même, personnages fictifs/IA, ou personnes avec consentement documenté; rejeter usurpation, contournement de détection et suppression de filigrane d'autrui.
+category: Vidéo et cinéma
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: eyeball
+title: Eyeball
+description: 'description: ''Document analysis with inline source screenshots. When
+  you ask Copilot to analyze a document, Eyeball generates a Word doc where every
+  factual claim includes a highlighted screenshot from the source materia'
+category: Divers
+include_in_prompt: true

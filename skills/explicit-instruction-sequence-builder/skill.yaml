@@ -1,0 +1,6 @@
+name: explicit-instruction-sequence-builder
+title: Explicit Instruction Sequence Builder
+description: Build a complete explicit instruction sequence from teacher modelling through guided practice
+  to independent work. Use when teaching new skills, procedures, or concepts through direct instruction.
+category: Éducation et formation
+include_in_prompt: true

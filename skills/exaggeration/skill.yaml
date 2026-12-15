@@ -1,0 +1,7 @@
+name: exaggeration
+title: Exaggeration
+description: Disney's principle of amplifying motion for clarity and impact. Use when determining animation
+  intensity based on brand attitude, narrative phase, and user context. Maps multipliers to scale, distance,
+  and timing.
+category: Motion design et animation
+include_in_prompt: true

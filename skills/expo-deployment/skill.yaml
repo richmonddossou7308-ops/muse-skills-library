@@ -1,0 +1,5 @@
+name: expo-deployment
+title: Expo Deployment
+description: Deploy Expo apps to production
+category: Développement logiciel
+include_in_prompt: true

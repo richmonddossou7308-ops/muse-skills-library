@@ -1,0 +1,5 @@
+name: executing-plans
+title: Executing Plans - Exécuter un plan soi-même, tâche par tâche
+description: Exécuter un plan d'implémentation dans la session, tâche par tâche, avec TDD comme contrôle à chaque étape et une relecture finale.
+category: IA et agents
+include_in_prompt: true

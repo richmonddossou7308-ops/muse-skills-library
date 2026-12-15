@@ -1,0 +1,5 @@
+name: "f5-tts-license-limits"
+title: "F5-TTS Voice Cloning: Code MIT, Weights Non-Commercial"
+description: "F5-TTS zero-shot cloning with MIT code but CC-BY-NC-4.0 official weights trained on Emilia, English/Chinese base. Use when evaluating F5-TTS for ads or client narration and choosing a commercial-safe voice. Not for commercial output with official checkpoints."
+category: Musique et audio
+include_in_prompt: true

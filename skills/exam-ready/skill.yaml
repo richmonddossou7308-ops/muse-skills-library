@@ -1,0 +1,6 @@
+name: exam-ready
+title: Exam Ready
+description: Activate this skill when a student provides study material (PDF or pasted
+  notes)
+category: Éducation et formation
+include_in_prompt: true

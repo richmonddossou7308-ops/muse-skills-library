@@ -1,0 +1,7 @@
+name: event-chronology-builder
+title: Event Chronology Builder
+description: Builds a detailed, prose-style chronology of events for a given story
+  — ordered by date, written in clear narrative language, and structured so a journalist
+  can use it directly as a research backbone or hand it to an editor for fact-checking.
+category: Recherche et écriture
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: expo-router
+title: Expo Router
+description: Navigation and routing for Expo Router. Covers file-based routes, groups and dynamic routes, folder organization, Link with previews and context menus, native Stack, page titles, modals and form sheets, NativeTabs, headers and toolbars, and header search bars.
+category: Développement logiciel
+include_in_prompt: true

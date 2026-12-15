@@ -1,0 +1,5 @@
+name: event-storming
+title: "Event Storming - découvrir le domaine en atelier"
+description: "Run or prepare EventStorming domain-discovery workshops: map domain events on a timeline, add commands, actors, policies and read models, hunt bounded contexts and aggregates, and turn sticky notes into a domain model. Use before drawing service boundaries or writing code in a poorly understood domain."
+category: Design et image
+include_in_prompt: true

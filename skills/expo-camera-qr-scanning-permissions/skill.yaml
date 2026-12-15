@@ -1,0 +1,5 @@
+name: expo-camera-qr-scanning-permissions
+title: Caméra et scan QR/barcode avec Expo
+description: "Use when: scanner QR codes/codes-barres, prendre des photos, gérer permissions caméra/micro dans Expo (expo-camera). Not for: vision par ordinateur temps réel avancée (react-native-vision-camera déjà présente)."
+category: Développement logiciel
+include_in_prompt: true

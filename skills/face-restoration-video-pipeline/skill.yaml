@@ -1,0 +1,5 @@
+name: face-restoration-video-pipeline
+title: Pipeline restauration visage vidéo 720p — cohérence temporelle
+description: "Use when: restaurer le visage d'un présentateur/avatar dans une vidéo entière en 720p sans scintillement, pour soi-même, un personnage fictif ou une personne avec consentement documenté. Not for: face-swap d'un tiers, suppression de filigrane, fausse preuve vidéo."
+category: Vidéo et cinéma
+include_in_prompt: true

@@ -1,0 +1,7 @@
+name: explainer-video
+title: Explainer Video
+description: This skill should be used when the user asks to "make an explainer video",
+  "a 30-second explainer" (any request for an N-second explainer is a video, even
+  without the word), "turn this into a short explainer", "write a script and storybo...
+category: Vidéo et cinéma
+include_in_prompt: true

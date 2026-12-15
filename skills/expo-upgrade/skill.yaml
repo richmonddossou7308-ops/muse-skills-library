@@ -1,0 +1,5 @@
+name: expo-upgrade
+title: Expo Upgrade
+description: Guidelines for upgrading Expo SDK versions and fixing dependency issues
+category: Développement logiciel
+include_in_prompt: true
