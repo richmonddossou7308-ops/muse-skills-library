@@ -1,0 +1,5 @@
+name: uizze-anti-slop-finish-gate
+title: Uizze Anti-Slop Finish Gate
+description: Measurable anti-UI-slop finish gate adapted from Uizze/Anti UI Slop - design contract, counted checks (accent, radius scale, inert controls, missing states), separate-context critique in at most three rounds, rendered desktop+phone proof. Use before shipping or redesigning a [boulangerie], ClientPlus, Richo or VendPlus screen, or when the user says anti-slop, Uizze, finish gate, or that a UI looks generic/AI-made. Free workflow only, no Uizze account or paid MCP.
+category: IA et agents
+include_in_prompt: true

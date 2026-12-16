@@ -1,0 +1,5 @@
+name: demo-monde-ouvert-rapide-perimetre-honnete
+title: Démo monde ouvert rapide — périmètre honnête
+description: 'Use when scoping, building or fact-checking a rapid open-world game demo made with an AI coding agent plus Unreal Engine, Unity, Godot, Blender or generated 3D assets, especially claims like a city built in 12 hours. Separates template, sample-project, asset-pack and generated-asset contributions from new code, sets an honest playable perimeter, checks hardware and licences, and defines proof (playable build, frame rate, prompt log) before any public claim. Not for general game design, browser mini-games, or asset generation alone.'
+category: Motion design et animation
+include_in_prompt: true

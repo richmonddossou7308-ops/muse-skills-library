@@ -1,0 +1,4 @@
+name: moteur-llm-local-moe-streaming-ssd
+title: "Moteur LLM local MoE avec streaming d'experts SSD"
+description: "Évaluer un moteur d'inférence locale qui streame les experts MoE entre GPU, RAM et SSD (type Magnitude) - faisabilité mesurée, benchmarks, licences, sécurité d'installation, comparaison aux routes hébergées gratuites. Ne pas utiliser pour un modèle dense tenant en RAM ni pour installer sans accord."
+category: IA et agents

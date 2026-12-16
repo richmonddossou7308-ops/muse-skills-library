@@ -1,0 +1,5 @@
+name: evaluation-dock-windows-payant-widgets-comptes
+title: Évaluer un dock Windows payant à widgets de comptes
+description: "Évaluer un dock/barre des tâches Windows payant et fermé à widgets connectés à des comptes (limites Claude/ChatGPT, revenus, calendrier) comme Lumabar : licence par PC, lecture de session vs clé collée, stockage des secrets, signature, continuité, alternatives gratuites libres."
+category: Développement logiciel
+include_in_prompt: true

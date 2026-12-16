@@ -1,0 +1,5 @@
+name: planification-enseignant-emplois-temps-examens
+title: "Planification enseignant emplois du temps et examens"
+description: "Use when: education school student classroom lesson learning exam curriculum tutorial training teacher education school student lesson — enseignant école construire emploi du temps, planning examens et surveillants, plans multi-horizons semaine mois trimestre année, contraintes salles enseignants classes. Not for: planning imposé sans validation, ni données élèves inutiles."
+category: Business et productivité
+include_in_prompt: true

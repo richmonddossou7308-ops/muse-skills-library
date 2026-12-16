@@ -1,0 +1,4 @@
+name: verification-fuite-donnees-reponse-compte
+title: Vérification de fuite de données et réponse post-fuite
+category: Développement logiciel
+description: Vérifier une fuite de données (Have I Been Pwned, Pwned Passwords) et mener la réponse post-fuite sans exposer ses identifiants.

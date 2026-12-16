@@ -1,0 +1,5 @@
+name: affectui-agent-ui-components
+title: AffectUI Agent UI Components
+description: Choose, audit and wire free MIT affectUI React components (agent tool calls, approvals, decision inbox, thinking states, chat actions) into Richo, ClientPlus or another React 19 app, in the clean white/beige style, without Pro items, accounts or blind installs. Use when the user mentions affectUI, or an AI/agent interface needs readable run, tool-call, approval or waiting states.
+category: Design et image
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: composition-explosion-nourriture-table-freeze
+title: "Explosion de nourriture figée au-dessus d'une table"
+description: "Use when: générer ou préparer le prompt d'une image portrait assis calme à table pendant que nourriture et assiettes explosent en suspension figée autour. Not for: gaspillage présenté comme réel, marque alimentaire, ni personne réelle sans consentement."
+category: Design et image
+include_in_prompt: true

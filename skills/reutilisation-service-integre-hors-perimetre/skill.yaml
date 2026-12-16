@@ -1,0 +1,4 @@
+name: reutilisation-service-integre-hors-perimetre
+title: Réutilisation d'un service intégré hors périmètre
+description: Évaluer un outil tiers qui étend un service gratuit intégré (VPN de navigateur, proxy, IA) hors de son périmètre prévu via session ou jetons, avant tout usage sur un compte principal.
+category: Développement logiciel

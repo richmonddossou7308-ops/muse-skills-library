@@ -1,0 +1,5 @@
+name: porte-prompt-percutant-anti-bugs
+title: "Porte prompt percutant anti-bugs"
+description: "Use when: avant une tâche substantielle, la demande de [nom] est vague, orale, contradictoire, risquée ou sous-spécifiée et une réécriture silencieuse en consigne percutante éviterait bugs et allers-retours. Not for: confirmations, corrections simples, questions claires, choix déjà tranchés, ou prompt destiné à un outil externe déjà couvert par un skill spécialisé."
+category: IA et agents
+include_in_prompt: true

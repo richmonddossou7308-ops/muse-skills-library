@@ -1,0 +1,5 @@
+name: audit-differenciation-propriete-reconstruction
+title: Audit différenciation et propriété — reconstruction
+description: "Auditer avant publication ou vente un produit inspiré ou reconstruit : marques, logos, textes, images, sons, polices, code, licences open source, conditions d'utilisation, confusion d'origine, constats bloquants et corrections."
+category: Design et image
+include_in_prompt: true

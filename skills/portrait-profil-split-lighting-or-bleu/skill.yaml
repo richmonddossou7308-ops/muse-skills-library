@@ -1,0 +1,5 @@
+name: portrait-profil-split-lighting-or-bleu
+title: "Profil gros plan split-lighting or et bleu néon"
+description: "Use when: générer ou préparer le prompt d'un portrait de profil en gros plan avec split-lighting — lumière dorée chaude sur le haut du visage, bleu néon froid sur mâchoire et cou, regard contemplatif vers le haut, fond sombre minimaliste. Not for: portrait de face éclairé uniformément, headshot neutre, ni personne réelle sans consentement."
+category: Design et image
+include_in_prompt: true

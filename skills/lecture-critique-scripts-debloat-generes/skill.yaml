@@ -1,0 +1,5 @@
+name: lecture-critique-scripts-debloat-generes
+title: Lecture critique de scripts de debloat générés
+description: "Relire critiquement avant exécution un script de debloat/durcissement généré dans le navigateur (Debloat.net, fork de privacy.sexy) : chaque commande, presets agressifs, risques Update/Store/Defender/services/hosts, revert réel, application par lots journalisés."
+category: Recherche et écriture
+include_in_prompt: true

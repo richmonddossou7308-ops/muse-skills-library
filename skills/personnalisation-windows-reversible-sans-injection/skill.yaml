@@ -1,0 +1,5 @@
+name: personnalisation-windows-reversible-sans-injection
+title: Personnalisation Windows réversible sans injection
+description: "Évaluer et tester prudemment une couche de personnalisation Windows 11 réversible sans injection (dock, notch, overlay verre dépoli, animations, Alt+Tab maison, curseurs) comme FluidWin : signature, hooks, presse-papiers sensible, stabilité, sortie d'urgence, retour à l'état initial."
+category: Développement logiciel
+include_in_prompt: true

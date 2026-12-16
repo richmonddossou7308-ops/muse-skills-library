@@ -1,0 +1,5 @@
+name: telegram-medias-ephemeres-consentement-securite
+title: "Médias éphémères Telegram : consentement et sécurité"
+description: "Use when evaluating Saveit or another Telethon userbot, or archiving Telegram timed/self-destructing media that is the user's own or covered by the sender's explicit consent; audit session, API credentials, allowlists, retention and privacy. Not for saving a third party's disappearing media without consent, bypassing Secret Chats, scraping chats, spam, or automating someone else's account."
+category: Réseaux sociaux
+include_in_prompt: true

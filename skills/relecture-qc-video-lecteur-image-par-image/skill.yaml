@@ -1,0 +1,5 @@
+name: relecture-qc-video-lecteur-image-par-image
+title: "Relecture QC vidéo dans un lecteur, image par image"
+description: "Use when a human must re-watch a finished or near-finished video interactively in a desktop player (mpv, VLC, Celluloid, Haruna, or a young libmpv frontend such as Samovar Lite) for quality control: frame stepping around cuts, subtitle legibility and sync, A-B loops on suspect passages, screenshots with timecodes, resume points. Not for automated render QA (see video-qa), not for contact-sheet extraction (see montage-qa-frames-controle-final and ai-video-qc-frames-contact-sheet), and not for choosing a generation model."
+category: Vidéo et cinéma
+include_in_prompt: true

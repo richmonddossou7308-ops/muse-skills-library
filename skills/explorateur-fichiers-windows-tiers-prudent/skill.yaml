@@ -1,0 +1,5 @@
+name: explorateur-fichiers-windows-tiers-prudent
+title: Explorateur de fichiers Windows tiers prudent
+description: "Évaluer et tester prudemment un gestionnaire de fichiers Windows tiers (double panneau, aperçu Espace, archives, moteur de copie, remplacement de l'Explorateur) comme RustyFiles : source officielle unique, signature, annulation, intégration shell réversible, fichier verrouillé."
+category: Développement logiciel
+include_in_prompt: true

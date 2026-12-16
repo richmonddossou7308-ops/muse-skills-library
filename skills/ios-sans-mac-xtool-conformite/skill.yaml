@@ -1,0 +1,5 @@
+name: ios-sans-mac-xtool-conformite
+title: "iOS sans Mac avec xtool — conformité"
+description: "Évalue et encadre la création d'une app iPhone sans Mac avec xtool (Linux ou Windows/WSL) : compilation SwiftPM, signature, installation USB sur son propre iPhone, limites du compte Apple gratuit, conformité à la licence Xcode/SDK d'Apple, et ce qui reste impossible sans Apple Developer Program."
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: gestionnaire-taches-windows-tiers-prudent
+title: Gestionnaire de tâches Windows tiers prudent
+description: "Évaluer et tester prudemment un gestionnaire de tâches Windows tiers (processus, services, démarrage, historique, capteurs, remplacement de Ctrl+Maj+Échap) comme Argus : licence, signature, droits admin/pilote, télémétrie, terminaison de processus sans danger."
+category: Développement logiciel
+include_in_prompt: true

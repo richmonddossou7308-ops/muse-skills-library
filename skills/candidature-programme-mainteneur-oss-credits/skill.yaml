@@ -1,0 +1,5 @@
+name: candidature-programme-mainteneur-oss-credits
+title: Candidature programme mainteneur OSS (crédits et accès)
+description: "Préparer une candidature honnête à un programme de soutien aux mainteneurs open source (crédits API, abonnement offert, accès sécurité, type Codex for OSS) : vérifier l'éligibilité officielle, mesurer les métriques publiques réelles du dépôt, rédiger les réponses courtes sans gonfler étoiles ni téléchargements, et ne soumettre qu'après accord explicite du mainteneur. Ne pas utiliser pour une subvention documentaire/fondation (grant-proposal-writer), un concours/hackathon, ni pour créer de faux comptes ou métriques."
+category: Développement logiciel
+include_in_prompt: true

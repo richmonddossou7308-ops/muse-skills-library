@@ -1,0 +1,5 @@
+name: evaluation-connecteur-mcp-compte-social-tiers
+title: "Évaluer un connecteur MCP tiers branché sur un compte social"
+description: "Activer pour évaluer un connecteur MCP tiers qui donne à un agent IA accès à un compte social (Instagram, Facebook, TikTok, Telegram) via un SaaS d'automatisation type ChatPlace ou ManyChat : partenaire officiel ou non, portée des données, clé API, coût réel, conformité messagerie. Ne pas activer pour concevoir le mot-clé ressource lui-même (linkmagnet-commentaire-ressource-officiel), ni pour l'alternative manuelle, ni pour auditer un serveur MCP générique sans compte social (mcp-security-audit)."
+category: Réseaux sociaux
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: chatbot-anonyme-sans-censure-verification
+title: "Vérifier un chatbot anonyme sans censure avant de l'utiliser"
+description: "Use when evaluating a free no-account, no-tracking or uncensored AI chatbot (anonymous chat, no filters, private AI) before recommending or using it: operator identity, marketing claims versus privacy policy and terms, retention, IP and cookies, real restriction list, free limits and paid upsell, data rules. Not for API aggregators/resellers (see agregateurs-api-ia-verification), not for self-hosting an open model, and never to obtain help with illicit content."
+category: IA et agents
+include_in_prompt: true

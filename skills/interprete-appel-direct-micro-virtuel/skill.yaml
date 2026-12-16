@@ -1,0 +1,5 @@
+name: interprete-appel-direct-micro-virtuel
+title: "Interprète d'appel en direct via micro virtuel : langues, données, consentement, coût"
+description: "Use when: évaluer ou préparer un interprète IA en direct pendant un appel ou une réunion (sous-titres traduits, réponse parlée dans la langue de l'autre via micro virtuel, notes de réunion, Cicada ou équivalent) — plateforme et clé requise ou non, langues réelles, latence, flux de données par plateforme, consentement d'enregistrement/transcription, voix clonée seulement propre voix ou consentement, coût par heure. Not for: appel téléphonique sortant autonome, prospection, transcription de fichiers hors ligne, ni sous-titrage vidéo monté."
+category: Vidéo et cinéma
+include_in_prompt: true

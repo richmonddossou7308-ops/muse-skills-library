@@ -1,0 +1,5 @@
+name: optimisation-windows-prudente
+title: Optimisation Windows prudente
+description: "Optimiser prudemment un PC Windows 10/11 personnel (performance, confidentialité, batterie, services, bloatware) avec sauvegarde, point de restauration, changements un par un et mesures avant/après, par exemple avec optimizerDuck. Jamais désactiver Defender ou Windows Update définitivement."
+category: Développement logiciel
+include_in_prompt: true

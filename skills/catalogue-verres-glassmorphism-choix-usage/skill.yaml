@@ -1,0 +1,5 @@
+name: catalogue-verres-glassmorphism-choix-usage
+title: "Catalogue des verres — choisir le bon glassmorphism par usage"
+description: "Use when: choisir entre les types de verre UI (dépoli frosted, crystal, prism, smoke, holographic, iridescent, thin, liquid) pour un site ou une app, ou appliquer la recette glassmorphism blanc dépoli de [nom]. Not for: implémenter la réfraction WebGL cross-browser (refraction-verre-cross-browser-webgl), le Liquid Glass natif iOS (liquid-glass-design), ou les capsules SDF qui fusionnent (sdf-glass-micro-interactions-lisibles)."
+category: Développement logiciel
+include_in_prompt: true

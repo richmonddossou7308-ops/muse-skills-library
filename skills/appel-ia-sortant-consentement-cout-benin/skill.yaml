@@ -1,0 +1,5 @@
+name: appel-ia-sortant-consentement-cout-benin
+title: "Appel IA sortant : consentement, coût et données vocales au Bénin"
+description: "Use when: évaluer ou préparer un appel téléphonique sortant par agent vocal IA (Bland, Vapi, Retell, Twilio) vers un numéro béninois +229 ou francophone — consentement prouvable, divulgation IA et enregistrement dès la première phrase, coût par minute et plafond, numéro affiché, conservation et entraînement sur les voix, validation humaine avant chaque appel. Not for: prospection froide, appels de masse, usurpation d'identité, ni construction technique temps réel de l'agent vocal."
+category: Musique et audio
+include_in_prompt: true

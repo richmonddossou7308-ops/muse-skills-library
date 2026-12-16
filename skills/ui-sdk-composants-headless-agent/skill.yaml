@@ -1,0 +1,5 @@
+name: ui-sdk-composants-headless-agent
+title: UI SDK composants headless pour agents
+description: "Évaluer et utiliser prudemment UI SDK de Vercel Labs (comportements headless, composants non stylés, bêta Apache-2.0) sans confondre accessibilité et design fini ; décision face à shadcn/ui, Radix et Base UI sous la porte anti-slop de [nom]."
+category: Design et image
+include_in_prompt: true

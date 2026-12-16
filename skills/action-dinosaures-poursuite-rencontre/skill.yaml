@@ -1,0 +1,5 @@
+name: action-dinosaures-poursuite-rencontre
+title: "Action dinosaures : poursuite scooter ou rencontre montagne"
+description: "Use when: générer ou préparer le prompt d'une affiche d'action photoréaliste avec dinosaures — poursuite en scooter sur chemin de terre avec raptors et grand prédateur, ou rencontre en montagne avec œuf et tête de dinosaure derrière le sujet. Not for: logo ou affiche d'une franchise de dinosaures, scène gore, ni personne réelle sans consentement."
+category: Design et image
+include_in_prompt: true

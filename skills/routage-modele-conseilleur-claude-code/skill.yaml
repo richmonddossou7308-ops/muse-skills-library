@@ -1,0 +1,5 @@
+name: routage-modele-conseilleur-claude-code
+title: "Routage de modèles Claude Code : exécutant, conseilleur, subagents légers"
+description: "Use when: configurer ou évaluer le routage de modèles Claude Code pour dépenser moins de tokens — modèle principal milieu de gamme, modèle fort en conseilleur (advisor) consulté aux décisions, modèle léger pour les subagents de recherche ; réglages /model, /advisor, advisorModel, CLAUDE_CODE_SUBAGENT_MODEL, mesure /usage avant/après. Not for: économie de contexte générale dans Muse, profils multi-fournisseurs, ni promesse d'économie sans mesure."
+category: Développement logiciel
+include_in_prompt: true

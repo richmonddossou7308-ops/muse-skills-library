@@ -1,0 +1,5 @@
+name: audit-archive-html-tierce-avant-reutilisation
+title: "Audit d'archive HTML tierce avant réutilisation (ZIP portfolio/template)"
+description: "Use when: on reçoit un ZIP/HTML tiers (portfolio, template, landing) partagé par Drive, Telegram ou un créateur, à personnaliser ou réutiliser ; quarantaine, listing sans exécution, zip slip, analyse statique scripts/CDN/trackers/formulaires/iframes/eval, droits et identité tierce, poids et adaptation propre. Not for: créer un portfolio de zéro, archives tar système, ni exécuter le code reçu."
+category: Développement logiciel
+include_in_prompt: true

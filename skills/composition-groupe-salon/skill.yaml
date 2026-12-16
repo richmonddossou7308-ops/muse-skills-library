@@ -1,0 +1,5 @@
+name: composition-groupe-salon
+title: "Composition groupe salon personnage central"
+description: "Use when: générer ou préparer le prompt d'une photo de groupe composée dans un salon — personnage central entouré de cinq personnes aux poses détaillées, lumière intérieure chaude. Not for: groupe de célébrités, poses sexualisées, ni personnes réelles sans consentement."
+category: Design et image
+include_in_prompt: true

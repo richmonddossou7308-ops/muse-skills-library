@@ -1,0 +1,5 @@
+name: mods-claude-code-audit-avant-chargement
+title: "Mods Claude Code : audit avant chargement, risques sans bac à sable"
+description: "Use when: évaluer, écrire ou charger un mod/plugin Claude Code en JavaScript ou TypeScript (hooks/register.ts, plugin-authoring, --plugin-dir, dev-mods) — audit avant chargement, événements écoutés, appels système, risques sans bac à sable, validate, safe-mode, désactivation. Not for: hooks shell de settings.json (claude-code-hooks), skills Markdown ordinaires, serveurs MCP, ni chargement d'un mod tiers sans lecture ligne par ligne et accord explicite."
+category: Développement logiciel
+include_in_prompt: true

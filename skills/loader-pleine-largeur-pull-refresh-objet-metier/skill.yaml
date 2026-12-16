@@ -1,0 +1,5 @@
+name: loader-pleine-largeur-pull-refresh-objet-metier
+title: Loader pleine largeur pull-to-refresh, objet du métier
+description: Loader de rafraîchissement pleine largeur en objet du métier (tirage 1:1, seuil, boucle de chargement, verrouillage de fin) sans casser le pull-to-refresh natif du navigateur, avec reduced-motion, budget JS et verdict vrai téléphone Android.
+category: Motion design et animation
+include_in_prompt: true

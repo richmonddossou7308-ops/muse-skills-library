@@ -1,0 +1,5 @@
+name: compression-sorties-cli-agent-prudent
+title: "Compression des sorties CLI pour agent : évaluation prudente (cas RTK)"
+description: "Use when: évaluer ou brancher un compresseur de sorties CLI pour agent de code type RTK qui réécrit les commandes shell via hook et filtre logs, tests et diffs avant le contexte ; licence mixte Apache/BUSL, télémétrie opt-in, pipelines communautaires non vérifiés, routage modèle moins cher, mesure honnête des gains. Not for: économie de contexte générale ni installation sans accord explicite."
+category: IA et agents
+include_in_prompt: true

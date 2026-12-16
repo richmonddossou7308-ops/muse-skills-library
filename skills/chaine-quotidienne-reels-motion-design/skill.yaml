@@ -1,0 +1,5 @@
+name: chaine-quotidienne-reels-motion-design
+title: Chaîne quotidienne de reels motion design — idée, voix locale, GSAP, rendu 720x1280, QA
+description: Orchestrer la production quotidienne de reels verticaux motion design depuis une idée, avec les outils locaux déjà installés (HyperFrames, Remotion, GSAP, FFmpeg, Piper/Kokoro, faster-whisper), 720x1280 sans watermark, voix entière synchronisée, sous-titres, QA ffprobe et caption.
+category: Motion design et animation
+include_in_prompt: true

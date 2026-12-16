@@ -1,0 +1,5 @@
+name: portrait-tshirt-imprime-texte-personnalise
+title: "Portrait t-shirt imprimé texte ou nom personnalisé"
+description: "Use when: générer ou préparer le prompt d'un portrait casual portant un t-shirt imprimé d'un texte ou nom exact fourni par l'utilisateur, intérieur bureau ou extérieur simple, sourire naturel. Not for: logo de marque tierce, texte inventé par le modèle, ni personne réelle sans consentement."
+category: Design et image
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: plan-chanson-stems-analyse-audio-droits
+title: "Plan chanson stems analyse audio droits"
+description: "Use when: préparer un plan chanson par sections stems analyse audio modèle musique générative disponibilité et droits à vérifier avant production. Not for: affirmer disponibilité ou droits commerciaux non vérifiés, copier un artiste vivant, ni publier sans droits."
+category: Musique et audio
+include_in_prompt: true

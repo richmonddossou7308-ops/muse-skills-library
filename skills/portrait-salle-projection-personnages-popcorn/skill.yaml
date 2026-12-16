@@ -1,0 +1,5 @@
+name: portrait-salle-projection-personnages-popcorn
+title: "Cinéma avec personnages d'animation et popcorn"
+description: "Use when: générer ou préparer le prompt d'une scène de salle de projection où le sujet tient un popcorn entouré de personnages dessinés originaux génériques, lumière d'écran sur les visages. Not for: personnages de franchises reconnaissables par défaut, affiche officielle, ni personne réelle sans consentement."
+category: Design et image
+include_in_prompt: true

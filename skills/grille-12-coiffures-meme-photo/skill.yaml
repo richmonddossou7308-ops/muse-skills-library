@@ -1,0 +1,5 @@
+name: grille-12-coiffures-meme-photo
+title: "Grille de 12 coiffures depuis une même photo"
+description: "Use when: générer ou préparer le prompt d'une grille de exactement 12 variantes de coiffures depuis une photo, visage tenue fond lumière et cadrage identiques, seule la coiffure change. Not for: changement de visage ou de tenue, grille sans comptage, ni personne réelle sans consentement."
+category: Design et image
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: diagnostic-connexion-api-agent-design
+title: Diagnostic connexion internet/API d'un agent design (BYOK, CLI local, Docker)
+description: Diagnostiquer échec de connexion API, liste de modèles vide, agent CLI non détecté ou erreurs 401/403/404/422/429/timeout dans OpenDesign ou équivalent, sans jamais demander la clé dans le chat.
+category: Design et image
+include_in_prompt: true

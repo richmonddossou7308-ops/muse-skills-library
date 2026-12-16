@@ -1,0 +1,5 @@
+name: refraction-verre-cross-browser-webgl
+title: "Réfraction verre cross-browser — technique et décision"
+description: "Use when: implémenter une vraie réfraction de verre liquide sur le web compatible Safari/Firefox/Chrome (WebGPU/WebGL2 + fallback), ou décider si l'effet vaut son coût sur mobile. Not for: simple verre dépoli CSS (catalogue-verres-glassmorphism-choix-usage) ou Liquid Glass natif iOS."
+category: Développement logiciel
+include_in_prompt: true

@@ -1,0 +1,4 @@
+name: client-vpn-windows-configs-tierces-prudent
+title: Client VPN Windows et configurations tierces prudent
+description: Évaluer un client VPN Windows multi-protocoles, ses signatures, ses modes Proxy/System/TUN et les risques de configurations tierces et de fuites.
+category: Développement logiciel

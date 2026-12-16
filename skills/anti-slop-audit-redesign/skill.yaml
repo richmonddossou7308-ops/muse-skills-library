@@ -1,0 +1,5 @@
+name: anti-slop-audit-redesign
+title: Anti-Slop Audit & Redesign
+description: Audit anti-slop P0-P3 et redesign ciblé (bolder, quieter, distill, typeset, layout, polish, harden) adapté aux sites blanc/beige/glass de [nom], zéro overflow et fluidité mesurée, inspiré d'Impeccable (Apache-2.0) sans exécuter ses scripts.
+category: Divers
+include_in_prompt: true

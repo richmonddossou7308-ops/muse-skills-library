@@ -1,0 +1,5 @@
+name: open-design-motion-720p
+title: OpenDesign / OpenMotion — motion design HTML GSAP HyperFrames 720p sans filigrane
+description: Router OpenDesign/OpenMotion, agent local, BYOK ou HyperFrames local déjà installé pour produire un MP4 720x1280 ou 1280x720 éditable, sans filigrane, avec source HTML/CSS/GSAP et contrôle ffprobe.
+category: Motion design et animation
+include_in_prompt: true

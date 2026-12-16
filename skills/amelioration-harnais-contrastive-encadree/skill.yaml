@@ -1,0 +1,5 @@
+name: amelioration-harnais-contrastive-encadree
+title: "Amélioration contrastive du harnais d'agent, encadrée (méthode Harness²)"
+description: "Use when: améliorer le harnais d'un agent (consignes, garde-fous, mémoire, skills, scripts, sous-agents, hooks) par essais contrastifs A/B sur la même tâche sans réponse de référence, façon Harness² Propose-Probe-Compose, puis consigner les leçons prouvées dans une bibliothèque d'expérience relue avant la tâche suivante. Not for: auto-modification déployée sans tests ni validation humaine, réentraînement de modèle, ni boucle autonome sur données clients."
+category: IA et agents
+include_in_prompt: true

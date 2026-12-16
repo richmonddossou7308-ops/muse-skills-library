@@ -1,0 +1,5 @@
+name: revue-securite-ia-avant-deploiement
+title: Revue de sécurité IA avant déploiement
+description: "Use when: orchestrer une revue de sécurité assistée par IA (commande type /security-review ou GitHub Action) avant déploiement d'un site ou d'une app de l'utilisateur, en couvrant ses angles morts par des contrôles déterministes et manuels. Not for: pentest, scan de tiers, ni audit complet d'un existant sans autorisation écrite."
+category: Développement logiciel
+include_in_prompt: true

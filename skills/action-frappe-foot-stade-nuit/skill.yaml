@@ -1,0 +1,5 @@
+name: action-frappe-foot-stade-nuit
+title: "Action frappe de football mi-air stade nuit"
+description: "Use when: générer ou préparer le prompt d'une action football photoréaliste — frappe en mi-air sous projecteurs de stade nuit, ballon en flou de mouvement, angle bas, maillot générique ou club paramétré. Not for: poster multivues, logo de club reproduit, joueur réel sans consentement, ni lien promotionnel."
+category: Design et image
+include_in_prompt: true

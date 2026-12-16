@@ -1,0 +1,5 @@
+name: routeur-animations-wow-web-budgets
+title: "Routeur animations waouh web — le bon effet, au bon budget"
+description: "Use when: [nom] demande des animations waouh, 3D ou effets incroyables pour un site/app et il faut choisir le bon effet (magnetic, tilt 3D, parallax, mesh gradient, aurora, marquee, spotlight, border-beam, bento animé, kinetic, scroll) avec budget performance mobile. Not for: implémenter GSAP/Three.js en détail (skills gsap-*/threejs-*), ou vidéo motion design."
+category: Motion design et animation
+include_in_prompt: true

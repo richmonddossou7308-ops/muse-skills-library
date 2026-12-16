@@ -1,0 +1,5 @@
+name: evaluation-communaute-formation-en-ligne-avant-adhesion
+title: "Évaluer une communauté ou formation en ligne avant adhésion"
+description: "Activer pour évaluer une communauté ou formation en ligne (Skool, Discord, Telegram, Circle) avant d'y adhérer, gratuite ou payante : animateur et entreprise identifiables, prix réel et upsells, promesses contre preuves, contenu annoncé, coût en temps, comparaison avec les ressources déjà disponibles. Ne pas activer pour vérifier un essai SaaS affilié (verification-offres-essai-affiliees-signaux-abus), ni pour animer sa propre communauté, ni pour un connecteur MCP social (evaluation-connecteur-mcp-compte-social-tiers)."
+category: Motion design et animation
+include_in_prompt: true

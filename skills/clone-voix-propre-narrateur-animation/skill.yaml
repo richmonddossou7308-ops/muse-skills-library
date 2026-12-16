@@ -1,0 +1,5 @@
+name: clone-voix-propre-narrateur-animation
+title: "Clone de sa propre voix — narrateur d'animation"
+description: "Activer quand [nom] veut sa propre voix clonée comme narrateur d'animation ou de série : échantillon 1-2 minutes, consentement, nettoyage écho seul sans embellissement, budget crédits ElevenLabs vérifié avant génération, QA Whisper et synchronisation image sur prise entière. Ne pas activer pour une voix off féminine de pub type Bella, un clone de tiers sans consentement documenté, ni le choix général d'un modèle de conversion vocale."
+category: Motion design et animation
+include_in_prompt: true

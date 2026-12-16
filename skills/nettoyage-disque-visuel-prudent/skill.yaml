@@ -1,0 +1,5 @@
+name: nettoyage-disque-visuel-prudent
+title: Nettoyage disque visuel prudent
+description: "Analyser visuellement l'espace disque et libérer du stockage sans perte de données, Mac (LazyDisk, DaisyDisk) et Linux (ncdu, Baobab) : staging avant suppression, taille apparente contre espace réellement libéré, clones APFS, snapshots, purgeable, risques Full Disk Access et Admin Helper."
+category: Développement logiciel
+include_in_prompt: true

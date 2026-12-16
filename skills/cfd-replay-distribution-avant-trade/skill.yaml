@@ -1,0 +1,5 @@
+name: cfd-replay-distribution-avant-trade
+title: "CFD — Replay de distribution avant trade"
+description: "Avant de présenter un plan CFD, rejouer la distribution des issues possibles du trade précis (bootstrap des bougies récentes + occurrences historiques du même setup) et rapporter TP d'abord / SL d'abord / ni l'un ni l'autre, pire cas en devise d'abord, coûts inclus. Use when evaluating one specific planned CFD trade before human validation. Not for sequence-level Monte-Carlo, strategy backtests, or placing any order."
+category: Business et productivité
+include_in_prompt: true

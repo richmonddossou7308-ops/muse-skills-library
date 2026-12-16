@@ -1,0 +1,5 @@
+name: conversion-scene-minifigurines-briques-collectibles
+title: "Conversion d'une scène entière en minifigurines briques collectibles"
+description: "Use when: générer ou préparer le prompt de conversion d'une photo ou d'un cadre entier en scène de minifigurines style briques de construction collectibles, en préservant nombre de personnes, apparence, coiffures, vêtements, accessoires, poses et composition. Not for: figurine 1/7 sur bureau, caricature 3D, macro pouce, ni marque de briques reproduite par défaut."
+category: Design et image
+include_in_prompt: true

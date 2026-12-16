@@ -1,0 +1,5 @@
+name: popup-papercraft-3d-charniere
+title: "Pop-up papercraft 3D à charnières, export 720x1280"
+description: "Use when building a code-drawn pop-up papercraft scene (three.js or Canvas) where printed cards fold up on hinges from a printed ground, tilt-shift macro lens, soft tinted shadows, exported as vertical 720x1280 video or web scene. Not for flat frame-by-frame paper collage (paper-cutout), layered diorama without hinges (openmotion-paper-diorama), or a complete paper-collage ad (paper-collage-ad)."
+category: Vidéo et cinéma
+include_in_prompt: true

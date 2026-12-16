@@ -1,0 +1,4 @@
+name: telechargements-gros-fichiers-reprise-integrite
+title: Téléchargements de gros fichiers, reprise et intégrité
+description: Gros fichiers en sécurité, reprise après coupure, segments mesurés, file d'attente, hash SHA-256, permissions d'extension navigateur et contrôle local API/MCP sans exposer cookies ni jetons.
+category: IA et agents

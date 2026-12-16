@@ -1,0 +1,5 @@
+name: commande-multfilm-styles-verticaux
+title: "Commande multfilm — 5 styles d'animation courte verticale (bâtons, 3D, cosmos, cubes, noir et blanc)"
+description: "Router une commande courte de style et sujet vers les skills et outils locaux déjà installés selon le style (personnages bâtons, dessin animé 3D, cosmos, monde de cubes, noir et blanc linéaire), avec hook 3 s, scènes 5 s, voix française entière synchronisée, texte à l'écran, rendu 720x1280 sans watermark et QA frames mesurée."
+category: Motion design et animation
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: sdf-glass-micro-interactions-lisibles
+title: "SDF glass : micro-interactions liquides lisibles blanc/beige"
+description: "Use when: concevoir ou évaluer une micro-interaction verre liquide par champ de distance signé 2D (SDF, smin, marching squares, contour SVG) qui fusionne, déploie ou morphose des capsules/cartes. Not for: glassmorphism backdrop-filter, Liquid Glass iOS natif, shaders WebGL, ni verre fumé sombre illisible sur un site de vente."
+category: Développement logiciel
+include_in_prompt: true

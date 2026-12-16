@@ -1,0 +1,5 @@
+name: openwhip-fouet-agent-securite
+title: OpenWhip fouet d'agent en sécurité
+description: Use when evaluating or safely using OpenWhip-style novelty desktop overlays that turn the mouse cursor into a whip and send Ctrl-C plus an encouragement message to a coding agent such as Claude Code, especially for licence, keyboard-automation security, Linux X11/Wayland limits, and safer interrupt alternatives. Not for cursor effects in websites (blobity-cursor, oversized-cursor) nor for making an agent actually faster.
+category: IA et agents
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: agregateurs-api-ia-verification
+title: "Vérifier un agrégateur d'API IA avant de payer"
+description: "Use when evaluating a third-party AI API aggregator or reseller (one key for many text, image, video or music models, credits far below official prices) before any account, top-up or client use: sourcing, commercial rights, data, payment from Benin, exit cost. Not for choosing between official video models (see video-gen-model-router-budget), not for building your own LLM gateway (see llm-gateway), and never to obtain shared, grey or stolen keys."
+category: Développement logiciel
+include_in_prompt: true

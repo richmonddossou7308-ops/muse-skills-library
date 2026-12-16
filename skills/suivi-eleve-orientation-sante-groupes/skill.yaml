@@ -1,0 +1,5 @@
+name: suivi-eleve-orientation-sante-groupes
+title: "Suivi élève orientation santé et groupes"
+description: "Use when: education school student classroom lesson learning exam — enseignant école suivi difficulté apprentissage, orientation élève, constitution groupes et tirage équitable, fiches santé scolaires sans diagnostic. Not for: diagnostic médical, étiquetage définitif élève, ni partage données santé non autorisé."
+category: Éducation et formation
+include_in_prompt: true

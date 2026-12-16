@@ -1,0 +1,5 @@
+name: agent-bureau-desktop-acces-fichiers-prudent
+title: "Essayer un agent de bureau desktop sans lui donner tout le disque"
+description: "Use when evaluating or trialling an official desktop AI work agent that can read, write or organise local files, control apps or browser, remember working style, and produce documents, decks, sites or media (QwenWork-type products) before granting folder access or using client files: operator, beta limits, credits, permissions, data jurisdiction, memory, output rights, safe trial scope. Not for third-party API resellers (see agregateurs-api-ia-verification), not for building your own agent (see agent-architecture), and never to bypass regional or account eligibility."
+category: IA et agents
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: gestion-classe-enseignant-registres-presence
+title: "Gestion de classe enseignant registres et présence"
+description: "Use when: education school student classroom lesson learning exam — enseignant école gérer liste élèves roster classe, présence QR personnel et élèves, registres notes de classe, demandes de congé, suivi administratif quotidien. Not for: surveillance biométrique, diffusion publique données mineurs, ni décision disciplinaire automatique."
+category: Éducation et formation
+include_in_prompt: true
