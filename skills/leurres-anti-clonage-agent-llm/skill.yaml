@@ -1,0 +1,5 @@
+name: leurres-anti-clonage-agent-llm
+title: "Leurres anti-clonage contre les agents LLM"
+description: "Use when evaluating or applying decoy/honeypot hardening of a published app or repo against LLM agents that clone it: fake keys, fake code paths and false trails planted in a hardened copy, verified identical behaviour by tests before applying, with restore path. Covers what decoys do not protect and the risk of shipping fake secrets. Not for obfuscation as real security, and never plant real credentials as decoys."
+category: IA et agents
+include_in_prompt: true
