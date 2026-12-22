@@ -1,0 +1,5 @@
+name: choix-hebergement-backend-render-cloudrun-aws
+title: "Choisir l'hébergement backend : Render, Cloud Run ou AWS"
+description: "Use when: choosing where to host a backend, API, bot or worker for free or cheap between Render, Google Cloud Run and AWS, or explaining their free tiers, sleep/cold-start, database expiry and billing traps. Not for: static sites or shop frontends (Vercel/Netlify/Surge), or AWS cost optimisation of an existing bill."
+category: Développement logiciel
+include_in_prompt: true

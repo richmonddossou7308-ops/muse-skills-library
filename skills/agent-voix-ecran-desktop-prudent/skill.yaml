@@ -1,0 +1,5 @@
+name: agent-voix-ecran-desktop-prudent
+title: "Essayer un agent voix et écran sans lui donner la machine"
+description: "Use when evaluating or trialling a voice-and-screen desktop agent that listens push-to-talk, watches the screen and clicks/types in local apps (Freefall/Skydive-type tools, MIT or proprietary): platform maturity, unsigned builds, screen/microphone/accessibility permissions, what leaves the machine per model choice, dry-run before live control, confirmation gate before send/delete/pay/password, instant stop, and MCP exposure to other agents. Not for building a computer-use agent (see computer-use-agents), not for file-organising desktop agents without screen control (see agent-bureau-desktop-acces-fichiers-prudent), and never to install via curl pipe shell."
+category: IA et agents
+include_in_prompt: true

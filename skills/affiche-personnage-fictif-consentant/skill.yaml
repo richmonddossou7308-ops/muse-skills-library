@@ -1,0 +1,5 @@
+name: affiche-personnage-fictif-consentant
+title: "Affiche personnage fictif ou consentant, texte paramétré"
+description: "Use when: générer ou préparer affiche poster personnage fictif ou consentant pays/langue texte paramétré, composition éditoriale. Not for: prompt brut recopié, identité/marque/texte inventés, ni personne réelle sans consentement."
+category: Design et image
+include_in_prompt: true

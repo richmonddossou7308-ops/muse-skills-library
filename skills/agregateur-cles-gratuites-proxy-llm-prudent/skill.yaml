@@ -1,0 +1,5 @@
+name: agregateur-cles-gratuites-proxy-llm-prudent
+title: "Agrégateur de clés gratuites / proxy LLM : évaluer avant de brancher"
+description: "Use when evaluating a free-tier LLM aggregator or local proxy that pools many provider API keys behind one OpenAI-compatible endpoint with automatic failover and key rotation (promised billions of free tokens): where the tokens really come from, horizontal multi-provider use versus same-provider multi-account quota circumvention, provider ToS and data policies, key concentration and secret handling, model-name aliasing, and whether the host agent can even use a custom endpoint. Not for choosing a single free provider (see awesome-free-llm-apis), not for a product fallback chain on the user's own official keys, and never to rotate keys to bypass quotas."
+category: IA et agents
+include_in_prompt: true
