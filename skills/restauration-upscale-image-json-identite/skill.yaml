@@ -1,0 +1,5 @@
+name: restauration-upscale-image-json-identite
+title: "Restauration et upscale d'image en JSON, identité préservée"
+description: "Use when: générer ou préparer restaurer, agrandir ou upscaler une image fournie en gardant identité et composition, paramètres JSON positifs/négatifs. Not for: prompt brut recopié, identité/marque/texte inventés, ni personne réelle sans consentement."
+category: Design et image
+include_in_prompt: true

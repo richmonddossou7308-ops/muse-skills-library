@@ -1,0 +1,5 @@
+name: scan-statique-skill-gate-admission
+title: "Scan statique de skill dans la gate d'admission : filtre, pas juge"
+description: "Use when adding a static security scanner for agent skills/plugins to an admission gate (pattern categories for prompt injection, exfiltration, privilege escalation, supply chain, dangerous AST, taint tracking, MCP tool poisoning; risk score, SARIF/JSON output, baselines): disabling default LLM analysis that ships file contents to a provider, dependency-lookup data leaks, strict fail thresholds instead of lax default exit codes, false positives/negatives and non-English blind spots, pinned isolated installation. Not for the manual audit itself (see skill-security-auditor) and never as a substitute for reading the skill."
+category: IA et agents
+include_in_prompt: true

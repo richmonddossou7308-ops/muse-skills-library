@@ -1,0 +1,5 @@
+name: modernisation-site-legacy-scan-guidance-web
+title: "Modernisation d'un site existant avec Modern Web Guidance"
+description: "Use when modernising an existing website's front-end code with GoogleChrome Modern Web Guidance: run its legacy-scan read-only first, translate findings into client impact and change risk, then fix one point at a time with Git checkpoints and phone-width verification, preferring native platform features over extra JavaScript libraries. Covers install routes for coding agents, telemetry opt-out, licence split (Apache-2.0 code, CC BY 4.0 guides), and the scanner's partial coverage. Not for visual redesign or animation direction (modern-web-design, routeur-animations-wow-web-budgets), not for backend or hosting choice, not for sites without source code access."
+category: Développement logiciel
+include_in_prompt: true

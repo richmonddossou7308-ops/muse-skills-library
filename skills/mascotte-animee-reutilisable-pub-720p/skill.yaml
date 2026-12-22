@@ -1,0 +1,5 @@
+name: mascotte-animee-reutilisable-pub-720p
+title: "Mascotte animée réutilisable pour pubs et séries 720p"
+description: "Use when turning a reusable animated mascot or buddy character (Figma Community component, vector rig, Lottie/Rive asset) into ad and series material: verify the asset licence and attribution before any commercial use, map pose/expression variants to script beats, export clean loops with transparency, composite over 720x1280 image-to-video clips without covering text, sync a discreet sound to each gesture, and keep the brand character on-model (for [nom]: Richo always clean-shaven, white frosted glass panels, no gold outline). Not for designing the character identity (character-design), not for building the rig itself (2d-character-rig-animation), not for interactive state machines (rive-interactive)."
+category: Motion design et animation
+include_in_prompt: true
