@@ -1,0 +1,5 @@
+name: effacement-donnees-courtiers-suivi
+title: "Effacer ses données chez les courtiers, avec suivi"
+description: "Use when preparing and tracking personal-data removal requests to data brokers and people-search sites: inventorying where the person appears, using official opt-out/erasure channels, logging dates and responses, and rechecking reappearance. Covers identity-proof minimisation and scam warnings. Not for legal advice, and never pay an unverified removal service or hand over ID copies casually."
+category: Business et productivité
+include_in_prompt: true

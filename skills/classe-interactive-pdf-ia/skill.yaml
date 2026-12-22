@@ -1,0 +1,5 @@
+name: classe-interactive-pdf-ia
+title: "Classe interactive à partir d'un PDF de cours"
+description: "Use when turning a course PDF or chapter into an interactive lesson: an AI teacher explains at a board, virtual students ask questions, the learner can interrupt for another example, and a corrected quiz identifies weak points. Covers source grounding, question pacing, cost/API-key hygiene for self-hosted tools, and honest limits. Not for generating exam answers or replacing the source document."
+category: Développement logiciel
+include_in_prompt: true

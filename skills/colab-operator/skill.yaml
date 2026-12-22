@@ -1,0 +1,5 @@
+name: colab-operator
+title: Opérateur Colab CLI officiel
+description: "Use when operating Google Colab via the official colab CLI from Linux: provision CPU/GPU/TPU session, run Python or shell on the remote VM, check usage, always stop the session. Not for bypassing quotas, multi-account abuse, or promising a premium GPU the plan does not grant."
+category: Développement logiciel
+include_in_prompt: true

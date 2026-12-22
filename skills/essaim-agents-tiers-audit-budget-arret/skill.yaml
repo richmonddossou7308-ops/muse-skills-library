@@ -1,0 +1,5 @@
+name: essaim-agents-tiers-audit-budget-arret
+title: "Essaim d'agents tiers : auditer avant de lui donner le projet"
+description: "Use when evaluating or trialling a third-party multi-agent swarm harness that installs into a coding agent (queen/worker agents, hooks, MCP server, daemon/background workers, shared vector memory, federation): what init writes into the project, which API keys and token budgets it burns, unsandboxed hook/plugin code, persistent memory and cross-machine data flow, and whether the host agent's native subagents already cover it. Not for designing your own multi-agent architecture (see multi-agent-patterns), not for auditing a single Claude Code mod (see mods-claude-code-audit-avant-chargement), and never to install an unpinned latest package without reading it first."
+category: IA et agents
+include_in_prompt: true

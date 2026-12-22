@@ -1,0 +1,5 @@
+name: etalonnage-film-sans-retouche-contenu
+title: "Étalonnage film sans retouche de contenu"
+description: "Use when: générer ou préparer transformation étalonnage cinématographique image téléversée couleur lumière atmosphère seuls contenu strictement inchangé rim light voile doré. Not for: prompt brut recopié, identité/marque/texte inventés, ni personne réelle sans consentement."
+category: Vidéo et cinéma
+include_in_prompt: true

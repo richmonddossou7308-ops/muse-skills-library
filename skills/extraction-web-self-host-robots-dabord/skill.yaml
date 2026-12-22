@@ -1,0 +1,5 @@
+name: extraction-web-self-host-robots-dabord
+title: "Extraction web self-host pour LLM : robots d'abord, jamais de stealth"
+description: "Use when evaluating or wiring a self-hosted web extraction/crawling library that turns pages into clean Markdown or structured JSON for an LLM/RAG (browser automation, deep crawl, CSS/XPath/LLM extraction, optional Docker REST/MCP server): robots.txt and site ToS compliance, anti-bot stealth features to refuse, server exposure and SSRF/injection advisories, pinned versions, extraction without an LLM key first, and honest comparison with hosted scraping APIs. Not for building a one-off scraper for a named site (see universal-scraping-architect) and never for CAPTCHA bypass or evading bot detection."
+category: Développement logiciel
+include_in_prompt: true

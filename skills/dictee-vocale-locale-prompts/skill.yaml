@@ -1,0 +1,5 @@
+name: dictee-vocale-locale-prompts
+title: "Dictée vocale locale pour prompts"
+description: "Use when setting up offline local voice dictation to write prompts or text in any app (push-to-talk shortcut, on-device speech model, no audio leaving the machine), then cleaning the dictated draft into a structured prompt without changing the request. Not for cloud transcription of recordings (see whisper skills) and not for voice cloning."
+category: Musique et audio
+include_in_prompt: true
