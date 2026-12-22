@@ -1,6 +1,6 @@
 # Skills et outils — bibliothèque complète
 
-Export public de **10 794 dossiers skills** pour agents IA (format `SKILL.md` + `skill.yaml`, avec références et scripts texte/code) et du socle d'outils locaux associés (`tools/`), mis à jour le 16 décembre 2026. **Export anonymisé** : nom personnel, pseudos, nom de boutique, numéros de téléphone et e-mails personnels ont été remplacés par des placeholders neutres (`[nom]`, `[boulangerie]`, `[numéro WhatsApp]`, `[email]`).
+Export public de **11 203 skills indexées (11 217 dossiers dans `skills/`)** pour agents IA (format `SKILL.md` + `skill.yaml`, avec références et scripts texte/code) et du socle d'outils locaux associés (`tools/`), mis à jour le 23 décembre 2026 (+423 skills depuis le 16 décembre). **Export anonymisé** : nom personnel, pseudos, nom de boutique, numéros de téléphone et e-mails personnels ont été remplacés par des placeholders neutres (`[nom]`, `[boulangerie]`, `[numéro WhatsApp]`, `[email]`).
 
 
 ## Installation rapide
